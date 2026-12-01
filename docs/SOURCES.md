@@ -29,7 +29,7 @@ carries one open licence.
   understudies/swings are essentially absent; orchestra credits cover ~6% of
   productions; closing dates cover 67%; duplicate person records exist.
 - **Gap:** the export ends in 2020, so 2021–2026 openings are missing; those
-  are discovered from Playbill weekly reports instead (160 runs so far).
+  are discovered from Playbill weekly reports instead (199 runs so far).
 
 ### Wikipedia (English)
 
@@ -46,6 +46,25 @@ carries one open licence.
   many older or short articles; awards are stored as prose, not structured
   records. Search API is rate-limited, so resolution uses batched title lookups
   plus the cache.
+
+### Tony Awards — official American Theatre Wing records
+
+- **What:** every nomination, win and honorary award from the 1947 ceremony
+  through 2026, including category, ceremony year, recipient, credited
+  production and winner status.
+- **Where:** `https://www.tonyawards.com/nominees/year/<YEAR>/category/any/show/any/`;
+  one gzip HTML page per year under `data/cache/tony/`.
+- **Licence:** `robots.txt` has no restrictive directive; the records are facts
+  used as reference data for the database, not for model training.
+- **Use here:** 6,387 parsed records (1,641 wins, 4,686 nominations, 60 honorary).
+  6,029 link to 1,645 productions (3,962 of those records carry a person id);
+  discovered 2021+ runs are linked when their title and run window match.
+- **Limits:** matching uses the printed title plus a ceremony-year window
+  (opening in the ceremony year or the year before), so a revival and an
+  original of the same name are separated, but a title-only match can still be
+  wrong for obscure productions. Cast-level linking only resolves people who
+  already have a credit row for that production, which means pre-2021 seed shows;
+  discovered runs have no credits yet. Non-Tony awards are not imported.
 
 ### Playbill — weekly Broadway grosses
 

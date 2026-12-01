@@ -280,7 +280,69 @@ wikipedia:
   summary: "The Teahouse of the August Moon is a 1953 play written by John Patrick adapted from the 1951 novel by Vern Sneider. The play was later adapted for film in 1956, and the 1970 Broadway musical Lovely Ladies, Kind Gentlemen.\nThe play opened on Broadway in October 1953. It was a Broadway hit, running for 1,027 performances and winning awards including the New York Drama Critics Circle Award for Best American Play of the Year, the Pulitzer Prize in Drama, and the Tony Award. The play, well regarded for several decades, came to seem old-fashioned with increased understanding and sensitivity of racial issues. The portrayals of the Okinawa characters in the play were seen as offensive, and the generational humor began to lose its impact in the 1970s."
   plot: "In the aftermath of World War II, the island of Okinawa was occupied by the American military. Captain Fisby, a young army officer, is transferred to a tiny Okinawa island town called Tobiki by his commanding officer, Colonel Purdy. Fisby is tasked with the job of implementing \"Plan B\". The plan calls for teaching the natives all things American and the first step for Capt. Fisby is to establish a democratically elected mayor, chief of agriculture, chief of police, and president of the Ladies League for Democratic Action. Plan \"B\" also calls for the building of a schoolhouse (Pentagon shaped), democracy lessons, and establishing capitalism through means left up to the good captain's judgment. A local Tobiki native, Sakini by name, is assigned to act as Fisby's interpreter. Sakini, a Puck-like character, attempts to acquaint Fisby with the local customs as well as guide the audiences through the play, providing both historical and cultural framework through his asides and monologues.\n\nAfter receiving many gifts from the villagers, including a geisha named Lotus Blossom, Fisby tries to find local products on which to build his capitalist endeavor. He is discouraged when the villagers can not find a market for their handmade products, items like geta (wooden sandals), lacquered bowls, cricket cages, and casas (straw hats). He is also frustrated when the newly elected democratic government votes to build a teahouse (ochaya) for Lotus Blossom with the building supplies designated for his Pentagon-shaped school. Through the villagers, Captain Fisby starts to see the beauty of preserving their culture and a slower way of life. He agrees to build the teahouse and even lands on a moneymaking product – sweet potato brandy. Soon the Cooperative Brewing Company of Tobiki is churning out liquor by the gallon and selling it to all the neighboring military bases.\nThe gala opening of the teahouse is the moment when Colonel Purdy decides to make his progress inspection and finds Captain Fisby serenading the villagers in his bathrobe with a rendition of \"Deep in the Heart of Texas\". He is in danger of court martial and reprimanded for misusing government supplies, selling liquor and \"not turning the villagers into Americans fast enough\". Col. Purdy orders the destruction of all the stills and the teahouse. Sakini and the villagers outsmart the colonel and only pretend to destroy everything, instead hiding everything \"quick as the dickens\". Their foresight proves fortuitous when Purdy learns that Congress is about to use Tobiki as a model for the success of Plan B. The villagers rebuild the teahouse on stage, and even offer a cup to Col. Purdy in a gesture of goodwill. Like all great comedies, in the end, all is forgiven. The village returns to the rich life they once knew (plus a teahouse, export industry, and geishas), Fisby is touted a hero, and Purdy, we hope will get a brigadier general's star for his wife Grace after all.\nSet in the time-frame of the aftermath of World War II and U.S. occupation of the Japanese islands, Teahouse of the August Moon is a comedy whose laughs come from the inability of the American characters to understand Tobiki culture and tradition. However, it is not just a story of culture clash. Through the character of Fisby, we see acceptance and the beauty of making peace with oneself somewhere between ambition and limitations. We also learn, like Fisby, that sometimes the better life is had by taking a \"step backward in the right direction\"."
   awards_text: "Sources: PlaybillVault\n\n1954 Tony Awards\nBest Play—winner\nActor in a Play, David Wayne—winner\nAuthor of a Play—winner\nProducer of a Play—winner\nScenic Design of a Play, Peter Larkin—winner\n1954 New York Drama Critics' Circle—Best American Play, winner\n1954 Pulitzer Prize for Drama"
-awards: []
+awards:
+  - id: "tony-1954-actor-play-00"
+    award: "tony"
+    year: 1954
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "David Wayne"
+    recipient_type: "person"
+    person_id: "22407"
+    productions:
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-play-00"
+    award: "tony"
+    year: 1954
+    category: "Play"
+    result: "won"
+    recipient: "The Teahouse of the August Moon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322854"
+    note: "by John Patrick. Produced by Maurice Evans and George Schaefer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-producer-play-00"
+    award: "tony"
+    year: 1954
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Maurice Evans and George Schaefer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-scenic-designer-00"
+    award: "tony"
+    year: 1954
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ondine"
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322870"
+      - "bway-322854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -295,7 +357,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -309,6 +371,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Teahouse of the August Moon
@@ -431,7 +496,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Actor (Play) | David Wayne | won |
+| 1954 | Play | The Teahouse of the August Moon | won |
+| 1954 | Producer (Play) | Maurice Evans and George Schaefer | won |
+| 1954 | Scenic Designer | Peter Larkin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -452,7 +526,7 @@ Set in the time-frame of the aftermath of World War II and U.S. occupation of th
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -460,3 +534,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Teahouse of the August Moon (play)](https://en.wikipedia.org/wiki/The_Teahouse_of_the_August_Moon_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

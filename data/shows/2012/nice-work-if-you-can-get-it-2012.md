@@ -623,7 +623,157 @@ wikipedia:
   summary: "Nice Work If You Can Get It is a musical featuring songs by George and Ira Gershwin, with a book written by Joe DiPietro, and based on material by Guy Bolton and P. G. Wodehouse. Nice Work premiered on Broadway in April 2012."
   plot: "Act I\nIt's 1927, in the midst of a riotous bachelor party for the oft-married Jimmy Winter (\"Sweet and Lowdown\"). Outside, a trio of bootleggers – Cookie, Billie and Duke – are trying to figure out where to hide the 400 cases of gin they have stashed on their boat. As a stranger approaches, Duke and Cookie rush off. A drunken Jimmy staggers and comes across the pants-wearing Billie and is immediately smitten. He explains his plight – he must marry someone respectable or his mother will disinherit him, so he's marrying someone he doesn't truly love. Billie isn't all that interested in his tale of woe, until he reveals that he has a huge Long Island beach house that he never uses, so she swipes his wallet to discover the address. Jimmy assumes Billie is falling for him, but Billie insists that love is for suckers. Jimmy vehemently disagrees (\"Nice Work If You Can Get It\"). Jimmy passes out, and Billie focuses on this interesting man unconscious on the ground before her (\"Nice Work If You Can Get It - Reprise\"). Cookie and Duke rush back on, and Billie tells them that she found a place to store their bootleg – a Long Island beach house. A police whistle pierces the air, and the bootleggers scatter. Senator Max Evergreen and Chief Berry enter, along with Duchess Estonia Dulworth, who has brought along her Vice Squad and vows to rid society of its greatest evil (\"Demon Rum\").\nThe next morning, Billie, Cookie and Duke have stored their 400 cases of gin in the cellar of Jimmy's ritzy beach house. Eileen Evergreen, the finest interpreter of modern dance in the world, enters with Jimmy. They were married that morning, and they are on their honeymoon, though Eileen has yet to allow Jimmy to touch her. Cookie, disguised as a butler, enters and they naturally assume he's their servant. They send him off, and Eileen tells Jimmy that she's ready for the honeymoon shenanigans to begin – as soon as she takes a bath. She exits into the house as Billie enters, stunned to see Jimmy. Jimmy has no memory of meeting her last night, and as Jimmy flirts with her, Billie confesses that she's never been kissed. Strictly for educational purposes, Jimmy kisses Billie, and she realizes what she's been missing (\"Someone to Watch Over Me\").\nFour and a half hours later, Eileen is still bathing (\"Delishious\"). In the ritzy living room, Cookie and Billie devise a plan for Billie to distract Jimmy from the 400 cases of gin in his cellar. Billie runs off as Jimmy enters, followed by a gaggle of chorus girls who invite him for a group swim, which Jimmy almost accepts (\"I've Got to be There\"). Eileen enters with a flourish, and just as she is about to let Jimmy touch her, he receives a telegram revealing that his last wife has refused to sign the annulment, and an irate Eileen storms off to get her father. That night in Jimmy's ritzy bedroom, Billie breaks in and tries to seduce him, badly (\"Treat Me Rough\"). Chief Berry, who has been pursuing Billie, barges in to arrest her. But Jimmy convinces him that Billie is actually his newest wife (\"Let's Call the Whole Thing Off\") and Billie and Jimmy are forced to spend the whole night together in his bedroom.\nThe next morning, Jeannie, a happy-go-lucky chorus girl, comes upon Duke, a lug from New Jersey, and mistakes him for an actual English Duke. Duke, who is perpetually nervous around women, tries to escape, but Jeannie does everything in her power to  get him to notice her (\"Do it Again\").\nIn the ritzy living room, Jimmy and Billie realize that they are hopelessly in love (\"'S Wonderful\") But Eileen returns with her father – the ultra-conservative Senator Evergreen – and her aunt – the Duchess  Estonia Dulworth – to demand that Jimmy and Eileen have a legal wedding. Jimmy has no choice but to marry Eileen, and Billie pretends to be a cockney maid so she can stick around and guard the bootleg. As Eileen beelines towards the cellar to get the wedding china, Jimmy and Cookie frantically distract the wedding party away …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actress-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-book-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Joe DiPietro"
+    recipient_type: "person"
+    person_id: "56292"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-choreographer-03"
+    award: "tony"
+    year: 2012
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-costume-design-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Musical"
+    result: "nominated"
+    recipient: "Nice Work If You Can Get It"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: "Producers: Scott Landis, Roger Berlind, Sonia Friedman Productions, Roy Furman, Standing CO Vation, Candy Spelling, Freddy DeMann, Ronald Frankel, Harold Newman, Jon B. Platt, Raise the Roof 8, Takonkiet Viravan, William Berlind/Ed Burke, Carole L. Haber/Susan Carusi, Buddy and Barbara Freitag/Sanford Robertson, Jim Herbert/Under the Wire, Emanuel Azenberg, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-orchestrations-02"
+    award: "tony"
+    year: 2012
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Bill Elliott"
+    recipient_type: "person"
+    person_id: "11116"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -636,7 +786,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -653,6 +803,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Nice Work If You Can Get It
@@ -786,7 +939,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Musical) | Kelli O'Hara | nominated |
+| 2012 | Actor (Featured Role – Musical) | Michael McGrath | won |
+| 2012 | Actress (Featured Role – Musical) | Judy Kaye | won |
+| 2012 | Book (Musical) | Joe DiPietro | nominated |
+| 2012 | Choreographer | Kathleen Marshall | nominated |
+| 2012 | Costume Design (Musical) | Martin Pakledinaz | nominated |
+| 2012 | Director (Musical) | Kathleen Marshall | nominated |
+| 2012 | Musical | Nice Work If You Can Get It | nominated |
+| 2012 | Orchestrations | Bill Elliott | nominated |
+| 2012 | Sound Design (Musical) | Brian Ronan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -807,7 +975,7 @@ In the ritzy living room, Jimmy and Billie realize that they are hopelessly in l
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -816,3 +984,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nice Work If You Can Get It (musical)](https://en.wikipedia.org/wiki/Nice_Work_If_You_Can_Get_It_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

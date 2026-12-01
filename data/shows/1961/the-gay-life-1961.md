@@ -450,7 +450,67 @@ wikipedia:
   summary: "The Gay Life is a musical with a book by Fay and Michael Kanin, lyrics by Howard Dietz, and music by Arthur Schwartz.\nBased on a cycle of seven short plays by Arthur Schnitzler, published in 1893 and first staged in 1910, The Gay Life focuses on womanizing playboy Anatol von Huber. The score is a mixture of traditional Broadway show tunes and operetta."
   plot: "In Vienna in 1904, Anatol von Huber is to marry Liesl, but his former mistress is discovered with him on his wedding day. In flashback Anatol remembers how he arrived at this circumstance.\nAnatol, a confirmed bachelor and playboy, has decided the time has come to settle down and get married. His target is the sister of his best friend Max, the virginal Liesl, whose longtime crush on him makes her the likeliest candidate. But the young lady is determined to tame the philanderer and make him swear to be true to her before she accepts his proposal.\nAfter meeting Anatol for the first time since she was a child at the marriage mart in Carlsbad, Liesl decides that Anatol is the  man for her. However, as the guests waltz, Anatol leaves with the Frenchwoman Mimi.\nWhen they meet again on Christmas Eve, Liesl tells Anatol how she feels, even though he is with Mimi.\nAnatol learns that Mimi plans on leaving him, and he invents a story about his relationship with Liesl. Anatol does in fact propose, but Liesl is doubtful they will really marry. Her doubts seem to come true when his old flame, Magda, is found in his bedroom. Although Liesl declares that she will not marry him, he proposes again, and they marry."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Elizabeth Allen"
+    recipient_type: "person"
+    person_id: "29481"
+    productions:
+      - "The Gay Life"
+    production_ids:
+      - "bway-4725"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-conductor-and-musical-director-02"
+    award: "tony"
+    year: 1962
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Herbert Greene"
+    recipient_type: "person"
+    person_id: "46612"
+    productions:
+      - "The Gay Life"
+    production_ids:
+      - "bway-4725"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-costume-designer-00"
+    award: "tony"
+    year: 1962
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Lucinda Ballard"
+    recipient_type: "person"
+    person_id: "69975"
+    productions:
+      - "The Gay Life"
+    production_ids:
+      - "bway-4725"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-scenic-designer-03"
+    award: "tony"
+    year: 1962
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Gay Life"
+    production_ids:
+      - "bway-4725"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -465,7 +525,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -479,6 +539,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Gay Life
@@ -632,7 +695,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actress (Featured Role – Musical) | Elizabeth Allen | nominated |
+| 1962 | Conductor and Musical Director | Herbert Greene | nominated |
+| 1962 | Costume Designer | Lucinda Ballard | won |
+| 1962 | Scenic Designer | Oliver Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -653,7 +725,7 @@ Anatol learns that Mimi plans on leaving him, and he invents a story about his r
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -661,3 +733,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gay Life](https://en.wikipedia.org/wiki/The_Gay_Life) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

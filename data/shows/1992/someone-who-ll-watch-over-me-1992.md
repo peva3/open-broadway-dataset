@@ -280,7 +280,37 @@ wikipedia:
   summary: "Someone Who'll Watch over Me is a play written by Irish dramatist Frank McGuinness. The play focuses on the trials and tribulations of an Irishman, an Englishman and an American (Edward, Michael, and Adam) who are kidnapped and held hostage by unseen Arabs in Lebanon. As the three men strive for survival they also strive to overcome their personal and nationalistic differences. Related to this is each individual's own attempt to maintain sanity under the watchful eye of both captors and supposed comrades. At times the dramatic dialogue reaches a level of Beckettian absurdity, as even the audience is unable to draw a distinction between the characters' insanity and humour. We are made witness and accomplice to a humour based on something apparently ghastly, the loss of rationality."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-play-03"
+    award: "tony"
+    year: 1993
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Stephen Rea"
+    recipient_type: "person"
+    person_id: "101382"
+    productions:
+      - "Someone Who'll Watch Over Me"
+    production_ids:
+      - "bway-324007"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-play-02"
+    award: "tony"
+    year: 1993
+    category: "Play"
+    result: "nominated"
+    recipient: "Someone Who'll Watch Over Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Someone Who'll Watch Over Me"
+    production_ids:
+      - "bway-324007"
+    note: "by Frank McGuinness. Produced by Noel Pearson, The Shubert Organization, and Joseph Harris"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -294,7 +324,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -311,6 +341,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Someone Who'll Watch Over Me
@@ -424,7 +457,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Play) | Stephen Rea | nominated |
+| 1993 | Play | Someone Who'll Watch Over Me | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -441,7 +481,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -450,3 +490,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Someone Who'll Watch Over Me](https://en.wikipedia.org/wiki/Someone_Who%27ll_Watch_Over_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

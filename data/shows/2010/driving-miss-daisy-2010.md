@@ -297,7 +297,22 @@ wikipedia:
   summary: "Driving Miss Daisy is a play by American playwright Alfred Uhry, about the relationship of an elderly Southern Jewish woman, Daisy Werthan, and her African-American chauffeur, Hoke Coleburn, from 1948 to 1973. The play was the first in Uhry's Atlanta Trilogy, which deals with Jewish residents of that city in the early 20th century. The play won the 1988 Pulitzer Prize for Drama."
   plot: "1948 Atlanta, Georgia. A crash is heard, and Daisy Werthan, age 72, is in her living room, with her son Boolie, age 40. She has crashed her car, and Boolie insists that she have a driver. Boolie is in his office and interviews Hoke Coleburn who is a black man of around 60. He is unemployed. Over the next 25 years Hoke drives \"Miss Daisy\". They are initially wary of each other, and Hoke puts up with the somewhat crotchety Miss Daisy with dignity. She teaches Hoke to read when she learns that he cannot, which comes naturally to her, having been a teacher. Over the years, they form a bond. In the final scene, Miss Daisy is in a nursing home for increasing memory loss, but is lucid enough to tell Hoke, who has come to visit her, that he is her best friend."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-play-03"
+    award: "tony"
+    year: 2011
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Vanessa Redgrave"
+    recipient_type: "person"
+    person_id: "106714"
+    productions:
+      - "Driving Miss Daisy"
+    production_ids:
+      - "bway-329803"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -310,7 +325,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -327,6 +342,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Driving Miss Daisy
@@ -452,7 +470,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Play) | Vanessa Redgrave | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -468,7 +492,7 @@ No cast recordings, film or television adaptations recorded yet.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -477,3 +501,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Driving Miss Daisy (play)](https://en.wikipedia.org/wiki/Driving_Miss_Daisy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

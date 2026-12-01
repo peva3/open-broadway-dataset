@@ -530,7 +530,52 @@ wikipedia:
   summary: "The Great White Hope is a 1967 play written by Howard Sackler, later adapted in 1970 for a film of the same title.\nThe play was first produced by Arena Stage in Washington, D.C., and debuted on Broadway at the Alvin Theatre in October 1968, directed by Edwin Sherin with James Earl Jones and Jane Alexander in the lead roles. The play won the 1969 Tony Award for Best Play and the 1969 Pulitzer Prize for Drama,  with the only singing role as Barbara Johnson Tucker. Subsequent touring companies of the play featured Brock Peters and Claudette Nevins in the lead roles.\nThe play is based on the true story of Jack Johnson (fictionalized under the character name \"Jack Jefferson\") and his fight against Jim Jeffries, and also covers the controversy over his marriage to first wife, Etta Terry Duryea, and Duryea's death by suicide in 1912."
   plot: null
   awards_text: "1969 Pulitzer Prize for Drama\n1969 Tony Award for Best Play (Winner)\n1969 Tony Award for Best Actor in a Play, James Earl Jones (Winner)\n1969 Tony Award for Actress, Supporting or Featured (Dramatic), Jane Alexander (Winner)\n1969 New York Drama Critics' Circle Award for Best Play (Winner)\n1969 Drama Desk Award for Outstanding Director, Edwin Sherin (Winner)\n1969 Drama Desk Award Outstanding Performance, James Earl Jones (Winner)\n1969 Drama Desk Award Outstanding Performance, Jane Alexander (Winner)\n1970 Grammy Award for Best Spoken Word Recording, James Earl Jones (Nominee)"
-awards: []
+awards:
+  - id: "tony-1969-actor-play-00"
+    award: "tony"
+    year: 1969
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "James Earl Jones"
+    recipient_type: "person"
+    person_id: "51464"
+    productions:
+      - "The Great White Hope"
+    production_ids:
+      - "bway-323190"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-actress-featured-role-play-00"
+    award: "tony"
+    year: 1969
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "The Great White Hope"
+    production_ids:
+      - "bway-323190"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-play-00"
+    award: "tony"
+    year: 1969
+    category: "Play"
+    result: "won"
+    recipient: "The Great White Hope"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Great White Hope"
+    production_ids:
+      - "bway-323190"
+    note: "by Howard Sackler. Produced by Herman Levin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -546,7 +591,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -560,6 +605,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Great White Hope
@@ -718,7 +766,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actor (Play) | James Earl Jones | won |
+| 1969 | Actress (Featured Role – Play) | Jane Alexander | won |
+| 1969 | Play | The Great White Hope | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -736,7 +792,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -744,3 +800,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great White Hope](https://en.wikipedia.org/wiki/The_Great_White_Hope) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

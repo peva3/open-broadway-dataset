@@ -325,7 +325,112 @@ wikipedia:
   summary: "Goodtime Charley is a musical with a book by Sidney Michaels, music by Larry Grossman, and lyrics by Hal Hackady.\nA humorous take on actual historical events, it focuses on the Dauphin of France, who evolves from a hedonistic young man enamored of women in general (and Joan of Arc in particular) into a regal king while Joan follows her voices to her tragic fate."
   plot: "Set in 15th Century France, the main character is Charles the Dauphin, the bastard son of Queen Isabella and a dissolute ne'er-do-well. This so-called \"Goodtime Charley\" meets his match in the Maid of Orleans, Joan of Arc. With her prodding and inspiration, \"Goodtime Charley\" grows from a fun-loving woman-chaser into Charles the VII, King of France, while Joan follows her voices to a greater fate as martyr and saint."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1975-actor-musical-01"
+    award: "tony"
+    year: 1975
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-actress-musical-03"
+    award: "tony"
+    year: 1975
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-actor-featured-role-musical-05"
+    award: "tony"
+    year: 1975
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Richard B. Shull"
+    recipient_type: "person"
+    person_id: "92483"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1975
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Susan Browning"
+    recipient_type: "person"
+    person_id: "102044"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-costume-designer-03"
+    award: "tony"
+    year: 1975
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-lighting-designer-02"
+    award: "tony"
+    year: 1975
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Abe Feder"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-scenic-designer-04"
+    award: "tony"
+    year: 1975
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Rouben Ter-Arutunian"
+    recipient_type: "person"
+    person_id: "96433"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -340,7 +445,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -354,6 +459,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Goodtime Charley
@@ -488,7 +596,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actor (Musical) | Joel Grey | nominated |
+| 1975 | Actress (Musical) | Ann Reinking | nominated |
+| 1975 | Actor (Featured Role – Musical) | Richard B. Shull | nominated |
+| 1975 | Actress (Featured Role – Musical) | Susan Browning | nominated |
+| 1975 | Costume Designer | Willa Kim | nominated |
+| 1975 | Lighting Designer | Abe Feder | nominated |
+| 1975 | Scenic Designer | Rouben Ter-Arutunian | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -505,7 +625,7 @@ Set in 15th Century France, the main character is Charles the Dauphin, the basta
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -513,3 +633,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Goodtime Charley](https://en.wikipedia.org/wiki/Goodtime_Charley) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

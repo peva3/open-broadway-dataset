@@ -655,7 +655,172 @@ wikipedia:
   summary: "The Band's Visit is a stage musical with music and lyrics by David Yazbek and a book by Itamar Moses, based on the 2007 Israeli film of the same name. The musical opened on Broadway at the Ethel Barrymore Theatre in November 2017, after its off-Broadway premiere at the Atlantic Theater Company in December 2016.\nThe Band's Visit has received critical acclaim. Its off-Broadway production won several major awards, including the 2017 Obie Award for Musical Theatre, as well the year's New York Drama Critics' Circle Award for Best Musical. At the 72nd Tony Awards, it was nominated for 11 awards and won 10, including Best Musical. The Band's Visit is one of four musicals in Broadway history to win the unofficial \"Big Six\" Tony Awards, which include Best Musical, Best Book, Best Score, Best Actor in a Musical, Best Actress in a Musical, and Best Direction of a Musical. It won the 2019 Grammy Award for Best Musical Theater Album."
   plot: "The Band’s Visit opens with a message on a projector screen that displays during the overture, reading: \"Once, not long ago, a group of musicians came to Israel from Egypt. You probably didn’t hear about it. It wasn’t very important.\"\nIn 1996, the Alexandria Ceremonial Police Orchestra, just arrived in Israel, are waiting in Tel Aviv's central bus station. They expect to be welcomed by a representative from a local Arab cultural organization, but no one shows up. The group's leader and conductor, the reserved and dignified Colonel Tewfiq Zakaria, gets annoyed with the behavior of Haled (the young trumpet player and ladies’ man of the band). He explains to the band that they will act with professionalism and avoid any embarrassments, lest they give their critics and sponsors ammunition against them. Tewfiq decides that the group will take the bus and instructs Haled to purchase the group's bus tickets. At the ticket office, Haled asks the clerk for a ticket to the city of Petah Tikvah, but due to his Egyptian accent, she misunderstands him and sells him tickets to the isolated desert town of \"Bet Hatikvah\".\nThe scene shifts to Bet Hatikvah, where the residents bemoan the boring and monotonous lives they lead in the desert (\"Waiting\"). When the band arrives in Bet Hatikvah to blank stares, they approach two café workers, Papi and Itzik, to ask for directions to the Arab Culture Center for their performance the next day. Unsure who these men are and what they're asking about, they call for the café's owner, a charismatic woman named Dina. Tewfiq again asks for directions to the Culture Center before Dina realizes that they think this is Petah Tikvah, and explains that this is the wrong place, and they must have taken the wrong bus (\"Welcome to Nowhere\"). Tewfiq gives Haled an earful for the humiliation he has caused them, then asks Dina if the band can dine at the café on what little Israeli money they have left. As the rest of the band eats, the band’s assistant conductor and clarinetist, Simon, plays his original concerto (which he never finished). Dina returns and tells the group that the next bus does not arrive until the following day. After Camal, the band’s violinist, suggests contacting the Egyptian embassy, Dina begins to understand how much of a tight spot the band is in. She offers to have her, Papi, and Itzik house them for the night; Tewfiq is hesitant, but seeing no other option, he agrees.\nDina brings Tewfiq and Haled back to her apartment for a place to sleep. In her kitchen, Dina inquires about Alexandria and muses that the big city must make you feel like you’re alive. Haled asks her why she stays in Bet Hatikvah if she wants more out of life, and Dina tells how she was once married and naïve, but nothing panned out the way she ideally hoped (\"It Is What It Is\"). She asks Tewfiq if he has a wife back in Egypt, and he responds that he did at one time but not anymore, leading Dina to believe that they are in the same boat. Dina then draws their attention to the only pay phone in town, which is guarded over every night by a man (known only as the \"Telephone Guy\") who obsessively waits for his girlfriend to call him, even though it has been a month. Dina convinces Tewfiq to let her show him around the town and buy him dinner, and Haled chooses to stay behind and let them enjoy each other’s company.\nMeanwhile, Itzik allows Simon and Camal to stay with him and his family, consisting of his wife Iris and their baby, as well as his father-in-law, Avrum, who is visiting for the night. Itzik and Iris sit in awkward silence at the dinner table; Itzik tells the officers that it is his wife’s birthday today, while Iris silently fumes. When asked about his café job, Itzik responds that he is in between jobs, and Iris bluntly states that her job is to \"care for invalids\". Avrum tells his guests that he is a musician as well, and despite Iris’s protests brings up how he met her mother that way. Camal asks what happened to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2018-actor-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actress-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Katrina Lenk"
+    recipient_type: "person"
+    person_id: "62785"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Ari'el Stachel"
+    recipient_type: "person"
+    person_id: "6519"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-book-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Itamar Moses"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-director-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "David Cromer"
+    recipient_type: "person"
+    person_id: "21645"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-lighting-design-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Tyler Micoleau"
+    recipient_type: "person"
+    person_id: "106350"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Musical"
+    result: "won"
+    recipient: "The Band's Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: "Producers: Orin Wolf, StylesFour Productions, Evamere Entertainment, Atlantic Theater Company, David F. Schwartz, Barbara Broccoli, Frederick Zollo, Grove • REG, Lassen Blume Baldwin, Thomas Steven Perakos, Marc Platt, The Shubert Organization, The Baruch/Routh/Frankel/Viertel Group, Robert Cole, deRoy-Carr-Klausner, Federman-Moellenberg, FilmNation Entertainment, Roy Furman, FVSL Theatricals, He…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-orchestrations-00"
+    award: "tony"
+    year: 2018
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Jamshied Sharifi"
+    recipient_type: "person"
+    person_id: "52377"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-original-musical-score-00"
+    award: "tony"
+    year: 2018
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Band's Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: "Music & Lyrics: David Yazbek"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-scenic-design-musical-02"
+    award: "tony"
+    year: 2018
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-sound-design-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Sound Design (Musical)"
+    result: "won"
+    recipient: "Kai Harada"
+    recipient_type: "person"
+    person_id: "61692"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -667,7 +832,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -684,6 +849,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Band's Visit
@@ -820,7 +988,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 10 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actor (Musical) | Tony Shalhoub | won |
+| 2018 | Actress (Musical) | Katrina Lenk | won |
+| 2018 | Actor (Featured Role – Musical) | Ari'el Stachel | won |
+| 2018 | Book (Musical) | Itamar Moses | won |
+| 2018 | Director (Musical) | David Cromer | won |
+| 2018 | Lighting Design (Musical) | Tyler Micoleau | won |
+| 2018 | Musical | The Band's Visit | won |
+| 2018 | Orchestrations | Jamshied Sharifi | won |
+| 2018 | Original Musical Score | The Band's Visit | won |
+| 2018 | Scenic Design (Musical) | Scott Pask | nominated |
+| 2018 | Sound Design (Musical) | Kai Harada | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -839,7 +1023,7 @@ Meanwhile, Itzik allows Simon and Camal to stay with him and his family, consist
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -848,3 +1032,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Band's Visit (musical)](https://en.wikipedia.org/wiki/The_Band%27s_Visit_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

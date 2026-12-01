@@ -211,7 +211,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-play-01"
+    award: "tony"
+    year: 1976
+    category: "Play"
+    result: "nominated"
+    recipient: "The First Breeze of Summer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The First Breeze of Summer"
+    production_ids:
+      - "bway-323294"
+    note: "by Leslie Lee. Produced by Negro Ensemble Co., Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -228,7 +243,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -237,6 +252,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The First Breeze of Summer
@@ -342,7 +360,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Play | The First Breeze of Summer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -360,10 +384,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

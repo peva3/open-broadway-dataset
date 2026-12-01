@@ -264,7 +264,127 @@ wikipedia:
   summary: "A Doll's House, Part 2 is a 2017 play written by Lucas Hnath. The play premiered at the South Coast Repertory, in April 2017, before opening on Broadway at the John Golden Theatre. The play \"picks up after Henrik Ibsen's 1879 play A Doll's House concludes\"."
   plot: "The play begins with a knock on the door — the same door that was slammed shut fifteen years earlier when Nora exited at the end of Ibsen’s play. Nora has returned, and it is she who is knocking. After leaving her husband, children, and the nursemaid, Nora became a successful feminist novelist who writes under a pseudonym. The reason for her return is to finalize a divorce from Torvald; she needs him to sign the legal papers. After the wife of a prominent judge leaves her husband upon reading Nora's roman á clef about her marriage to Torvald, the judge tracks down Nora's real identity and discovers that she is married. As Nora has signed legal contracts that can only be signed by unmarried women, the judge blackmails her with his newfound knowledge; either she publicly recants the feminist ideas that she has voiced throughout her career, or the judge  reveals her marital status and deprives her of material comfort. The play begins at the Helmer home. Nora is questioned about what she has been doing, and the family and the nursemaid express their recriminations of her. Nora ultimately decides that she does not want a divorce, but that she will let herself be exposed, but Torvald reads Nora's novel and not wanting to be remembered by posterity as the character in Nora's novel, decides to divorce her in order to redeem himself. Nora ultimately makes her peace with Torvald and departs."
   awards_text: "Laurie Metcalf was nominated for the 2017 Drama Desk Award, Outstanding Actress in a Play, and Jayne Houdyshell was nominated for Outstanding Featured Actress in a Play.\nThe play was nominated for the 2017 Outer Critics Circle Awards: Outstanding New Broadway Play, Outstanding Actress in a Play (Laurie Metcalf) and Outstanding Featured Actress in a Play (Jayne Houdyshell).\nThe play received 8 Tony Award nominations in 2017: Best Play, Best Actor in a Play (Chris Cooper), Best Actress in a Play (Laurie Metcalf), Best Featured Actress in a Play (Jayne Houdyshell and Condola Rashad), Best Direction of a Play (Sam Gold) and Best Costume Design in a Play (David Zinn), with Metcalf eventually winning."
-awards: []
+awards:
+  - id: "tony-2017-actor-play-02"
+    award: "tony"
+    year: 2017
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Chris Cooper"
+    recipient_type: "person"
+    person_id: "17686"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-play-00"
+    award: "tony"
+    year: 2017
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-featured-role-play-02"
+    award: "tony"
+    year: 2017
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-featured-role-play-03"
+    award: "tony"
+    year: 2017
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Condola Rashad"
+    recipient_type: "person"
+    person_id: "19425"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-costume-design-play-03"
+    award: "tony"
+    year: 2017
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-director-play-01"
+    award: "tony"
+    year: 2017
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Sam Gold"
+    recipient_type: "person"
+    person_id: "98086"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-lighting-design-play-03"
+    award: "tony"
+    year: 2017
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-play-01"
+    award: "tony"
+    year: 2017
+    category: "Play"
+    result: "nominated"
+    recipient: "A Doll's House, Part 2"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: "Author: Lucas Hnath Producers: Scott Rudin, Eli Bush, Barry Diller, Carole Shorenstein Hays, Universal Stage Productions, The John Gore Organization, James L. Nederlander, Ambassador Theatre Group, Len Blavatnik, Peter May, Seth A. Goldstein, Heni Koenigsberg, Stephanie P. McClelland, Jay Alix & Una Jackman, Al Nocciolino, True Love Productions, Diana DiMenna, JFL Theatricals, Barbara Freitag & P…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -277,7 +397,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -294,6 +414,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Doll's House, Part 2
@@ -396,7 +519,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Play) | Chris Cooper | nominated |
+| 2017 | Actress (Play) | Laurie Metcalf | won |
+| 2017 | Actress (Featured Role – Play) | Jayne Houdyshell | nominated |
+| 2017 | Actress (Featured Role – Play) | Condola Rashad | nominated |
+| 2017 | Costume Design (Play) | David Zinn | nominated |
+| 2017 | Director (Play) | Sam Gold | nominated |
+| 2017 | Lighting Design (Play) | Jennifer Tipton | nominated |
+| 2017 | Play | A Doll's House, Part 2 | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -412,7 +548,7 @@ The play begins with a knock on the door — the same door that was slammed shut
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -421,3 +557,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House, Part 2](https://en.wikipedia.org/wiki/A_Doll%27s_House%2C_Part_2) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

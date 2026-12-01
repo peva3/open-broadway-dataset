@@ -265,7 +265,37 @@ wikipedia:
   summary: "Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same name. The play, which predates the Tony Awards and the Drama Desk Awards, earned the 1938 New York Drama Critics' Circle Best Play."
   plot: "George, an affable migrant farm worker, and Lennie, a towering simple-minded pleasantly humble young man, are the subjects. They are bound by George's devotion and Lennie's \"pathetic helplessness\". George's guardianship keeps Lennie out of trouble, but we soon see this is a slippery slope. Lennie's displays of love result in several deaths ranging from mice and puppies to a beautiful woman. Eventually, in the face of a lynch mob, George kills Lennie to put him out of his misery."
   awards_text: "The production was chosen as Best American Play of the 1937-1938 season by the New York Drama Critics' Circle. The 2014 production earned two Tony Award nominations at the 68th Tony Awards (O'Dowd—Leading Actor and Japhy Weideman—Lighting Design)."
-awards: []
+awards:
+  - id: "tony-2014-actor-play-02"
+    award: "tony"
+    year: 2014
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Chris O'Dowd"
+    recipient_type: "person"
+    person_id: "17749"
+    productions:
+      - "Of Mice and Men"
+    production_ids:
+      - "bway-330819"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-play-03"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Japhy Weideman"
+    recipient_type: "person"
+    person_id: "53051"
+    productions:
+      - "Of Mice and Men"
+    production_ids:
+      - "bway-330819"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -277,7 +307,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -294,6 +324,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Of Mice and Men
@@ -407,7 +440,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Play) | Chris O'Dowd | nominated |
+| 2014 | Lighting Design (Play) | Japhy Weideman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -422,7 +462,7 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -431,3 +471,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

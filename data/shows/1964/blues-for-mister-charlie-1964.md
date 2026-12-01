@@ -269,7 +269,22 @@ wikipedia:
   summary: "Blues for Mister Charlie is the second play by American writer James Baldwin, a social commentary drama in three acts. It was first produced and published in 1964. The play's program notes declared it was \"dedicated to the memory of Medgar Evers, his widow and children, and to the memory of the dead children of Birmingham.\" Civil rights activist Evers was murdered in 1963, the same year that saw four girls killed in Birmingham's 16th Street Baptist Church bombing; both crimes were committed by members of white supremacist groups opposed to racial integration and equal rights for African-Americans.\nThe play is loosely based on the Emmett Till murder that occurred in Money, Mississippi, before the Civil Rights Movement began."
   plot: "Act I opens up with the Reverend Meridian Henry coaching negro students through their lines. They are interrupted by Parnell James, who brings them the news that Lyle Britten will be arrested for the murder of Richard Henry. When he leaves to inform Britten about his future arrest, the students talk amongst themselves about the struggles they face as black people.\nThe scene shifts to Lyle and his wife, Jo Britten, in their store. His wife brings up the death of Richard, fearful that her husband may go to jail because of a past transgression he had with another black man who died as a result of the confrontation. Lyle defends himself by claiming self-defense. When Parnell James arrives, Lyle assures both of them that they need not worry.\nThe scene shifts into a flashback with Richard and his grandmother, Mother Henry. He confronts her about the death of his mother whom he believes was pushed down the stairs, though Mother Henry claims she fell down by accident. Richard swears that he will protect himself from the white man at all costs, showing her a gun. Before she leaves, his grandmother pleads with him to get rid of the gun, but he takes it with him.\nSoon after, Pete and Juanita, arrive to take Richard out to Papa D.’s bar. Richard brags to Pete, Juanita, and Papa D. about his exploits with white women showing them nude photos of the white women he supposedly slept with.  They tell him to hide the photos so as not to cause trouble.  Richard puts them away.  Later, he confides in Juanita about his time up north and how he became a drug addict, hit rock bottom, and then became clean. Lyle arrives and asks Papa D. to make some change.  He watches Juanita and Richard dancing, and on his way out he \"jostles\" Juanita.  Richard and Lyle exchange words before Lyle leaves. Later that night, Richard returns home to talk with his father, the reverend, about taking the nonviolent route and hands over his gun.\nThe flashback ends, and the scene opens with Parnell returning to the church to reassure Reverend Meridian Henry that Lyle will be taken to court. But he also makes a point of saying that Lyle will not be convicted. Parnell tells the reverend to let the matter go. The scene ends as he departs.\n\nAct II opens with Jo Britten and the white townspeople in her home. They discuss how frightened they have become of the black townspeople lately. Soon Parnell James arrives and gets into a debate with the white men over his paper and his place in the black community. Lyle arrives some time later, and the others continue to tease Parnell as he proposes to put black people in the jury at Lyle’s trial. The white townspeople soon leave, with only the Brittens and Parnell in the house. Lyle leaves to take a shower.\nWhen Jo and Parnell are alone, she confronts him about her husband, Lyle, sleeping with Willa Mae who was the wife of Old Bill, the black man that Lyle had killed some years before. Parnell refuses to discuss it.  Jo asks Parnell if he had ever loved a black woman. When he says yes, Jo says that it is possible that Lyle had loved Willa Mae and that he had killed Old Bill out of spite. She continues, saying that if it is possible that Lyle killed Old Bill, it is also possible that he killed Richard. Lyle returns with his son and passes him to Jo.\nThe scene changes to Lyle and Parnell in the store talking about Lyle’s relationship with Willa Mae. They also discuss the first time Lyle met Richard. Again, Lyle denies killing Richard. Jo arrives with their son, ending the discussion.\nAnother flashback occurs, showing Richard entering Brittens’ store despite Lorenzo telling him not to. Richard goes to buy two cokes for 20 cents, but only has a $20 bill.  He has an awkward exchange with Jo Britten, she feels threatened, and Lyle, who had been in the backroom, enters and tells Richard to leave.  Lorenzo, who did not enter the store, shouts for Richard to leave.  Richard and Lyle continue to argue, and Richard knocks Lyle to the ground during …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actress-featured-role-play-03"
+    award: "tony"
+    year: 1964
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Diana Sands"
+    recipient_type: "person"
+    person_id: "23316"
+    productions:
+      - "Blues for Mister Charlie"
+    production_ids:
+      - "bway-323107"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -284,7 +299,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -298,6 +313,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Blues for Mister Charlie
@@ -421,7 +439,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actress (Featured Role – Play) | Diana Sands | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -447,7 +471,7 @@ Another flashback occurs, showing Richard entering Brittens’ store despite Lor
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -455,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blues for Mister Charlie](https://en.wikipedia.org/wiki/Blues_for_Mister_Charlie) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

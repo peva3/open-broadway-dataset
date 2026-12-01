@@ -918,7 +918,67 @@ wikipedia:
   summary: "Footloose is a 1998 musical based on the 1984 film of the same name. The music is by Tom Snow (among others), the lyrics by Dean Pitchford (with additional lyrics by Kenny Loggins), and the book by Pitchford and Walter Bobbie. Lighting design by Ken Billington."
   plot: "Ren McCormack, an ordinary city teenager living in Chicago, IL, dances off the stresses from his long and arduous eight-hour work day at a dance club with friends. But this is his last visit; he tells them, due to financial pressures brought on by his father's abandonment, he and his mother Ethel have to move to a small town in the middle of nowhere: Bomont (much to the chagrin of his friends, who gripe, \"Bomont?! Where the hell is Bomont?!\"), where his aunt and uncle have offered them a place to stay. After arriving in town, Ren and Ethel attend church and get their first glimpse of the Reverend, Shaw Moore. A deeply religious, conservative man and a prominent authority figure in the town, Moore gives a long sermon lambasting the evils of \"rock and roll\" music and its \"endless chant of pornography\" (\"Footloose/On Any Sunday\"). \nAfter church, Ren immediately finds himself at odds with the repressive, stifling atmosphere in Bomont and meets Ariel, the Reverend's daughter and only person seemingly unfazed by her father's iron-fisted control. Ariel quickly dismisses Ren and runs off to a gas station where she meets her boyfriend Chuck Cranston, the local bad boy, and his buddies Travis and Lyle (\"The Girl Gets Around\"). While attempting to give Ariel her forgotten jacket, Rev. Moore catches Chuck with his hands around his daughter, much to his displeasure.\nThe next day at his new school, Ren accidentally bumps into Willard Hewitt, a slow-witted cowboy with strong loyalty to his mother, who decides to beat him up. Ren charms him and the two become friends. Ren, annoyed by how little there is to do in town, tells Willard about his exciting life in Chicago and starts to dance in the school's hallway (\"I Can't Stand Still\"). Willard tries to stop him, but Ren ignores his protests and puts on a show in front of everyone, including the school's principal, who angrily explains to him that dancing is illegal in the town of Bomont. Willard quickly comes to Ren's defense, explaining he is new in town and does not know the rules. As the hallway clears, Ren is introduced to Ariel's best friends: Rusty, Wendy Jo and Urleen. Rusty flirts with her crush, Willard, telling him how brave he is to have stood up to the principal on Ren's behalf. The girls explain to a bemused Ren that dancing in Bomont is, in fact, illegal; years ago, after a horrifying car accident killed four kids returning from a dance in a neighboring county, Moore became extremely righteous and campaigned to pass a law forbidding all residents from dancing. They warn him to lie low unless he wants to get into even more trouble than he already is. Unfortunately for Ren, his reputation has preceded him; the adults in town begin turn on him, leading to his uncle Wes slapping him after Ren loses his part time job (\"Somebody's Eyes\").\nAfter a night out with Chuck, Ariel returns home to her mother, Vi, and a disgruntled Shaw, who stubbornly ignores Ariel's repeated attempts to get him to engage in conversation. Exasperated, she leaves the room in a huff. Alone with his wife, Shaw expresses his concern over Ariel's rebellion and her relationship with Chuck, but when Vi attempts to advocate for her daughter and to assure him the fling will soon cool down, he silences her and storms off to finish writing his sermon. Vi, upset with not having a voice in her life, and Ethel, dealing with her new life circumstances, particularly after being forced into silence after her son is slapped, unknowingly commiserate with each other. They are joined by Ariel, and the three, each alone, lament how they have to stifle themselves and their opinions (\"Learning to be Silent\").\nAfter school the next day, Ariel, Rusty, Wendy Jo, and Urleen do their homework at the Burger Blast, a local restaurant. Ren, now an employee there and dressed in his uniform, complete with roller skates, discusses his woes with Willard and questions him about his relationship with Rusty; he thinks she is very good-looking, but …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actress-musical-02"
+    award: "tony"
+    year: 1999
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Dee Hoty"
+    recipient_type: "person"
+    person_id: "22768"
+    productions:
+      - "Footloose"
+    production_ids:
+      - "bway-4612"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-book-musical-03"
+    award: "tony"
+    year: 1999
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Dean Pichford and Walter Bobbie"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Footloose"
+    production_ids:
+      - "bway-4612"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-choreographer-03"
+    award: "tony"
+    year: 1999
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "A. C. Ciulla"
+    recipient_type: "person"
+    person_id: "389"
+    productions:
+      - "Footloose"
+    production_ids:
+      - "bway-4612"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-original-musical-score-01"
+    award: "tony"
+    year: 1999
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Footloose."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Footloose."
+    production_ids:
+      - "bway-4612"
+    note: "Music and lyrics by Tom Snow, Dean Pitchford, Eric Carmen, Sammy Hagar, Kenny Loggins and Jim Steinman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -930,7 +990,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -947,6 +1007,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Footloose
@@ -1124,7 +1187,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actress (Musical) | Dee Hoty | nominated |
+| 1999 | Book (Musical) | Dean Pichford and Walter Bobbie | nominated |
+| 1999 | Choreographer | A. C. Ciulla | nominated |
+| 1999 | Original Musical Score | Footloose. | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1143,7 +1215,7 @@ After school the next day, Ariel, Rusty, Wendy Jo, and Urleen do their homework 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1152,3 +1224,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Footloose (musical)](https://en.wikipedia.org/wiki/Footloose_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

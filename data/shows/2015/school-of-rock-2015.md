@@ -573,7 +573,67 @@ wikipedia:
   summary: "School of Rock is a rock musical with music by Andrew Lloyd Webber, lyrics by Glenn Slater and a book by Julian Fellowes. Based on the 2003 film of the same name, written by Mike White, the musical follows Dewey Finn, an out-of-work rock singer and guitarist who pretends to be a substitute teacher at a prestigious prep school. After identifying the musical talent in his students, Dewey forms a band of fifth-graders, in an attempt to win the upcoming Battle of the Bands contest.\nThe musical made its Broadway debut and world premiere on December 6, 2015, at the Winter Garden Theatre, following previews from November 9, 2015, directed by Laurence Connor and starring Alex Brightman as Dewey Finn and Sierra Boggess as Rosalie Mullins. The musical made its West End debut at the Gillian Lynne Theatre on November 14, 2016."
   plot: "The musical begins with a performance by the band No Vacancy. The band's guitarist, Dewey Finn, repeatedly attempts to upstage the lead singer (\"I'm Too Hot for You”) which leads to the band agreeing to kick him out for his antics after Dewey leaves the stage. The next morning, Dewey is awoken in his bedroom by his longtime friend, Ned Schneebly, and Ned's domineering girlfriend, Patty Di Marco. Patty demands rent from Dewey while Ned cowers behind her. After they leave, Dewey goes about his day, getting kicked out of his band and fired from his job at a record store, all while dreaming about getting his break and becoming a superstar (\"When I Climb to the Top of Mount Rock\"). Afterwards, Dewey receives a call from Rosalie Mullins, principal of the prestigious Horace Green School. She asks to speak to Ned, saying that the school has an open substitute teacher position that will pay over nine hundred dollars a week—enough to meet the rent. Pretending to be Ned, Dewey accepts the position.\nAt Horace Green, Rosalie does her best to keep everything running smoothly while greeting parents who come to drop off their children (\"Horace Green Alma Mater\"). Dewey arrives late both hungover and unprepared for the day, and the principal warns that \"Ned\" will be expected to meet the school's high standards (\"Here at Horace Green\"). Dewey enters his classroom and introduces himself as Mr. Schneebly. His thirteen students are immediately wary of him, and one of them, uptight Summer Hathaway, attempts to explain to him how the classes manage, and Dewey is disgusted by the rigid system. With no food to treat his hangover, Dewey spends most of the day sleeping, leaving the students to run wild.\nAt the apartment, Patty asks Ned to go on a jog with her, but he declines, claiming he has a lot of papers to grade. Understanding, Patty goes. However, as soon as she's gone, Ned pulls out his Guitar Hero console and begins playing. When Dewey comes home, he joins Ned and they discuss various topics such as teaching and their old band (\"Variation 7”). After their game, Dewey attempts to convince Ned to rejoin him in their music career, by reminding him of all the perks of being a rockstar (\"Children of Rock”). However, Patty arrives and breaks up the men's reminiscing session. Angry at Dewey, Patty reminds him that he's nothing more than a dreamer who will never succeed in the rock business, and gives him an ultimatum: pay the rent in thirty days, or they will kick him out (\"Give Up Your Dreams”).\nThe next day at school, Dewey argues with another teacher and hears music coming from one of the classrooms. Upon learning that his students are in music class with Rosalie (\"Queen of the Night\"), he inquires in amazement about what instruments they play. Dewey then tells his students that they're now a part of his new band set to compete in the Battle of the Bands. First, he puts together the instrumentals of his band: Zack on electric guitar, Katie on bass guitar, Lawrence on keyboards, and Freddy on drums. He also makes two of the girls—Shonelle and Marcy—backup singers, and two other girls—Madison and Sophie—roadies. Then he moves onto technical jobs. Mason is put in charge of lights, James is made the security officer, and an ecstatic Billy is made the band's stylist. Summer is angry that she hasn't been given a job and says \"groupies are sluts\" in response to Dewey's first suggestion. Dewey then makes her the band's manager. The only student left without a job is Tomika, the shy new girl (\"You're in the Band\"). Confident about their prospects, Dewey hands out famous CDs to the students to listen to as homework (\"You're in the Band (Reprise)”).\nThe children go home, and a glimpse is seen in some of their home lives:\n\nFreddy tells his father about the music he was assigned to listen to, but his father belittles him, saying that he's not smart like the other children at Horace Green.\nBilly is reading a Vogue magazine disguised as Sports Illustrated on …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actor-musical-01"
+    award: "tony"
+    year: 2016
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Alex Brightman"
+    recipient_type: "person"
+    person_id: "2461"
+    productions:
+      - "School of Rock - The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-book-musical-02"
+    award: "tony"
+    year: 2016
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Julian Fellowes"
+    recipient_type: "person"
+    person_id: "61071"
+    productions:
+      - "School of Rock - The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-musical-02"
+    award: "tony"
+    year: 2016
+    category: "Musical"
+    result: "nominated"
+    recipient: "School of Rock - The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "School of Rock - The Musical"
+    production_ids:
+      - "bway-331155"
+    note: "Producers: Andrew Lloyd Webber, The Really Useful Group, Warner Music Group & Access Industries, The Shubert Organization, The Nederlander Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-original-musical-score-02"
+    award: "tony"
+    year: 2016
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "School of Rock - The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "School of Rock - The Musical"
+    production_ids:
+      - "bway-331155"
+    note: "Music: Andrew Lloyd Webber Lyrics: Glenn Slater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -585,7 +645,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -602,6 +662,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # School of Rock
@@ -753,7 +816,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actor (Musical) | Alex Brightman | nominated |
+| 2016 | Book (Musical) | Julian Fellowes | nominated |
+| 2016 | Musical | School of Rock - The Musical | nominated |
+| 2016 | Original Musical Score | School of Rock - The Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -775,7 +847,7 @@ Billy is reading a Vogue magazine disguised as Sports Illustrated on …
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -784,3 +856,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [School of Rock (musical)](https://en.wikipedia.org/wiki/School_of_Rock_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

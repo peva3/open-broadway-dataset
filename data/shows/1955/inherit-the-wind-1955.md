@@ -427,7 +427,69 @@ wikipedia:
   summary: "Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actor-play-00"
+    award: "tony"
+    year: 1956
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Paul Muni"
+    recipient_type: "person"
+    person_id: "87860"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-322904"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actor-featured-role-play-00"
+    award: "tony"
+    year: 1956
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Ed Begley"
+    recipient_type: "person"
+    person_id: "26531"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-322904"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-director-play-or-musical-07"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Herman Shumlin"
+    recipient_type: "person"
+    person_id: "46845"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-322904"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-00"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: "89287"
+    productions:
+      - "Inherit the Wind"
+      - "No Time for Sergeants"
+    production_ids:
+      - "bway-322904"
+      - "bway-322913"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -443,7 +505,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -457,6 +519,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Inherit the Wind
@@ -598,7 +663,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actor (Play) | Paul Muni | won |
+| 1956 | Actor (Featured Role – Play) | Ed Begley | won |
+| 1956 | Director [Play or Musical] | Herman Shumlin | nominated |
+| 1956 | Scenic Designer | Peter Larkin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -616,7 +690,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -624,3 +698,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

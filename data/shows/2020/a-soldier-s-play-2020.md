@@ -250,7 +250,112 @@ wikipedia:
   summary: "A Soldier's Play is a play by American playwright Charles Fuller. Set on a US Army installation in the segregation-era South, the play is a loose adaptation of Herman Melville's novella Billy Budd, and follows the murder investigation of the Sergeant in an all-black unit. The play uses a murder mystery to explore the complicated feelings of anger and resentment that some African Americans have toward one another, and the ways in which many black Americans have absorbed white racist attitudes.\nThe drama won the 1982 Pulitzer Prize for Drama, among other accolades. It was the basis for a 1984 feature film adaptation, A Soldier's Story, for which Fuller wrote the screenplay."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-revival-of-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Revival of a Play"
+    result: "won"
+    recipient: "A Soldier's Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: "Author: Charles Fuller"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-play-05"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Blair Underwood"
+    recipient_type: "person"
+    person_id: "11701"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "won"
+    recipient: "David Alan Grier"
+    recipient_type: "person"
+    person_id: "21485"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-costume-design-of-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Dede Ayite"
+    recipient_type: "person"
+    person_id: "22756"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Allen Lee Hughes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: "63500"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -265,7 +370,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -282,6 +387,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Soldier's Play
@@ -393,7 +501,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Revival of a Play | A Soldier's Play | won |
+| 2020 | Best Performance by an Actor in a Leading Role in a Play | Blair Underwood | nominated |
+| 2020 | Best Performance by an Actor in a Featured Role in a Play | David Alan Grier | won |
+| 2020 | Best Scenic Design of a Play | Derek McLane | nominated |
+| 2020 | Best Costume Design of a Play | Dede Ayite | nominated |
+| 2020 | Best Lighting Design of a Play | Allen Lee Hughes | nominated |
+| 2020 | Best Direction of a Play | Kenny Leon | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -411,7 +531,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -420,3 +540,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Soldier's Play](https://en.wikipedia.org/wiki/A_Soldier%27s_Play) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

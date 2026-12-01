@@ -515,7 +515,37 @@ wikipedia:
   summary: "Come Fly Away is a dance revue conceived, directed and choreographed by Twyla Tharp, around the songs of Frank Sinatra.  The musical, set in a New York City nightclub, follows four couples as they look for love.\nIt premiered on Broadway in March 2010 after tryouts in Atlanta and has received mostly warm reviews."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2010
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Karine Plantadit"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-choreographer-03"
+    award: "tony"
+    year: 2010
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -528,7 +558,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -545,6 +575,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Come Fly Away
@@ -721,7 +754,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Featured Role – Musical) | Karine Plantadit | nominated |
+| 2010 | Choreographer | Twyla Tharp | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -737,7 +777,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -746,3 +786,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Fly Away](https://en.wikipedia.org/wiki/Come_Fly_Away) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

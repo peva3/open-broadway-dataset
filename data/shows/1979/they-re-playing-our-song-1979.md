@@ -202,7 +202,67 @@ wikipedia:
   summary: "They're Playing Our Song is a musical with a book by Neil Simon, lyrics by Carole Bayer Sager, and music by Marvin Hamlisch.\nIn a story based on the real-life relationship of Hamlisch and Sager, a wisecracking composer finds a new, offbeat lyricist, but initially the match is not one made in heaven. The two undergo a series of trials and overcome a number of hurdles before finding true love by the final curtain.\nThey're Playing Our Song is essentially a two-character show. Vernon and Sonia are the sole characters on stage; each character has a three-person Greek chorus acting as their inner voices, and there are no big production numbers."
   plot: "Top pop music composer Vernon Gersch, hoping to find a new collaborator, meets offbeat Sonia Walsk, who has already had some success writing lyrics and is in awe of his accomplishments, at his luxury Manhattan apartment. She is surprised that his Oscar is so light, and Vernon quips, \"They're chocolate inside.\" He is aloof and focused, while she is disorganized and distracted, but Vernon has already written music to one of Sonia's lyrics, and they decide to forge ahead.  Sonia, frazzled by her break up with lover Leon, arrives a day late for their first work session. When they begin, she tells Vernon they should get to know each other on a personal level in order for their work to gel, and they decide to have dinner at \"Le Club.\"\nSonia, who has been trying to ease Leon's anguish, is late yet again, and the evening begins badly. She and Vernon argue, then dance in an effort to calm down. The two settle down to enjoy the evening, and they hear their own songs being played over the sound system. Another work session, in which the two really don't listen to each other, follows, but Vernon convinces Sonia to join him for a romantic weekend at a Long Island beach house. The trip to the island in Vernon's small sports car is fraught with engine trouble, calls to Leon, and arguments. They finally arrive at the house, but a phone call from Leon threatens the romantic mood. Determined to concentrate on Vernon, Sonia tells Leon that she can't help him and hangs up.\n\nIt's a week later and Vernon is suffering from insomnia. Sonia manipulates her way into his apartment by telling him she has no place to stay since Leon is back living at her place. Sonia and Vernon's romance and collaboration seems successful for a while, but the relationship begins to crumble because of her inability to send her ex-boyfriend away. Also, away from his piano, Vernon is a bundle of neuroses and unable to express his deepest feelings. After some psychologizing about the difficulties of living and working together, the pair split up at a recording session.\nA few months later, while Vernon is in a Los Angeles hospital, Sonia arrives unexpectedly with a tiny red child's piano as a get-well gift. Months later, both have separately come to the realization that, despite their differences, they are better together. Vernon arrives at Sonia's apartment in New York to tell her that he wants to try again. She agrees, and they reconcile with a kiss."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actor-musical-03"
+    award: "tony"
+    year: 1979
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Robert Klein"
+    recipient_type: "person"
+    person_id: "94354"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-book-musical-03"
+    award: "tony"
+    year: 1979
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "They're Playing Our Song"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: "by Neil Simon"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-director-musical-03"
+    award: "tony"
+    year: 1979
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Robert Moore"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-musical-03"
+    award: "tony"
+    year: 1979
+    category: "Musical"
+    result: "nominated"
+    recipient: "They're Playing Our Song"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: "Produced by Emanuel Azenberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -217,7 +277,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -231,6 +291,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # They're Playing Our Song
@@ -352,7 +415,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Musical) | Robert Klein | nominated |
+| 1979 | Book (Musical) | They're Playing Our Song | nominated |
+| 1979 | Director (Musical) | Robert Moore | nominated |
+| 1979 | Musical | They're Playing Our Song | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -373,7 +445,7 @@ A few months later, while Vernon is in a Los Angeles hospital, Sonia arrives une
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -381,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They're Playing Our Song](https://en.wikipedia.org/wiki/They%27re_Playing_Our_Song) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

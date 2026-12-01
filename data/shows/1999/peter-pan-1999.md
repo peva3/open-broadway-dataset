@@ -416,7 +416,22 @@ wikipedia:
   summary: "Peter Pan commonly refers to:\n\nPeter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie\nPeter Pan (play and novel) (1904), the play that first popularised the character\nPeter Pan may also refer to:"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-revival-musical-03"
+    award: "tony"
+    year: 1999
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Peter Pan"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Peter Pan"
+    production_ids:
+      - "bway-311732"
+    note: "Produced by McCoy Rigby Entertainment, The Nederlander Organization, La Mirada Theatre for the Performing Arts, Albert Nocciolino, Larry Payton, J. Lynn Singleton"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -430,7 +445,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -447,6 +462,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Peter Pan
@@ -596,7 +614,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Revival (Musical) | Peter Pan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -613,7 +637,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -622,3 +646,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

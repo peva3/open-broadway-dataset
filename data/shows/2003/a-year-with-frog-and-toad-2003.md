@@ -240,7 +240,52 @@ wikipedia:
   summary: "A Year With Frog and Toad is a musical written by brothers Robert (music) and Willie Reale (book and lyrics), based on the Frog and Toad children's stories written and illustrated by Arnold Lobel. The musical follows the woodland adventures of two amphibious friends, a worrywart toad and a perky frog, with their assorted colorful hopping, crawling and flying companions, over the course of a year. The show broke new ground by bringing professional children's theatre to Broadway, sparking the interest of the age 3-to-10 set.\nArnold Lobel's daughter, Adrianne Lobel, commissioned a musical based on her father's characters. She also designed the set, based on her father's writings. Her husband, actor Mark Linn-Baker, adapted the stories into a theatrical script, and later played Toad in the musical's Broadway debut. The original production and subsequent Broadway production was directed by David Petrarca. The intimate, 5-actor piece is frequently played by community theatre companies."
   plot: "Act I\nFrog and Toad are hibernating (\"A Year With Frog and Toad\"). The birds are ready for spring, as the sleeping friends sing about their friendship and the year ahead (\"Spring\"). The protagonists awaken, and Toad begins to plant a garden, impatient that his plants grow slowly. He yells at the seeds but then worries that they are afraid to grow (\"Seeds\"). He sings, dances and plays the tuba to encourage them, which seems to work.\nThe next day, Frog writes a letter to Toad, because Toad is sad that he never receives mail, and gives it to Snail to deliver (\"The Letter\"). They then go swimming in the pond, but Toad is embarrassed to be seen in his bathing suit, and he tries to slip unseen into the water (\"Getta Load of Toad\"). The animals, however, come to look at Toad in his suit, and eventually, freezing, he must come out, where everyone sees him in his bathing suit. Turtle proceeds to feed the fish in the pond (\"Underwater Ballet\").\nLater on, Frog has left Toad a note that he has gone to the island on the lake to be alone, after embarrassing Toad in his bathing suit, and Toad worries that Frog is sad. He rides a log out to the island, bringing lunch for the two of them, but he falls off the log into the water. It turns out that Frog is in fact happy and simply wanted time alone to think (\"Alone\"). The two friends eat wet sandwiches without iced tea.\nSnail continues on his quest to deliver the letter to Toad. (\"The Letter (Reprise)\")\nLater on, at Toad's home, Toad is baking cookies. Frog and Toad, along with the Birds, go kooky eating cookies and wolf down the whole batch that were supposed to be for dessert (\"Cookies\").\nAct II\nFrog and Toad try to fly a kite with some difficulty, eventually succeeding despite heckling from the birds (\"The Kite\").\nBy the end of summer, leaves cover the ground and the Birds fly south for the winter (\"A Year With Frog and Toad (Reprise)\"). Each of the two friends intends to surprise the other by raking his yard (\"He'll Never Know\"), but the squirrels soon make a mess of the neat piles of leaves, so neither of the friends discovers the good deed that the other has done.\nA few days pass as a storm comes, and Frog tells Toad a scary semi-autobiographical story about a young Frog, whose parents Mother Frog and Father Frog leave Young Frog to go find a way out of the woods. The story continues as the young Frog escapes from being eaten by a Large and Terrible Frog (\"Shivers\").\nNow it is winter and the Moles come out to play (\"Snow Ballet\"). Snail continues to Toad's house to deliver the letter (\"The Letter (Reprise)\").\nFrog and Toad decide to go sledding down a hill that frightens Toad (\"Down The Hill\"). Frog falls off the sled, which bears Toad on a dangerous and bumpy path. Toad, angry that Frog had supposedly made him sled down the steep hill on purpose, initially declares to dissolve their friendship. Snail finally arrives with the letter that Frog had sent to Toad months earlier. The letter tells how Frog is only happy when his friend Toad is happy. Toad forgives Frog, and Snail is proud to have delivered his first letter (\"I'm Coming Out of My Shell\"). \nFrog is late on Christmas Eve, and Toad is worried about all the bad things that might have happened to him (\"Toad to the Rescue\"). Finally, Frog arrives, delayed by wrapping Toad's present (\"Merry Almost Christmas\").\nFrog and Toad are hibernating again in their respective beds. The Birds sing as spring approaches (\"Finale\")."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-book-musical-02"
+    award: "tony"
+    year: 2003
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Willie Reale"
+    recipient_type: "person"
+    person_id: "111774"
+    productions:
+      - "A Year with Frog and Toad"
+    production_ids:
+      - "bway-7942"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-musical-02"
+    award: "tony"
+    year: 2003
+    category: "Musical"
+    result: "nominated"
+    recipient: "A Year with Frog and Toad"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Year with Frog and Toad"
+    production_ids:
+      - "bway-7942"
+    note: "Producers: Bob Boyett, Adrianne Lobel, Michael Gardner, Lawrence Horowitz, Roy Furman, Scott E. Nederlander, The Children's Theatre Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-original-musical-score-01"
+    award: "tony"
+    year: 2003
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "A Year with Frog and Toad"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Year with Frog and Toad"
+    production_ids:
+      - "bway-7942"
+    note: "Music: Robert Reale Lyrics: Willie Reale"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -253,7 +298,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -270,6 +315,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Year with Frog and Toad
@@ -402,7 +450,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Book (Musical) | Willie Reale | nominated |
+| 2003 | Musical | A Year with Frog and Toad | nominated |
+| 2003 | Original Musical Score | A Year with Frog and Toad | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -431,7 +487,7 @@ Frog and Toad are hibernating again in their respective beds. The Birds sing as 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -440,3 +496,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Year with Frog and Toad](https://en.wikipedia.org/wiki/A_Year_with_Frog_and_Toad) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

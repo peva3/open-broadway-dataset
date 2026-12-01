@@ -1125,7 +1125,142 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2023-best-musical-01"
+    award: "tony"
+    year: 2023
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "& Juliet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-book-of-a-musical-01"
+    award: "tony"
+    year: 2023
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "& Juliet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actress-in-a-leading-role-in-a-musical-03"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Lorna Courtney"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actress-in-a-featured-role-in-a-musical-04"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Betsy Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-costume-design-of-a-musical-04"
+    award: "tony"
+    year: 2023
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Paloma Young"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-lighting-design-of-a-musical-04"
+    award: "tony"
+    year: 2023
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Howard Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-sound-design-of-a-musical-03"
+    award: "tony"
+    year: 2023
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Gareth Owen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-choreography-03"
+    award: "tony"
+    year: 2023
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Jennifer Weber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-orchestrations-03"
+    award: "tony"
+    year: 2023
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Bill Sherman & Dominic Fallacaro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1148,7 +1283,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
   - id: "playbill-weekly"
@@ -1159,6 +1294,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # & Juliet
@@ -1236,7 +1374,21 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Best Musical | & Juliet | nominated |
+| 2023 | Best Book of a Musical | & Juliet | nominated |
+| 2023 | Best Performance by an Actress in a Leading Role in a Musical | Lorna Courtney | nominated |
+| 2023 | Best Performance by an Actress in a Featured Role in a Musical | Betsy Wolfe | nominated |
+| 2023 | Best Costume Design of a Musical | Paloma Young | nominated |
+| 2023 | Best Lighting Design of a Musical | Howard Hudson | nominated |
+| 2023 | Best Sound Design of a Musical | Gareth Owen | nominated |
+| 2023 | Best Choreography | Jennifer Weber | nominated |
+| 2023 | Best Orchestrations | Bill Sherman & Dominic Fallacaro | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1257,7 +1409,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
 Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
@@ -1266,3 +1418,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

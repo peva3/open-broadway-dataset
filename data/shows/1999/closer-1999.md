@@ -268,7 +268,22 @@ wikipedia:
   summary: "Closer (1997) is a dramatic play by British playwright Patrick Marber. It premiered at the Royal National Theatre's Cottesloe Theatre in London in 1997 and made its North American debut at the Music Box Theatre on Broadway on 25 January 1999.\nIt was adapted by Marber for the 2004 film of the same name, produced and directed by Mike Nichols."
   plot: "A young man, Dan, takes a young woman to hospital after she has been hit by a taxi; they flirt while waiting for the doctor to attend to her bloodied knee. Dermatologist Larry inspects her leg briefly and leaves. Dan and the young woman introduce themselves—he is Daniel Woolf, an obituary writer and failed novelist who mentions how he and his colleagues use euphemisms humorously in their work in obituaries. At the young woman's prompting, he says that his euphemism would be \"reserved\" and hers would be \"disarming\". She is Alice Ayres, a self-described waif who has a scar along her leg shaped like a question mark. Wanting him to spend the rest of the day with her, she calls in sick to his office for him.\nMore than a year later, Dan is on the verge of publishing a book based on Alice's past as a stripper, and Anna is taking his photograph for publicity. Dan is infatuated with Anna, despite being in a relationship with Alice, for whom he left his former girlfriend. He begs Anna to see him again, and she rejects him. Alice overhears this conversation. She asks Anna to take her photo, and after Dan leaves, confronts her. Anna insists that she is \"not a thief\" and snaps a photo of a tear-stricken Alice.\nSix months later, Dan and Larry meet in an adult chat room. Dan impersonates Anna and has Internet sex with Larry. He tries to play a practical joke on Larry by arranging for Larry to meet him (Dan pretending to be Anna in the chat room) in the London Aquarium the next day. When Larry arrives, stunned to see Anna (who Dan did not know would be there), he acts believing that she is the same person from the chat and makes a fool of himself. Anna catches on and says that Dan was probably playing a practical joke on him. She reveals that it is her birthday and snaps a photo of Larry.\nAt Anna's exhibition of photos, Alice stands in front of the photo of her, looking at it; Dan is watching her. They have an argument over Alice's feeling that Dan will leave her. Larry meets Alice, whom he recognises as the woman in the photo, and knows that she is Dan's girlfriend. Meanwhile, Dan persuades Anna to carry on an affair with him. They cheat on their partners with each other, even through Anna and Larry's marriage. A year later, they tell their partners the truth and leave to be with each other.\nAlice, devastated, disappears from Dan's life. She returns to stripping, using the name Jane. Larry finds her at a seedy strip club in London, where he pushes her to tell the truth about her name. He asks, \"Tell me something true, Alice.\" She says, \"Lying is the most fun a girl can have without taking her clothes off—but it's better if you do.\" They share a connection based on mutual betrayal and heartbreak. He asks her to meet him later for sex. She declines.\nA month after this, Anna is late meeting Dan for dinner. She is coming from asking Larry to sign the divorce papers. Dan finds out that Larry had demanded Anna have sex with him before he would sign the papers. Dan becomes upset and jealous, asking Anna why she did not lie to him. They have a candid, truthful conversation. Anna reveals that she did have sex with Larry and he did sign the papers.\nAlice meanwhile has been having sex with Larry. On his birthday, she summons him to the museum and sets up Anna to meet him there. Larry and Anna exchange words, as Anna discovers Alice and Larry have been having a casual relationship. Larry asks Anna if their divorce will ever become finalised; he leaves when Alice emerges. The two women share an exchange in which their mutual animosity is revealed. Anna calls Alice \"primitive\", a description Alice accepts. The younger Alice describes Larry's emotional state as troubled and learns from Anna that Dan still calls out for \"Buster\" (Alice's nickname) in his sleep.\nAnna goes back to Larry. Distraught, Dan confronts Larry at his office and has to reconcile himself to the loss of Anna. Larry recommends that Dan return to Alice and reveals that he had seen her in …"
   awards_text: "The play won the 1997 Evening Standard Best Comedy Award and the 1998 Laurence Olivier Award for Best New Play.\n\nAwards\n1998 Laurence Olivier Award for Best New Play\n1999 New York Drama Critics' Circle Award for Best Foreign Play\nNominations\n1999 Drama Desk Award for Outstanding Play\n1999 Tony Award for Best Play"
-awards: []
+awards:
+  - id: "tony-1999-play-01"
+    award: "tony"
+    year: 1999
+    category: "Play"
+    result: "nominated"
+    recipient: "Closer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: "by Patrick Marber. Produced by Robert Fox, Scott Rudin, Roger Berlind, Carole Shorenstein Hays, ABC Inc., The Shubert Organization, The Royal National Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -281,7 +296,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -298,6 +313,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Closer
@@ -417,7 +435,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Play | Closer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -440,7 +464,7 @@ Anna goes back to Larry. Distraught, Dan confronts Larry at his office and has t
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -449,3 +473,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Closer (play)](https://en.wikipedia.org/wiki/Closer_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

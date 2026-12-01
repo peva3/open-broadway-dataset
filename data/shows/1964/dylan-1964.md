@@ -218,7 +218,67 @@ wikipedia:
   summary: "Dylan is a 1964 play by Sidney Michaels."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actor-play-00"
+    award: "tony"
+    year: 1964
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Alec Guinness"
+    recipient_type: "person"
+    person_id: "2391"
+    productions:
+      - "Dylan"
+    production_ids:
+      - "bway-323101"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actress-featured-role-play-02"
+    award: "tony"
+    year: 1964
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Kate Reid"
+    recipient_type: "person"
+    person_id: "62113"
+    productions:
+      - "Dylan"
+    production_ids:
+      - "bway-323101"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-play-03"
+    award: "tony"
+    year: 1964
+    category: "Play"
+    result: "nominated"
+    recipient: "Dylan"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dylan"
+    production_ids:
+      - "bway-323101"
+    note: "by Sidney Michaels. Produced by George W. George and Frank Granat"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-producer-play-02"
+    award: "tony"
+    year: 1964
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "George W. George and Frank Granat"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Dylan"
+    production_ids:
+      - "bway-323101"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -234,7 +294,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -248,6 +308,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dylan
@@ -362,7 +425,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actor (Play) | Alec Guinness | won |
+| 1964 | Actress (Featured Role – Play) | Kate Reid | nominated |
+| 1964 | Play | Dylan | nominated |
+| 1964 | Producer (Play) | George W. George and Frank Granat | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -380,7 +452,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -388,3 +460,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dylan (play)](https://en.wikipedia.org/wiki/Dylan_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

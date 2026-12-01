@@ -175,7 +175,22 @@ wikipedia:
   summary: "All Over is a two-act play written in 1970 by Edward Albee. He had originally developed it in 1967 as a short play entitled Death, the second half of a projected double bill with another play called Life (which later became Seascape)."
   plot: "A wife and mistress are waiting for the death of the man they both love. Their great love is a man who is wealthy and famous. The wife and mistress form an alliance in a ritual of the death watch."
   awards_text: "Tony Award, Best Actress in a Play\nColleen Dewhurst (nominee)\nDrama Desk Award, Outstanding Performance\nColleen Dewhurst (winner)"
-awards: []
+awards:
+  - id: "tony-1972-actress-play-02"
+    award: "tony"
+    year: 1972
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Colleen Dewhurst"
+    recipient_type: "person"
+    person_id: "19352"
+    productions:
+      - "All Over"
+    production_ids:
+      - "bway-321686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -190,7 +205,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -204,6 +219,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # All Over
@@ -305,7 +323,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actress (Play) | Colleen Dewhurst | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -322,7 +346,7 @@ A wife and mistress are waiting for the death of the man they both love. Their g
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -330,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All Over](https://en.wikipedia.org/wiki/All_Over) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

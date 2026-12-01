@@ -114,7 +114,22 @@ wikipedia:
   summary: "Miss Margarida's Way (Portuguese: Apareceu a Margarida) is a satirical play written by Brazilian playwright Roberto Athayde in 1971 as a satire on abuse of power based on the dictatorship in his country, Brazil. It was first performed in the United States at the American Contemporary Theatre in San Francisco on 4 March 1975. It became well known when Estelle Parsons played in the performance on Broadway in 1977/8.\nThe play is set in what looks like a school classroom. The play's cast typically consists of only two people: Miss Margarida, a school teacher, and a male student. This \"student\" often sits among the audience members, whom the \"teacher\" addresses and treats as if they were real school children.\nIn many productions, the audience is encouraged to behave like a group of naughty, unruly 13- to 14-year-old students in a classroom. Frequently, there is a blackboard on stage, along with chalk that audience members can use to write or draw whatever they wish. The actress playing Miss Margarida has a great deal of power to improvise, and can deliver jokes or rants inspired by audience members.\nPlaywright Athayde intended Miss Margarida to represent power: the power of government, …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-actress-play-03"
+    award: "tony"
+    year: 1978
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Estelle Parsons"
+    recipient_type: "person"
+    person_id: "31796"
+    productions:
+      - "Miss Margarida's Way"
+    production_ids:
+      - "bway-323354"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -130,7 +145,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -144,6 +159,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Miss Margarida's Way
@@ -244,7 +262,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actress (Play) | Estelle Parsons | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -262,7 +286,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -270,3 +294,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Margarida's Way](https://en.wikipedia.org/wiki/Miss_Margarida%27s_Way) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

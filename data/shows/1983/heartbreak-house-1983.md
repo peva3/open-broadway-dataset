@@ -159,7 +159,97 @@ wikipedia:
   summary: "Heartbreak House: A Fantasia in the Russian Manner on English Themes is a play written by Bernard Shaw during the First World War, published in 1919 and first performed in November 1920 at the Garrick Theatre, New York, followed by a West End production the following year.\nThe play reflects Shaw's disillusion with post-war Britain. It contrasts cultured but self-absorbed and politically irresponsible people on the one hand and aggressive philistines on the other. Heartbreak House contains a self-mocking depiction of Shaw himself in the central character, Captain Shotover."
   plot: "Ellie Dunn, her father, and her fiancé are invited to one of Hesione Hushabye's infamous dinner parties, to be held at the house of her father, the eccentric Captain Shotover, an inventor in his late eighties who is trying to create a \"psychic ray\" that will destroy dynamite. The house is built in the shape of the stern of a ship. Ariadne, Lady Utterword, Shotover's other daughter, arrives from Australia, but he pretends not to recognise her. Hesione says they are running out of money. Shotover needs to invent a weapon of mass destruction. His last invention, a lifeboat, did not bring in much cash. Ellie intends to marry a businessman, Boss Mangan, but she really loves a man she met in the National Gallery. Her fiancé is a ruthless scoundrel, her father is a bumbling prig, and it turns out that the man she is in love with is Hector, Hesione's husband, who spends his time telling romantic lies to women. Marriage to Mangan will be the sensible choice.\nA burglar is captured. They say they do not want to prosecute him, but he insists he will turn himself in unless they pay him not to. It turns out that the burglar is one of Shotover's old crewmen. He confesses that he is not a real burglar. He deliberately gets himself captured to get charitable assistance from his victims. Shotover laments that the younger generation have lost their romance. Ellie suggests that she should marry Shotover, but he says he is already married to a black Jamaican wife, though it is possible she is now dead.\nAriadne says that everything will be put to rights if only they get some horses. Every English family should have horses. Mangan announces that the prime minister has asked him to join the Government \"without even going through the nonsense of an election, as the dictator of a great public department\". Ellie suddenly declares that she cannot marry him as she is now Shotover's \"white wife\". Shotover predicts that the ship of England will founder, as the captain is incapable and the crew are irresponsible:\n\nA servant enters with news that an air-raid is about to happen. The lights are switched off, but Hector switches them back on to demonstrate his lack of concern about the threat. A bomb lands in the garden, blowing up Shotover's store of dynamite and killing Mangan and the burglar who were hiding there. When it is over everyone says how bored they are. They hope the bombs will come again tomorrow."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actor-play-02"
+    award: "tony"
+    year: 1984
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Rex Harrison"
+    recipient_type: "person"
+    person_id: "92321"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-play-01"
+    award: "tony"
+    year: 1984
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actor-featured-role-play-01"
+    award: "tony"
+    year: 1984
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Philip Bosco"
+    recipient_type: "person"
+    person_id: "89670"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-featured-role-play-02"
+    award: "tony"
+    year: 1984
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dana Ivey"
+    recipient_type: "person"
+    person_id: "20792"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-costume-designer-01"
+    award: "tony"
+    year: 1984
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-revival-02"
+    award: "tony"
+    year: 1984
+    category: "Revival"
+    result: "nominated"
+    recipient: "Heartbreak House"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: "Produced by Circle in the Square"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -174,7 +264,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -188,6 +278,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Heartbreak House
@@ -287,7 +380,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Play) | Rex Harrison | nominated |
+| 1984 | Actress (Play) | Rosemary Harris | nominated |
+| 1984 | Actor (Featured Role – Play) | Philip Bosco | nominated |
+| 1984 | Actress (Featured Role – Play) | Dana Ivey | nominated |
+| 1984 | Costume Designer | Jane Greenwood | nominated |
+| 1984 | Revival | Heartbreak House | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -308,7 +412,7 @@ A servant enters with news that an air-raid is about to happen. The lights are s
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -316,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

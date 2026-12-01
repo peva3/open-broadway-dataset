@@ -613,7 +613,82 @@ wikipedia:
   summary: "An Inspector Calls is a modern morality play and drawing room play written by English dramatist J. B. Priestley. It was first performed in the Soviet Union in May 1945 and at the New Theatre in London the following year. It is one of Priestley's best-known works for the stage and is considered to be one of the classics of mid-20th century English theatre. The play's success and reputation were boosted by a successful revival by English director Stephen Daldry for the National Theatre in 1992 and a tour of the UK in 2011–2012.\nThe play is a three-act drama which takes place on a single night in 1912. The play focuses on the prosperous upper-middle-class Birling family, who live in a comfortable home in the fictional town of Brumley, \"an industrial city in the north Midlands.\" The family is visited by a man calling himself Inspector Goole, who questions the family about the suicide of a working-class woman in her mid-twenties. The play is notable amongst students as many British and international schools study it as a prescribed text for the GCSE and IGCSE English Literature courses."
   plot: "The play is set in 1912 at the Birlings' large home in the fictional industrial town of Brumley. Arthur Birling, a wealthy factory owner, magistrate and local politician, celebrates his daughter Sheila's engagement to Gerald Croft, son of a rival magnate. Also present are Birling's wife Sybil and their son Eric (whose drinking problem the family discreetly ignores). After dinner, Sheila and Sybil leave the dining room to go into the drawing room, while Birling lectures the young men on the importance of self-reliance and looking after one's own, and talks of the bright future that awaits them (which, he believes, will include a knighthood for himself in the next honours list).\nThe evening is interrupted when the maid Edna announces the arrival of a man calling himself Inspector Goole, who explains that earlier that day he had seen the dead body of a young woman named Eva Smith, who had died by drinking disinfectant. He has been given the \"duty\" of investigating her death and the Birlings' involvement in it. He has seen her diary, which mentions members of the Birling family.\nGoole produces a photograph of Smith and shows it to Birling, who confirms that she worked in one of his factories. He reveals he dismissed her for leading a strike action demanding higher wages. Despite acknowledging that he left Smith without a job, Birling denies any responsibility for her death.\nSheila, having been sent by her mother to bring Birling, Eric and Gerald to the drawing room, is shown a photograph of Smith. She explains that once, when she was out shopping with her mother, Sheila saw a dress she liked and tried it on, even though her mother and an assistant thought it was not right for her. Smith, now employed at this shop, also helped with the trying-on. Sheila realised that the dress did not suit her; Smith held the dress against herself, and Sheila could see that it looked much better on her. Seeing Smith smiling at the other assistant, Sheila took umbrage and angrily ordered the manager of the department store to fire her. Sheila's real motivation, which she ashamedly confesses, was the jealousy that she felt towards Smith, perceiving her as prettier than herself. Eric leaves the dining room.\nSybil enters the dining room. The inspector mentions that Smith subsequently used the name Daisy Renton.\n\nGerald is noticeably startled and admits to having met a woman named Daisy Renton in the Palace Bar, where Smith had resorted to prostitution to sustain herself. Seeing that Smith was hungry and struggling to cope financially, and was out of place there, Gerald gave her money and arranged for her to move temporarily into a vacant flat belonging to one of his friends. Gerald reveals that he began a relationship with Smith over the summer but parted with her after a few months. Sheila, disheartened, returns her engagement ring to Gerald, who leaves the house, saying he will return.\nThe inspector turns his attention to Sybil, a patron of a charity that helps women in difficult situations, which Smith, by then pregnant and destitute, had turned to for help, using the name \"Mrs. Birling\". Sybil, seeing this as a deliberate mockery of herself, convinced the committee to deny her a grant. She argued that Smith had been irresponsible and suggested that she find the father and get him to face his responsibilities; Smith said that she had refused to accept any more money from the father once she knew it had been stolen. Despite vigorous cross-examination from the inspector, Sybil denies any wrongdoing. Goole plays his final card, forcing Sybil to lay the blame on the \"drunken young man\" who had got Smith pregnant. It slowly dawns on the rest of the family, except Sybil, that Eric is the young man in question, and \"Mrs. Birling\" was the first name that had come to Smith's mind because he had fathered her child.\n\nEric enters, and after brief questioning from Goole, breaks down and admits responsibility for the pregnancy: he had raped Smith after a …"
   awards_text: "1993 Laurence Olivier Award for Best Revival (also won Best director for Stephen Daldry, Best Set Designer for Ian MacNeil and Best Actress in a Supporting Role for Barbara Leigh-Hunt as Sybil Birling))\n1994 Drama Desk Award for Outstanding Revival of a Play (also won Outstanding Director of a Play, Outstanding Music in a Play, Outstanding Set Design, Outstanding Lighting Design, Outstanding Special Effects and Outstanding Supporting Actress in a Play (Jane Adams as Sheila Birling))\n1994 Tony Award for Best Revival of a Play (also won Best Director of a Play, Best Lighting and Best Featured Actress in a Play (Jane Adams))"
-awards: []
+awards:
+  - id: "tony-1994-actress-featured-role-play-00"
+    award: "tony"
+    year: 1994
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Jane Adams"
+    recipient_type: "person"
+    person_id: "52449"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-director-play-00"
+    award: "tony"
+    year: 1994
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-lighting-designer-00"
+    award: "tony"
+    year: 1994
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Rick Fisher"
+    recipient_type: "person"
+    person_id: "93320"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-revival-play-00"
+    award: "tony"
+    year: 1994
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "An Inspector Calls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: "Produced by Noel Pearson, The Shubert Organization, Capital Cities/ABC, and Joseph Harris"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-scenic-designer-02"
+    award: "tony"
+    year: 1994
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ian MacNeil"
+    recipient_type: "person"
+    person_id: "47936"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -625,7 +700,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -642,6 +717,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # An Inspector Calls
@@ -799,7 +877,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actress (Featured Role – Play) | Jane Adams | won |
+| 1994 | Director (Play) | Stephen Daldry | won |
+| 1994 | Lighting Designer | Rick Fisher | won |
+| 1994 | Revival (Play) | An Inspector Calls | won |
+| 1994 | Scenic Designer | Ian MacNeil | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -823,7 +911,7 @@ Eric enters, and after brief questioning from Goole, breaks down and admits resp
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -832,3 +920,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Inspector Calls](https://en.wikipedia.org/wiki/An_Inspector_Calls) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

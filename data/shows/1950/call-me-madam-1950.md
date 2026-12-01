@@ -478,7 +478,52 @@ wikipedia:
   summary: "Call Me Madam is a Broadway musical written by Howard Lindsay and Russel Crouse, with music and lyrics by Irving Berlin.\nThe musical is a satire on politics and foreign policy that spoofs postwar America's penchant for lending billions of dollars to needy countries. It centers on Sally Adams, a well-meaning but ill-informed socialite widow who is appointed ambassador to the fictional European country of Lichtenburg, where she charms the local gentry, especially Cosmo Constantine, while her press attaché Kenneth Gibson falls in love with Princess Maria."
   plot: "Sally Adams, a wealthy widow from Oklahoma, lives in Washington, D.C., where she is known as \"the hostess with the mostest,\" famed for throwing the best parties in town. Despite her complete lack of experience, she is tapped as ambassador to the tiniest country in Europe, the Grand Duchy of Lichtenburg. The young press attaché Kenneth Gibson accompanies her as her aide. Sally is disappointed to find that Lichtenburg's foreign minister, Cosmo Constantine, is a formal and standoffish person who refuses to accept America's offer of foreign aid. She hatches a plot to get Cosmo promoted to the office of prime minister, thinking that he can be replaced by a foreign minister more open to her American manners and way of thinking. Meanwhile, Kenneth meets Princess Maria, daughter of the duke and duchess. Her parents are planning to marry her to a wealthy suitor whose fortune will help the duchy financially. Despite the fact that she is forbidden to speak to commoners, the princess and Kenneth fall in love. \nCosmo learns of Sally's plans for him and resigns his position, opening the way for the country's first general election in twenty years. Sally openly campaigns for Cosmo to become prime minister, and is recalled to Washington for interfering in another country's internal affairs. However, the spirit of democracy has awakened in Lichtenburg: Cosmo is elected prime minister and the duke and duchess grant permission for Maria and Kenneth to marry."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1951-actress-musical-00"
+    award: "tony"
+    year: 1951
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Ethel Merman"
+    recipient_type: "person"
+    person_id: "32134"
+    productions:
+      - "Call Me Madam"
+    production_ids:
+      - "bway-3785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "tony-1951-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1951
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Russell Nype"
+    recipient_type: "person"
+    person_id: "96984"
+    productions:
+      - "Call Me Madam"
+    production_ids:
+      - "bway-3785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "tony-1951-original-musical-score-00"
+    award: "tony"
+    year: 1951
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Irving Berlin"
+    recipient_type: "person"
+    person_id: "48723"
+    productions:
+      - "Call Me Madam"
+    production_ids:
+      - "bway-3785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -493,7 +538,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -507,6 +552,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Call Me Madam
@@ -659,7 +707,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Actress (Musical) | Ethel Merman | won |
+| 1951 | Actor (Featured Role – Musical) | Russell Nype | won |
+| 1951 | Original Musical Score | Irving Berlin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -677,7 +733,7 @@ Cosmo learns of Sally's plans for him and resigns his position, opening the way 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -685,3 +741,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Call Me Madam](https://en.wikipedia.org/wiki/Call_Me_Madam) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1011,7 +1011,172 @@ wikipedia:
   summary: "The Who's Tommy is a rock musical with music and lyrics by Pete Townshend and a book by Townshend and Des McAnuff. It is based on the 1969 rock opera Tommy by the Who."
   plot: "Note that there are several plot differences between the album, the film, and the stage production, though the general storyline is largely the same."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Paul Kandel"
+    recipient_type: "person"
+    person_id: "87741"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Marcia Mitzman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-book-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: "by Pete Townshend and Des McAnuff"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-choreographer-00"
+    award: "tony"
+    year: 1993
+    category: "Choreographer"
+    result: "won"
+    recipient: "Wayne Cilento"
+    recipient_type: "person"
+    person_id: "109592"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-costume-designer-03"
+    award: "tony"
+    year: 1993
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "David C. Woolard"
+    recipient_type: "person"
+    person_id: "21586"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-lighting-designer-00"
+    award: "tony"
+    year: 1993
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Chris Parry"
+    recipient_type: "person"
+    person_id: "17754"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: "Produced by Pace Theatrical Group, Dodger Productions, and Kardana Productions, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-original-musical-score-01"
+    award: "tony"
+    year: 1993
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: "Music and lyrics by Pete Townshend"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-scenic-designer-00"
+    award: "tony"
+    year: 1993
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "John Arnone"
+    recipient_type: "person"
+    person_id: "56788"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1023,7 +1188,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1040,6 +1205,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Who's Tommy
@@ -1222,7 +1390,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Featured Role – Musical) | Michael Cerveris | nominated |
+| 1993 | Actor (Featured Role – Musical) | Paul Kandel | nominated |
+| 1993 | Actress (Featured Role – Musical) | Marcia Mitzman | nominated |
+| 1993 | Book (Musical) | The Who's Tommy | nominated |
+| 1993 | Choreographer | Wayne Cilento | won |
+| 1993 | Costume Designer | David C. Woolard | nominated |
+| 1993 | Director (Musical) | Des McAnuff | won |
+| 1993 | Lighting Designer | Chris Parry | won |
+| 1993 | Musical | The Who's Tommy | nominated |
+| 1993 | Original Musical Score | The Who's Tommy | won |
+| 1993 | Scenic Designer | John Arnone | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1237,7 +1421,7 @@ Note that there are several plot differences between the album, the film, and th
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1246,3 +1430,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Who's Tommy](https://en.wikipedia.org/wiki/The_Who%27s_Tommy) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

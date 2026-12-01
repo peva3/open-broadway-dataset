@@ -150,7 +150,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-performance-by-an-actress-in-a-leading-role-in-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Jasmine Amy Rogers"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-costume-design-of-a-musical-02"
+    award: "tony"
+    year: 2025
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-choreography-04"
+    award: "tony"
+    year: 2025
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -172,7 +217,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -184,6 +229,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # BOOP! The Musical
@@ -262,7 +310,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Performance by an Actress in a Leading Role in a Musical | Jasmine Amy Rogers | nominated |
+| 2025 | Best Costume Design of a Musical | Gregg Barnes | nominated |
+| 2025 | Best Choreography | Jerry Mitchell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -282,7 +338,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -292,3 +348,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

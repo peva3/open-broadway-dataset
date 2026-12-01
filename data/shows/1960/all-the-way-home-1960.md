@@ -252,7 +252,82 @@ wikipedia:
   summary: "All the Way Home is a play written by the American playwright Tad Mosel, adapted from the 1957 James Agee novel A Death in the Family. Each author received the Pulitzer Prize for their separate works."
   plot: "The play takes place in summer 1915 in Knoxville, Tennessee, where the extended families of the Folletts and the Lynches live. Jay Follet and his pregnant wife Mary have a six-year-old son named Rufus, who takes great joy in being with his father. Jay's brother, Ralph, is an undertaker. Ralph appears to have a drinking problem and mistreats his wife Sally. Mary's parents are Joel Lynch and Catherine Lynch, and her brother is Andrew. The play unfolds over a period of four days.\nDuring the first act, the Folletts leave Jay and Mary's home to visit their 104-year-old great-great-grandmother and Aunt Sadie Follet. Returning later that evening, Jay receives a frantic call from his brother Ralph that their father Jim-Wilson is in declining health. After Mary warns Jay about driving too fast, Jay leaves to find out what happened.\nIn the second act, it is revealed that Jay is killed in an automobile accident. The remainder of the play deals with the family coming to terms with his death. It becomes uncertain if Jay had been driving drunk or if it had been a suicide.\nThe third act takes place on the day of Jay's funeral. Mary tells Rufus, for the first time, that she is pregnant and that he may have a little brother or sister on the way."
   awards_text: "Tony Award\n1961 Featured Actress in a Play (Colleen Dewhurst), winner\n1961 Costume Design of a Play (Raymond Sovey), nominee\n1961 Direction of a Play (Arthur Penn), nominee\n1961 Play, nominee\n1961 Scenic Design of a Play, (David Hays) nominee\nNew York Drama Critics' Circle\n1961 Best American Play (Tad Mosel), winner\n1961 Pulitzer Prize for Drama"
-awards: []
+awards:
+  - id: "tony-1961-actress-featured-role-play-00"
+    award: "tony"
+    year: 1961
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Colleen Dewhurst"
+    recipient_type: "person"
+    person_id: "19352"
+    productions:
+      - "All the Way Home"
+    production_ids:
+      - "bway-323030"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-costume-design-play-02"
+    award: "tony"
+    year: 1961
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Raymond Sovey"
+    recipient_type: "person"
+    person_id: "91802"
+    productions:
+      - "All the Way Home"
+    production_ids:
+      - "bway-323030"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-director-play-03"
+    award: "tony"
+    year: 1961
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Arthur Penn"
+    recipient_type: "person"
+    person_id: "7233"
+    productions:
+      - "All the Way Home"
+    production_ids:
+      - "bway-323030"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-play-01"
+    award: "tony"
+    year: 1961
+    category: "Play"
+    result: "nominated"
+    recipient: "All the Way Home"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All the Way Home"
+    production_ids:
+      - "bway-323030"
+    note: "by Tad Mosel. Produced by Fred Coe in association with Arthur Cantor"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-scenic-design-play-02"
+    award: "tony"
+    year: 1961
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "David Hays"
+    recipient_type: "person"
+    person_id: "21829"
+    productions:
+      - "All the Way Home"
+    production_ids:
+      - "bway-323030"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -267,7 +342,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -281,6 +356,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # All the Way Home
@@ -399,7 +477,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actress (Featured Role – Play) | Colleen Dewhurst | won |
+| 1961 | Costume Design (Play) | Raymond Sovey | nominated |
+| 1961 | Director (Play) | Arthur Penn | nominated |
+| 1961 | Play | All the Way Home | nominated |
+| 1961 | Scenic Design (Play) | David Hays | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -419,7 +507,7 @@ The third act takes place on the day of Jay's funeral. Mary tells Rufus, for the
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -427,3 +515,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All the Way Home (play)](https://en.wikipedia.org/wiki/All_the_Way_Home_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

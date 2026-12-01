@@ -206,7 +206,37 @@ wikipedia:
   summary: "The Magic Show is a one-act musical with a score by Stephen Schwartz and a book by Bob Randall, starring magician Doug Henning. Produced by Edgar Lansbury, Joseph Beruh, and Ivan Reitman, it opened on Broadway on May 28, 1974, at the Cort Theatre, where it ran for 1,920 performances, closing on December 31, 1978. Henning was nominated for the Tony Award for Best Featured Actor in a Musical and director Grover Dale was nominated for the Tony Award for Best Direction of a Musical.\nThe show originally began life as Spellbound, produced by Reitman with a book by David Cronenberg and music by Howard Shore. That version premiered at the Royal Alexandra Theatre in Toronto in 1973, starring Henning and Jennifer Dale. When Reitman took it to New York, the book and score were entirely replaced, but Henning's illusions and magic tricks remained unchanged.\nThe Magic Show was a rare Broadway musical with a star who could neither sing nor dance. As composer-lyricist Stephen Schwartz told critic Peter Filichia, \"This wasn't the case of writing for a star, but writing around a star.\""
   plot: "The setting for the show is a seedy nightclub, the Top Hat, where an aging alcoholic magician, Feldman the Magnificent, chews the scenery in his overly grand performance.  Manny, the Top Hat owner, wants to replace him and brings in Doug, who is very unconventional and has an assistant named Cal. Cal is in love with Doug, but he does not notice her and is focused on advancing his career. Donna and Dina are the rock act in the club. One of them dates the nephew of a big agent named Goldfarb, who is coming to the club to check out Donna and Dina's act, and everyone is excited.\nMeanwhile, Doug pays little attention to Cal and decides that he needs a \"beautiful assistant\". Cal is hurt, as Doug conjures up the beautiful Charmin.  Donna and Dina get jealous, and along with Feldman, plot to expose the secrets to Doug's tricks during the show.  Doug finally realizes he loves Cal, and gets to her before she leaves. Charmin is sent back to wherever she came from, and all ends up well."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1975-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1975
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Douglas Henning"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Magic Show"
+    production_ids:
+      - "bway-5819"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-director-musical-02"
+    award: "tony"
+    year: 1975
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Grover Dale"
+    recipient_type: "person"
+    person_id: "42124"
+    productions:
+      - "The Magic Show"
+    production_ids:
+      - "bway-5819"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -219,7 +249,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -233,6 +263,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Magic Show
@@ -356,7 +389,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actor (Featured Role – Musical) | Douglas Henning | nominated |
+| 1975 | Director (Musical) | Grover Dale | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -372,7 +412,7 @@ Meanwhile, Doug pays little attention to Cal and decides that he needs a "beauti
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -380,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Magic Show](https://en.wikipedia.org/wiki/The_Magic_Show) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

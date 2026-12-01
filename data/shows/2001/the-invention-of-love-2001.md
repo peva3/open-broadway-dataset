@@ -356,7 +356,82 @@ wikipedia:
   summary: "The Invention of Love is a 1997 British play by Tom Stoppard portraying the life of poet A. E. Housman, focusing specifically on his personal life and love for a college classmate. The play is written from the viewpoint of Housman, dealing with his memories at the end of his life, and contains many classical allusions. The Invention of Love won both the Evening Standard Award (U.K.) and the New York Drama Critics Circle Award (U.S.) \nConsidered by many to be Stoppard's finest play, it has been called \"esoteric\". In fact, to demystify the play's many historical and academic references, the New York production team provided the audiences with a 30-page booklet on the political and artistic history of the late-Victorian period. Harold Bloom, a scholar of Walter Pater, contended that the character of Housman and those in his circle are fabulated for dramatic effect, and the play's difficulties are not historical but its own. This clarified, he cited it in 2003 as Stoppard's \"masterpiece to date\"."
   plot: "The play begins with A. E. Housman, dead at age 77, standing on the bank of the river Styx.  About to board the ferry to the afterlife – captained by a petulant Charon – Housman begins to remember moments from his life, starting with his matriculation at Oxford University, where he studied Classics.  The play unfolds in short scenes that trace, primarily, Housman's relationship with Moses Jackson, for whom he harboured a lifelong unrequited love.  The scenes also explore late-Victorian artistic ideals, and  Housman's intellectual growth into a preeminent Latin textual scholar.  Throughout the play, the older Housman comments on and occasionally talks to the characters, including his younger self."
   awards_text: "1997 Evening Standard Award for Best Play\n1998 Laurence Olivier Award for Best New Play (Nominated)\n2001 New York Drama Critics Circle Award for Best Play\n2001 Tony Award for Best Play (Nominated)"
-awards: []
+awards:
+  - id: "tony-2001-actor-play-00"
+    award: "tony"
+    year: 2001
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Richard Easton"
+    recipient_type: "person"
+    person_id: "92686"
+    productions:
+      - "The Invention of Love"
+    production_ids:
+      - "bway-311583"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-play-00"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Robert Sean Leonard"
+    recipient_type: "person"
+    person_id: "94791"
+    productions:
+      - "The Invention of Love"
+    production_ids:
+      - "bway-311583"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-play-03"
+    award: "tony"
+    year: 2001
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "The Invention of Love"
+    production_ids:
+      - "bway-311583"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-play-01"
+    award: "tony"
+    year: 2001
+    category: "Play"
+    result: "nominated"
+    recipient: "The Invention of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Invention of Love"
+    production_ids:
+      - "bway-311583"
+    note: "by Tom Stoppard. Producer: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-scenic-designer-01"
+    award: "tony"
+    year: 2001
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Invention of Love"
+    production_ids:
+      - "bway-311583"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -371,7 +446,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -389,6 +464,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Invention Of Love
@@ -529,7 +607,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Play) | Richard Easton | won |
+| 2001 | Actor (Featured Role – Play) | Robert Sean Leonard | won |
+| 2001 | Director (Play) | Jack O'Brien | nominated |
+| 2001 | Play | The Invention of Love | nominated |
+| 2001 | Scenic Designer | Bob Crowley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -546,7 +634,7 @@ The play begins with A. E. Housman, dead at age 77, standing on the bank of the 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -556,3 +644,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Invention of Love](https://en.wikipedia.org/wiki/The_Invention_of_Love) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

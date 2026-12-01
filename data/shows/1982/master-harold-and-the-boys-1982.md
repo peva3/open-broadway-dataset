@@ -123,7 +123,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-actor-featured-role-play-00"
+    award: "tony"
+    year: 1982
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Zakes Mokae"
+    recipient_type: "person"
+    person_id: "112504"
+    productions:
+      - "'Master Harold'...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-director-play-03"
+    award: "tony"
+    year: 1982
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Athol Fugard"
+    recipient_type: "person"
+    person_id: "7539"
+    productions:
+      - "'Master Harold'...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-play-03"
+    award: "tony"
+    year: 1982
+    category: "Play"
+    result: "nominated"
+    recipient: "'Master Harold'...and the Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "'Master Harold'...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: "by Athol Fugard. Produced by The Shubert Organization, Freydberg/Bloch Productions, Dasha Epstein, Emanuel Azenberg and David Geffen"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -140,7 +185,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -149,6 +194,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # "MASTER HAROLD"...and the boys
@@ -243,7 +291,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actor (Featured Role – Play) | Zakes Mokae | won |
+| 1982 | Director (Play) | Athol Fugard | nominated |
+| 1982 | Play | 'Master Harold'...and the Boys | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -261,10 +317,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

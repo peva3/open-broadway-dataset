@@ -156,7 +156,22 @@ wikipedia:
   summary: "Pump Boys and Dinettes is a musical written by a performance group also called Pump Boys and Dinettes, which consists of John Foley, Mark Hardwick, Debra Monk, Cass Morgan, John Schimmel and Jim Wann. The members directed and starred in the Broadway production."
   plot: "The story takes place on an unspecified \"Highway 57\" on the outskirts of Frog Level, a rural community somewhere in the southeastern United States (\"in Grand Ole Opry country\" according to the official summary), at two adjacent locations: the Pump Boys service station and general store co-owned by Jim and L.M., and the Double Cupp, a diner operated by sisters Prudie and Rhetta Cupp (\"Highway 57\"). Jim's Uncle Bob calls the gas station to inquire about when his Winnebago will be fixed, and Jim stalls him by saying it takes time and extra care to do the job right (\"Takin' It Slow\"). Jim talks about the ladies that swing through the area, noting that his employee Jackson chases them, Eddie (a friend of the pump boys who hangs out at the station while his Edsel is being fixed) once lured a wealthy actress, but L.M., the station bookkeeper, draws the most attention, which L.M. doesn't even want (\"Serve Yourself\").\nAt the Double Cupp, Rhetta advertises the diner's menu (\"Menu Song\"). Prudie talks about how the male-to-female ratio in the area plays in her favor, and that although Eddie comes close to her ideal, his being from the nearby \"inbred\" town of Smyrna is a deal-breaker, and her real soulmate is in the audience (\"Best Man\"). Jim talks about how he forgot he had promised to take Rhetta to a minor league baseball game when he chose to go fishing instead (\"Fisherman's Prayer\"/\"Catfish\"). Jim recalls his late grandmother (\"Mamaw\"). Jim takes one of the catfish from his fishing trip to Rhetta to cook, but Rhetta is still jilted and tells him off (\"Be Good or Be Gone\"), to which Jim tries to make good by offering her a silk artificial rose and to clean up his truck if she accepts another date at a nearby bar (\"Drinkin' Shoes\").\n\nAfter intermission, the Pump Boys advertise their gas station's services and goods (\"Pump Boys\"). Jackson talks about what he does on the weekends, when he goes into town, where he has a crush on a cashier at Woolworth's (\"Mona\"). Jim and Jackson recall an exceptionally dry and troublesome summer the previous year, when anything that could go wrong did, which segues into a story about how L.M. met Dolly Parton backstage after a concert and had a brief fling before he cut off the affair due to extenuating circumstances (\"The Night Dolly Parton Was Almost Mine\").\nAt the Double Cupp, Rhetta and Prudie sing about wanting tips from their customers (\"Tips\") before reflecting on their childhood under an absent single mother, lamenting the emotional distance between each other (\"Sisters\"), then decide to shut down the diner for a time and take a trip (\"I Need a Vacation\"). The pump boys and Cupp sisters all head on a road trip to Florida in Bob's miraculously fixed Winnebago (\"No Holds Barred\"), where L.M. now relishes in the attention of the ogling \"brown\" onlookers (\"Farmer Tan\"). Bob calls the group, and Jim assures him that they will be returning soon (\"Highway 57 (Reprise)\"). Upon returning, they close the diner and gas station (\"Closing Time\")."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-musical-03"
+    award: "tony"
+    year: 1982
+    category: "Musical"
+    result: "nominated"
+    recipient: "Pump Boys and Dinettes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Pump Boys and Dinettes"
+    production_ids:
+      - "bway-2893"
+    note: "Dodger Productions, Louis Busch Hager, Marilyn Strauss, Kate Studley, Warner Theater Productions, Inc., and Max Weitzenhoffer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -171,7 +186,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -185,6 +200,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Pump Boys and Dinettes
@@ -287,7 +305,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Musical | Pump Boys and Dinettes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -308,7 +332,7 @@ At the Double Cupp, Rhetta and Prudie sing about wanting tips from their custome
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -316,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pump Boys and Dinettes](https://en.wikipedia.org/wiki/Pump_Boys_and_Dinettes) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

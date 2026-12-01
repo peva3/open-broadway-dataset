@@ -355,7 +355,112 @@ wikipedia:
   summary: "The History Boys is a play by the British playwright Alan Bennett. The play premiered at the Royal National Theatre in London's West End on 18 May 2004. Its Broadway debut was on 23 April 2006 at the Broadhurst Theatre where 185 performances were staged before it closed on 1 October 2006.\nThe play won multiple awards, including the 2005 Laurence Olivier Award for Best New Play and the 2006 Tony Award for Best Play."
   plot: "The play opens in Cutlers' Grammar School, Sheffield, a fictional boys' grammar school in the north of England. Set in the mid-late 1980s, the play follows a group of history pupils preparing for the Oxford and Cambridge entrance examinations under the guidance of three teachers (Hector, Irwin, and Lintott) with contrasting styles.\nHector, an eccentric teacher, delights in knowledge for its own sake but his ambitious headmaster wants the school to move up the academic league table and hires Irwin, a supply teacher, to introduce a rather more cynical and ruthless style of teaching. Hector is discovered sexually fondling a boy and later Irwin's latent homosexual inclinations emerge."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actor-play-00"
+    award: "tony"
+    year: 2006
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Richard Griffiths"
+    recipient_type: "person"
+    person_id: "92780"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actor-featured-role-play-01"
+    award: "tony"
+    year: 2006
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Samuel Barnett"
+    recipient_type: "person"
+    person_id: "98301"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-play-00"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Frances de la Tour"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-director-play-00"
+    award: "tony"
+    year: 2006
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-lighting-design-play-00"
+    award: "tony"
+    year: 2006
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-play-00"
+    award: "tony"
+    year: 2006
+    category: "Play"
+    result: "won"
+    recipient: "The History Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: "Author: Alan Bennett; Producers: Boyett Ostar Productions, Roger Berlind, Debra Black, Eric Falkenstein, Roy Furman, Jam Theatricals, Stephanie P. McClelland, Judith Resnick, Scott Rudin, Jon Avnet/Ralph Guild, Dede Harris/Mort Swinsky, The National Theatre of Great Britain"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-play-00"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -368,7 +473,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -385,6 +490,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The History Boys
@@ -519,7 +627,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actor (Play) | Richard Griffiths | won |
+| 2006 | Actor (Featured Role – Play) | Samuel Barnett | nominated |
+| 2006 | Actress (Featured Role – Play) | Frances de la Tour | won |
+| 2006 | Director (Play) | Nicholas Hytner | won |
+| 2006 | Lighting Design (Play) | Mark Henderson | won |
+| 2006 | Play | The History Boys | won |
+| 2006 | Scenic Design (Play) | Bob Crowley | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -536,7 +656,7 @@ Hector, an eccentric teacher, delights in knowledge for its own sake but his amb
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -545,3 +665,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The History Boys](https://en.wikipedia.org/wiki/The_History_Boys) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

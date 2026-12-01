@@ -131,7 +131,82 @@ wikipedia:
   summary: "Talley's Folly is a 1980 play by American playwright Lanford Wilson. The play is the second in The Talley Trilogy, between his plays Talley & Son and Fifth of July. Set in a boathouse near rural Lebanon, Missouri in 1944, it is a romantic comedy following the characters Matt Friedman and Sally Talley as they settle their feelings for each other. Wilson received the 1980 Pulitzer Prize for Drama for the work. The play is unlike Wilson's other works, taking place in one act with no intermission, set in ninety-seven minutes of real time, with no set change."
   plot: "Talley's Folly depicts one night in the lives of two unlikely sweethearts, Matt Friedman and Sally Talley. The one-act play takes place in a boathouse on the Talley farm in Missouri on the Fourth of July, 1944.\nThe play opens with Matt directly addressing the audience, telling them that the play will take ninety-seven minutes and he hopes to relay his story properly in that time. Taking the time to point out some staging elements, he tells the audience that the gazebo-like structure next to him is a Victorian boathouse, which has fallen into disrepair. While on vacation in Lebanon, Missouri the previous summer, Matt met Sally and has sent her a letter every day since. Though the single reply from Sally gave him no hope for romantic encouragement, he has returned to ask her to marry him.\nSally arrives at the boathouse and is in disbelief that Matt has shown up uninvited, even though he had written her that he planned to come for the holiday. Matt's arrival has created a stir in Sally's conservative Protestant household, where a Jewish man is not welcomed, especially when his intentions are to court their daughter, who is eleven years younger than he.\nMatt's interest in Sally had never waned. He once drove from his home in St. Louis to the hospital where she worked and waited hours for her, even after being informed that she was not available.\nThe conversation turns to the boathouse structure. Sally tells him it was constructed by her uncle, who built follies all over town. Her uncle did only what he wanted to do, and Sally considers him the healthiest member of the family for his courage.\nEventually, the couple begins to reminisce about the night they met and the time they spent together the previous summer. Matt takes it as a positive sign that she has changed into a nice dress before coming to see him tonight. Sally's protests do not match her behavior and he pushes forward. She is the most intriguing woman he has ever met, and he is determined to make her his wife.\nAdmitting that he has called Sally's aunt every two weeks during the past year, Matt reveals that he knows Sally was fired from a Sunday school teaching job. Apparently, she had been encouraging the students to read Thortstein Veblen's The Theory of the Leisure Class in addition to the Methodist reader. The rise of labor unions was affecting the families of the children in her class and she felt obligated to help educate them. Her unorthodox methods earned her the consternation of the church elders as well as her own family, who own the garment factory on which the labor issue centered.\nSally then tries to glean some information about Matt's background, a subject about which he is very guarded. He finally admits to Sally that he was probably born in Kaunas, Lithuania. His father had been an engineer. In 1911, his father was overheard in a French cafe discussing his work with nitrogen, a reference to the Haber process developed in 1909 by a Jewish-German chemist, Fritz Haber, to extract nitrogen from the air, which made the manufacture of gunpowder and fertilizer inexpensive. The family was later detained as they were attempting to cross the border.\nMatt's father and older sister were tortured until the French realized that the father had no information of any value to them. In the meantime, the sister had fallen into a coma from which she never awoke. They later went to the German authorities and were again detained. Matt escaped to America through the help of some relatives. Haunted by his childhood grief, Matt vowed never to bring another child into the world. He was content with his life until he met Sally. He now feels forever changed and hopeful for  the first time in his life.\nHaving risked the vulnerability of revealing his background, Matt presses Sally to share why she, a beautiful 31-year-old woman, has never married. She diverts the conversation to economics, which frustrates Matt. Sally finally reveals her disappointment in love many years ago, which …"
   awards_text: "Awards\n1980 Drama Critics' Circle Award\n1980 Pulitzer Prize for Drama\n1979 Obie Award: Judd Hirsch, Performance\n1980 Tony Award for Best Scenic Design: John Lee Beatty\n1980 Drama Desk Award for Outstanding Lighting Design: Dennis Parichy\n1980 Drama Desk Award for Outstanding Set Design: John Lee Beatty\nNominations\n1979/1980 Drama Desk Award for Outstanding New Play\n1979/1980 Drama Desk Award for Outstanding Actor in a Play: Judd Hirsch\n1980 Drama Desk Award for Outstanding Director of a Play\n1980 Tony Award for Best Play\n1980 Tony Award for Best Direction of a Play\n1980 Tony Award for Best Actor in a Play: Judd Hirsch\n1980 Tony Award for Best Lighting Design: Dennis Parichy"
-awards: []
+awards:
+  - id: "tony-1980-actor-play-03"
+    award: "tony"
+    year: 1980
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-director-play-03"
+    award: "tony"
+    year: 1980
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Marshall W. Mason"
+    recipient_type: "person"
+    person_id: "75007"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-lighting-designer-03"
+    award: "tony"
+    year: 1980
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Dennis Parichy"
+    recipient_type: "person"
+    person_id: "23065"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-play-03"
+    award: "tony"
+    year: 1980
+    category: "Play"
+    result: "nominated"
+    recipient: "Talley's Folly"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: "by Lanford Wilson. Produced by Nancy Cooperstein, Porter Van Zandt, and Marc Howard"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-scenic-designer-00"
+    award: "tony"
+    year: 1980
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -146,7 +221,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -160,6 +235,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Talley's Folly
@@ -259,7 +337,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actor (Play) | Judd Hirsch | nominated |
+| 1980 | Director (Play) | Marshall W. Mason | nominated |
+| 1980 | Lighting Designer | Dennis Parichy | nominated |
+| 1980 | Play | Talley's Folly | nominated |
+| 1980 | Scenic Designer | John Lee Beatty | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -285,7 +373,7 @@ Having risked the vulnerability of revealing his background, Matt presses Sally 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -293,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talley's Folly](https://en.wikipedia.org/wiki/Talley%27s_Folly) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

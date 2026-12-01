@@ -267,7 +267,82 @@ wikipedia:
   summary: "Amour is a musical fantasy with an English book and lyrics by Jeremy Sams, music by Michel Legrand, and original French lyrics by Didier Van Cauwelaert, who also wrote the original French libretto.\nThe musical is adapted from the 1943 short story Le Passe-Muraille by Marcel Aymé and set in Paris shortly after World War II. It centers on a shy, unassuming clerk who develops the ability to walk through walls, and who challenges himself to stick to his moral center and change others' lives, and his own, as a result."
   plot: "In Paris after World War II, a shy, unassuming \"invisible\" civil servant, Dusoleil, lives alone and works in a dreary office under a tyrannical boss. His lazy co-workers are unhappy because Dusoleil is a hard worker who finishes his work early. To pass the time, he writes letters to his mother and daydreams about the beautiful Isabelle. Isabelle is kept locked away by her controlling husband, the prosecutor-general with an unsavory past. When Dusoleil miraculously gains the ability to walk through walls, he begins to steal from the rich and give to the poor. He also gains the self-confidence to woo Isabelle, who is intrigued by the news stories about Passepartout, a mysterious criminal who can walk through walls.\nDusoleil's life, as well as Isabelle's and the other characters, takes a rich and, for a while, romantic turn. As Dusoleil admits to being Passepartout, he is put on trial in front of the prosecutor. Before the trial progresses, Isabelle reveals her husband's secret—that he was a Nazi collaborator. Dusoleil is pardoned and he spends one romantic night with Isabelle. When he takes pills that the doctor has given him, mistaking them for aspirin, he loses his magic power. He becomes stuck mid-leap in a wall, and his memory is carried on in story and song."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-actor-musical-02"
+    award: "tony"
+    year: 2003
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Malcom Gets"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actress-musical-01"
+    award: "tony"
+    year: 2003
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Melissa Errico"
+    recipient_type: "person"
+    person_id: "78097"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-book-musical-01"
+    award: "tony"
+    year: 2003
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Didier van Cauwelaert & Jeremy Sams"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-musical-01"
+    award: "tony"
+    year: 2003
+    category: "Musical"
+    result: "nominated"
+    recipient: "Amour"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: "Producers: The Shubert Organization, Jean Doumanian Productions, Inc., USA Ostar Theatricals"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-original-musical-score-02"
+    award: "tony"
+    year: 2003
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Amour"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: "Music: Michel Legrand Lyrics: Didier van Cauwelaert English Adaptation by: Jeremy Sams"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -280,7 +355,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -297,6 +372,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Amour
@@ -438,7 +516,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actor (Musical) | Malcom Gets | nominated |
+| 2003 | Actress (Musical) | Melissa Errico | nominated |
+| 2003 | Book (Musical) | Didier van Cauwelaert & Jeremy Sams | nominated |
+| 2003 | Musical | Amour | nominated |
+| 2003 | Original Musical Score | Amour | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -455,7 +543,7 @@ Dusoleil's life, as well as Isabelle's and the other characters, takes a rich an
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -464,3 +552,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amour (musical)](https://en.wikipedia.org/wiki/Amour_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

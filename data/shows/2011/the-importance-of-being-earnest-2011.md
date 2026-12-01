@@ -367,7 +367,52 @@ wikipedia:
   summary: "The Importance of Being Earnest, a Trivial Comedy for Serious People is a play by Oscar Wilde, the last of his four drawing-room plays, following Lady Windermere's Fan (1892), A Woman of No Importance (1893)  and An Ideal Husband (1895). First performed on 14 February 1895 at the St James's Theatre in London, it is a farcical comedy depicting the tangled affairs of two young men about town who lead double lives to evade unwanted social obligations, both assuming the name Ernest while wooing the two young women of their affections.\nThe play, celebrated for its wit and repartee, parodies contemporary dramatic norms, gently satirises late Victorian manners, and introduces – in addition to the two pairs of young lovers – the formidable Lady Bracknell, the fussy governess Miss Prism and the benign and scholarly Canon Chasuble. Contemporary reviews in Britain and overseas praised the play's humour, although some critics had reservations about its lack of social messages.\nThe successful opening night marked the climax of Wilde's career but was followed within weeks by his downfall. The Marquess of Queensberry, whose son Lord Alfred Douglas was Wilde's lover, unsuccessfully schemed to …"
   plot: "The play is set in \"The Present\" (1895 at the time of the premiere)."
   awards_text: "In 2016, Suchet was nominated for Best Actor in a Supporting Role as Lady Bracknell. In 2025, The National Theatre production was nominated for Best Revival, and Clarke was nominated for Best Actress in a Supporting Role."
-awards: []
+awards:
+  - id: "tony-2011-actor-play-01"
+    award: "tony"
+    year: 2011
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-costume-design-play-00"
+    award: "tony"
+    year: 2011
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Desmond Heeley"
+    recipient_type: "person"
+    person_id: "23182"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-revival-play-02"
+    award: "tony"
+    year: 2011
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Importance of Being Earnest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -379,7 +424,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -396,6 +441,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Importance of Being Earnest
@@ -532,7 +580,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Play) | Brian Bedford | nominated |
+| 2011 | Costume Design (Play) | Desmond Heeley | won |
+| 2011 | Revival (Play) | The Importance of Being Earnest | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -547,7 +603,7 @@ The play is set in "The Present" (1895 at the time of the premiere).
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -556,3 +612,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

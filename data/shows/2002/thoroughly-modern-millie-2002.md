@@ -1038,7 +1038,172 @@ wikipedia:
   summary: "Thoroughly Modern Millie is a musical with music by Jeanine Tesori, lyrics by Dick Scanlan, and a book by Richard Morris and Scanlan. It is based on the 1967 film of the same name, which itself was based on the British musical Chrysanthemum, which opened in London in 1956. Thoroughly Modern Millie tells the story of a small-town girl, Millie Dillmount, who comes to New York City to marry for money instead of love – a thoroughly modern aim in 1922, when women were just entering the workforce. Millie soon begins to take delight in the flapper lifestyle, but problems arise when she checks into a hotel owned by the leader of a white slavery ring in China. The style of the musical is comic pastiche. Like the film on which it is based, it interpolates new tunes with some previously written songs.\nAfter previews at the La Jolla Playhouse in San Diego, California, in October 2000, the show opened on Broadway on April 18, 2002. The production subsequently won six 2002 Tony Awards, including Best Musical. Due to the success of the original Broadway production, there was both a United States tour and a West End production launched in 2003, followed by a United Kingdom tour in 2005. The …"
   plot: "Act I\nIn 1922, Millie Dillmount arrives in New York City from Salina, Kansas. Determined to be successful, she tears up her return ticket (\"Not for the Life of Me\"). She bobs her hair for a modern \"flapper\" look (\"Thoroughly Modern Millie\"). She is soon mugged, losing her hat, scarf, purse and a shoe. Seeking help and in a panic, she trips bypasser Jimmy Smith, a handsome, carefree young man who goes through life on whims and wits. He lectures Millie on why she should return home: she is just another girl with false hopes who does not belong in the big city. Almost taking his advice, she changes her mind and yells after him, \"Who needs a hat? Who needs a purse? And who needs YOU, mister whoever-you-are?!\" and soon takes a room at the Hotel Priscilla for Single Women (\"Not For the Life of Me [reprise]\").\nA week later, Millie is confronted by the mysterious and sinister Mrs. Meers, the hotel proprietress. A former actress, Meers now works for a white slavery ring in Hong Kong, kidnapping orphaned girls and shipping them to the Orient, which she has just done to Millie's hall mate, Ethel Peas. Mrs. Meers declares that Millie \"has two minutes to pack, or find her things on the street!\"  Millie then meets the wealthy Miss Dorothy, who wants to learn how the poorer half lives (\"How the Other Half Lives\"), and asks to rent a hotel room. Millie suggests Miss Dorothy can room with her until another room become available, but only if Miss Dorothy pays the rent.  Mrs. Meers says Millie can get a rent extension and Miss Dorothy can take room next to Millie's that just became available. When Millie asks what happened to Ethel, the former occupant, Mrs. Meers claims she got an acting job in the Orient.\nIn the hotel laundry room, two Chinese immigrants, Ching Ho and Bun Foo, are working for Mrs. Meers to earn enough money to bring their mother from Hong Kong over to the US (\"Not for the Life of Me [reprise]\").\nAfter researching some of the richest and most eligible bachelors in the world, Millie comes to Sincere Trust, looking for a job and also to set her sights on the company's boss, Trevor Graydon III (\"The Speed Test\"). Her lightning speed stenography easily lands her the job. Meanwhile, Ching Ho attempts to capture Miss Dorothy for Mrs. Meers with a drugged apple but when he sees her, he falls in love with her instantly and wants to save her from Mrs. Meers. Before Dorothy eats the drugged apple, Millie arrives (Mrs. Meers has to act like she was getting a stain out of the carpet with \"soy sauce\") with the good news that she has found a job and a boss to marry. As the girls rush off to their rooms, Mrs. Meers thinks about how stupid the girls are never to realize her evil plan to ship them to Southeast Asia (\"They Don't Know\"). To celebrate their success the girls go to a speakeasy, where they meet Jimmy, but the club is raided by the police. While waiting for his release in the jail cell, Jimmy realizes that he loves Millie (\"What Do I Need with Love\").\nJimmy asks Millie to a party hosted by famous singer Muzzy van Hossmere, and she accepts. Before the party, Muzzy sings of her love for New York (\"Only in New York\"). At the party, Millie spills wine on Dorothy Parker's dress, which Millie tries to get out with soy sauce, following Mrs. Meers' example. After the party, Millie explains to Jimmy how she is going to marry Trevor. She also tells him off for being a \"skirt chaser\" and \"womanizer.\" As they argue, Jimmy suddenly grabs Millie and kisses her, then runs away. Millie realizes that she loves Jimmy (\"Jimmy\"). Millie returns to the hotel and overhears a conversation between Miss Dorothy and Jimmy, \"I really want to tell her, she's my best friend\" followed by \"You know we can't\". Millie sees Jimmy sneaking out of Miss Dorothy's room after what appears to be a late-night tryst; confused and horrified, Millie decides she never wants anything to do with Jimmy ever again.\nAct II\nAt Sincere Trust, Millie tells the other stenographers that …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actor-musical-01"
+    award: "tony"
+    year: 2002
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Gavin Creel"
+    recipient_type: "person"
+    person_id: "37808"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-musical-00"
+    award: "tony"
+    year: 2002
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2002
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2002
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Harriet Harris"
+    recipient_type: "person"
+    person_id: "43544"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-book-musical-03"
+    award: "tony"
+    year: 2002
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Richard Morris and Dick Scanlan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-choreographer-00"
+    award: "tony"
+    year: 2002
+    category: "Choreographer"
+    result: "won"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-costume-designer-00"
+    award: "tony"
+    year: 2002
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-director-musical-02"
+    award: "tony"
+    year: 2002
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-musical-00"
+    award: "tony"
+    year: 2002
+    category: "Musical"
+    result: "won"
+    recipient: "Thoroughly Modern Millie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: "Producers: Michael Leavitt, Fox Theatricals, Hal Luftig, Stewart F. Lane, James L. Nederlander, Independent Presenters Network, L. Mages/M. Glick, Berinstein/Manocherian/Dramatic Forces, John York Noble, Whoopi Goldberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-orchestrations-00"
+    award: "tony"
+    year: 2002
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Doug Besterman & Ralph Burns"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-original-musical-score-02"
+    award: "tony"
+    year: 2002
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Thoroughly Modern Millie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: "Music: Jeanine Tesori Lyrics: Dick Scanlan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1051,7 +1216,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1068,6 +1233,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Thoroughly Modern Millie
@@ -1245,7 +1413,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Musical) | Gavin Creel | nominated |
+| 2002 | Actress (Musical) | Sutton Foster | won |
+| 2002 | Actor (Featured Role – Musical) | Marc Kudisch | nominated |
+| 2002 | Actress (Featured Role – Musical) | Harriet Harris | won |
+| 2002 | Book (Musical) | Richard Morris and Dick Scanlan | nominated |
+| 2002 | Choreographer | Rob Ashford | won |
+| 2002 | Costume Designer | Martin Pakledinaz | won |
+| 2002 | Director (Musical) | Michael Mayer | nominated |
+| 2002 | Musical | Thoroughly Modern Millie | won |
+| 2002 | Orchestrations | Doug Besterman & Ralph Burns | won |
+| 2002 | Original Musical Score | Thoroughly Modern Millie | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1268,7 +1452,7 @@ At Sincere Trust, Millie tells the other stenographers that …
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1277,3 +1461,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thoroughly Modern Millie (musical)](https://en.wikipedia.org/wiki/Thoroughly_Modern_Millie_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -384,7 +384,67 @@ wikipedia:
   summary: "Kiss Me, Kate is a musical with music and lyrics by Cole Porter and a book by Bella and Samuel Spewack. The story involves the production of a musical version of William Shakespeare's The Taming of the Shrew and the conflict on and off-stage between Fred Graham, the show's director, producer, and star, and his leading lady, his ex-wife Lilli Vanessi. A secondary romance concerns Lois Lane, the actress playing Bianca, and her gambler boyfriend, Bill, who runs afoul of some gangsters. The original production starred Alfred Drake, Patricia Morison, Lisa Kirk and Harold Lang.\nKiss Me, Kate was Porter's response to Rodgers and Hammerstein's Oklahoma! and other integrated musicals; it was the first show he wrote in which the music and lyrics were firmly connected to the script. The musical premiered in 1948 and proved to be Porter's only show to run for more than 1,000 performances on  Broadway. In 1949, it won the first Tony Award for Best Musical."
   plot: "Act I\nThe cast of a musical version of William Shakespeare's The Taming of the Shrew is rehearsing for the opening of the show that evening (\"Another Op'nin', Another Show\"). Egotistical Fred Graham is the director and producer and is starring as Petruchio; his movie-star ex-wife, Lilli Vanessi, is playing Katharine. The two seem to be constantly arguing, and Lilli is particularly angry that Fred is pursuing the alluring young actress Lois Lane, who is playing Bianca. After the rehearsal, Lois's boyfriend Bill appears; he is playing Lucentio, but he missed the rehearsal because he was gambling. He tells her that he signed a $10,000 IOU in Fred's name, and Lois reprimands him (\"Why Can't You Behave?\").\nBefore the opening, Fred and Lilli meet backstage, and Lilli shows off her engagement ring from Washington insider General Harrison Howell, reminding Fred that it is the anniversary of their divorce. They recall the operetta in which they met, which included \"Wunderbar\", a Viennese waltz; they end up fondly reminiscing, singing and dancing. Two gangsters show up to collect the $10,000 IOU, and Fred replies that he never signed it; the gangsters obligingly say they will give him time to remember it and will return later. In her dressing room, Lilli receives flowers from Fred, and she declares that she is still \"So In Love\" with him. Fred tries to keep Lilli from reading the card that came with the flowers, which reveals that he really intended them for Lois. However, Lilli takes the card with her onstage, saying she will read it later.\nThe show begins (\"We Open in Venice\"). Baptista, Katharine and Bianca's father, will not allow his younger daughter Bianca to marry until his older daughter Katharine is married. However, she is shrewish and ill-tempered, and no man desires to marry her. Three suitors – Lucentio, Hortensio, and Gremio – try to woo Bianca, and she says that she would marry any of them (\"Tom, Dick, or Harry\"). Petruchio, a friend of Lucentio, expresses a desire to marry into wealth (\"I've Come to Wive it Wealthily in Padua\"). The suitors hatch a plan for him to marry Kate, as Baptista is rich. Kate, however, has no intentions of getting married (\"I Hate Men\"); Petruchio attempts to woo her (\"Were Thine That Special Face\"). Offstage, Lilli has an opportunity to read the card. She walks on stage off-cue and begins beating Fred, who, along with the other actors, tries to remain in character as Baptista gives Petruchio permission to marry Kate. Lilli continues to strike Fred, and he ends up spanking her onstage.\nOffstage, Lilli furiously declares she is leaving the show. However, the gangsters reappear, and Fred tells them that if Lilli quits, he'll have to close the show and won't be able to pay them the $10,000; the gangsters force her to stay at gunpoint. Back onstage, Bianca and Lucentio dance while the chorus performs \"We Sing of Love\", covering a scene change. The curtain opens, revealing the exterior of a church; Petruchio and Kate have just been married, and they exit the church; the gangsters, dressed in Shakespearean costume, are onstage to make sure that Lilli stays. Petruchio implores for Kate to kiss him, and she refuses. He lifts her over his shoulder and carries her offstage while she pummels his shoulder with her fists (\"Kiss Me Kate\").\nAct II\nDuring the show's intermission, the cast and crew relax in the alley behind the theater, lamenting that it's \"Too Darn Hot\" to meet their lovers that night. The play continues, as Petruchio tries to \"tame\" Katharine and mourns for his now-lost bachelor life (\"Where Is the Life That Late I Led?\"). Offstage, Lilli's fiancé Harrison Howell is looking for her. He runs into Lois, and she recognizes him as a former lover but promises not to tell Lilli. Bill is shocked to overhear this, but Lois tells him that even if she is involved with other men, she is faithful to him in her own way (\"Always True to You in My Fashion\"). Lilli tries to explain to Howell that she is …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-revival-of-a-musical-01"
+    award: "tony"
+    year: 2019
+    category: "Best Revival of a Musical"
+    result: "nominated"
+    recipient: "Kiss Me, Kate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-musical-04"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-choreography-02"
+    award: "tony"
+    year: 2019
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-orchestrations-02"
+    award: "tony"
+    year: 2019
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -397,7 +457,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -414,6 +474,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Kiss Me, Kate
@@ -550,7 +613,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Revival of a Musical | Kiss Me, Kate | nominated |
+| 2019 | Best Performance by an Actress in a Leading Role in a Musical | Kelli O'Hara | nominated |
+| 2019 | Best Choreography | Warren Carlyle | nominated |
+| 2019 | Best Orchestrations | Larry Hochman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -572,7 +644,7 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -581,3 +653,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

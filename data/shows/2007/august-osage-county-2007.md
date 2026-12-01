@@ -693,7 +693,142 @@ wikipedia:
   summary: "August: Osage County is a tragicomedy play by Tracy Letts. It was the recipient of the 2008 Pulitzer Prize for Drama. The play premiered at the Steppenwolf Theatre in Chicago on June 28, 2007, and closed on August 26, 2007. It had its Broadway debut at the Imperial Theater on December 4, 2007, and the production transferred to the Music Box Theatre on April 29, 2008. The Broadway show closed on June 28, 2009, after 648 performances and 18 previews.\nThe show made its UK debut at London's National Theatre in November 2008. A US national tour began on July 24, 2009, with its first performance at Denver's Buell Theatre.\nIn 2013, it was adapted and brought to the stage by the Greenray Theatre, a Taiwanese theater troupe. The story and characters remained unchanged, except the plot took place in a Taiwanese family."
   plot: "The action takes place over the course of several weeks in August inside the three-story home of Beverly and Violet Weston outside Pawhuska, Oklahoma."
   awards_text: "In 2009, Entertainment Weekly put it on its end-of-the-decade, \"best-of\" list, saying, \"Even with a run time of three and a half hours, Tracy Letts' 2007 drama of Southern-fried familial dysfunction went by in one lightning-fast jolt of pure theatrical electricity.\""
-awards: []
+awards:
+  - id: "tony-2008-actress-play-00"
+    award: "tony"
+    year: 2008
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Deanna Dunagan"
+    recipient_type: "person"
+    person_id: "22615"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-play-02"
+    award: "tony"
+    year: 2008
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Deanna Dunagan"
+    recipient_type: "person"
+    person_id: "22615"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-play-05"
+    award: "tony"
+    year: 2008
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Amy Morton, August:"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-featured-role-play-00"
+    award: "tony"
+    year: 2008
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Rondi Reed"
+    recipient_type: "person"
+    person_id: "95835"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-director-play-00"
+    award: "tony"
+    year: 2008
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Anna D. Shapiro"
+    recipient_type: "person"
+    person_id: "5528"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-director-play-03"
+    award: "tony"
+    year: 2008
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Anna D. Shapiro"
+    recipient_type: "person"
+    person_id: "5528"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-lighting-design-play-03"
+    award: "tony"
+    year: 2008
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Ann G. Wrightson"
+    recipient_type: "person"
+    person_id: "5272"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-play-00"
+    award: "tony"
+    year: 2008
+    category: "Play"
+    result: "won"
+    recipient: "August: Osage County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: "Author: Tracy Letts; Producers: Jeffrey Richards, Jean Doumanian, Steve Traxler, Jerry Frankel, Ostar Productions, Jennifer Manocherian, The Weinstein Company, Debra Black/Daryl Roth, Ronald & Marc Frankel/Barbara Freitag, Rick Steiner/Staton Bell Group, The Steppenwolf Theatre Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-scenic-design-play-00"
+    award: "tony"
+    year: 2008
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Todd Rosenthal"
+    recipient_type: "person"
+    person_id: "105249"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -706,7 +841,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -723,6 +858,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # August: Osage County
@@ -867,7 +1005,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actress (Play) | Deanna Dunagan | won |
+| 2008 | Actress (Play) | Deanna Dunagan | nominated |
+| 2008 | Actress (Play) | Amy Morton, August: | nominated |
+| 2008 | Actress (Featured Role – Play) | Rondi Reed | won |
+| 2008 | Director (Play) | Anna D. Shapiro | won |
+| 2008 | Director (Play) | Anna D. Shapiro | nominated |
+| 2008 | Lighting Design (Play) | Ann G. Wrightson | nominated |
+| 2008 | Play | August: Osage County | won |
+| 2008 | Scenic Design (Play) | Todd Rosenthal | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -883,7 +1035,7 @@ The action takes place over the course of several weeks in August inside the thr
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -892,3 +1044,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [August: Osage County](https://en.wikipedia.org/wiki/August%3A_Osage_County) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

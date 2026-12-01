@@ -357,7 +357,112 @@ wikipedia:
   summary: "Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.\nThe play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.\nThrough \"noting\" (sounding like \"nothing\" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actress-play-03"
+    award: "tony"
+    year: 1973
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Kathleen Widdoes"
+    recipient_type: "person"
+    person_id: "62566"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actor-featured-role-play-01"
+    award: "tony"
+    year: 1973
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Barnard Hughes"
+    recipient_type: "person"
+    person_id: "8451"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-choreographer-03"
+    award: "tony"
+    year: 1973
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-costume-designer-01"
+    award: "tony"
+    year: 1973
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-play-01"
+    award: "tony"
+    year: 1973
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "A.J. Antoon"
+    recipient_type: "person"
+    person_id: "229"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-lighting-designer-01"
+    award: "tony"
+    year: 1973
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Martin Aronstein"
+    recipient_type: "person"
+    person_id: "75210"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-original-musical-score-02"
+    award: "tony"
+    year: 1973
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Much Ado About Nothing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: "Music by Peter Link"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -372,7 +477,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -386,6 +491,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Much Ado About Nothing
@@ -533,7 +641,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actress (Play) | Kathleen Widdoes | nominated |
+| 1973 | Actor (Featured Role – Play) | Barnard Hughes | nominated |
+| 1973 | Choreographer | Donald Saddler | nominated |
+| 1973 | Costume Designer | Theoni V. Aldredge | nominated |
+| 1973 | Director (Play) | A.J. Antoon | nominated |
+| 1973 | Lighting Designer | Martin Aronstein | nominated |
+| 1973 | Original Musical Score | Much Ado About Nothing | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -550,7 +670,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -558,3 +678,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

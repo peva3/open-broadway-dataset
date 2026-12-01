@@ -555,7 +555,52 @@ wikipedia:
   summary: "The Scarlet Pimpernel is a musical with music by Frank Wildhorn and lyrics & book by Nan Knighton, based on the 1905 novel of the same name by Baroness Orczy. The show is set in England and France during the Reign of Terror of the French Revolution. The story is a precursor to the spy fiction and the superhero genres, where a hero hides under a mild-mannered alias.\nThe musical ran on Broadway from October 1997 to May 1999 at the Minskoff Theatre, closed, toured, and reopened from September 1999 to January 2000 at the Neil Simon Theatre, in several versions. It also had a US National tour, and regional and international productions followed."
   plot: "The play opens at La Comédie Française, a theatre where Marguerite St. Just is performing in her final show (\"Storybook\"). As she announces to the crowd her marriage to wealthy English aristocrat Sir Percy Blakeney. Citizen Chauvelin, a fanatical agent of the French republican revolutionaries, closes the theatre before the performance is finished. Percy, Marguerite, and her brother, Armand, leave for England, and Chauvelin oversees the execution of the Marquis de St.-Cyr by guillotine in the miserable streets of Paris (\"Madame Guillotine\").\nPercy and Marguerite wed in England (\"Believe\"). However, on the night of their wedding, Percy learns that his wife betrayed the Marquis de St.-Cyr, his friend, to the revolutionary government (\"Wedding Dance\"). Heartbroken, Percy is torn between his love for Marguerite and the knowledge of what she has done (\"Prayer\"). The Blakeneys' marriage grows cold.\nPercy determines to make amends for his friend's death by saving other innocents from the guillotine. He takes on the identity of the Scarlet Pimpernel and convinces some of his friends (subsequently called \"bounders\") to join him in his daring rescue attempts; Armand, Marguerite's brother, insists on being included (\"Into the Fire\"). The band pretend to be inane fops, effectively throwing off any suspicions about the identity of the League of the Scarlet Pimpernel. Under Percy's strict orders, Marguerite is told nothing.\nOver the next five weeks, the League rescues many potential victims of the guillotine in Paris (\"The Rescue\"). The furious Robespierre orders Chauvelin to discover the identity of the Scarlet Pimpernel with the help of a Belgian spy named Grappin (Percy in disguise). Frustrated, Chauvelin vows to succeed (\"Falcon in the Dive\").\nBack in England, Marie, Marguerite's old costume designer and best friend, has come to the Blakeney estate and is painting Percy's portrait. The Blakeneys' maids gossip about the Scarlet Pimpernel with Percy, who continues his foppish act (\"Scarlet Pimpernel Transition\"). Marguerite cannot understand how Percy is so drastically different from the man whom she married (\"When I Look At You\").\nInformed that she has a visitor in the garden, Marguerite goes outside. Percy looks out at her in awe, yet remains confused about how he should act around her (\"When I Look At You (Reprise)\"). Marguerite's visitor turns out to be Chauvelin, who attempts to convince her to join him in his mission to unmask the Pimpernel, as the French believe he is a member of the Blakeney's circle. Percy joins the conversation and perplexes Chauvelin with his ridiculous ways. When Percy leaves, Chauvelin tries to remind Marguerite of the fiery passion they once shared for the Revolution and each other (\"Where's the Girl?\"). Marguerite rejects Chauvelin's advances and sends him away.\nArmand, just returned from a trip for the League, tells Marguerite that he is going on another trip, this time to France. She becomes upset because she believes that Armand is putting himself in danger—and because he is the only one whom Marguerite feels truly loves her. Marguerite begs Armand to stay, but after trying to comfort her, he leaves, taking Marie back to Paris with him to assist the League (\"You Are My Home\").\nPercy tells his remaining men that the Prince of Wales, suspicious of their trips to France, wants to meet with them. To allay the Prince's suspicions, Percy shows the League how it is a man's duty to dress elegantly and flamboyantly, and they all display the latest fashion (\"The Creation of Man\"). At the palace, the League convinces the Prince that they have nothing to do with the Pimpernel's activities.\nChauvelin arrives to meet with the Prince but is brushed aside so that the League can help the Prince select his attire for the royal ball that night. Having received a note from Chauvelin, Marguerite meets him at the palace, and Chauvelin once again enlists her aid. Armand has been captured in France, and Chauvelin threatens to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-actor-musical-03"
+    award: "tony"
+    year: 1998
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Douglas Sills"
+    recipient_type: "person"
+    person_id: "25745"
+    productions:
+      - "The Scarlet Pimpernel"
+    production_ids:
+      - "bway-7040"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-book-musical-03"
+    award: "tony"
+    year: 1998
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Nan Knighton"
+    recipient_type: "person"
+    person_id: "83363"
+    productions:
+      - "The Scarlet Pimpernel"
+    production_ids:
+      - "bway-7040"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-musical-03"
+    award: "tony"
+    year: 1998
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Scarlet Pimpernel"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Scarlet Pimpernel"
+    production_ids:
+      - "bway-7040"
+    note: "Produced by Pierre Cossette, Bill Haber, Hallmark Entertainment, Ted Forstmann, Kathleen Raitt"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -567,7 +612,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -584,6 +629,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Scarlet Pimpernel
@@ -726,7 +774,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actor (Musical) | Douglas Sills | nominated |
+| 1998 | Book (Musical) | Nan Knighton | nominated |
+| 1998 | Musical | The Scarlet Pimpernel | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -749,7 +805,7 @@ Chauvelin arrives to meet with the Prince but is brushed aside so that the Leagu
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -758,3 +814,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Scarlet Pimpernel (musical)](https://en.wikipedia.org/wiki/The_Scarlet_Pimpernel_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

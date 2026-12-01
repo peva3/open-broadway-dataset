@@ -236,7 +236,37 @@ wikipedia:
   summary: "Les Blancs (\"The Whites\") is an English-language play by American playwright Lorraine Hansberry. It debuted on Broadway on November 15, 1970 and ran until December 19, 1970. The play was Lorraine Hansberry’s final work and she considered it her most important, as it depicts the plights of colonialism in the late 19th and early 20th centuries. It is her only play that takes place in Africa, and it uses both dance and music as signifiers of black and African cultures, a concept called the Black Aesthetic.\nThe play is about the experience of settlers, natives, and an American journalist in an unnamed African country in the waning days of colonial control.\nThe title is an echo reference to Jean Genet's 1959 play Les Negres (The Blacks), which Hansberry saw, and critically reviewed, during its 1960 U.S. premiere run."
   plot: "A white American journalist, Charlie Morris, arrives at the mission – a remote and very rustic Protestant medical missionary outpost in Africa. He meets the idealistic and slightly naive young Dr. Marta Gotterling and the cynical much older Dr. Willy DeKoven. He also meets a wise and kindly old now-blind Norwegian woman, Madame Neilsen, the wife of Reverend Torvald Neilsen, who is currently away performing baptisms and a funeral across the river. The Neilsens have been at the mission for 40 years, and Madame Neilsen knows and loves the Africans and understands their traditions – but tells Charlie that for many years now \"the trouble\" has distanced the Africans from the Neilsens.\nMajor George Rice appears, dragging a young African man by a noose a young African man and possible terrorist he refers to as \"it\", and informs Charlie of the ongoing conflict between the Colonial Reserve and terrorist members of the African resistance. After leaving the mission, the Major shoots the young man off-stage. Charlie and Dr. DeKoven discuss Amos Kumalo, the leader of the non-violent independence movement, who has been in Europe negotiating and has returned to the country.\nTshembe Matoseh, a former villager who has become a world-travelled businessman with a white wife and biracial son, returns from his home in London to the village only one day too late to see his dying father, Old Abioseh. Tshembe tells his much younger, biracial half-brother Eric, whom he hasn't seen in seven years, of his family in England, and they discuss the struggle for independence. Their oldest brother Abioseh Matoseh returns to the village from a Catholic educational institution, St Cyprian's, wearing clerical garb, and reveals that he is in the process of being ordained as a priest. Tshembe rejects Abioseh's capitulation to Roman Catholicism, and Abioseh rejects the traditional African funeral ceremony being held for their father, creating a conflict of cultures between the two brothers.\nCharlie is attempting to convince Dr. Gotterling to join him for a walk when Major Rice arrives and tells them of a peaceful white family nearby that has just been murdered by terrorists. Tshembe arrives to renew his friendship with Madame Neilsen, but Major Rice calls him a \"kaffir\" before he identifies himself, and afterwards searches him for the tattoo sign of the terrorist group. He continues to belittle Tshembe, calling him \"boy\", and asking him why \"you educated chaps\" don't \"talk sense\" to the terrorists.\nIn a conversation full of tension, Charlie expresses to Tshembe a desire to transcend ingrained race relations and to deeply understand and possibly publicize the Africans and their struggle, but Tshembe points up Charlie's unspoken paternalism, his unconscious internalized superiority, and his and other whites' need to find salvation or fulfillment at Africa's expense.\nTshembe confronts his confused, directionless, and misguided biracial teenage half-brother Eric about wearing makeup given to him by Dr. DeKoven and \"turning into a white woman\", and about his excessive drinking. Tshembe wants to take Eric to live with him in London, but Abioseh wants him to go to the boarding school at St Cyprian's.\nTshembe learns that Peter (who goes by his birth name Ntali in the village), the African longtime head servant at the medical mission, is part of the terrorist group. He also learns that his own father, the now-deceased Old Abioseh, had started the resistance movement several years previously. Peter, along with a militant villager named Ngago, try to recruit Tshembe to the terrorist group, but he tells Peter that Kumalo has returned to the country for negotiations and that he will go to Kumalo and deliver the people's messages to him, instead. Peter believes that strategy to be ineffectual and says the terrorists are determined to rule by whatever means necessary. Tshembe is distraught and reminds himself, \"I have renounced all spears!\"\n\nCharlie questions Dr. Gotterling about …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1971-actress-featured-role-play-01"
+    award: "tony"
+    year: 1971
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lili Darvas"
+    recipient_type: "person"
+    person_id: "67220"
+    productions:
+      - "Les Blancs"
+    production_ids:
+      - "bway-321677"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-costume-designer-02"
+    award: "tony"
+    year: 1971
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Les Blancs"
+    production_ids:
+      - "bway-321677"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -251,7 +281,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -265,6 +295,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Les Blancs
@@ -378,7 +411,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actress (Featured Role – Play) | Lili Darvas | nominated |
+| 1971 | Costume Designer | Jane Greenwood | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -403,7 +443,7 @@ Charlie questions Dr. Gotterling about …
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -411,3 +451,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Blancs](https://en.wikipedia.org/wiki/Les_Blancs) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

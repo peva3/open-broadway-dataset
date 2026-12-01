@@ -699,7 +699,172 @@ wikipedia:
   summary: "The Mystery of Edwin Drood is a mystery musical comedy written by Rupert Holmes based on the unfinished Charles Dickens novel of the same name. The show was the first Broadway musical with multiple endings (determined by audience vote). The show won five Tony Awards, including Best Musical, with Holmes awarded for Best Book of a Musical and Best Original Score.\nThe musical debuted at the New York Shakespeare Festival in August 1985 before transferring to Broadway, where it ran until May 1987, sometimes billed as Drood: The Music Hall Musical, followed by two national tours and a West End production. The Roundabout Theatre Company revived the musical in 2012."
   plot: "The following synopsis represents one particular version of the plot, though licensed variants of the show allow for  fewer or more songs and lines, songs in a different order, and fewer or more plot points."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-actor-musical-00"
+    award: "tony"
+    year: 1986
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "George Rose"
+    recipient_type: "person"
+    person_id: "39328"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actress-musical-02"
+    award: "tony"
+    year: 1986
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Cleo Laine"
+    recipient_type: "person"
+    person_id: "18994"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1986
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "John Herrera"
+    recipient_type: "person"
+    person_id: "57712"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1986
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Howard McGillin"
+    recipient_type: "person"
+    person_id: "47485"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1986
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Patti Cohenour"
+    recipient_type: "person"
+    person_id: "87339"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1986
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jana Schneider"
+    recipient_type: "person"
+    person_id: "52446"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-book-musical-00"
+    award: "tony"
+    year: 1986
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: "by Rupert Holmes"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-choreographer-01"
+    award: "tony"
+    year: 1986
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-director-musical-00"
+    award: "tony"
+    year: 1986
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Wilford Leach"
+    recipient_type: "person"
+    person_id: "109861"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-musical-00"
+    award: "tony"
+    year: 1986
+    category: "Musical"
+    result: "won"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: "Produced by Joseph Papp"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-original-musical-score-00"
+    award: "tony"
+    year: 1986
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: "Rupert Holmes"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -712,7 +877,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -729,6 +894,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Mystery of Edwin Drood
@@ -878,7 +1046,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actor (Musical) | George Rose | won |
+| 1986 | Actress (Musical) | Cleo Laine | nominated |
+| 1986 | Actor (Featured Role – Musical) | John Herrera | nominated |
+| 1986 | Actor (Featured Role – Musical) | Howard McGillin | nominated |
+| 1986 | Actress (Featured Role – Musical) | Patti Cohenour | nominated |
+| 1986 | Actress (Featured Role – Musical) | Jana Schneider | nominated |
+| 1986 | Book (Musical) | The Mystery of Edwin Drood | won |
+| 1986 | Choreographer | Graciela Daniele | nominated |
+| 1986 | Director (Musical) | Wilford Leach | won |
+| 1986 | Musical | The Mystery of Edwin Drood | won |
+| 1986 | Original Musical Score | The Mystery of Edwin Drood | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -894,7 +1078,7 @@ The following synopsis represents one particular version of the plot, though lic
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -903,3 +1087,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

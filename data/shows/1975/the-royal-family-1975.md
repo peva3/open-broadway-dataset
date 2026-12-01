@@ -228,7 +228,52 @@ wikipedia:
   summary: "The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its premiere on Broadway was at the Selwyn Theatre on 28 December 1927, where it ran for 345 performances to close in October 1928. It was included in Burns Mantle's The Best Plays of 1927–1928."
   plot: "The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman and Edna Ferber comedy."
   awards_text: "Awards\n1975 Drama Desk Award for Outstanding Revival of a Play\n2010 Nominated for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-1976-actress-play-02"
+    award: "tony"
+    year: 1976
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-costume-designer-02"
+    award: "tony"
+    year: 1976
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-director-play-00"
+    award: "tony"
+    year: 1976
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Ellis Rabb"
+    recipient_type: "person"
+    person_id: "30110"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -243,7 +288,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -257,6 +302,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Royal Family
@@ -370,7 +418,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actress (Play) | Rosemary Harris | nominated |
+| 1976 | Costume Designer | Ann Roth | nominated |
+| 1976 | Director (Play) | Ellis Rabb | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -387,7 +443,7 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -395,3 +451,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

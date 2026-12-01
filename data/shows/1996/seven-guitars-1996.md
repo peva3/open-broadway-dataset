@@ -310,7 +310,127 @@ wikipedia:
   summary: "Seven Guitars is a 1995 play by American playwright August Wilson. It focuses on seven African-American characters in the year 1948. The play begins and ends after the funeral of one of the main characters, showing events leading to the funeral in flashbacks. Seven Guitars represents the 1940s entry in Wilson's Pittsburgh Cycle, a decade-by-decade anthology of African-American life in Pittsburgh, Pennsylvania during the twentieth century; Wilson would revisit the stories of some of these characters in King Hedley II, set in the 1980s.\nThe play was Wilson's sixth and final collaboration with director Lloyd Richards. Their relationship suffered a breakdown during the play's development over the casting of Zakes Mokae and a new producing arrangement that gave Wilson additional veto power."
   plot: "The play begins with the characters mourning the death of their friend, blues singer Floyd \"Schoolboy\" Barton in the backyard of Vera's split-level apartment, where she, Louise, and Hedley live. After the first scene, the play proceeds with the events of the previous week.\nJust released from 90 days in a workhouse (on a trumped-up charge of vagrancy), Floyd returns to his former lover Vera's apartment. Vera distrusts Floyd after his relationship with another woman during a recording session in Chicago. That recording session—with guitarist Canewell and drummer Red Carter—resulted in Floyd's first hit song, \"That's All Right\", which plays throughout the play. Vera rejects Floyd's invitation to come to Chicago with him as he records a follow-up song. Louise receives a letter from her niece Ruby, who writes that she's moving north from Alabama after relationship issues.\nHedley, who raises and slaughters fowl in the backyard, has an advanced tuberculosis infection. He reproaches Louise for recommending he go to the local, newly integrated, sanitarium, believing that he'll be a \"big man\" when an angelic Buddy Bolden grants him a promised family fortune. Canewell—resenting Floyd for his budding stardom and fearing Chicago's over-zealous police—rebuffs Floyd's invitation to record more music in Chicago.\nThe next day, Louise talks with Vera, and supports her suspicions of Floyd, recounting her own relationship with a flighty man. Red Carter arrives with cigars to celebrate the birth of his son with Canewell and Floyd. They sing and discuss women, going to Chicago, and guns, with Hedley intermittently joining the conversation, including to argue—against Red Carter and Floyd's notion of self-advancement in the absence of an active God—that the Bible foretells a black vengeance against oppressive whites a la the Lion of Judah. Later, the characters gather to listen to a Joe Louis fight on the radio.\nAs the characters are chatting and playing whist following the fight, Ruby unexpectedly arrives, drawing both Canewell and Red Carter's flirtation. They discuss the neighbor's rooster, noting how out of place and annoying its crowing is in the city environment. Despite saying that the rooster is the king of the barnyard, like the black man, Hedley suddenly retrieves the rooster and slits its throat with his tools. The first act ends with his monologue about how the group's complaining about the rooster and its antiquated role meant that they no longer deserved it, drawing comparisons to black men in toto.\n\nRuby and Hedley talk, with Hedley recounting how he killed a man for not calling him \"King\", a name—based on Buddy Bolden—that his father called him. He propositions Ruby to give him a child, but she declines due to the age gap. Floyd faces down bureaucratic intransigence from the workhouse—which owes him $0.30 pay for each day there, but which requires a specific form—and the pawnshop—where he sold his good guitar. Though his song became a hit, Floyd didn't negotiate a contract that would reward him for its success, so he lacks enough money for the guitar, the bus fare to Chicago, and a gravestone for his mother.\nRuby reveals that she came north after her ex-partner Elmore—who she left for his possessive behavior—killed her new partner Leroy in cold blood. She is also pregnant, but doesn't know by which man. Floyd negotiates an advance with his white manager, T.L. Hall, who promises to meet with him the next morning to help him buy back his guitar. When he fails to appear, Floyd learns from Red Carter that Hall has abandoned the city after being found out for a long-term insurance fraud scheme. In despair, Floyd leaves the yard, declaring that he will make it to Chicago. The next day, no one knows where he went, despite Vera, Canewell, and Red Carter's attempts to find him.\nHedley delivers a long monologue about his father, recounting how he once beat Hedley when he asked why his father wasn't a \"big man\" who fought the system like …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-featured-role-play-00"
+    award: "tony"
+    year: 1996
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: "96701"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actor-featured-role-play-02"
+    award: "tony"
+    year: 1996
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Roger Robinson"
+    recipient_type: "person"
+    person_id: "95456"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-featured-role-play-01"
+    award: "tony"
+    year: 1996
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-featured-role-play-02"
+    award: "tony"
+    year: 1996
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Michele Shay"
+    recipient_type: "person"
+    person_id: "79396"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-director-play-02"
+    award: "tony"
+    year: 1996
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-lighting-designer-01"
+    award: "tony"
+    year: 1996
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-play-03"
+    award: "tony"
+    year: 1996
+    category: "Play"
+    result: "nominated"
+    recipient: "Seven Guitars"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: "by August Wilson. Produced by Sageworks, Benjamin Mordecai, Center Theatre Group/Ahmanson Theatre, Gordon Davidson, Herb Alpert/Margo Lion, Scott Rudin/Paramount Pictures, Jujamcyn Theaters, Goodman Theatre, Huntington Theatre Company, American Conservatory Theatre, Manhattan Theatre Club"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-scenic-designer-02"
+    award: "tony"
+    year: 1996
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Scott Bradley"
+    recipient_type: "person"
+    person_id: "98937"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -323,7 +443,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -340,6 +460,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Seven Guitars
@@ -464,7 +587,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Featured Role – Play) | Ruben Santiago-Hudson | won |
+| 1996 | Actor (Featured Role – Play) | Roger Robinson | nominated |
+| 1996 | Actress (Featured Role – Play) | Viola Davis | nominated |
+| 1996 | Actress (Featured Role – Play) | Michele Shay | nominated |
+| 1996 | Director (Play) | Lloyd Richards | nominated |
+| 1996 | Lighting Designer | Christopher Akerlind | nominated |
+| 1996 | Play | Seven Guitars | nominated |
+| 1996 | Scenic Designer | Scott Bradley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -488,7 +624,7 @@ Hedley delivers a long monologue about his father, recounting how he once beat H
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -497,3 +633,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Guitars](https://en.wikipedia.org/wiki/Seven_Guitars) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

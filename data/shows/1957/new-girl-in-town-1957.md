@@ -361,7 +361,82 @@ wikipedia:
   summary: "New Girl in Town is a 1957 musical with a book by George Abbott and music and lyrics by Bob Merrill based on Eugene O'Neill's 1921 play Anna Christie, about a prostitute who tries to live down her past. New Girl, unlike O'Neill's play, focuses on the jealousy of the character Marthy and on love's ability to conquer all. The musical ends far more hopefully than the play."
   plot: "Anna, a former streetwalker recovering from tuberculosis, returns home to live with her aging father, ex-sailor Chris Christopherson, in turn-of-the-20th century New York City after plying her trade in St. Paul, Minnesota for 15 years. Unaware of her sordid past, and remembering Anna as an innocent young girl, Chris joyfully welcomes his daughter home (\"Anna Lilla\"). Anna initially is welcomed by Chris's friends and seems to be finding happiness. She becomes romantically involved with a sailor, Mat Burke, but hides the relationship from her father. Chris is furious when Marthy, his jealous common-law wife, drunkenly reveals the truth about Anna's past. Anna's sailor leaves on the next ship, and her hopes of leading a normal life seem dashed, but Anna picks up the pieces of her life, becoming a farmer in Staten Island. When Mat finally returns to port, Chris tries to keep the two lovers apart, but their reunification is inevitable – time heals all wounds, and the lovers kiss and make up."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actress-musical-00"
+    award: "tony"
+    year: 1958
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Thelma Ritter"
+    recipient_type: "person"
+    person_id: "104060"
+    productions:
+      - "New Girl In Town"
+    production_ids:
+      - "bway-6226"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-musical-01"
+    award: "tony"
+    year: 1958
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Gwen Verdon"
+    recipient_type: "person"
+    person_id: "42421"
+    productions:
+      - "New Girl In Town"
+    production_ids:
+      - "bway-6226"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1958
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Cameron Prud'homme"
+    recipient_type: "person"
+    person_id: "14052"
+    productions:
+      - "New Girl In Town"
+    production_ids:
+      - "bway-6226"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-choreographer-01"
+    award: "tony"
+    year: 1958
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "New Girl in Town"
+    production_ids:
+      - "bway-6226"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-musical-02"
+    award: "tony"
+    year: 1958
+    category: "Musical"
+    result: "nominated"
+    recipient: "New Girl In Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "New Girl In Town"
+    production_ids:
+      - "bway-6226"
+    note: "Book by George Abbott, music and lyrics by Bob Merrill. Produced by Robert Griffiths and Harold S. Prince"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -376,7 +451,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -390,6 +465,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # New Girl in Town
@@ -516,7 +594,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actress (Musical) | Thelma Ritter | won |
+| 1958 | Actress (Musical) | Gwen Verdon | won |
+| 1958 | Actor (Featured Role – Musical) | Cameron Prud'homme | nominated |
+| 1958 | Choreographer | Bob Fosse | nominated |
+| 1958 | Musical | New Girl In Town | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -533,7 +621,7 @@ Anna, a former streetwalker recovering from tuberculosis, returns home to live w
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -541,3 +629,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [New Girl in Town](https://en.wikipedia.org/wiki/New_Girl_in_Town) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

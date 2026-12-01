@@ -184,7 +184,67 @@ wikipedia:
   summary: "Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.\nThe original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.\nForty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.\nAfter 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1980-actor-featured-role-play-00"
+    award: "tony"
+    year: 1980
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "David Rounds"
+    recipient_type: "person"
+    person_id: "22222"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-actress-featured-role-play-03"
+    award: "tony"
+    year: 1980
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lois de Banzie"
+    recipient_type: "person"
+    person_id: "68311"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-director-play-00"
+    award: "tony"
+    year: 1980
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Vivian Matalon"
+    recipient_type: "person"
+    person_id: "108185"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-revival-00"
+    award: "tony"
+    year: 1980
+    category: "Revival"
+    result: "won"
+    recipient: "Morning's at Seven"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: "Produced by Elizabeth I. McCann, Nelle Nugent and Ray Larson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -200,7 +260,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -214,6 +274,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Morning's at Seven
@@ -323,7 +386,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actor (Featured Role – Play) | David Rounds | won |
+| 1980 | Actress (Featured Role – Play) | Lois de Banzie | nominated |
+| 1980 | Director (Play) | Vivian Matalon | won |
+| 1980 | Revival | Morning's at Seven | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -341,7 +413,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -349,3 +421,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

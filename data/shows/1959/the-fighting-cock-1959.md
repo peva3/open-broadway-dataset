@@ -179,7 +179,22 @@ wikipedia:
   summary: "The Fighting Cock is a 1963 Australian television play. It is an adaptation of a play by Jean Anouilh whose original French title was L'Hurluberlu.  In English, it had a run on Broadway, starring Rex Harrison.\nIt was made at a time Australian drama was relatively rare."
   plot: "A postwar general tries to escape everyday realities by retreating into fantasy."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actor-featured-role-play-00"
+    award: "tony"
+    year: 1960
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Roddy McDowell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Fighting Cock"
+    production_ids:
+      - "bway-321362"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +209,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Fighting Cock
@@ -308,7 +326,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actor (Featured Role – Play) | Roddy McDowell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -325,7 +349,7 @@ A postwar general tries to escape everyday realities by retreating into fantasy.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -333,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Fighting Cock](https://en.wikipedia.org/wiki/The_Fighting_Cock) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

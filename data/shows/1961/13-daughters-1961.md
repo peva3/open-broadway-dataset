@@ -484,7 +484,37 @@ wikipedia:
   summary: "13 Daughters was a short-lived Broadway musical with book, music and lyrics by Eaton Magoon, Jr., starring Don Ameche.  It played for 28 performances in 1961. The story was influenced by the life of Magoon's great-grandparents Chun Afong and his wife Julia Fayerweather Afong and their twelve daughters."
   plot: "Set in 19th-century Hawaii, the plot involves a Chinese merchant, Chun, and a Hawaiian princess, Emmaloa, who wed and have 13 daughters. A prophecy predicts the daughters will not be married until the couple's 13 calabash trees bloom.  Tradition dictates the oldest daughter must be the first to marry, but she is more interested in missionary work and no tree has yet blossomed. Soon the daughters' luck will change, however, despite the prophecy."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-conductor-and-musical-director-01"
+    award: "tony"
+    year: 1961
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Pembroke Davenport"
+    recipient_type: "person"
+    person_id: "88741"
+    productions:
+      - "13 Daughters"
+    production_ids:
+      - "bway-7513"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-scenic-design-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "George Jenkins"
+    recipient_type: "person"
+    person_id: "38939"
+    productions:
+      - "13 Daughters"
+    production_ids:
+      - "bway-7513"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -499,7 +529,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -513,6 +543,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # 13 Daughters
@@ -661,7 +694,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Conductor and Musical Director | Pembroke Davenport | nominated |
+| 1961 | Scenic Design (Musical) | George Jenkins | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -678,7 +718,7 @@ Set in 19th-century Hawaii, the plot involves a Chinese merchant, Chun, and a Ha
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -686,3 +726,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [13 Daughters](https://en.wikipedia.org/wiki/13_Daughters) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

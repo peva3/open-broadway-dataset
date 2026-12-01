@@ -189,7 +189,22 @@ wikipedia:
   summary: "I Never Sang for My Father is a 1970 American drama film. It tells the story of a widowed college professor who feels dominated by his aging father, yet still has regrets about his plan to leave him behind when he remarries and moves to California. It stars Melvyn Douglas, Gene Hackman, Dorothy Stickney, Estelle Parsons, and Elizabeth Hubbard.\nThe film was produced and directed by Gilbert Cates, and Robert Anderson adapted the screenplay from his 1968 Broadway play.\nIt was nominated for Academy Awards for Best Actor in a Leading Role (Melvyn Douglas), Best Actor in a Supporting Role (Gene Hackman), and Best Writing, Screenplay Based on Material from Another Medium (Robert Anderson)."
   plot: "At the airport, college professor Gene Garrison meets his parents, who have returned from Florida. After driving them home, he takes them out to dinner. Back home, he spends the evening with them. The barbs of his father, Tom, run through his mind as he drives home. Gene seeks solace in the arms of Norma, a woman he's been seeing, who pines for a more serious relationship. Soon after, his mother, Margaret, suffers a heart attack and is hospitalized. Upon visiting her at the hospital, Gene finds Tom pacing in the waiting room. Tom asks Gene to go to the Rotary Club with him, though Gene was expecting not to leave his mother's side.\nWhen Margaret dies, Gene helps his father shop for a casket. His sister, Alice, arrives without her husband and children. She explains to Gene that Tom's failing memory and health will require constant care either in a nursing home or with live-in assistance. She broaches the idea with their father, who rejects it outright. The conversation brings up old tensions about Tom's disinheritance of Alice over her taking a Jewish spouse. Alice leaves Gene to deal with their father by himself.\nGene's girlfriend Peggy arrives for a visit. She is charmed by Tom and offers to relocate to New York to live with Gene and his father. That night, Gene and Tom reminisce together over old photographs. Tom's love for his son comes shining through in their conversation and he asks about a tune that Gene used to sing for him as a boy. Gene confesses that he never sang the tune for his father, but Tom recalls otherwise. Gene tells Tom that he is thinking about moving to California to be with Peggy, where she has a successful gynecological practice. Tom becomes irate at the notion, feeling abandoned. After a bitter argument between the two men, in which Tom in rage tells Gene that he is dead to him and that he doesn't need him, slams the door shut after him. The frame freezes and in the narration, Gene comments that he did move to California and marry Peggy and there were a few visits back and forth between Gene and his family and Tom. He ends the movie by stating that Tom ended up in a hospital, unaware of his surroundings and died by himself without an \"orange\" referring back to how Tom's father died by himself in a hospital the day after he asked him for some fruit and he sent him oranges."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actor-play-03"
+    award: "tony"
+    year: 1968
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Alan Webb"
+    recipient_type: "person"
+    person_id: "1955"
+    productions:
+      - "I Never Sang for My Father"
+    production_ids:
+      - "bway-323181"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -204,7 +219,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -218,6 +233,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # I Never Sang for My Father
@@ -330,7 +348,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actor (Play) | Alan Webb | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -349,7 +373,7 @@ Gene's girlfriend Peggy arrives for a visit. She is charmed by Tom and offers to
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -357,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Never Sang for My Father](https://en.wikipedia.org/wiki/I_Never_Sang_for_My_Father) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1017,7 +1017,82 @@ wikipedia:
   summary: "Titanic is a musical with music and lyrics by Maury Yeston and a book by Peter Stone. It is based on the story of the RMS Titanic which sank on its maiden voyage on April 15, 1912.\nThe musical opened on Broadway on April 23, 1997, in a production directed by Richard Jones; it won five Tony Awards, including Best Musical, and ran for 804 performances. It is not related to the 1997 film of the same name."
   plot: "Titanic's designer, Thomas Andrews marvels at the wondrous things mankind has accomplished (\"In Every Age\"); with the R.M.S. Titanic becoming the newest feat once thought impossible. Stoker Fred Barrett arrives at the dock in Southampton, amazed by the feat of engineering (\"How Did They Build Titanic?\").  He is joined by Lookout Frederick Fleet and wireless telegraph operator Harold Bride, and they gaze in awe at the \"Ship of Dreams\" (\"There She Is\") as the crew arrives. Bruce Ismay, Andrews, and Captain Edward Smith congratulate each other on being the owner, designer, and captain of \"The Largest Moving Object\" in the world.  The ship's passengers arrive; the Third and Second Class passengers feel privileged to be aboard the maiden voyage of the grandest ship ever to sail (\"I Must Get on that Ship\").  The First Class passengers arrive; their names and achievements are narrated by Second Class passenger Alice Beane (\"1st Class Roster\").  The Titanic sets sail, and the assembled company wishes her a safe crossing (\"Godspeed Titanic\").\n\nNow at sea, Ismay arrives on the bridge to inform Smith that he plans for the Titanic to arrive in New York on Tuesday afternoon rather than Wednesday morning, while Andrews insists that the maiden voyage be a safe one.  As they've cleared land, Smith allows her speed to be increased slightly.  Barrett, in the boiler room, disagrees with the order on such a new ship, but nonetheless complies (\"Barrett's Song\").\nAs the voyage continues, Ismay demands increasingly more speed, so the ship can build an impressive reputation. Smith complies despite Andrews' objections and warnings of icebergs in their course.\nIn Second Class, Alice Beane longs for the grandeur that is First Class, while her husband Edgar, a successful hardware store owner, is content with their station.  Charles Clarke, who is traveling to America to become a journalist, is accompanied by his fiancée Caroline Neville. Caroline's father doesn't approve of the engagement, so they are eloping to America.\nMeanwhile, in First Class, the titans of industry recount the accomplishments that man has recently achieved, with the Titanic becoming the pinnacle. (\"What a Remarkable Age This Is!\").\nOn the bridge, Smith hails 1st Officer Murdoch's qualities, deeming him ready to assume a command of his own, but Murdoch feels he is not yet ready to handle the responsibilities of the job (\"To Be a Captain\").\nIn steerage, three Irish lasses—each named Kate—dream with the rest of Third Class of the opportunities that await them in America (\"Lady's Maid\").  Kate McGowan is smitten with a young man traveling with them, Jim Farrell.\nIn the wireless room, Bride is overwhelmed by the passengers' personal messages to be sent, though he finds time to handle Barrett's proposal to his girlfriend (\"The Proposal/The Night Was Alive\").\nOn Sunday morning, the First Class attends religious services (\"God Lift Me Up\"), then dances on deck to \"The Latest Rag\".  Alice Beane has managed to infiltrate their ranks, though she is turned away several times by an alert steward.  Edgar finds her and the two argue over their lifestyle choices (\"I Have Danced\").  As evening draws near, the temperature drops, and lookout Fleet finds the weather conditions difficult for spotting icebergs (\"No Moon\").  On deck, Kate McGowan tells Farrell that she needs to marry as she is carrying the child of a married man, and he accepts.  Elderly passengers Isidor and Ida Straus discuss their plans for the years to come while Charlotte Drake Cardoza scandalizes the First Class men by joining them for cards in the First Class Smoke Room (\"Autumn\").\nSuddenly, Fleet spots an iceberg and alerts the bridge.  Murdoch, who's the senior officer on the bridge, takes evasive action, but the Titanic strikes the iceberg.\n\nThe stewards begin waking the confused passengers, while they themselves do not have much information (\"Wake Up, Wake Up\").  Capt. Smith arrives on the bridge and is briefed on the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1997-book-musical-00"
+    award: "tony"
+    year: 1997
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Peter Stone"
+    recipient_type: "person"
+    person_id: "89439"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-musical-00"
+    award: "tony"
+    year: 1997
+    category: "Musical"
+    result: "won"
+    recipient: "Titanic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: "Produced by Dodger Endemol Theatricals, Richard S. Pechter, The John F. Kennedy Center"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-orchestrations-00"
+    award: "tony"
+    year: 1997
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-original-musical-score-00"
+    award: "tony"
+    year: 1997
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Titanic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: "Music and lyrics by Maury Yeston"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-scenic-designer-00"
+    award: "tony"
+    year: 1997
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Stewart Laing"
+    recipient_type: "person"
+    person_id: "101755"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1029,7 +1104,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1046,6 +1121,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Titanic
@@ -1238,7 +1316,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Book (Musical) | Peter Stone | won |
+| 1997 | Musical | Titanic | won |
+| 1997 | Orchestrations | Jonathan Tunick | won |
+| 1997 | Original Musical Score | Titanic | won |
+| 1997 | Scenic Designer | Stewart Laing | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1265,7 +1353,7 @@ The stewards begin waking the confused passengers, while they themselves do not 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1274,3 +1362,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Titanic (musical)](https://en.wikipedia.org/wiki/Titanic_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

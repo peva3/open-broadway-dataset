@@ -215,7 +215,82 @@ wikipedia:
   summary: "La Bête is a 1991 comedy play by American playwright David Hirson. Written in rhymed couplets of iambic pentameter, the Molière-inspired story, set in 17th-century France, pits dignified, stuffy Elomire, the head of the royal court-sponsored theatre troupe, against the foppish, frivolous street entertainer Valere, whom the troupe's patron, Prince Conti, wishes them to bring aboard. Despite Elomire's violent objections, the company is forced to perform one of Valere's own plays, which results in dramatic changes to the future of Elomire, Valere, and the company itself."
   plot: null
   awards_text: "Awards\n1991 Outer Critics Circle Award for Best New Playwright\n1992 Olivier Award for Best Comedy of the Year\nNominations\nTony Award for Best Actor in Play (McGowan)\nTony Award for Best Featured Actor in a Play (Baker)\nTony Award for Best Scenic Design\nTony Award for Best Lighting Design\nTony Award for Best Direction of a Play\nDrama Desk Award for Outstanding New Play\nDrama Desk Award for Outstanding Actor in a Play (McGowan)\nDrama Desk Award for Outstanding Featured Actor in a Play (Baker)\nDrama Desk Award for Outstanding Director of a Play\nDrama Desk Award for Outstanding Costumes\nDrama Desk Award for Outstanding Set Design"
-awards: []
+awards:
+  - id: "tony-1991-actor-play-02"
+    award: "tony"
+    year: 1991
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tom McGowan"
+    recipient_type: "person"
+    person_id: "105508"
+    productions:
+      - "La Bête"
+    production_ids:
+      - "bway-323965"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actor-featured-role-play-02"
+    award: "tony"
+    year: 1991
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dylan Baker"
+    recipient_type: "person"
+    person_id: "25998"
+    productions:
+      - "La Bête"
+    production_ids:
+      - "bway-323965"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-play-01"
+    award: "tony"
+    year: 1991
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Richard Jones"
+    recipient_type: "person"
+    person_id: "92858"
+    productions:
+      - "La Bête"
+    production_ids:
+      - "bway-323965"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-lighting-designer-03"
+    award: "tony"
+    year: 1991
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "La Bête"
+    production_ids:
+      - "bway-323965"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-scenic-designer-01"
+    award: "tony"
+    year: 1991
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Richard Hudson"
+    recipient_type: "person"
+    person_id: "92832"
+    productions:
+      - "La Bête"
+    production_ids:
+      - "bway-323965"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -229,7 +304,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -246,6 +321,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # La Bete
@@ -366,7 +444,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Play) | Tom McGowan | nominated |
+| 1991 | Actor (Featured Role – Play) | Dylan Baker | nominated |
+| 1991 | Director (Play) | Richard Jones | nominated |
+| 1991 | Lighting Designer | Jennifer Tipton | nominated |
+| 1991 | Scenic Designer | Richard Hudson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -383,7 +471,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -392,3 +480,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

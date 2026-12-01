@@ -3285,7 +3285,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "James Monroe Iglehart"
+    recipient_type: "person"
+    person_id: "51929"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-book-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-choreographer-02"
+    award: "tony"
+    year: 2014
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Musical"
+    result: "nominated"
+    recipient: "Aladdin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: "Producers: Disney Theatrical Productions, Thomas Schumacher"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-original-musical-score-01"
+    award: "tony"
+    year: 2014
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Aladdin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: "Music: Alan Menken Lyrics: Howard Ashman, Tim Rice and Chad Beguelin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -3301,7 +3376,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -3313,6 +3388,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Aladdin
@@ -3462,7 +3540,17 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Featured Role – Musical) | James Monroe Iglehart | won |
+| 2014 | Book (Musical) | Chad Beguelin | nominated |
+| 2014 | Choreographer | Casey Nicholaw | nominated |
+| 2014 | Musical | Aladdin | nominated |
+| 2014 | Original Musical Score | Aladdin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -3480,7 +3568,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -3488,3 +3576,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

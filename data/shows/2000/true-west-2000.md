@@ -259,7 +259,67 @@ wikipedia:
   summary: "True West is a play by the American playwright Sam Shepard, which follows the sibling rivalry between estranged brothers Austin and Lee, who have reconnected. It is set in California, about 20 miles outside of Los Angeles in the foothills of the San Gabriel Valley, at their mother's home. It is known for its exploration of themes such as family dynamics, identity, and the American Dream. The play revolves around the volatile relationship between two brothers, Lee and Austin, as they navigate their contrasting lifestyles and aspirations while staying in their mother's house.\nShephard's writing in True West is characterized by its raw, gritty realism, as well as its dark humor and psychological depth. The play also deals with the portrayal of sibling rivalry and the complexities of masculinity and is considered a staple of contemporary theater. The play was first produced on Off-Broadway at The Public Theater with Tommy Lee Jones and Peter Boyle. It ran at the Steppenwolf Theatre and later transferred off-Broadway at the Cherry Lane Theatre in 1982 with John Malkovich and Gary Sinise. The production was aired on American Playhouse on PBS the following year where it gained a national …"
   plot: "True West is about the sibling rivalry between two estranged brothers who have reconnected. The play begins with brothers Austin and Lee sitting in their mother's house. This is the first time they have seen each other in five years. They are not on good terms, but Austin attempts to appease his older brother, who is more dominant. We learn that their mother is on vacation in Alaska and that Austin is housesitting. Austin is trying to work on his screenplay but Lee continually distracts him with nonsense questions. The two brothers seem on edge with each other. When Austin suggests that Lee leave, Lee threatens to steal things from the neighborhood. Austin calms him down and the night ends with them on neutral terms.\nLee talks about the security level of their mother's house, and how Lee went into the desert to find their father. Austin then tells Lee to leave the house because a film producer, Saul, is coming to look at Austin's screenplay (described as a \"period piece\"). Lee agrees to leave in exchange for Austin's car keys. Austin is reluctant at first but relents, and Lee promises that he return it back by six. Lee departs.\nSaul and Austin are discussing their agreement when Lee enters with a stolen television set. Saul and Lee discuss golf and make plans to play the next day, excluding Austin because he does not play, despite his desire that Lee have nothing to do with Saul. Lee proposes a script idea to Saul and Saul reacts positively.\nLee describes his story out loud. Austin writes it down, but stops, saying it does not resemble real life. The brothers quarrel and Austin asks Lee for his car keys back. Lee assumes Austin is trying to make him leave, and Lee says he cannot be kicked out. Austin says he would not kick him out because he is his brother. Lee counters that being brothers means nothing because in-family murders are most common. Austin assures him they will not be driven to murder over a movie script. The two admit to being envious of each other's lives, Lee returns the car keys, but later asks for them back. The scene closes with Austin typing Lee's story.\n\nLee returns from his golf game at noon, with a set of golf clubs that Saul has given him. He tells Austin that the clubs are part of an advance that Saul has promised him for the story idea outline that he \"dictated\" to Austin. They celebrate until Lee informs Austin that he expects Austin to write the screenplay. Austin questions this, knowing he has his own work, but Lee goes on to inform him that Saul has chosen to drop Austin's screenplay. Austin warns Lee that he needs to be careful with messing about with this line of work and that he has a lot at stake on his own project. The scene ends with Austin threatening to leave and go to the desert as Lee tries to calm him down.\nAustin confronts Saul about his decision to buy Lee's screenplay. He argues that Saul only offered to buy the screenplay because he lost a bet on the golf course. Saul wants Austin to write both his and Lee's story, but Austin refuses. Austin thinks that Lee's story is without merit or plausibility. Due to Austin's rejection of the job, Saul decides to drop Austin's story and to find a different writer for Lee's story. The scene ends with Saul making plans for lunch with Lee.\nAustin is drunk and annoying Lee, who is now at the typewriter, laboriously trying, hunt-and-peck style, to type out a screenplay. Austin taunts his brother with advice and says that this is the first time he has enjoyed spending time with Lee since he arrived. He insists that Lee is not a real screenwriter, and when Lee informs him that he has an advance coming on his script, Austin claims he could burgle houses just as well as Lee can. Lee bets that he could not even steal a toaster, but they cannot agree on the stakes. Instead, Lee asks in earnest for Austin's help with the technical parts of the writing, offering to pay him money and then disappear like their father did and leave Austin alone. Austin argues …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-actor-play-02"
+    award: "tony"
+    year: 2000
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Philip Seymour Hoffman"
+    recipient_type: "person"
+    person_id: "89845"
+    productions:
+      - "True West"
+    production_ids:
+      - "bway-311864"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-actor-play-03"
+    award: "tony"
+    year: 2000
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "John C. Reilly"
+    recipient_type: "person"
+    person_id: "57044"
+    productions:
+      - "True West"
+    production_ids:
+      - "bway-311864"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-director-play-03"
+    award: "tony"
+    year: 2000
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "True West"
+    production_ids:
+      - "bway-311864"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-play-03"
+    award: "tony"
+    year: 2000
+    category: "Play"
+    result: "nominated"
+    recipient: "True West"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "True West"
+    production_ids:
+      - "bway-311864"
+    note: "by Sam Shepard. Produced by Ron Kastner"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -272,7 +332,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +349,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # True West
@@ -404,7 +467,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actor (Play) | Philip Seymour Hoffman | nominated |
+| 2000 | Actor (Play) | John C. Reilly | nominated |
+| 2000 | Director (Play) | Matthew Warchus | nominated |
+| 2000 | Play | True West | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -427,7 +499,7 @@ Austin is drunk and annoying Lee, who is now at the typewriter, laboriously tryi
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -436,3 +508,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [True West (play)](https://en.wikipedia.org/wiki/True_West_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

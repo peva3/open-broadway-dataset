@@ -253,7 +253,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actor-featured-role-play-04"
+    award: "tony"
+    year: 1960
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lawrence Winters"
+    recipient_type: "person"
+    person_id: "65409"
+    productions:
+      - "The Long Dream"
+    production_ids:
+      - "bway-321367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -270,7 +285,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -279,6 +294,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Long Dream
@@ -387,7 +405,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actor (Featured Role – Play) | Lawrence Winters | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -405,10 +429,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

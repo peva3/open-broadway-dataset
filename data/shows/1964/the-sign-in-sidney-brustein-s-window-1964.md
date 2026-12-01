@@ -179,7 +179,22 @@ wikipedia:
   summary: "The Sign in Sidney Brustein's Window is the second and last staged play by playwright Lorraine Hansberry, author of A Raisin in the Sun.  The play focuses on events that occur after Sidney hangs a political sign urging an end to bossism in the window of his Greenwich Village apartment. Chaos ensues in his marriage and personal relationships and raises questions about Bohemian culture, Judaism, race, suicide, homosexuality, political corruption, interracial love, and prostitution. \nThe play premiered October 15, 1964 and received mixed reviews. Hansberry, who was ill at the time, died two days after the final performance of the show’s run. The original production starred Gabriel Dell and Rita Moreno as Sidney and Iris Brustein respectively. The play was revived on Broadway in 1972 and 2023."
   plot: "The Sign in Sidney Brustein's Window depicts Sidney, an intellectual writer and his wife, Iris, who are in a difficult marriage. Sidney struggles through life in New York City's Greenwich Village neighborhood as an unsuccessful artist.  His ideals cause him to avoid politics and its corruption while facing a painful home life.  Iris is a struggling actress who, during the course of the play, leaves her antagonistic husband to enter the television scene.  Both Sidney and Iris attack each other's self-confidence through extensive dialogue, despite their affection for each other.\nAlton Scales is an African-American activist and Sidney's friend who falls in love with Iris' beautiful sister Gloria, a supposed international model. He is able to persuade Sidney to support the candidacy of Wally O’Hara despite Sidney's initial refusal to incorporate politics into his newly established artistic newspaper. Wally is a local reform politician who is appalled by the extensive drug use in Greenwich Village and the surrounding area. Sidney agrees to support him but later learns of O’Hara’s corruption; afterwards Sidney harbors significant hatred for the reform politician.\nGloria's idealistic image is shattered when Alton learns that she is a prostitute and not an international model as she and her sister Iris had insisted. Wrought with anguish at the idea of his beloved being used as a commodity, and tying it to the same ideology used to justify the African slave trade (to which he traces his roots), Alton leaves Gloria. In an act of desperation and shame, she dies by suicide.\nAttributing Gloria's suicide to the campaigning slogans of Wally, Sidney develops a position in opposition to the politician. This creates problems that reconcile Sidney and Iris. The play ends with a scene of Sidney and Iris in a devastated embrace at the loss of Gloria. Iris indicates with her last lines of the play that she wants to come home. Sidney makes a silent agreement that they will figure everything out. Despite the constant dark bickering that the two had throughout the play, it closes while the two are interlocked as the sun rises.\nThe play is presented in various ways through its acts: Act I consists of dialogue, Act II consists of multiple monologues tying together Acts I and Act II, while Act III ends tragically, concluding the play."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actress-featured-role-play-00"
+    award: "tony"
+    year: 1965
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Alice Ghostley"
+    recipient_type: "person"
+    person_id: "3278"
+    productions:
+      - "The Sign in Sidney Brustein's Window"
+    production_ids:
+      - "bway-321501"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +209,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Sign in Sidney Brustein's Window
@@ -312,7 +330,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actress (Featured Role – Play) | Alice Ghostley | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -333,7 +357,7 @@ The play is presented in various ways through its acts: Act I consists of dialog
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -341,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sign in Sidney Brustein's Window](https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

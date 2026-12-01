@@ -434,7 +434,37 @@ wikipedia:
   summary: "Lestat is a Broadway musical inspired by Anne Rice's The Vampire Chronicles. The score is by Elton John and Bernie Taupin, with the book by Linda Woolverton. The musical had a brief run on Broadway in 2006."
   plot: "This synopsis reflects the final, New York version.\n\nAct I\nLestat leaves his mother Gabrielle to go to Paris to live with his boyfriend Nicolas (\"My Beautiful Boy\"). He finds Nicolas working as an actor in a small theater, happy with his life (\"In Paris\").  They go to Nicolas' flat and it becomes clear they're in love with each other (\"The Bugs and the Bears\").  \nA vampire called Magnus attacks Lestat and turns him into a vampire (\"The Thirst\").  He struggles with this, and hides from his mother when she comes looking for him (\"Right Before My Eyes\").  Eventually he finds her and makes her a vampire to save her life, as she is sick (\"Make Me As You Are\").  They meet a vampire named Armand, who leads a group of satanist vampires.  He denounces them as blasphemers, but Lestat reveals to his followers that they do not actually serve the Devil (\"The Dark Laws / To Live Like This\").\nThey decide to become a troupe of actors.  Nicolas is discovered among them, and Lestat eventually transforms him too.  The troupe's first play tells the story of Armand and Marius, his maker (\"Morality Play\").  Nicolas is in a catatonic state after his transformation, and Lestat decides to find Marius to heal him.\nTen years pass. Gabrielle decides to leave Lestat and see the world (\"Crimson Kiss\").  Nicolas speaks for the first time, asking to be released.  Lestat lights a fire to kill him, and scatters the ashes (\"Right Before My Eyes\" (reprise)) as Marius appears.\n\nAct II\nMarius claims that he could not have saved Nicolas.  He encourages Lestat to go to America.\nOnce there, he meets and falls for a young self-destructive Creole, Louis (\"Welcome to The New World\").  Louis agrees to let Lestat make him a vampire. They live together for a time, but Louis becomes dissatisfied with the vampiric life (\"Embrace It\").\nLestat transforms Claudia, an orphan girl, which horrifies Louis, who nevertheless agrees to help raise her.  Time passes.  Claudia has a greater craving for blood, having been transformed at a young age (\"I Want More\").  She mourns the fact that she will stay a child forever (\"I'll Never Have That Chance\").  Lestat apologizes, and she tries to kill him.  Louis burns down the house.\nLater, on a ship, Lestat is wounded and thinks of what his life has become (\"Sail Me Away\"). He returns to Armand and the theater, where he discovers Louis and Claudia as members of the troupe.  Armand and the others kill Claudia for trying to kill Lestat despite his protests (\"To Kill Your Kind\").  Louis leaves (\"Embrace It\" (reprise)).\nArmand mocks Lestat when he asks why he killed Claudia (\"After All This Time\"). They argue about what Marius said, and Lestat is thrown from the roof, breaking his legs. He prepares to die in the coming sunlight (\"Sail Me Away\" (reprise)), but Marius and Gabrielle arrive and convince him to save himself (\"Crimson Kiss\" (reprise)).\nThe light goes off. Lestat appears, dressed in modern clothes, and says \"I am the Vampire Lestat, and I will live forever.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "Lestat"
+    production_ids:
+      - "bway-9569"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-costume-design-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Susan Hilferty"
+    recipient_type: "person"
+    person_id: "102108"
+    productions:
+      - "Lestat"
+    production_ids:
+      - "bway-9569"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -448,7 +478,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -466,6 +496,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lestat
@@ -649,7 +682,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actress (Featured Role – Musical) | Carolee Carmello | nominated |
+| 2006 | Costume Design (Musical) | Susan Hilferty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -679,7 +719,7 @@ The light goes off. Lestat appears, dressed in modern clothes, and says "I am th
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -689,3 +729,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lestat (musical)](https://en.wikipedia.org/wiki/Lestat_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

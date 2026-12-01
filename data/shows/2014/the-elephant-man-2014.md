@@ -269,7 +269,67 @@ wikipedia:
   summary: "The Elephant Man is a play by Bernard Pomerance. Originally co-produced by Hampstead Theatre under Artistic Director Michael Rudman and Foco Novo under Roland Rees, the play premiered at Nuffield Studio, Lancaster, 24 October 1977 and transferred to Hampstead the following month, opening in London 7 November 1977. Rees directed.  The play was remounted in 1980 with Rees directing and some of the original cast reprising their roles at the National Theatre. The Elephant Man began its New York career off-Broadway at The Theatre of St. Peter's, moving to Broadway at the Booth Theatre in 1979, produced by Richmond Crinkley and Nelle Nugent and directed by Jack Hofsiss. David Bowie took over the lead as Merrick for several months in late 1980. The play closed in 1981 after eight previews and 916 regular performances, with revivals in 2002 and 2014.\nThe story is based on the life of Joseph Merrick, referred to in the script as John Merrick, who lived in Victorian London and is known for the extreme deformity of his body. The lead role of Merrick was originated by David Schofield, in a definitive performance. Subsequent productions starred actors including Philip Anglim, David Bowie, Mark …"
   plot: "The Elephant Man opens with Frederick Treves, an up-and-coming surgeon, meeting his new employer Francis Carr-Gomm, the administrator of the London Hospital.\nRoss, the manager of a freak show, invites a crowd on Whitechapel Road to come view John Merrick, the Elephant Man.  Treves happens upon the freak show and is intrigued by Merrick's disorder.  He insists that he must study Merrick further; Ross agrees, for a fee. Ross then gives a lecture on Merrick's anatomy, making Merrick stand on display while Treves describes his condition to the audience.\nThe freak show travels to Brussels after being driven out of London by the police.  Merrick tries to converse with three freak show \"pinheads\", or people suffering from microcephaly and mental retardation.  The \"pinheads\" go onstage to sing \"We Are the Queens of the Congo\", but the police will not allow Merrick to perform, because they consider his condition \"indecent\".  Ross decides that Merrick is more trouble than he is worth, steals his savings, and sends him back to London.\nWhen Merrick arrives in London, his appearance incites a crowd to riot. The train's conductor and a policeman are able to fetch Treves to calm the situation. Treves takes Merrick to the London Hospital and interviews a woman, Nurse Sandwich, for the position of Merrick's caretaker.  Sandwich assures Treves that she has cared for lepers in Africa and is quite prepared for anything.  However, when she sees Merrick taking a bath, she bolts from the room and refuses to take the job.\nBishop How visits Merrick and declares him a \"true Christian in the rough\". He tells Treves he would like to educate Merrick in religion. Carr-Gomm argues with Bishop How about the importance of science versus the importance of religion. Carr-Gomm announces that, due to a letter he had printed in The Times, the people of London have donated enough money to allow Merrick to live at the hospital for life. Treves tells Gomm that he is glad Merrick now has a place where he can stay without being stared at, and is determined that Merrick should lead a normal life.\nWhen two attendants, Will and Snork, are caught peeking into Merrick's room, Will is fired and Snork is given a severe warning. Treves believes that it is important to enforce these rules, but Merrick worries what will happen to Will and his family. Merrick grew up in the workhouses, and wishes that no one had to suffer that fate. Treves says that it is just the way things are.\nJohn Merrick has a visitor by the name of Madge Kendal, an actress who came across Carr-Gomm's section in the newspaper. When Mrs. Kendal meets Merrick, she requires all of her self-control in order to disguise her horror at Merrick’s appearance. After several minutes of strained conversation, Merrick mentions he is reading Romeo and Juliet, and Mrs. Kendal shares her experience in the role of Juliet. Merrick amazes Mrs. Kendal with his thoughtful and sensitive views on Romeo and the nature of love. Mrs. Kendal says that she will bring some of her friends to meet Merrick, then shakes his hand and tells him how truly pleased she is to meet him.  Merrick dissolves into tears as Treves tells Mrs. Kendal that it is the first time a woman has ever shaken his hand.\nMrs. Kendal's high society friends visit Merrick and bring him gifts while he builds a model of St. Phillip's church with his one good hand. He tells Mrs. Kendal that St. Phillip’s Church is an imitation of grace, and his model is therefore an imitation of an imitation. When Treves comments that all of humanity is a mere illusion of heaven, Merrick says that God should have used both hands.  Merrick's new friends—Bishop How, Gomm, the Duchess, Princess Alexandra, Treves, and Mrs. Kendal—all comment upon how, in different ways, they see themselves reflected in him.  However, Treves notes that even though Merrick has become popular, his condition is worsening with time.\nMerrick tells Mrs. Kendal that he needs a mistress and suggests that he would …"
   awards_text: "The first New York City production was off-Broadway, from January to March 1979 (73 shows). It transferred to Broadway in April 1979.\n\nHonor\n1979 Selection, The Burns Mantle Theater Yearbook, The Best Plays of 1978-1979"
-awards: []
+awards:
+  - id: "tony-2015-actor-play-02"
+    award: "tony"
+    year: 2015
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Bradley Cooper"
+    recipient_type: "person"
+    person_id: "12610"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-330859"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-play-03"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Alessandro Nivola"
+    recipient_type: "person"
+    person_id: "2438"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-330859"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-featured-role-play-01"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Patricia Clarkson"
+    recipient_type: "person"
+    person_id: "86949"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-330859"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-revival-play-01"
+    award: "tony"
+    year: 2015
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Elephant Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-330859"
+    note: "Producers: James L. Nederlander, Terry Allen Kramer, Catherine Adler, Roger Berlind, Caiola Productions, Patrick Catullo, Roy Furman, Larry Hirschhorn, Jeffrey Finn Productions, Van Kaplan, Edward M. Kaufmann, Hal Luftig, Arielle Tepper Madover, Peter May, Stephanie P. McClelland, The Shubert Organization, Douglas Smith, Jonathan M. Tisch, WLE MSG, LLC., Scott & Brian Zeilinger, Williamstown Thea…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -281,7 +341,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -298,6 +358,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Elephant Man
@@ -412,7 +475,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Play) | Bradley Cooper | nominated |
+| 2015 | Actor (Featured Role – Play) | Alessandro Nivola | nominated |
+| 2015 | Actress (Featured Role – Play) | Patricia Clarkson | nominated |
+| 2015 | Revival (Play) | The Elephant Man | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -435,7 +507,7 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -444,3 +516,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

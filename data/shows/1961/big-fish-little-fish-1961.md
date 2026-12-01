@@ -161,7 +161,67 @@ wikipedia:
   summary: "Big Fish, Little Fish is a comedy play in three acts by the  British-American playwright Hugh Wheeler. The story concerns a former college professor, disgraced by a sex scandal, who now works in a minor post at a publishing company. The play explores his relationships with his parasitic group of friends and treats issues of homosexuality, guilt and friendship. The work was Wheeler's first play, and afterwards he turned to playwriting full-time.\nAfter an out-of-town tryout in Philadelphia beginning on February 27, 1961, the piece premiered on March 15 at ANTA Playhouse on Broadway in New York City. The production was directed by John Gielgud. It ran for 101 performances, closing on July 10, 1961. The production did not make money at the box office, but despite only mixed to warm reviews, it won two Tony awards, for Best Director and Best Featured Actor, and was nominated for two more. A London production the following year was a failure, closing within two weeks. The piece has rarely been revived, but it was adapted for television in 1971.\nBig Fish, Little Fish was one of the first Broadway plays to explore frankly the issue of homosexuality, and Gielgud ignored advice to tone down …"
   plot: "The setting is William Baker's New York apartment in the East 30s. The time is the present (1961).\nWilliam has worked in a minor position in a publishing firm for more than two decades. Before that he was a rising academic, the youngest full professor at a prestigious university. He was forced out of the post after a scandal: a young female student broke into his room and committed suicide, leaving a note claiming that William seduced and then abandoned her. William's denials were not believed.\nHis middle-aged circle of friends, who all have emotional demands on him, are: Edith, a married woman with whom he sometimes sleeps; Jimmie, a schoolmaster with cultural aspirations and a crush on William; Basil, a retired publisher and lonely cat-lover; Hilda, a minor executive who aspires to be racy; and Viola, a former lover of William's, who is not seen but rings him frequently, usually when drunk. William is kind and sweet to his friends, but it is not clear how much he depends emotionally on being a big fish in a small pond.\nWilliam's friends bicker with one another and sometimes with him, but the group is generally stable until the arrival of Ronnie, an ambitious young author. He has been asked to find someone to fill an unexpected senior vacancy in a publishing company in Geneva, and he successfully seeks to interest William in the post. Most of William's friends resist, then accept with sadness, the prospect of his departure for Europe, but Basil is devastated and suffers a fatal heart attack from the shock.\nShortly before his departure for Geneva, in conversation with Jimmie, William confesses that he was not the victim of an injustice at the university: the student's accusation was true. She was the daughter of a trustee who could secure William a position as president of the college. William proposed marriage and then left the girl in the lurch, causing her to kill herself. William has been working in a lowly position ever since as a form of penance and expiation.\nThe Swiss appointment falls through at the last minute. William nevertheless announces his intention to go to Europe on holiday, hosting a farewell party where he expresses his unhappiness with his friends. It is left ambiguous as to whether he will return to resume his place at the center of his New York circle. The play ends with him once more soothing Viola over the phone."
   awards_text: "The production won two Tony awards for the Broadway production, Gabel as Featured Actor, and Gielgud as Director, and was nominated for two more, Cronyn as Best Actor, and Grizzard as Featured Actor."
-awards: []
+awards:
+  - id: "tony-1961-actor-play-01"
+    award: "tony"
+    year: 1961
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Hume Cronyn"
+    recipient_type: "person"
+    person_id: "47793"
+    productions:
+      - "Big Fish, Little Fish"
+    production_ids:
+      - "bway-323041"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actor-featured-role-play-00"
+    award: "tony"
+    year: 1961
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Martin Gable"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Big Fish, Little Fish"
+    production_ids:
+      - "bway-323041"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actor-featured-role-play-03"
+    award: "tony"
+    year: 1961
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "George Grizzard"
+    recipient_type: "person"
+    person_id: "38820"
+    productions:
+      - "Big Fish, Little Fish"
+    production_ids:
+      - "bway-323041"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-director-play-00"
+    award: "tony"
+    year: 1961
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Sir John Gielgud"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Big Fish, Little Fish"
+    production_ids:
+      - "bway-323041"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -176,7 +236,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -190,6 +250,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Big Fish, Little Fish
@@ -295,7 +358,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actor (Play) | Hume Cronyn | nominated |
+| 1961 | Actor (Featured Role – Play) | Martin Gable | won |
+| 1961 | Actor (Featured Role – Play) | George Grizzard | nominated |
+| 1961 | Director (Play) | Sir John Gielgud | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -317,7 +389,7 @@ The Swiss appointment falls through at the last minute. William nevertheless ann
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -325,3 +397,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Fish, Little Fish](https://en.wikipedia.org/wiki/Big_Fish%2C_Little_Fish) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -324,7 +324,67 @@ wikipedia:
   summary: "The Bridges of Madison County is a musical, based on Robert James Waller's 1992 novel, with a book by Marsha Norman and music and lyrics by Jason Robert Brown. The musical premiered on Broadway at the Gerald Schoenfeld Theatre on February 20, 2014, and closed on May 18, 2014. The Broadway production was directed by Bartlett Sher and starred Kelli O'Hara as Francesca and Steven Pasquale as Robert. Brown's work on the musical won the 2014 Tony Awards for Best Original Score and Best Orchestrations after the Broadway production had already closed."
   plot: "Francesca Johnson, an Italian war bride living in Winterset, Iowa in 1965, has had eighteen years of quiet, largely unfulfilling farm life (\"To Build a Home\"). For three days, her family—stoic husband Bud, rebellious son Michael, and reluctant daughter Carolyn—are journeying to Indianapolis for the national 4-H fair to show Carolyn's prize steer, Stevie (\"Home Before You Know It\"). After her family departs, Francesca plans to spend the weekend relaxing, free from responsibilities. That afternoon, a blue pick-up truck pulls into her driveway, carrying Robert Kincaid, a photographer for the National Geographic. He has traveled from Washington State to photograph the famous covered bridges of Madison County, but has been unable to find the seventh covered bridge, the Roseman Bridge. Francesca agrees to help and to accompany him to the bridge for a short scouting trip (\"Temporarily Lost\"). Once at the Roseman Bridge, Francesca feels something developing between her and Robert (\"What Do You Call a Man Like That?\").\nAs the two return to the Johnson farm, Francesca invites Robert in for a glass of tea. Francesca, learning Robert was recently in her hometown of Naples, is eager to see pictures of his trip, but he does not have the pictures with him. They discuss everyday life in the quiet of Winterset (\"You're Never Alone\"). Realizing that it is too late for Robert to eat at one of the restaurants in town, Francesca persuades Robert to stay for a supper of homegrown vegetables and one of the recipes that Francesca brought with her from Italy. Francesca's neighbors Charlie and Marge, an older couple who are firmly entrenched in the farm life of Winterset, see Robert and his truck at Francesca's home and speculate about his being there. Robert, whose hippy presence has caused some commotion in the town, prepares dinner with Francesca. Francesca asks about the guitar that Robert has brought into the house, as well as its former owner, Robert's ex-wife, Marian (\"Another Life\"). While cooking, Robert and Francesca share a drink from a long-neglected bottle of brandy. After dinner, where both Robert and Francesca have clearly established a connection, Robert leaves in order to shoot the Roseman Bridge at dawn. Both contemplate their shared evening together. While Robert thinks about the dinner with Francesca (\"Wondering\"), Francesca receives a telephone call from Bud, during which she confides that she has opened the brandy that she had been saving.\nThe next day, while Robert is composing the photograph at the Roseman Bridge, Francesca shops for a new dress (\"Look at Me\"). Realizing that Robert has awoken feelings within her that she has not felt since she left Italy, she goes to the Roseman Bridge in search of him. At the bridge, Robert explains to her the process of composing a meaningful photograph (\"World Inside a Frame\"). Robert gives Francesca a copy of National Geographic featuring the photographs he took of post-war reconstruction in Naples. Francesca opens up, revealing her fiancé, Paolo, was killed during the war, and she tearfully describes how her life in Naples corresponds to the photographs that Robert took. Realizing that their connection is more significant than she had initially believed, Francesca again invites Robert to clean up and dine at the farm.\nWhile Robert is cleaning up, Francesca receives another call from Bud: Carolyn's steer has advanced to the final and they have to stay another day at the fair. Francesca is disoriented from her interactions with Robert and Bud. Bud celebrates Carolyn's victory in the nearest bar and reflects on his relationship with Francesca (\"Something from a Dream\"). Francesca bathes and prepares for her dinner with Robert. While Robert waits in the kitchen, Francesca comes downstairs in the new pink dress that she bought that day. Finally alone with Robert and the implications of the time that they have shared, Francesca asks Robert if this is what always happens when he wanders into a …"
   awards_text: "The Bridges of Madison County received nine 2014 Drama Desk Award nominations: Outstanding Musical, Outstanding Actor in a Musical (Steven Pasquale), Outstanding Actress in a Musical (Kelli O'Hara), Outstanding Director of a Musical (Bartlett Sher), Outstanding Music (Jason Robert Brown), Outstanding Lyrics (Jason Robert Brown), Outstanding Book of a Musical (Marsha Norman), Outstanding Orchestrations (Jason Robert Brown) and Outstanding Sound Design in a Musical (Jon Weston). Brown won for Outstanding Orchestrations and Outstanding Music.\nThe musical received two nominations for the 2014 Outer Critics Circle Awards: Outstanding New Score (Broadway or Off-Broadway) and Outstanding Actress In A Musical (O'Hara).\nThe musical was nominated for three 2014 Drama League Awards: Outstanding Production Of A Broadway Or Off-Broadway Musical and Distinguished Performance Award (Kelli O'Hara and Steven Pasquale).\nThe musical received four 2014 Tony Award nominations: Best Performance by a Leading Actress in a Musical (Kelli O'Hara); Best Original Score (Music and/or Lyrics) Written for the Theatre (Brown) (music and lyrics); Best Lighting Design of a Musical (Donald Holder); Best Orchestrations (Jason Robert Brown). The musical won awards for Best Original Score and Best Orchestrations for Jason Robert Brown."
-awards: []
+awards:
+  - id: "tony-2014-actress-musical-04"
+    award: "tony"
+    year: 2014
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-orchestrations-00"
+    award: "tony"
+    year: 2014
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-original-musical-score-00"
+    award: "tony"
+    year: 2014
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Bridges of Madison County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: "Music & Lyrics: Jason Robert Brown"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -336,7 +396,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -353,6 +413,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Bridges of Madison County
@@ -480,7 +543,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Musical) | Kelli O'Hara | nominated |
+| 2014 | Lighting Design (Musical) | Donald Holder | nominated |
+| 2014 | Orchestrations | Jason Robert Brown | won |
+| 2014 | Original Musical Score | The Bridges of Madison County | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -498,7 +570,7 @@ While Robert is cleaning up, Francesca receives another call from Bud: Carolyn's
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -507,3 +579,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bridges of Madison County (musical)](https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -4052,7 +4052,82 @@ wikipedia:
   summary: "Mamma Mia! (promoted as Benny Andersson & Björn Ulvaeus' Mamma Mia!) is a jukebox musical written by British playwright Catherine Johnson, based on songs recorded by Swedish group ABBA and composed by members Benny Andersson and Björn Ulvaeus. The musical's title is taken from the group's 1975 chart-topper \"Mamma Mia\". Ulvaeus and Andersson were involved in the development of the show from the beginning, while singer Anni-Frid Lyngstad was involved financially in the production and also appeared at many of the premieres around the world.\nThe musical includes hits such as \"Super Trouper\", \"Lay All Your Love on Me\", \"Dancing Queen\", \"Knowing Me, Knowing You\", \"Take a Chance on Me\", \"Thank You for the Music\", \"Money, Money, Money\", \"The Winner Takes It All\", \"Voulez-Vous\", \"SOS\" and \"Mamma Mia\". Over 70 million people have seen the show, which has grossed $4.5 billion worldwide since its 1999 debut. A film adaptation starring Meryl Streep, Colin Firth, Pierce Brosnan, Amanda Seyfried, Christine Baranski, Stellan Skarsgård and Julie Walters was released in 2008. \nAs of 2024, the show has productions in London's West End, where it is the fifth longest-running show in West End history …"
   plot: "Before the curtain rises, the orchestra starts playing the overture, which is a montage of instrumental versions of some of ABBA's hit songs."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actress-musical-01"
+    award: "tony"
+    year: 2002
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Louise Pitre"
+    recipient_type: "person"
+    person_id: "69578"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2002
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-book-musical-01"
+    award: "tony"
+    year: 2002
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Catherine Johnson"
+    recipient_type: "person"
+    person_id: "15397"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-musical-01"
+    award: "tony"
+    year: 2002
+    category: "Musical"
+    result: "nominated"
+    recipient: "Mamma Mia!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: "Producers: Judy Craymer, Richard East and Björn Ulvaeus for Littlestar, Universal"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-orchestrations-01"
+    award: "tony"
+    year: 2002
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Benny Andersson, Björn Ulvaeus & Martin Koch"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -4064,7 +4139,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -4081,6 +4156,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mamma Mia!
@@ -4258,7 +4336,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actress (Musical) | Louise Pitre | nominated |
+| 2002 | Actress (Featured Role – Musical) | Judy Kaye | nominated |
+| 2002 | Book (Musical) | Catherine Johnson | nominated |
+| 2002 | Musical | Mamma Mia! | nominated |
+| 2002 | Orchestrations | Benny Andersson, Björn Ulvaeus & Martin Koch | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -4273,7 +4361,7 @@ Before the curtain rises, the orchestra starts playing the overture, which is a 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -4282,3 +4370,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mamma Mia! (musical)](https://en.wikipedia.org/wiki/Mamma_Mia%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

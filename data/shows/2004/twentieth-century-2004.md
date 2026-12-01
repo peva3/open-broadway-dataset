@@ -300,7 +300,22 @@ wikipedia:
   summary: "Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the unproduced play Napoleon of Broadway by Charles B. Millholland, inspired by his experience working for the eccentric Broadway impresario David Belasco."
   plot: "The Hecht-MacArthur comedy is set in the observation car of the 20th Century Limited, travelling from Chicago to New York's Grand Central Terminal. Aboard the luxury train are egomaniacal theatre producer Oscar Jaffe, desperately in need of a hit, and his former paramour and protégé, temperamental actress Lily Garland (born Mildred Plotka), who abandoned him for a Hollywood career. Oscar is determined to sign her for his new show, and Lily is just as determined to ignore his advances, both professional and personal."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actor-featured-role-play-01"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tom Aldredge"
+    recipient_type: "person"
+    person_id: "105275"
+    productions:
+      - "Twentieth Century"
+    production_ids:
+      - "bway-11493"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -313,7 +328,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -330,6 +345,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Twentieth Century
@@ -462,7 +480,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Featured Role – Play) | Tom Aldredge | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -478,7 +502,7 @@ The Hecht-MacArthur comedy is set in the observation car of the 20th Century Lim
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -487,3 +511,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twentieth Century (play)](https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

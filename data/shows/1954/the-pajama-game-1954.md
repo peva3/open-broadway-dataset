@@ -367,7 +367,67 @@ wikipedia:
   summary: "The Pajama Game is a musical based on the 1953 novel 7½ Cents by Richard Bissell.\nThe book is by George Abbott and Richard Bissell; the music and lyrics are by Richard Adler and Jerry Ross. Dances were staged by Bob Fosse in his choreography debut. The story deals with labor troubles and romance in a pajama factory.\nThe original Broadway production opened on May 13, 1954, at the St. James Theatre, and ran for 1,063 performances, with a brief stop at the Shubert Theatre at the end of the run. It was revived in 1973, and again in 2006 by The Roundabout Theatre Company. The original production, produced by Frederick Brisson, Robert E. Griffith and Harold S. Prince, won a Tony Award for Best Musical. The 2006 Broadway revival won a Tony Award for Best Revival of a Musical.  The musical is a popular choice for community and school group productions.\nThe original West End production opened at the London Coliseum on October 13, 1955, where it ran for 588 performances."
   plot: "Act I\nVernon Hines, the efficiency expert at the Sleep-Tite Pajama Factory in Cedar Rapids, Iowa, breaks the fourth wall to introduce the story (\"The Pajama Game Opening\"). Inside the factory, workers churn out pajamas at a backbreaking pace (\"Racing with the Clock\"). In the middle of this, Sid Sorokin has come from out of town to work in the factory as the new superintendent (\"A New Town Is a Blue Town\"). The union, led by Prez, is seeking a wage raise of seven-and-a-half cents an hour, though the company president, Myron Hasler, refuses to give way. Katherine \"Babe\" Williams is the leader of the Union Grievance Committee. Sid and Babe are in opposite camps, yet romantic interest is sparked at their first encounter. Despite cajoling from her fellow garment workers, Babe appears to reject Sid (\"I'm Not At All in Love\"). Meanwhile, Hines is in love with Gladys Hotchkiss, the company president's secretary, but is pushing her away with his jealous behavior. After witnessing a fight between the couple, Sid's secretary, Mabel, tries to help Hines break from his jealous ways (\"I'll Never Be Jealous Again\"). Meanwhile, Sid, rejected again by Babe, is forced to confide his feelings to a dictaphone (\"Hey There\").\nDuring the annual company picnic, kicked off with the official Sleep-Tite Company Anthem (\"Sleep-Tite\"), Hines demonstrates his knife throwing act while intoxicated, almost striking Babe while attempting to knock an apple off her head. Prez chases after Gladys, who rejects his advances (\"Her Is\"). Babe warms up to Sid, and they turn the entire picnic into a celebratory dance (\"Once a Year Day\"). As the picnic-goers head home, Prez turns his attentions to Mae, who responds in the positive far more quickly and aggressively than he'd expected (\"Her Is (Reprise)\"). At Babe's home, Sid's romantic overtures are deflected by Babe, who makes casual conversation on tangential subjects (\"Small Talk\"). Eventually the walls come down between the two, who admit their love for one another (\"There Once Was a Man\"), but their estrangement is reinforced when they return to the factory. A slow-down is staged by the union, strongly supported by Babe (\"Racing with the Clock (Reprise)\"). Sid, as factory superintendent, demands an \"honest day's work\" and threatens to fire slackers. Babe, however, is still determined to fight for their cause, and intentionally jams the factory line, causing a breakdown, and Sid reluctantly fires her. As she leaves, he begins to wonder again whether a romance with her is a mistake (\"Hey There (Reprise)\").\nAct II\nAt the Union meeting, after a rallying speech by Prez, Gladys (Mae in the 2006 revival) performs for the rest of the union, with \"the boys from the cutting room floor\" (\"Steam Heat\"). After the main meeting, the Grievance Committee meets at Babe's house, to discuss further tactics, such as mismatching sizes of pajamas and sewing the fly-buttons onto the bottoms such that they are likely to come off and leave their wearer pants-less. At the meeting, as Prez and Mae's relationship is waning, Sid arrives and tries to smooth things over with Babe. Despite her feelings for Sid, she pushes him away (\"Hey There (Reprise)\").\nBack at the factory, the girls reassure Hines, who is personally offended by the slow down, that he is doing nothing wrong (\"Think of the Time I Save\"). Hasler has a meeting in his office with Max, one of the company's traveling salesmen, about an incident that occurred in Peoria, Illinois. Hines is called in to try on pajama pants, which fall down in front of everybody just as Gladys walks in. Believing that he is fooling around, she angrily dismisses him. Sid, now convinced that Babe's championship of the union is justified, takes Gladys out for the evening to a night club, Hernando's Hideaway (\"Hernando's Hideaway\"), where he wheedles the key to the company's books from her. Hines and Babe each discover the pair and assume they are becoming romantically involved. Babe storms out, and Hines …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1955-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1955
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Carol Haney"
+    recipient_type: "person"
+    person_id: "14733"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
+  - id: "tony-1955-choreographer-00"
+    award: "tony"
+    year: 1955
+    category: "Choreographer"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
+  - id: "tony-1955-musical-00"
+    award: "tony"
+    year: 1955
+    category: "Musical"
+    result: "won"
+    recipient: "The Pajama Game"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6495"
+    note: "Book by George Abbott and Richard Bissell, music and lyrics by Richard Adler and Jerry Ross. Produced by Frederick Brisson, Robert Griffith, and Harold S. Prince"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
+  - id: "tony-1955-producer-musical-00"
+    award: "tony"
+    year: 1955
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "Frederick Brisson, Robert Griffith, and Harold S. Prince (Harold Prince)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -382,7 +442,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -396,6 +456,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Pajama Game
@@ -536,7 +599,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Actress (Featured Role – Musical) | Carol Haney | won |
+| 1955 | Choreographer | Bob Fosse | won |
+| 1955 | Musical | The Pajama Game | won |
+| 1955 | Producer (Musical) | Frederick Brisson, Robert Griffith, and Harold S. Prince (Harold Prince) | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -558,7 +630,7 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -566,3 +638,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

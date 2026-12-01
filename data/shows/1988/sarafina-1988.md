@@ -692,7 +692,82 @@ wikipedia:
   summary: "Sarafina! is a South African musical written and directed by Mbongeni Ngema with music by Hugh Masekela depicting students involved in the Soweto Riots in opposition to apartheid. It was also adapted into a 1992 film starring Whoopi Goldberg and Leleti Khumalo.\nSarafina! The play was first presented at The Market Theatre, Johannesburg, South Africa, in June 1987. Following that success, it premiered on Broadway on 28 January 1988, at the Cort Theatre, and closed on 2 July 1989, after 597 performances and 11 previews. The musical was conceived and directed by Mbongeni Ngema, who also wrote the book. He wrote the music and lyrics alongside Hugh Masekela. The cast included Leleti Khumalo as Sarafina.\nTwo separate casts toured Sarafina! in the US and Europe. The majority of the performers were South African teenagers that Ngema cast in Johannesburg, and for many, performing on Broadway was their first experience overseas. While not performing, the cast attended high school and college classes in New York.\nLeleti Khumalo received a Tony Award nomination for Best Featured Actress in a Musical, as well as an NAACP Image Award for her Broadway theatre portrayal of the title character. The …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Leleti Khumalo"
+    recipient_type: "person"
+    person_id: "65899"
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-choreographer-03"
+    award: "tony"
+    year: 1988
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Ndaba Mhlongo and Mbongeni Ngema"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-musical-02"
+    award: "tony"
+    year: 1988
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Mbongeni Ngema"
+    recipient_type: "person"
+    person_id: "77900"
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-musical-03"
+    award: "tony"
+    year: 1988
+    category: "Musical"
+    result: "nominated"
+    recipient: "Sarafina!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: "Produced by Lincoln Center Theater, Gregory Mosher, Bernard Gersten, Lucille Lortel, and The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-original-musical-score-03"
+    award: "tony"
+    year: 1988
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Sarafina!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: "Music and lyrics by Mbongeni Ngema and Hugh Masekela"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -705,7 +780,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -722,6 +797,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sarafina!
@@ -873,7 +951,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actress (Featured Role – Musical) | Leleti Khumalo | nominated |
+| 1988 | Choreographer | Ndaba Mhlongo and Mbongeni Ngema | nominated |
+| 1988 | Director (Musical) | Mbongeni Ngema | nominated |
+| 1988 | Musical | Sarafina! | nominated |
+| 1988 | Original Musical Score | Sarafina! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -889,7 +977,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -898,3 +986,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sarafina! (musical)](https://en.wikipedia.org/wiki/Sarafina%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

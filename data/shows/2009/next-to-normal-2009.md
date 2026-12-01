@@ -719,7 +719,172 @@ wikipedia:
   summary: "Next to Normal is a 2008 American rock musical with book and lyrics by Brian Yorkey and music by Tom Kitt. The story centers on a mother who struggles with worsening bipolar disorder and the effects that managing her illness has on her family. The musical addresses grief, depression, suicide, drug abuse, ethics in modern psychiatry, and the underbelly of suburban life.\nBefore its Off-Broadway debut, Next to Normal received several workshop performances and won the Outer Critics Circle Award for Outstanding New Score and received Drama Desk Awards nominations for Outstanding Actress (Alice Ripley) and Outstanding Score. After its Off-Broadway run, the show played from November 2008 to January 2009 at the Arena Stage while the theater was in its temporary venue in Virginia.\nThe musical opened on Broadway in April 2009. It was nominated for eleven Tony Awards that year and won three: Best Original Score, Best Orchestration, and Best Performance by a Leading Actress in a Musical for Alice Ripley. It also won the 2010 Pulitzer Prize for Drama, becoming the eighth musical in history to receive the honor. In awarding the prize to Kitt and Yorkey, the Pulitzer Board called the show \"a …"
   plot: "Diana Goodman, a suburban mother with bipolar disorder, waits for her teenage son to return home after he has broken curfew. Diana's daughter Natalie is also awake completing her homework. Her son returns home and Diana's husband Dan wakes up, and the family prepares for the day ahead until Diana, disoriented, prepares sandwiches on every surface in the kitchen, including the floor (\"Just Another Day\").\nNatalie, a pianist who hopes to attend the Yale School of Music, laments the stress of being an overachiever while practicing for an upcoming recital in the school music room (\"Everything Else\"). She runs into her classmate Henry and they bond over their shared love of music. Diana regularly visits her psychiatrist Dr. Fine, who prescribes a series of medications to treat her bipolar disorder that all cause unpleasant side effects. Dan, waiting in the car, mourns the current state of his life and his and Diana's relationship. When Diana says her new medication makes her feel numb and emotionless, Dr. Fine declares her stable (\"Who's Crazy?/My Psychopharmacologist and I\").\nHenry confesses his romantic feelings for Natalie and they start dating (\"Perfect for You\"). Diana mourns the full spectrum of emotions she once felt and flushes her medications at her son's urging (\"I Miss the Mountains\"). Henry joins the family for dinner (\"It's Gonna Be Good\"), but when Diana brings out a cake for her son's 18th birthday, Dan gently reminds her that he died as an infant and her visions of him are delusions (\"He's Not Here\"). Diana reveals to Dan that she stopped taking her medication and tells him he will never understand the pain she feels (\"You Don't Know\"). Dan begs her to help him understand, but Diana is torn between the comfort her delusion brings her and confronting the painful reality of his absence (\"I Am the One\"). Natalie vents to Henry about Diana's attachment to her firstborn child and their strained relationship (\"Superboy and the Invisible Girl\").\nDiana visits a new psychiatrist, Dr. Madden, who agrees to start with talk therapy. Her son reappears and reasserts his control over Diana's life; her delusions disturb her, but she is also comforted by his presence (\"I'm Alive\").  Diana later tries hypnotherapy with Dr. Madden; she opens up about her son's death and her relationship with Natalie, admitting she had Natalie to be a replacement child and Diana was unable to hold her in the hospital. Meanwhile, Natalie messes up her piano recital after realizing her parents are not there (\"Make Up Your Mind/Catch Me I'm Falling\"). Dr. Madden encourages Diana to begin getting rid of her son's things, and she has another vision of him (\"I Dreamed a Dance\"). The vision tells Diana the only way they can be reunited is if she is dead, and she attempts suicide (\"There's a World\").\nDiana survives the suicide attempt, and Dr. Madden tells Dan that due to the severity of Diana's condition, electroconvulsive therapy is among the last treatment options left. Dan reminisces about their relationship and how he has stood by her through everything (\"I've Been\"), while Diana is furious at the suggestion she undergo ECT (\"Didn't I See This Movie?\"), Dan convinces Diana that the treatment is a chance to get back to normal, and she reluctantly agrees (\"A Light in the Dark\").\n\nDiana undergoes ECT, while Natalie experiments with drugs and frequently goes clubbing. The two have a shared hallucination (\"Wish I Were Here\"). When Diana is released from the hospital, she reveals that she has lost her memories from the past 19 years, including her son and daughter. Dan remains optimistic that her memories will return, while Natalie is upset her mother agreed to the treatment in the first place (\"Song of Forgetting\"). Henry, worried about Natalie's substance use and self-destruction, asks her to the upcoming school dance and she declines (\"Hey #1\").\nDr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesitant to remind her about their late …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-musical-04"
+    award: "tony"
+    year: 2009
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "J. Robert Spencer"
+    recipient_type: "person"
+    person_id: "49736"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Alice Ripley"
+    recipient_type: "person"
+    person_id: "3444"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2009
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jennifer Damiano"
+    recipient_type: "person"
+    person_id: "54513"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-book-musical-01"
+    award: "tony"
+    year: 2009
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Brian Yorkey"
+    recipient_type: "person"
+    person_id: "12971"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-director-musical-01"
+    award: "tony"
+    year: 2009
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Greif"
+    recipient_type: "person"
+    person_id: "78731"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-lighting-design-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-musical-01"
+    award: "tony"
+    year: 2009
+    category: "Musical"
+    result: "nominated"
+    recipient: "Next to Normal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: "Producers: David Stone, James L. Nederlander, Barbara Whitman, Patrick Catullo, Second Stage Theatre, Carole Rothman, Ellen Richard"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-orchestrations-01"
+    award: "tony"
+    year: 2009
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Michael Starobin and Tom Kitt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-original-musical-score-00"
+    award: "tony"
+    year: 2009
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Next to Normal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: "Music: Tom Kitt Lyrics: Brian Yorkey"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-scenic-design-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Mark Wendland"
+    recipient_type: "person"
+    person_id: "74837"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-sound-design-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -731,7 +896,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -748,6 +913,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Next to Normal
@@ -895,7 +1063,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Musical) | J. Robert Spencer | nominated |
+| 2009 | Actress (Musical) | Alice Ripley | won |
+| 2009 | Actress (Featured Role – Musical) | Jennifer Damiano | nominated |
+| 2009 | Book (Musical) | Brian Yorkey | nominated |
+| 2009 | Director (Musical) | Michael Greif | nominated |
+| 2009 | Lighting Design (Musical) | Kevin Adams | nominated |
+| 2009 | Musical | Next to Normal | nominated |
+| 2009 | Orchestrations | Michael Starobin and Tom Kitt | won |
+| 2009 | Original Musical Score | Next to Normal | won |
+| 2009 | Scenic Design (Musical) | Mark Wendland | nominated |
+| 2009 | Sound Design (Musical) | Brian Ronan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -917,7 +1101,7 @@ Dr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesit
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -926,3 +1110,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Next to Normal](https://en.wikipedia.org/wiki/Next_to_Normal) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

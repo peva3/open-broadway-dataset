@@ -137,7 +137,30 @@ wikipedia:
   summary: "John Loves Mary is a 1949 comedy film directed by David Butler and written by Henry Ephron and Phoebe Ephron. The film stars Ronald Reagan, Patricia Neal and Jack Carson. The film was released by Warner Bros. Pictures on February 19, 1949. It's based on a Broadway play of the same name written by Norman Krasna, which ran from February 4, 1947, to February 7, 1948, at the Booth Theatre and Music Box Theatre in New York City."
   plot: "John Lawrence (Ronald Reagan) is a returning GI. Mary McKinley (Patricia Neal, in her film debut) is the woman he left behind. But their reunion will have to wait: John has returned with English war bride Lilly Herbish (Virginia Field) in tow. It seems that John married Lilly as a favor to get her into the U.S., intending to go to Reno, Nevada and divorce her so that she can wed her true love, John's old pal Fred Taylor (Jack Carson). The plan is complicated by the unexpected arrival of Mary's parents, Senator James McKinley (Edward Arnold) and his wife Phyllis (Katharine Alexander). When John asks for the blessing of Mary's father to wed her, the senator insists that the wedding be held immediately. Later, John learns that Fred is already married and that his wife is expecting a baby.\nJohn and Fred then come up with a scheme to put off John's wedding until he can get a divorce from Lilly. Fred pays off their former lieutenant, Victor O'Leary (Wayne Morris), to don his old uniform and pretend to order John to go to Reno on some Army business. The next day, Mary is so distraught at the thought of delaying the wedding that she insists her father use his political connections to get John out of his assignment. When John refuses to accept any special treatment, Mary leaves along with her parents. While they are gone, Lilly arrives and discovers that Fred already is married. Mary tries again to get John out of his assignment by asking General Biddle (Paul Harvey) to intervene, but John again refuses any such help. Mary becomes convinced that John does not love her and breaks off the engagement, forcing John to come clean and admit to the entire scheme. Lilly then reveals that she was married to Victor, but had received a letter purporting to be from his mother claiming that he had died from double pneumonia. An unwilling, and inebriated Victor is reunited with Lilly, and since Lilly's marriage to John is invalid he is free to wed Mary."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1947-costume-designer-00"
+    award: "tony"
+    year: 1947
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Lucinda Ballard"
+    recipient_type: "person"
+    person_id: "69975"
+    productions:
+      - "Happy Birthday"
+      - "Another Part of the Forest"
+      - "Street Scene"
+      - "John Loves Mary"
+      - "The Chocolate Soldier"
+    production_ids:
+      - "bway-9170"
+      - "bway-320964"
+      - "bway-7329"
+      - "bway-320982"
+      - "bway-3987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -153,7 +176,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -167,6 +190,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # John Loves Mary
@@ -256,7 +282,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1947 | Costume Designer | Lucinda Ballard | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -275,7 +307,7 @@ John and Fred then come up with a scheme to put off John's wedding until he can 
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -283,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Loves Mary](https://en.wikipedia.org/wiki/John_Loves_Mary) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -357,7 +357,52 @@ wikipedia:
   summary: "Copenhagen is a play by Michael Frayn, based on an event that occurred in Copenhagen in 1941, a meeting between the physicists Niels Bohr and Werner Heisenberg, who had been Bohr's student. It premiered in London in 1998, at the National Theatre, running for more than 300 performances, starring David Burke (Niels Bohr), Sara Kestelman (Margrethe Bohr), and Matthew Marsh (Werner Heisenberg).\nIt opened on Broadway at the Royale Theatre on 11 April 2000 and ran for 326 performances. Directed by Michael Blakemore, it starred Philip Bosco (Niels Bohr), Michael Cumpsty (Werner Heisenberg), and Blair Brown (Margrethe Bohr). It won the Tony Award for Best Play, Best Featured Actress in a Play, Blair Brown, and Best Direction of a Play (Michael Blakemore).\nIn 2002, the play was adapted as a film by Howard Davies, produced by the BBC and presented on the Public Broadcasting Service (PBS) in the United States."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-actress-featured-role-play-00"
+    award: "tony"
+    year: 2000
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Blair Brown"
+    recipient_type: "person"
+    person_id: "11693"
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-director-play-00"
+    award: "tony"
+    year: 2000
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-play-00"
+    award: "tony"
+    year: 2000
+    category: "Play"
+    result: "won"
+    recipient: "Copenhagen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: "by Michael Frayn. Produced by Michael Codron, Lee Dean, The Royal National Theatre, James M. Nederlander, Roger Berlind, Scott Rudin, Elizabeth I. McCann, Ray Larsen, Jon B. Platt, Byron Goldman, Scott Nederlander"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -371,7 +416,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -388,6 +433,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Copenhagen
@@ -501,7 +549,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actress (Featured Role – Play) | Blair Brown | won |
+| 2000 | Director (Play) | Michael Blakemore | won |
+| 2000 | Play | Copenhagen | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -518,7 +574,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -527,3 +583,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Copenhagen (play)](https://en.wikipedia.org/wiki/Copenhagen_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

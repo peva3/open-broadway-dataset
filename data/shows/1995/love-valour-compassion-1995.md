@@ -352,7 +352,82 @@ wikipedia:
   summary: "Love! Valour! Compassion! is a play by Terrence McNally. The play opened Off-Broadway in 1994 and transferred to Broadway in 1995. It won the Tony Award for Best Play and the Drama Desk Award for Outstanding Play."
   plot: "The setting is at a lakeside summer vacation house in Dutchess County, two hours north of New York City where eight gay friends spend the three major holiday weekends of one summer together for Memorial Day, Independence Day, and Labor Day. The house belongs to Gregory, a successful Broadway choreographer now approaching middle age, who fears he is losing his creativity; and his twenty-something lover, Bobby, a legal assistant who is blind. Each of the guests at their house is connected to Gregory's work in one way or another – Arthur and longtime partner Perry are business consultants; John Jeckyll, a sour Englishman, is a dance accompanist; die-hard musical theater fanatic Buzz Hauser is a costume designer and the most stereotypically gay man in the group. Only John's summer lover, Ramon, and John's twin brother James are outside the circle of friends. But Ramon is outgoing and eventually makes a place for himself in the group, and James is such a gentle soul that he is quickly welcomed."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actor-featured-role-play-00"
+    award: "tony"
+    year: 1995
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "John Glover"
+    recipient_type: "person"
+    person_id: "57566"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actor-featured-role-play-01"
+    award: "tony"
+    year: 1995
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Stephen Bogardus"
+    recipient_type: "person"
+    person_id: "101205"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actor-featured-role-play-02"
+    award: "tony"
+    year: 1995
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anthony Heald"
+    recipient_type: "person"
+    person_id: "6177"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-director-play-02"
+    award: "tony"
+    year: 1995
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-play-00"
+    award: "tony"
+    year: 1995
+    category: "Play"
+    result: "won"
+    recipient: "Love! Valour! Compassion!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: "By Terrence McNally. Produced by Manhattan Theatre Club, Lynne Meadow, Barry Grove, and Jujamcyn Theatres"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -365,7 +440,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -382,6 +457,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Love! Valour! Compassion!
@@ -504,7 +582,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actor (Featured Role – Play) | John Glover | won |
+| 1995 | Actor (Featured Role – Play) | Stephen Bogardus | nominated |
+| 1995 | Actor (Featured Role – Play) | Anthony Heald | nominated |
+| 1995 | Director (Play) | Joe Mantello | nominated |
+| 1995 | Play | Love! Valour! Compassion! | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -520,7 +608,7 @@ The setting is at a lakeside summer vacation house in Dutchess County, two hours
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -529,3 +617,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love! Valour! Compassion!](https://en.wikipedia.org/wiki/Love%21_Valour%21_Compassion%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

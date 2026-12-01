@@ -169,7 +169,37 @@ wikipedia:
   summary: "Twilight: Los Angeles, 1992 is a one-woman play written and originally performed by Anna Deavere Smith, an American actress, playwright and professor. It is about the infamous 1992 Los Angeles riots.\nIt was originally commissioned by the Mark Taper Forum in Los Angeles and premiered there in 1993. The original Broadway production opened at the Cort Theatre in New York City on April 17, 1994, and ran for 72 performances.\nThe play is composed of a series of monologues by real people connected directly and indirectly to the uprising. Smith chose the texts of the monologues and the subjects from interviews that she had conducted with more than 300 individuals in the process of researching the play. It is considered an example of the genre of verbatim theatre. The play was nominated in 1994 for a Tony Award for Best Play. It won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.\nA 2021 off-Broadway revival, produced by Signature Theatre Company at the Pershing Square Signature Center in New York was well-received and won the Lucille Lortel Award for Outstanding Revival, out of four nominations."
   plot: null
   awards_text: "The original production was nominated for the 1994 Tony Award for Best Play, losing to Angels in America: Perestroika. Smith was nominated for the Tony Award for Best Actress in a Play, losing to Diana Rigg in Medea. Twilight won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.\nThe 2021 off-Broadway revival won the Lucille Lortel Award for Outstanding Revival, out of four nominations."
-awards: []
+awards:
+  - id: "tony-1994-actress-play-03"
+    award: "tony"
+    year: 1994
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Anna Deavere Smith"
+    recipient_type: "person"
+    person_id: "5741"
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-play-03"
+    award: "tony"
+    year: 1994
+    category: "Play"
+    result: "nominated"
+    recipient: "Twilight: Los Angeles, 1992"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: "by Anna Deavere Smith. Produced by Benjamin Mordecai, Laura Rafaty, Ric Wanetik, The New York Shakespeare Festival, The Mark Taper Forum, Harriet Newman Leve, Jeanne Rizzo, James D. Stern, Daryl Roth, Jo-Lynne Worley, Ronald A. Pizzuti, The Booking Office, and Freddy Bienstock"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -183,7 +213,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -200,6 +230,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Twilight: Los Angeles, 1992
@@ -316,7 +349,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actress (Play) | Anna Deavere Smith | nominated |
+| 1994 | Play | Twilight: Los Angeles, 1992 | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -333,7 +373,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -342,3 +382,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twilight: Los Angeles, 1992](https://en.wikipedia.org/wiki/Twilight%3A_Los_Angeles%2C_1992) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

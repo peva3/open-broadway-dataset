@@ -560,7 +560,127 @@ wikipedia:
   summary: "Hedwig and the Angry Inch is a rock musical with music and lyrics by Stephen Trask and a book by John Cameron Mitchell. The musical follows Hedwig Robinson, the genderqueer East German singer of a fictional rock and roll band. The story draws on Mitchell's life as the child of a U.S. Army major general who once commanded the U.S. sector of occupied West Berlin. The character of Hedwig was inspired by a German divorced U.S. Army wife who was Mitchell's family babysitter and moonlighted as a sex worker at her trailer park home in Junction City, Kansas. The music is steeped in the androgynous 1970s glam rock style of David Bowie (who co-produced the Los Angeles production of the show), as well as the work of John Lennon and early punk performers Lou Reed and Iggy Pop.\nThe musical opened off-Broadway in 1998, and won the Obie Award and Outer Critics Circle Award for Best Off-Broadway Musical. The production ran for two years, and was remounted with various casts by the original creative team in other US cities. Following a West End production in 2000, the musical was produced throughout the world in hundreds of stage productions.\nThe show's first Broadway incarnation, opening April …"
   plot: "The concept of the stage production is that the audience is watching genderqueer rock singer Hedwig Robinson's musical act as she follows rockstar Tommy Gnosis' (much more successful) tour around the country. Occasionally Hedwig opens a door onstage to listen to Gnosis's concert, which is playing in an adjoining venue. Gnosis is recovering from an incident that nearly ruined his career, having crashed his car into a school bus while high and receiving oral sex from none other than Hedwig. Capitalizing on her notoriety from the incident, Hedwig determines to tell the audience her story (\"Tear Me Down\").\nShe is aided and hindered by her assistant, back-up singer and husband, Yitzhak. A Jewish drag queen from Zagreb, Yitzhak has an unhealthy, codependent relationship with Hedwig. Hedwig verbally abuses him throughout the evening, and it becomes clear that she is threatened by his natural talent, which eclipses her own. She describes how she agreed to marry him only after extracting a promise from him to never perform as a woman again, and he bitterly resents her treatment of him. (To further the musical's theme of blurred gender lines, Yitzhak is often played by a female actor.)\nHedwig tells her life story, which began when she was Hansel Schmidt, a \"slip of a girlyboy\" growing up in East Berlin. Raised by an emotionally distant single mother after her father, an American soldier, abandoned the family, Hansel takes solace in her love of western rock music. She becomes fascinated with a story called \"The Origin of Love\", based on Aristophanes's speech in Plato's Symposium. It explains that three sexes of human beings once existed: \"children of the Sun\" (man and man attached), \"children of the Earth\" (woman and woman attached), and \"children of the Moon\" (man and woman attached). Each were once round, two-headed, four-armed, and four-legged beings. Angry gods split these early humans in two, leaving the separated people with a lifelong yearning for their other half. Hansel is determined to search for her other half, but is convinced she will have to travel to the West to do so.\nThis becomes possible when, in her 20s, she meets Luther Robinson, an American soldier (\"Sugar Daddy\") who convinces her to begin dressing in drag. Luther falls in love with Hansel and the two decide to marry. This plan will allow Hansel to leave communist East Germany for the capitalist West. Hansel's mother, Hedwig, gives Hansel her name and passport and finds a doctor to perform a genital reassignment surgery. However, the operation is botched, and Hansel's surgically constructed vagina heals closed, leaving Hedwig with a dysfunctional one-inch mound of flesh between her legs, \"with a scar running down it like a sideways grimace on an eyeless face\" (\"Angry Inch\").\nHedwig goes to live in Junction City, Kansas, as Luther's wife. On their first wedding anniversary, Luther leaves Hedwig for a man. That same day, it is announced that the Berlin Wall has fallen and Germany will reunite, meaning Hedwig's sacrifice was for nothing. Hedwig recovers from the separation by creating a more glamorous, feminine identity for herself (\"Wig in a Box\") and forming a rock band she calls The Angry Inch.\nHedwig befriends the brother of a child she babysits, shy and misunderstood Christian teenager Tommy Speck, who is fascinated by a song she writes with him in mind (\"Wicked Little Town\").  They collaborate on songs and begin a relationship. Their songs are a success, and Hedwig gives him the stage name Tommy Gnosis. Hedwig believes that Tommy is her soulmate and that she cannot be whole without him, but he is disgusted when he discovers her \"inch\" and abandons her (\"The Long Grift\"). He goes on to become a wildly successful rock star with the songs Hedwig wrote alone and with him. The \"internationally ignored\" Hedwig and her band the Angry Inch are forced to support themselves by playing coffee bars and dives.\nHedwig grows more erratic and unstable as the evening progresses, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Neil Patrick Harris"
+    recipient_type: "person"
+    person_id: "84158"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Lena Hall"
+    recipient_type: "person"
+    person_id: "65940"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-costume-design-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Arianne Phillips"
+    recipient_type: "person"
+    person_id: "6527"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-director-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-revival-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "Hedwig and the Angry Inch"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: "Producers: David Binder, Jayne Baron Sherman, Barbara Whitman, Latitude Link, Patrick Catullo, Raise the Roof, Paula Marie Black, Colin Callender, Ruth Hendel, Sharon Karmazin, Martian Entertainment, Stacey Mindich, Eric Schnall, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Julian Crouch"
+    recipient_type: "person"
+    person_id: "61062"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-sound-design-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Tim O'Heir"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -572,7 +692,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -589,6 +709,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hedwig and the Angry Inch
@@ -712,7 +835,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Musical) | Neil Patrick Harris | won |
+| 2014 | Actress (Featured Role – Musical) | Lena Hall | won |
+| 2014 | Costume Design (Musical) | Arianne Phillips | nominated |
+| 2014 | Director (Musical) | Michael Mayer | nominated |
+| 2014 | Lighting Design (Musical) | Kevin Adams | won |
+| 2014 | Revival (Musical) | Hedwig and the Angry Inch | won |
+| 2014 | Scenic Design (Musical) | Julian Crouch | nominated |
+| 2014 | Sound Design (Musical) | Tim O'Heir | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -733,7 +869,7 @@ Hedwig grows more erratic and unstable as the evening progresses, …
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -742,3 +878,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedwig and the Angry Inch (musical)](https://en.wikipedia.org/wiki/Hedwig_and_the_Angry_Inch_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

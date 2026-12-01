@@ -209,7 +209,52 @@ wikipedia:
   summary: "End of the Rainbow is a musical drama by Peter Quilter, which focuses on Judy Garland in the months leading up to her death in 1969. After a premiere in Sydney, Australia in 2005, the show has played on the West End in London and a Broadway production opened at the Belasco Theatre in 2012. The award-winning 2019 film Judy starring Renée Zellweger is a screen adaptation of the play for which Zellweger won the Academy Award for Best Actress."
   plot: "Judy Garland is staying in London, along with young new fiancé Mickey Deans and loyal friend and pianist Anthony, preparing for her five-week run of shows at The Talk of the Town. Garland hopes that her act will help her maintain her star profile, especially considering a recent string of bad press against her. However, she still struggles with both her drug addictions and her strained relationships with the men around her."
   awards_text: "4 Olivier Award nominations in London's West End in 2011 - Best New Play, Best Actress, Best Sound, and Best Supporting Actor."
-awards: []
+awards:
+  - id: "tony-2012-actress-play-01"
+    award: "tony"
+    year: 2012
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Tracie Bennett"
+    recipient_type: "person"
+    person_id: "106054"
+    productions:
+      - "End of the Rainbow"
+    production_ids:
+      - "bway-330040"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-featured-role-play-01"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Michael Cumpsty"
+    recipient_type: "person"
+    person_id: "78564"
+    productions:
+      - "End of the Rainbow"
+    production_ids:
+      - "bway-330040"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-play-03"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Gareth Owen"
+    recipient_type: "person"
+    person_id: "37598"
+    productions:
+      - "End of the Rainbow"
+    production_ids:
+      - "bway-330040"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -222,7 +267,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -239,6 +284,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # End of the Rainbow
@@ -336,7 +384,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Play) | Tracie Bennett | nominated |
+| 2012 | Actor (Featured Role – Play) | Michael Cumpsty | nominated |
+| 2012 | Sound Design (Play) | Gareth Owen | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -352,7 +408,7 @@ Judy Garland is staying in London, along with young new fiancé Mickey Deans and
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -361,3 +417,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [End of the Rainbow](https://en.wikipedia.org/wiki/End_of_the_Rainbow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

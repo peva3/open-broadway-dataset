@@ -115,7 +115,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2023-best-performance-by-an-actress-in-a-leading-role-in-a-play-02"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Jessica Hecht"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Summer, 1976"
+    production_ids:
+      - "pb-summer1976-2023-04-09"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -137,7 +152,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -149,6 +164,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Summer, 1976
@@ -227,7 +245,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Best Performance by an Actress in a Leading Role in a Play | Jessica Hecht | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -247,7 +271,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -257,3 +281,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

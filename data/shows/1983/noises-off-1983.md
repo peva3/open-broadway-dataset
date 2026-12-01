@@ -185,7 +185,67 @@ wikipedia:
   summary: "Noises Off is a 1982 farce by the English playwright Michael Frayn.\nFrayn conceived the idea in 1970 while watching from the wings a performance of The Two of Us, a farce that he had written for Lynn Redgrave. He said, \"It was funnier from behind than in front, and I thought that one day I must write a farce from behind.\" The prototype, a short-lived one-act play called Exits, was written and performed in 1977. At the request of his associate, Michael Codron, Frayn expanded this into what would become Noises Off. \nIt takes its title from the theatrical stage direction indicating sounds coming from offstage."
   plot: "Each of the three acts of Noises Off contains a performance of the first act of a play within a play, a sex farce called Nothing On. The three acts of Noises Off are each named \"Act One\" on the contents page of the script, though they are labelled normally in the body of the script, and the programme for Noises Off will include, provided by the author, a comprehensive programme for the Weston-super-Mare run of Nothing On, including spoof advertisements (for sardines) and acknowledgments to the providers of mysterious props that do not actually appear (e.g. stethoscope, hospital trolley, and straitjacket). Nothing is seen of the rest of Nothing On except for the ending of its Act 2.\nNothing On is the type of farce in which young women run about in their underwear, men drop their trousers, and many doors continually bang open and shut. It is set in \"a delightful 16th-century posset mill\", modernised by the current owners and available to let while they are abroad; the fictional playwright is appropriately named Robin Housemonger.\nAct One is set at the dress rehearsal at the (fictional) Grand Theatre in Weston-super-Mare. It is midnight, the night before the first performance and the cast are hopelessly unready. Baffled by entrances and exits, missed cues, missed lines, and bothersome props, including several plates of sardines, they drive Lloyd, their director, into a seething rage and back several times during the run.\nAct Two shows a Wednesday matinée performance one month later, at the Theatre Royal in Ashton-under-Lyne. (Designed by Frank Matcham in 1891, the Theatre Royal, Ashton-under-Lyne was demolished in 1963.) In this act, the play is seen from backstage, providing a view that emphasises the deteriorating relationships between the cast. Romantic rivalries, lovers' tiffs and personal quarrels lead to offstage shenanigans, onstage bedlam and the occasional attack with a fire axe.\nAct Three depicts a performance near the end of the ten-week run, at the (fictional) Municipal Theatre in Stockton-on-Tees. Relationships between the cast have soured considerably, the set is breaking down and props are winding up in the wrong hands, on the floor, and in the way. The actors remain determined at all costs to cover up the mounting chaos, but it is not long before the plot has to be abandoned entirely and the more coherent characters are obliged to take a lead in ad-libbing towards some sort of end.\nMuch of the comedy emerges from the subtle variations in each version as character flaws play off each other off-stage to undermine on-stage performance, with a great deal of slapstick. The contrast between players' on-stage and off-stage personalities is also a source of comic dissonance."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actor-featured-role-play-03"
+    award: "tony"
+    year: 1984
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Douglas Seale"
+    recipient_type: "person"
+    person_id: "25744"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-featured-role-play-03"
+    award: "tony"
+    year: 1984
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Deborah Rush"
+    recipient_type: "person"
+    person_id: "22709"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-director-play-01"
+    award: "tony"
+    year: 1984
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-play-02"
+    award: "tony"
+    year: 1984
+    category: "Play"
+    result: "nominated"
+    recipient: "Noises Off"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: "by Michael Frayn. Produced by James Nederlander, Robert Fryer, Jerome Minskoff, The Kennedy Center, Michael Codron, Jonathan Farkas, and MTM Enterprises, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -200,7 +260,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -214,6 +274,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Noises Off
@@ -327,7 +390,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Featured Role – Play) | Douglas Seale | nominated |
+| 1984 | Actress (Featured Role – Play) | Deborah Rush | nominated |
+| 1984 | Director (Play) | Michael Blakemore | nominated |
+| 1984 | Play | Noises Off | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -349,7 +421,7 @@ Much of the comedy emerges from the subtle variations in each version as charact
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -357,3 +429,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

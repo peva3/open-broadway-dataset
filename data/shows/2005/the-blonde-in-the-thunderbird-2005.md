@@ -133,7 +133,8 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
+  - "No Tony Award nominations or wins recorded for this production."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -257,7 +258,7 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+No Tony Award nominations or wins recorded for this production.
 
 ## Adaptations and Recordings
 
@@ -275,7 +276,8 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
+- No Tony Award nominations or wins recorded for this production.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`

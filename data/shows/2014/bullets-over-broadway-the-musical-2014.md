@@ -324,7 +324,97 @@ wikipedia:
   summary: "Bullets Over Broadway the Musical is a jukebox musical written by Woody Allen, based on his and Douglas McGrath's 1994 film Bullets Over Broadway about a young playwright whose first Broadway play is financed by a gangster. The score consists of jazz and popular standards of the years between World War I and about 1930 by various songwriters. It received its premiere on Broadway, in 2014, at the St. James Theatre, and closed on August 24, 2014, after over a hundred performances."
   plot: "In 1929, playwright David Shayne is finally getting his first play God of Our Fathers produced on Broadway. The producer, Julian Marx, has enlisted the wealthy gangster Nick Valenti to pay for the show. Valenti wants to have his dim-witted and untalented girlfriend, Olive Neal, star as one of the leads. Valenti has assigned his strong-arm gangster Cheech to watch over Olive.  Surprisingly, Cheech comes up with great ideas for improving the play.  However, aging diva Helen Sinclair, the real star of the show, romances the younger David, who already has a girlfriend, Ellen. Meanwhile, the leading man, Warner Purcell, has his eye on Olive."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Nick Cordero"
+    recipient_type: "person"
+    person_id: "84656"
+    productions:
+      - "Bullets Over Broadway"
+    production_ids:
+      - "bway-330271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-book-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Woody Allen"
+    recipient_type: "person"
+    person_id: "112112"
+    productions:
+      - "Bullets Over Broadway"
+    production_ids:
+      - "bway-330271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-choreographer-03"
+    award: "tony"
+    year: 2014
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Bullets Over Broadway"
+    production_ids:
+      - "bway-330271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-costume-design-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Bullets Over Broadway"
+    production_ids:
+      - "bway-330271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-orchestrations-01"
+    award: "tony"
+    year: 2014
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Bullets Over Broadway"
+    production_ids:
+      - "bway-330271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Bullets Over Broadway"
+    production_ids:
+      - "bway-330271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -339,7 +429,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -353,6 +443,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bullets Over Broadway: The Musical
@@ -483,7 +576,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Featured Role – Musical) | Nick Cordero | nominated |
+| 2014 | Book (Musical) | Woody Allen | nominated |
+| 2014 | Choreographer | Susan Stroman | nominated |
+| 2014 | Costume Design (Musical) | William Ivey Long | nominated |
+| 2014 | Orchestrations | Doug Besterman | nominated |
+| 2014 | Scenic Design (Musical) | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -500,7 +604,7 @@ In 1929, playwright David Shayne is finally getting his first play God of Our Fa
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -508,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bullets Over Broadway (musical)](https://en.wikipedia.org/wiki/Bullets_Over_Broadway_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

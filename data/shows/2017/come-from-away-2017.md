@@ -1270,7 +1270,112 @@ wikipedia:
   summary: "Come from Away is a musical, with book, music and lyrics by Irene Sankoff and David Hein. It is based on the events in the Newfoundland town of Gander during the week following the September 11 attacks, when 38 planes, carrying approximately 7,000 passengers, were ordered to land unexpectedly at Gander International Airport. The characters in the musical are based on actual Gander residents and the stranded travelers they housed and fed.\nAfter a successful pre-Broadway run, it opened on Broadway at the Gerald Schoenfeld Theatre on March 12, 2017, and became a critical and box office success. A live recording of the production was released on September 10, 2021, on the eve of the 20th anniversary of the attacks. The Broadway production closed on October 2, 2022, after playing 25 previews and 1,669 regular performances. It has had successful runs in several countries, including playing 1,048 performances in the West End in London.\nAt the 71st Tony Awards, the musical was nominated for seven awards, including Best Musical, Best Original Score, Best Book of a Musical and Best Featured Actress in a Musical for Jenn Colella, winning for Best Direction of a Musical for Christopher …"
   plot: "On the morning of September 11, 2001, the townspeople of Gander describe life in Newfoundland and how they learn of the September 11 attacks on the radio (\"Welcome to the Rock\"). Claude, the mayor of Gander, is informed of the attacks by Janice, a new reporter in town, while at a local Tim Hortons. The town receives the news that the US airspace has been closed, causing US-bound flights to be diverted across Canada, including 38 to Gander International Airport (\"38 Planes\"). This nearly doubles the population of Gander, and the townspeople make preparations to care for the 7,000 stranded passengers. Beulah and Annette, two schoolteachers, prepare the local school to take in passengers, while Janice asks for the community to provide resources (\"Blankets and Bedding\").\nFor hours, the plane passengers are forbidden from leaving the planes, and are without information about the attacks. They express frustration and fear at being stranded. A Gander SPCA worker, Bonnie, goes into the plane holds to search for animals on the planes, and Claude reaches an agreement with Garth, a union leader, to pause the bus drivers' strike and transport passengers (\"28 Hours/Wherever We Are\"). The passengers are eventually transported to Gander and surrounding towns for shelter (\"Darkness and Trees\"). A Muslim passenger, Ali, is temporarily detained. The local bus drivers take passengers to the towns and explain the culture of Newfoundland while navigating language barriers with international passengers (\"On the Bus\"/\"Darkness and Trees (reprise)\"). The passengers learn why they were grounded and watch replays of the attacks on television (\"Lead Us Out of the Night\"). They attempt to contact their families (\"Phoning Home\") and experience disorientation and stress at their situation (\"Costume Party\").\nThe town tries to manage food, sanitation, and other necessities for the guests. Some of the passengers try to get home, but are informed by Oz, the constable of Gander, that travel to the US takes several days. Nick, a British passenger, and Diane, a Texan, go for a walk with a gay couple from Los Angeles, both named Kevin. Bonnie and her husband Doug discover two rare bonobo chimpanzees in the hold of a plane. An American, Bob, is asked to take grills from backyards to set up for a community cookout; he fears he will be shot for stealing, but he finds everyone is friendly and willing to help. Hannah, the mother of a New York firefighter, bonds with Beulah and worries about her son (\"I Am Here\"). Many of the passengers of various religious beliefs go to a local Catholic church or other spaces around town to pray (\"Prayer\"). Ethnic and national tensions erupt among the passengers and townsfolk (\"On the Edge\"). To alleviate this, the passengers are invited to a local bar and some are initiated as honorary Newfoundlanders (\"Heave Away\"/\"Screech In\"). One pilot who has been diverted, Beverley, reflects on her experience as the first female captain for American Airlines (\"Me and the Sky\").\nThe planes prepare to leave, and Ali is subjected to a strip search prior to leaving on suspicion he may be a terrorist. When flights are delayed, Nick and Diane go for a walk around the town and realize they will miss each other when they leave Gander (\"The Dover Fault\"/\"Stop the World\"). When the planes are cleared for takeoff, the passengers express happiness at returning to the US, and set up a donation fund for the people of Gander (\"38 Planes\" (reprise)\"/\"Somewhere in the Middle of Nowhere\"). After the events of the last five days, both the townspeople and passengers experience loneliness and fear about the state of the world; the two Kevins' relationship has fallen apart due to the stress of the crisis, and Hannah is devastated to learn her son has died (\"Something's Missing\"). \nTen years after the attacks, the townspeople and the passengers reunite in Gander (including Diane and Nick, who have since married) and celebrate the relationships formed while the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2017-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jenn Colella"
+    recipient_type: "person"
+    person_id: "54409"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-book-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Irene Sankoff and David Hein"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-choreographer-02"
+    award: "tony"
+    year: 2017
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Kelly Devine"
+    recipient_type: "person"
+    person_id: "63080"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-director-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-lighting-design-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Musical"
+    result: "nominated"
+    recipient: "Come From Away"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: "Producers: Junkyard Dog Productions, Jerry Frankel, Latitude Link, Smith & Brant Theatricals, Steve & Paula Reynolds, David Mirvish, Michael Rubinoff, Alhadeff Productions, Michael Alden & Nancy Nagel Gibbs, Sam Levy, Rodney Rigby, Spencer Ross, Richard Winkler, Yonge Street Theatricals, Sheridan College, Michael & Ellise Coit, Ronald Frankel, Sheri & Les Biller, Richard & Sherry Belkin, Gary & M…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-original-musical-score-01"
+    award: "tony"
+    year: 2017
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Come From Away"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: "Music & Lyrics: Irene Sankoff and David Hein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1284,7 +1389,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1301,6 +1406,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Come From Away
@@ -1420,7 +1528,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actress (Featured Role – Musical) | Jenn Colella | nominated |
+| 2017 | Book (Musical) | Irene Sankoff and David Hein | nominated |
+| 2017 | Choreographer | Kelly Devine | nominated |
+| 2017 | Director (Musical) | Christopher Ashley | won |
+| 2017 | Lighting Design (Musical) | Howell Binkley | nominated |
+| 2017 | Musical | Come From Away | nominated |
+| 2017 | Original Musical Score | Come From Away | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1441,7 +1561,7 @@ Ten years after the attacks, the townspeople and the passengers reunite in Gande
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1450,3 +1570,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come from Away](https://en.wikipedia.org/wiki/Come_from_Away) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -96,7 +96,22 @@ wikipedia:
   summary: "The Belle of Amherst is a one-woman play by William Luce.\nBased on the life of poet Emily Dickinson from 1830 to 1886, and set in her Amherst, Massachusetts, home, the 1976 play makes use of her work, diaries, and letters to recollect her encounters with the significant people in her life – family, close friends, and acquaintances. It balances the agony of her seclusion with the brief bright moments when she was able to experience some joy.\nAfter one preview, the original Broadway production, directed by Charles Nelson Reilly and starring Julie Harris, opened on April 28, 1976, at the Longacre Theatre, where it ran for 116 performances. The Wall Street Journal reviewer wrote \"With her technical ability and her emotional range, Miss Harris can convey profound inner turmoil at the same time that she displays irrepressible gaiety of spirit.\"\nHarris, who portrayed 15 different characters in the play, won the Tony Award for Best Actress in a Play, earned a Drama Desk Award nomination for Unique Theatrical Experience, and won a Grammy Award for Best Spoken Word Recording. She appeared in a televised PBS production and extensively toured the country with the play for a number of …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actress-play-00"
+    award: "tony"
+    year: 1977
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "The Belle of Amherst"
+    production_ids:
+      - "bway-323316"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -112,7 +127,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -126,6 +141,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Belle of Amherst
@@ -222,7 +240,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actress (Play) | Julie Harris | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -240,7 +264,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -248,3 +272,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Belle of Amherst](https://en.wikipedia.org/wiki/The_Belle_of_Amherst) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -282,7 +282,97 @@ wikipedia:
   summary: "Ulysses in Nighttown is a play based on the fifteenth episode of  James Joyce's 1922 novel Ulysses. It was adapted by Marjorie Barkentin and contains incidental music by Peter Link. The episode it is based on, \"Circe\", is unique in that it is written as a play script.\nThe show opened Off-Broadway in 1958 with Zero Mostel to a long and successful run, earning Mostel an Obie Award. The cast included Robert Brown, Michael Clarke-Laurence, Belita, Susan Steell, James Kenny, Pauline Flanagan, Anne Meara, John Astin, Lucille Patton, Carroll O'Connor, Sean Dillon, Swen Swenson, Aza Bard, Eve Beck, and James Payton. It was put on at the Rooftop Theatre at 111 E Houston Street.\nIt debuted on Broadway on February 15, 1974, at the Winter Garden Theatre and ran for 69 performances. The show had previously done a preview run of 26 performances in Philadelphia. The cast included Zero Mostel, Margery Beddow, Fionnula Flanagan, Gale Garnett, Tommy Lee Jones, John Astin, and David Ogden Stiers.\nIn 1974, the play received six nominations at the 28th Tony Awards, winning for Best Lighting Design in a Play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-actor-play-01"
+    award: "tony"
+    year: 1974
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Zero Mostel"
+    recipient_type: "person"
+    person_id: "112582"
+    productions:
+      - "Ulysses in Nighttown"
+    production_ids:
+      - "bway-323274"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-featured-role-play-02"
+    award: "tony"
+    year: 1974
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Fionnula Flanagan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ulysses in Nighttown"
+    production_ids:
+      - "bway-323274"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-director-play-01"
+    award: "tony"
+    year: 1974
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Burgess Meredith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ulysses in Nighttown"
+    production_ids:
+      - "bway-323274"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-lighting-designer-00"
+    award: "tony"
+    year: 1974
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Ulysses in Nighttown"
+    production_ids:
+      - "bway-323274"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-play-03"
+    award: "tony"
+    year: 1974
+    category: "Play"
+    result: "nominated"
+    recipient: "Ulysses in Nighttown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ulysses in Nighttown"
+    production_ids:
+      - "bway-323274"
+    note: "by Marjorie Barkentin. Produced by Alexander H. Cohen and Bernard Delfont"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-scenic-designer-04"
+    award: "tony"
+    year: 1974
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ed Wittstein"
+    recipient_type: "person"
+    person_id: "26647"
+    productions:
+      - "Ulysses in Nighttown"
+    production_ids:
+      - "bway-323274"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -297,7 +387,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -311,6 +401,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ulysses in Nighttown
@@ -438,7 +531,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actor (Play) | Zero Mostel | nominated |
+| 1974 | Actress (Featured Role – Play) | Fionnula Flanagan | nominated |
+| 1974 | Director (Play) | Burgess Meredith | nominated |
+| 1974 | Lighting Designer | Jules Fisher | won |
+| 1974 | Play | Ulysses in Nighttown | nominated |
+| 1974 | Scenic Designer | Ed Wittstein | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -455,7 +559,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -463,3 +567,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ulysses in Nighttown](https://en.wikipedia.org/wiki/Ulysses_in_Nighttown) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

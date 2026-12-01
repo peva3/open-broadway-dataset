@@ -400,7 +400,52 @@ wikipedia:
   summary: "An Ideal Husband is a four-act play by Oscar Wilde that revolves around blackmail and political corruption, and touches on the themes of public and private honour. It was first produced at the Haymarket Theatre, London in 1895 and ran for 124 performances. It has been revived in many theatre productions and adapted for the cinema, radio and television."
   plot: "The Octagon Room in Sir Robert Chiltern's house in Grosvenor Square\n\nSir Robert – a member of the House of Commons and junior government minister – and his wife, Lady Chiltern, are hosting a gathering that includes his friend Lord Goring, a dandified bachelor, Chiltern's sister Mabel and other guests. During the party, Mrs Cheveley, an enemy of Lady Chiltern from their schooldays, attempts to blackmail Sir Robert into supporting a fraudulent scheme to build a canal in Argentina. Her late mentor and lover, Baron Arnheim, induced the young Chiltern to sell him a Cabinet secret – which enabled Arnheim to buy shares in the Suez Canal Company three days before the British government announced its purchase of the company. Arnheim's payoff was the basis of Sir Robert's fortune, and Mrs Cheveley has Robert's letter to Arnheim as proof of his crime. Fearing the ruin of both career and marriage, Sir Robert submits to her demands.\nWhen Mrs Cheveley pointedly informs Lady Chiltern of Sir Robert's change of heart regarding the canal scheme, the morally inflexible Lady Chiltern, unaware of both her husband's past and the blackmail plot, insists that Sir Robert renege on his promise to Mrs Cheveley. For Lady Chiltern, their marriage is predicated on her having an \"ideal husband\"—that is, a model spouse in both private and public life whom she can worship; thus, Sir Robert must remain unimpeachable in all his decisions. Sir Robert complies with her wishes and apparently seals his doom.\nToward the end of Act I, Mabel and Lord Goring come upon a diamond brooch that Goring gave someone many years ago. He takes the brooch and asks Mabel to tell him if anyone comes to retrieve it.\n\nMorning room in Sir Robert Chiltern's house\nGoring urges Chiltern to fight Mrs Cheveley and admit his guilt to his wife. He also reveals that he and Mrs Cheveley were once engaged. After finishing his conversation with Chiltern, Goring engages in flirtatious banter with Mabel. He also takes Lady Chiltern aside and obliquely urges her to be less morally inflexible and more forgiving. Once Goring leaves, Mrs Cheveley appears, unexpected, in search of a brooch she lost the previous evening. Incensed at Chiltern's reneging on his promise, she exposes him to his wife. Lady Chiltern denounces her husband and refuses to forgive him.\n\nThe library of Lord Goring's house in Curzon Street\n\nGoring receives a letter from Lady Chiltern asking for his help – a letter that could be misinterpreted as a compromising love note. Just as Goring receives this note, his father, Lord Caversham, drops in and demands to know when his son will marry. A visit from Chiltern, who seeks further counsel from Goring, follows. Meanwhile, Mrs Cheveley arrives unexpectedly and, misrecognised by the butler as the woman Goring awaits, is ushered into Lord Goring's drawing room. While she waits, she finds Lady Chiltern's letter. Chiltern discovers Mrs Cheveley in the drawing room and, convinced of an affair between these two former lovers, he storms out of the house.\nWhen Mrs Cheveley and Lord Goring confront each other, she makes a proposal. Claiming to still love Goring from their early days of courtship, she offers to exchange Chiltern's letter for her old beau's hand in marriage. Lord Goring declines, accusing her of defiling love by reducing courtship to a vulgar transaction and ruining the Chilterns' marriage. He then springs his trap. Removing the diamond brooch from his desk drawer, he binds it to Cheveley's wrist with a hidden lock. Goring then reveals how the item came into her possession: she stole it from his cousin, Mary Berkshire, years ago. To avoid arrest, Cheveley must trade the incriminating letter for her release from the bejewelled handcuff. After Goring obtains and burns the letter, Mrs Cheveley steals Lady Chiltern's note from his desk. Vengefully she plans to send it to Chiltern as, ostensibly, a love letter from Lady Chiltern to Goring. Mrs Cheveley exits the house in …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-play-03"
+    award: "tony"
+    year: 1996
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Martin Shaw"
+    recipient_type: "person"
+    person_id: "75357"
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-director-play-01"
+    award: "tony"
+    year: 1996
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-revival-play-02"
+    award: "tony"
+    year: 1996
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "An Ideal Husband"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: "Produced by Bill Kenwright"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -413,7 +458,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -430,6 +475,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # An Ideal Husband
@@ -551,7 +599,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Play) | Martin Shaw | nominated |
+| 1996 | Director (Play) | Peter Hall | nominated |
+| 1996 | Revival (Play) | An Ideal Husband | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -579,7 +635,7 @@ When Mrs Cheveley and Lord Goring confront each other, she makes a proposal. Cla
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -588,3 +644,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Ideal Husband](https://en.wikipedia.org/wiki/An_Ideal_Husband) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

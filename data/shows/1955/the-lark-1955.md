@@ -319,7 +319,92 @@ wikipedia:
   summary: "The Lark (French: L'Alouette) is a 1952 play about Joan of Arc by the French playwright Jean Anouilh. It was first presented at the Théâtre Montparnasse, Paris in October 1953. Translated into English by Christopher Fry in 1955, it was then adapted by Lillian Hellman for the Broadway production in the same year.\nThe play premiered in Boston at the Plymouth Theater  on October 28, 1955 and opened on Broadway at the Longacre Theatre on November 17, 1955, where it ran for 229 performances,  closing on June 2, 1956. Starring Julie Harris as Joan and Boris Karloff as Pierre Cauchon, the cast included; Christopher Plummer as Warwick and Paul Roebling as the Dauphin. It was directed by Joseph Anthony and produced by Kermit Bloomgarden. Leonard Bernstein composed incidental music. The opening night cast remained throughout the entire run, with the sole exception of Christopher Plummer whose character Warwick was taken up by Leo Ciceri.\nThe two stars of the play reprised their roles in a 1957 television production of the play, as part of the anthology series Hallmark Hall of Fame.  In November 1956, the BBC screened their version, with Hazel Penwarden as Joan, and a supporting cast …"
   plot: "Essentially a play within a play, Joan reenacts key moments of her life throughout a trial. The play presents the trial, condemnation, and execution of Joan, but has an unusual ending. Remembering the important events in her life throughout her  questioning, Joan is subsequently condemned to death. However, Cauchon realizes, just as Joan is burning at the stake, that in her judges' hurry to condemn her, they have not allowed her to re-live the coronation of Charles VII of France. The fire is therefore extinguished, and Joan is given a reprieve. The actual end of the \"story\" is left in question, but Cauchon proclaims it a victory for Joan."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actor-play-02"
+    award: "tony"
+    year: 1956
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Boris Karloff"
+    recipient_type: "person"
+    person_id: "12486"
+    productions:
+      - "The Lark"
+    production_ids:
+      - "bway-322917"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actress-play-00"
+    award: "tony"
+    year: 1956
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "The Lark"
+    production_ids:
+      - "bway-322917"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-costume-designer-02"
+    award: "tony"
+    year: 1956
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Alvin Colt"
+    recipient_type: "person"
+    person_id: "4089"
+    productions:
+      - "The Lark"
+      - "Phoenix '55"
+      - "Pipe Dream"
+    production_ids:
+      - "bway-322917"
+      - "bway-324605"
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-director-play-or-musical-01"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Joseph Anthony"
+    recipient_type: "person"
+    person_id: "59389"
+    productions:
+      - "The Lark"
+    production_ids:
+      - "bway-322917"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-03"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Cat on a Hot Tin Roof"
+      - "The Lark"
+      - "Middle of the Night"
+      - "Pipe Dream"
+    production_ids:
+      - "bway-11362"
+      - "bway-322917"
+      - "bway-312458"
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -334,7 +419,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -348,6 +433,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Lark
@@ -476,7 +564,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actor (Play) | Boris Karloff | nominated |
+| 1956 | Actress (Play) | Julie Harris | won |
+| 1956 | Costume Designer | Alvin Colt | nominated |
+| 1956 | Director [Play or Musical] | Joseph Anthony | nominated |
+| 1956 | Scenic Designer | Jo Mielziner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -493,7 +591,7 @@ Essentially a play within a play, Joan reenacts key moments of her life througho
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -501,3 +599,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lark (play)](https://en.wikipedia.org/wiki/The_Lark_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

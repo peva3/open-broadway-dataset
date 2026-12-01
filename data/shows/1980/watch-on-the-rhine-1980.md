@@ -169,7 +169,22 @@ wikipedia:
   summary: "Watch on the Rhine is a 1941 American play by Lillian Hellman.  In an essay on World War II, a contributor to The Companion to Southern Literature (2002) wrote that the play's \"peculiar combination of drawing-room comedy in a genteel southern home with sinister corruption of the Nazi regime in Europe made for a unique and powerful drama, one strong enough to win the  New York Drama Critics' Circle Award.\""
   plot: "It is 1940, in late spring. For the past 17 years, the German-born engineer Kurt Mueller and Sara, his American wife of 20 years, have lived modestly in Europe and raised three children. He has been deeply involved in anti-Fascist activities in Spain and Germany. The Muellers and their children Joshua, Babette, and Bodo are visiting Sara's wealthy relatives, the Farrellys, her brother David, and mother Fanny, in Washington, D.C. Sara tells the Farrellys she and her family hope to live peacefully in the U.S.\nThe Farrellys have another houseguest, Teck de Brancovis, an impoverished Romanian count \"with good manners and odious character\" who has been conspiring with the Germans while living in Washington. He searches the Muellers' bedroom and in a locked suitcase discovers a gun and $23,000 intended to finance underground operations in Germany.\nThe Muellers learn that Max Freidank, a member of the resistance, has been arrested in Germany. Because Freidank once rescued Kurt from the Gestapo, Kurt plans to return to Germany to assist Max and those arrested with him.\nTeck threatens to expose Kurt's plans to the Nazis unless they pay him $10,000 to keep silent. Kurt kills Teck. David and Fanny agree to help him escape capture by the American police. The play ends with Kurt saying goodbye to his wife and children and voicing his hope that they'll all be reunited someday in a freer, better Germany."
   awards_text: "In April 1941, Watch on the Rhine received the New York Drama Critics' Circle Award for the Best American Play of the season."
-awards: []
+awards:
+  - id: "tony-1980-actor-featured-role-play-02"
+    award: "tony"
+    year: 1980
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "Watch on the Rhine"
+    production_ids:
+      - "bway-323605"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -184,7 +199,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -198,6 +213,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Watch on the Rhine
@@ -302,7 +320,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actor (Featured Role – Play) | George Hearn | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -322,7 +346,7 @@ Teck threatens to expose Kurt's plans to the Nazis unless they pay him $10,000 t
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -330,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Watch on the Rhine (play)](https://en.wikipedia.org/wiki/Watch_on_the_Rhine_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

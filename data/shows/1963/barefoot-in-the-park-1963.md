@@ -138,7 +138,67 @@ wikipedia:
   summary: "Barefoot in the Park is a romantic comedy stage play by Neil Simon. The play premiered on Broadway in 1963, starring Robert Redford and Elizabeth Ashley. It was made into a film in 1967, which starred Redford and Jane Fonda."
   plot: "Corie and Paul Bratter are a newlywed couple. For their first home, they live in an apartment on the top floor of a brownstone in New York City. Corie is optimistic about their future together, while Paul, the more anxious and grounded half of the couple, worries about the various flaws in the apartment, such as a hole in the skylight, their leaky closet, and the lack of a bathtub. Shortly after moving in, Corie attempts to set her mother up with their eccentric neighbor Mr. Velasco. During the course of four days, the couple learns to live together while facing the usual daily ups-and-downs. Corie wants Paul to become more easy-going: for example, to run \"barefoot in the park\"."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actress-play-01"
+    award: "tony"
+    year: 1964
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Elizabeth Ashley"
+    recipient_type: "person"
+    person_id: "29488"
+    productions:
+      - "Barefoot in the Park"
+    production_ids:
+      - "bway-11535"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-director-play-00"
+    award: "tony"
+    year: 1964
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Barefoot in the Park"
+    production_ids:
+      - "bway-11535"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-play-02"
+    award: "tony"
+    year: 1964
+    category: "Play"
+    result: "nominated"
+    recipient: "Barefoot in the Park"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Barefoot in the Park"
+    production_ids:
+      - "bway-11535"
+    note: "by Neil Simon. Produced by Saint-Subber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-producer-play-03"
+    award: "tony"
+    year: 1964
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "Saint-Subber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Barefoot in the Park"
+    production_ids:
+      - "bway-11535"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -154,7 +214,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -168,6 +228,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Barefoot in the Park
@@ -267,7 +330,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actress (Play) | Elizabeth Ashley | nominated |
+| 1964 | Director (Play) | Mike Nichols | won |
+| 1964 | Play | Barefoot in the Park | nominated |
+| 1964 | Producer (Play) | Saint-Subber | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -285,7 +357,7 @@ Corie and Paul Bratter are a newlywed couple. For their first home, they live in
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -293,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barefoot in the Park](https://en.wikipedia.org/wiki/Barefoot_in_the_Park) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

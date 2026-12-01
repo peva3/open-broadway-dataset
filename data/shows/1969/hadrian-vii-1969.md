@@ -280,7 +280,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actor-play-02"
+    award: "tony"
+    year: 1969
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Alec McCowen"
+    recipient_type: "person"
+    person_id: "2395"
+    productions:
+      - "Hadrian VII"
+    production_ids:
+      - "bway-323200"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-actor-featured-role-play-03"
+    award: "tony"
+    year: 1969
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Louis Zorich"
+    recipient_type: "person"
+    person_id: "69312"
+    productions:
+      - "Hadrian VII"
+    production_ids:
+      - "bway-323200"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-costume-designer-02"
+    award: "tony"
+    year: 1969
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Robert Fletcher"
+    recipient_type: "person"
+    person_id: "94108"
+    productions:
+      - "Hadrian VII"
+    production_ids:
+      - "bway-323200"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-director-play-00"
+    award: "tony"
+    year: 1969
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Peter Dews"
+    recipient_type: "person"
+    person_id: "89109"
+    productions:
+      - "Hadrian VII"
+    production_ids:
+      - "bway-323200"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-play-01"
+    award: "tony"
+    year: 1969
+    category: "Play"
+    result: "nominated"
+    recipient: "Hadrian VII"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hadrian VII"
+    production_ids:
+      - "bway-323200"
+    note: "by Peter Luke. Produced by Lester Osterman Productions, Bill Freedman, and Charles Kasher"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -297,7 +372,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -306,6 +381,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hadrian VII
@@ -422,7 +500,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actor (Play) | Alec McCowen | nominated |
+| 1969 | Actor (Featured Role – Play) | Louis Zorich | nominated |
+| 1969 | Costume Designer | Robert Fletcher | nominated |
+| 1969 | Director (Play) | Peter Dews | won |
+| 1969 | Play | Hadrian VII | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -440,10 +528,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

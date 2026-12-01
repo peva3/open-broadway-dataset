@@ -1018,7 +1018,142 @@ wikipedia:
   summary: "La Cage aux Folles (French pronunciation: [la kaʒ o fɔl]) is a musical with music and lyrics by Jerry Herman and a book by Harvey Fierstein.\nBased on the 1973 French play of the same name, the show tells the story of a gay couple, Georges, the manager of a Saint-Tropez nightclub featuring drag entertainment, and Albin, his romantic partner and star attraction; farcical adventures ensue when household dynamics intersect with an ultra-conservative politician. \nOpening on Broadway in 1983, La Cage broke barriers for gay representation by becoming the first hit Broadway musical centered on a homosexual relationship. The show's act one finale \"I Am What I Am\" received praise as a \"gay anthem\" and has been widely recorded.\nThe original production ran for more than four years (1,761 performances), and won six Tony Awards, including Best Musical, Best Score, and Best Book.\nThe success of the musical spawned a West End (London) production and several international runs. Subsequent revivals have garnered considerable success, winning the Tony Award for Best Revival of a Musical in both 2005 and 2010, as well as the Olivier Award for Best Musical Revival in 2009."
   plot: "Georges, the master of ceremonies, welcomes the audience to his St. Tropez drag nightclub, \"La Cage aux Folles\". The chorus line known as Les Cagelles appear and introduce themselves to the audience (\"We Are What We Are\"). Georges and his spouse, Albin, have lived happily together for many years in an apartment above La Cage with their \"maid\" Jacob. Albin is a drag queen and the star performer of La Cage aux Folles under the alias of \"Zaza\".\nAs Albin prepares to perform (\"[A Little More] Mascara\"), Georges' 24-year-old son Jean-Michel (the offspring of a confused, youthful liaison with a woman named Sybil) arrives home with the news that he is engaged to Anne Dindon. Georges is reluctant to approve of Jean-Michel's engagement, but Jean-Michel assures his father that he is in love with Anne (\"With Anne on My Arm\"). Unfortunately, her father is head of the \"Tradition, Family and Morality Party\", whose stated goal is to close the local drag clubs. Anne's parents want to meet their daughter's future in-laws. Jean-Michel has lied to his fiancée, describing Georges as a retired diplomat. Jean-Michel pleads with Georges to tell Albin to absent himself (and his flamboyant behaviors) for the visit - and for Georges to redecorate the apartment in a more subdued fashion. Jean-Michel also asks Georges to invite Sybil, who has barely seen him since his birth, to dinner in Albin's stead. Albin returns from the show to greet his son when Georges suggests that they take a walk (\"With You on My Arm\").\nGeorges takes Albin to the Promenade Café, owned by Monsieur and Madame Renaud, where he attempts to soften Albin's emotions before telling him of Jean-Michel's request (\"Song on the Sand\"). Before Georges can break the news to him, Albin suggests that they hurry back to La Cage to make it in time for the next show. They arrive in time and Albin takes the stage once more as Zaza (\"La Cage aux Folles\"). While Albin is performing, Georges and Jean-Michel quickly redecorate the house. While Albin is changing for his next number, he notices the two carrying his gowns and demands to know what is going on. Georges finally tells Albin of Jean-Michel's plan and expects Albin to explode with fury, but he remains silent. Albin then re-joins Les Cagelles onstage, tells them to leave, and begins to sing alone in defiance of Jean-Michel, stating that he is proud of who he is and refuses to change for anyone (\"I Am What I Am\"). He throws his wig at Georges and departs in a huff.\n\nThe next morning, Georges finds Albin at the Promenade Café after his abrupt departure and apologizes (\"Song on the Sand [Reprise]\"). He then suggests to Albin that he dress up for dinner as macho \"Uncle Al\". Albin is still upset, but reluctantly agrees to act like a heterosexual for Jean-Michel. With the help of Monsieur and Madame Renaud, Georges successfully teaches Albin to abandon his flamboyancy (\"Masculinity\"). Back at the chastely redesigned apartment, Georges shows \"Uncle Al\" to Jean-Michel. Jean-Michel doesn't like the idea and expresses his dislike for Albin's lifestyle. Georges angrily reminds Jean-Michel of how good of a \"mother\" Albin has been to him (\"Look Over There\"). They then receive a telegram that Jean-Michel's mother Sybil is not coming and Anne's parents arrive (\"Dishes [Cocktail Counterpoint]\"). Hoping to save the day, Albin appears as Jean-Michel's buxom, forty-year-old mother, in pearls and sensible shoes. The nervous Jacob burns the dinner, so a trip to a local restaurant, \"Chez Jacqueline\", belonging to an old friend of Albin and Georges, is quickly arranged. No one has told Jacqueline of the situation, and she asks Albin (as Zaza) for a song, to which he hesitantly agrees (\"The Best of Times\"). Everyone in the restaurant begins to take part in the song, causing Albin to yield to the frenzy of performance and tear off his wig at the song's climax, revealing his true identity.\nBack at the apartment, the Dindons plead with their daughter to abandon her …"
   awards_text: "La Cage became the first musical to twice win the Tony for Best Revival, in addition to its original Best Musical Tony: a triumph for all its Broadway productions. The show has garnered five nominations for Tony Award for Best Actor in a Musical from its three Broadway productions, twice for actors in the role of Georges and three times for those in the role of Albin; winning the award twice, both for actors playing Albin."
-awards: []
+awards:
+  - id: "tony-1984-actor-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actor-musical-01"
+    award: "tony"
+    year: 1984
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Gene Barry"
+    recipient_type: "person"
+    person_id: "37898"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-book-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: "by Harvey Fierstein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-choreographer-03"
+    award: "tony"
+    year: 1984
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Scott Salmon"
+    recipient_type: "person"
+    person_id: "99052"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-costume-designer-00"
+    award: "tony"
+    year: 1984
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-director-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Arthur Laurents"
+    recipient_type: "person"
+    person_id: "7134"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-lighting-designer-02"
+    award: "tony"
+    year: 1984
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Musical"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: "Produced by Allan Carr, Kenneth D. Greenblatt, Marvin A. Krauss, Stewart F. Lane, James M. Nederlander, Martin Richards, Barry Brown, and Fritz Holt"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-original-musical-score-00"
+    award: "tony"
+    year: 1984
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: "Music and lyrics by Jerry Herman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1031,7 +1166,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1048,6 +1183,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # La Cage aux Folles
@@ -1215,7 +1353,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Musical) | George Hearn | won |
+| 1984 | Actor (Musical) | Gene Barry | nominated |
+| 1984 | Book (Musical) | La Cage aux Folles | won |
+| 1984 | Choreographer | Scott Salmon | nominated |
+| 1984 | Costume Designer | Theoni V. Aldredge | won |
+| 1984 | Director (Musical) | Arthur Laurents | won |
+| 1984 | Lighting Designer | Jules Fisher | nominated |
+| 1984 | Musical | La Cage aux Folles | won |
+| 1984 | Original Musical Score | La Cage aux Folles | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1236,7 +1388,7 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1245,3 +1397,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

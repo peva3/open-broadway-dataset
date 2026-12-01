@@ -387,7 +387,67 @@ wikipedia:
   summary: "Pacific Overtures is a musical with music and lyrics by Stephen Sondheim, and a book by John Weidman, with \"additional material by\" Hugh Wheeler.\nSet in nineteenth-century Japan, it tells the story of the country's westernization starting in 1853, when American ships forcibly opened it to the rest of the world. The story is told from the point of view of the Japanese, and focuses in particular on the lives of two friends who are caught in the change.\nSondheim wrote the score in a quasi-Japanese musical style of parallel 4ths and no leading-tone. He did not use the pentatonic scale; the 4th degree of the major scale is represented from the opening number through the finale, as Sondheim found just five pitches too limiting. The music contrasts Japanese contemplation (\"There Is No Other Way\") with Western ingenuousness (\"Please Hello\"), while over the course of the 127 years Western harmonies, tonality, and even lyrics are infused into the score. The score is generally considered to be one of Sondheim's most ambitious and sophisticated efforts.\nThe original Broadway production of Pacific Overtures in 1976 was staged in Kabuki theatre form, with men playing women's parts and set …"
   plot: "Act I\nConceived as a Japanese playwright's version of an American musical about American influences on Japan, Pacific Overtures opens in July 1853. As traditional Japanese music plays, the Reciter is revealed on stage. Since foreigners were expelled from the island empire two hundred and fifty years previously, explains the Reciter, elsewhere wars are fought and machines are rumbling, but in Nippon they paint screens, plant rice, exchange bows, and enjoy peace and serenity, and there has been nothing to threaten the changeless cycle of their days (\"The Advantages of Floating in the Middle of the Sea\"). However, unknown to the Nipponese, President Millard Fillmore, determined to open up trade with Japan, has sent Commodore Matthew C. Perry and a fleet of four warships across the Pacific.\nTo the consternation of Lord Abe and the Shogun's other Councillors, the stirrings of trouble begin with the appearance of Manjiro, a fisherman who had been lost at sea and rescued by Americans. He has returned to Japan and now attempts to warn the authorities of the approaching warships, but is instead arrested for consorting with foreigners. A minor samurai, Kayama Yezaemon, is appointed Prefect of Police at Uraga to drive the Americans away - news which leaves his wife Tamate grief-stricken, since Kayama will certainly fail and both will then have to commit seppuku. As he leaves, she expresses her feelings in dance as two Observers describe the scene and sing her thoughts and words (\"There Is No Other Way\"). As a Fisherman, a Thief, and other locals relate the sight of the \"Four Black Dragons\" roaring through the sea, an extravagant Oriental caricature of the USS Powhatan pulls into harbor. Kayama is sent out in a boat to meet with the Americans but he is laughed at and rejected as not being important enough. He enlists the aid of Manjiro, the only man in Japan who has dealt with Americans; disguised as a great lord and speaking arrogantly, Manjiro is able to get an answer from them: Commodore Perry must meet the Shogun within six days or else he will shell the city. Facing this ultimatum, the Shogun refuses to commit himself to an answer and takes to his bed. Exasperated by his indecision and continued procrastination, his Mother, with elaborate courtesy, slowly poisons him. (\"Chrysanthemum Tea\").\nKayama devises a plan by which the Americans can be received without technically setting foot on Japanese soil, thanks to a covering of tatami mats and a raised Treaty House in a small cove in Kanagawa, for which he is made Governor of Uraga. He and Manjiro set off for Uraga, forging a bond of friendship through the exchange of \"Poems\". Kayama has saved Japan, but it is too late to save Tamate: when Kayama arrives at his home, he finds that she is dead, having committed seppuku after having received no news of Kayama for many days. Already events are moving beyond the control of the old order: the two men pass a Madam instructing her inexperienced Oiran girls in the art of seduction as they prepare for the arrival of the foreign devils (\"Welcome to Kanagawa\").\nCommodore Perry and his men disembark and, on their \"March to the Treaty House\", demonstrate their goodwill by offering such gifts as two bags of Irish potatoes and a copy of Owen's \"Geology of Minnesota\", gifts that make the Nipponese reciprocal gifts seem insignificant. The negotiations themselves are observed through the memories of three who were there: a warrior hidden beneath the floor of the Treaty House who could hear the debates, a young boy who could see the action from his perch in the tree outside, and the boy as an old man recalling that without \"Someone In a Tree\", a silent watcher, history is incomplete. Initially, it seems as if Kayama and the Nipponese have won; the Americans depart in peace. But the barbarian figure of Commodore Perry leaps out to perform a traditional Kabuki \"Lion Dance\", which ends as a strutting, triumphalist, all-American cakewalk.\n\nAct II\nThe child …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-costume-design-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Junko Koshino"
+    recipient_type: "person"
+    person_id: "61546"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6485"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-orchestrations-02"
+    award: "tony"
+    year: 2005
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6485"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-revival-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Pacific Overtures"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6485"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy, Gorgeous Entertainment"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Rumi Matsui"
+    recipient_type: "person"
+    person_id: "96861"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6485"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -399,7 +459,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -416,6 +476,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Pacific Overtures
@@ -576,7 +639,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Costume Design (Musical) | Junko Koshino | nominated |
+| 2005 | Orchestrations | Jonathan Tunick | nominated |
+| 2005 | Revival (Musical) | Pacific Overtures | nominated |
+| 2005 | Scenic Design (Musical) | Rumi Matsui | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -598,7 +670,7 @@ The child …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -607,3 +679,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pacific Overtures](https://en.wikipedia.org/wiki/Pacific_Overtures) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

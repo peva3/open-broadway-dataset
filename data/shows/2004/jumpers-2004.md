@@ -338,7 +338,67 @@ wikipedia:
   summary: "Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores and satirises the field of academic philosophy by likening it to a less-than-skilful competitive gymnastics display. Jumpers raises questions such as \"What do we know?\" and \"Where do values come from?\" It is set in an alternative reality in which some British astronauts have landed on the Moon and \"Radical Liberals\" (read pragmatists and relativists) have taken over the British government (the play seems to suggest that pragmatists and relativists would be immoral since Archie says that murder is not wrong, merely \"antisocial\"). It was inspired by the notion that a crewed Moon landing would ruin the Moon as a poetic trope and possibly lead to a collapse of moral values. It has been said that Jumpers is \"a play often dismissed as too clever by half\", but a number of other writers have listed it among Stoppard's highest achievements."
   plot: "A significant element of the play is George's unavailing efforts to define 'Good' and other philosophical abstractions in which he demonstrates his foolishness and lack of connection with the real world.\nThe bathetic climax comes when George, firing an arrow to demonstrate Zeno's paradox, accidentally shoots dead a pet hare that he uses to model the fable of The Hare and the Tortoise. Blinded by grief, he steps on and crushes the tortoise, which forms the other part of the demonstration.\nThe British Moon landing parodies the 1910–1913 Terra Nova expedition to the South Pole led by Robert Falcon Scott since the astronauts, rather than dying together, turn on one another in adversity."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actor-play-01"
+    award: "tony"
+    year: 2004
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Simon Russell Beale"
+    recipient_type: "person"
+    person_id: "100303"
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actress-featured-role-play-01"
+    award: "tony"
+    year: 2004
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Essie Davis"
+    recipient_type: "person"
+    person_id: "31712"
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-play-03"
+    award: "tony"
+    year: 2004
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "David Leveaux"
+    recipient_type: "person"
+    person_id: "21986"
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-revival-play-01"
+    award: "tony"
+    year: 2004
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Jumpers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: "Producers: Boyett Ostar Productions, Nederlander Presentations Inc., Freddy DeMann, Jean Doumanian, Stephanie McClelland, Arielle Tepper, The National Theatre of Great Britain"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -350,7 +410,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -367,6 +427,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jumpers
@@ -511,7 +574,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Play) | Simon Russell Beale | nominated |
+| 2004 | Actress (Featured Role – Play) | Essie Davis | nominated |
+| 2004 | Director (Play) | David Leveaux | nominated |
+| 2004 | Revival (Play) | Jumpers | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -528,7 +600,7 @@ The British Moon landing parodies the 1910–1913 Terra Nova expedition to the S
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -537,3 +609,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jumpers (play)](https://en.wikipedia.org/wiki/Jumpers_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -520,7 +520,32 @@ wikipedia:
   summary: "Carousel is the second musical by the team of Richard Rodgers (music) and Oscar Hammerstein II (book and lyrics). The 1945 work was adapted from Ferenc Molnár's 1909 play Liliom, transplanting its Budapest setting to the Maine coastline. The story revolves around carousel barker Billy Bigelow, whose romance with millworker Julie Jordan comes at the price of both their jobs. He participates in a robbery to provide for Julie and their unborn child; after it goes tragically wrong, he is given a chance to make things right. A secondary plot line deals with millworker Carrie Pipperidge and her romance with ambitious fisherman Enoch Snow. The show includes the songs \"If I Loved You\", \"June Is Bustin' Out All Over\" and \"You'll Never Walk Alone\". Richard Rodgers later wrote that Carousel was his favorite of all his musicals.\nFollowing the spectacular success of the first Rodgers and Hammerstein musical, Oklahoma! (1943), the pair sought to collaborate on another piece, knowing that any resulting work would be compared with Oklahoma!, most likely unfavorably. They were initially reluctant to seek the rights to Liliom; Molnár had refused permission for the work to be adapted in the past, …"
   plot: "Two young female millworkers in 1873 Maine visit the town's carousel after work. One of them, Julie Jordan, attracts the attention of the barker, Billy Bigelow (\"The Carousel Waltz\"). When Julie lets Billy put his arm around her during the ride, Mrs. Mullin, the widowed owner of the carousel, tells Julie never to return. Julie and her friend, Carrie Pipperidge, argue with Mrs. Mullin.  Billy arrives and, seeing that Mrs. Mullin is jealous, mocks her; he is fired from his job. Billy, unconcerned, invites Julie to join him for a drink. As he goes to get his belongings, Carrie presses Julie about her feelings toward him, but Julie is evasive (\"You're a Queer One, Julie Jordan\"). Carrie has a beau too, fisherman Enoch Snow (\"(When I Marry) Mister Snow\"), to whom she is newly engaged.  Billy returns for Julie as the departing Carrie warns that staying out late means the loss of Julie's job. Mr. Bascombe, owner of the mill, happens by along with a policeman, and offers to escort Julie to her home, but she refuses and is fired. Left alone, she and Billy talk about what life might be like if they were in love, but neither quite confesses to the growing attraction they feel for each other (\"If I Loved You\").\n\nOver a month passes, and preparations for the summer clambake are under way (\"June Is Bustin' Out All Over\"). Julie and Billy, now married, live at Julie's cousin Nettie's spa.  Julie confides in Carrie that Billy, frustrated over being unemployed, hit her. Carrie has happier news—she is engaged to Enoch, who enters as she discusses him (\"(When I Marry) Mister Snow (reprise))\".  Billy arrives with his ne'er-do-well whaler friend, Jigger.  Billy is openly rude to Enoch and Julie, then leaves with Jigger, followed by a distraught Julie.  Enoch tells Carrie that he expects to become rich selling herring and to have a large family, larger perhaps than Carrie is comfortable having (\"When the Children Are Asleep\").\nJigger and his shipmates, joined by Billy, then sing about life on the sea (\"Blow High, Blow Low\").  The whaler tries to recruit Billy to help with a robbery, but Billy declines, as the victim—Julie's former boss, Mr. Bascombe—might have to be killed.  Mrs. Mullin enters and tries to tempt Billy back to the carousel (and to her).  He would have to abandon Julie; a married barker cannot evoke the same sexual tension as one who is single. Billy reluctantly mulls it over as Julie arrives and the others leave.  She tells him that she is pregnant, and Billy is overwhelmed with happiness, ending all thoughts of returning to the carousel.  Once alone, Billy imagines the fun he will have with Bill Jr., until he realizes that his child might be a girl and reflects soberly that \"you've got to be a father to a girl\" (\"Soliloquy\"). Determined to provide financially for his future child, whatever the means, Billy decides to be Jigger's accomplice.\nThe whole town leaves for the clambake. Billy, who had earlier refused to go, agrees to join in, to Julie's delight, as he realizes that being seen at the clambake is integral to his and Jigger's alibi (\"Act I Finale\").\n\nEveryone reminisces about the huge meal and much fun (\"This Was a Real Nice Clambake\").  Jigger tries to seduce Carrie; Enoch walks in at the wrong moment, and declares that he is finished with her (\"Geraniums In the Winder\"), as Jigger jeers (\"There's Nothin' So Bad for a Woman\"). The girls try to comfort Carrie, but for Julie all that matters is that \"he's your feller and you love him\" (\"What's the Use of Wond'rin'?\"). Julie sees Billy trying to sneak away with Jigger and, trying to stop him, feels the knife hidden in his shirt. She begs him to give it to her, but he refuses and leaves to commit the robbery.\nAs they wait, Jigger and Billy gamble with cards. They stake their shares of the anticipated robbery spoils. Billy loses: his participation is now pointless. Unknown to Billy and Jigger, Mr. Bascombe, the intended victim, has already deposited the mill's money.  The …"
   awards_text: "Note: The Tony Awards were not established until 1947, and so Carousel was not eligible to win any Tonys for the original Broadway production."
-awards: []
+awards:
+  - id: "tony-1958-scenic-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Brigadoon"
+      - "Carousel"
+      - "Jamaica"
+      - "Nude with Violin"
+      - "Time Remembered"
+      - "West Side Story"
+    production_ids:
+      - "bway-3690"
+      - "bway-3874"
+      - "bway-5292"
+      - "bway-322950"
+      - "bway-322949"
+      - "bway-7785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -535,7 +560,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -549,6 +574,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Carousel
@@ -701,7 +729,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Scenic Designer | Oliver Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -725,7 +759,7 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -733,3 +767,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

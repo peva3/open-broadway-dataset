@@ -519,7 +519,112 @@ wikipedia:
   summary: "The Prom is a musical with music by Matthew Sklar, lyrics by Chad Beguelin, and a book by Bob Martin and Beguelin, based on an original concept by Jack Viertel. The musical follows four Broadway actors lamenting their days of fame, as they travel to the conservative town of Edgewater, Indiana, to help a lesbian student banned from bringing her girlfriend to high school prom.\nThe musical had a tryout at the Alliance Theatre in Atlanta, Georgia, in 2016 and premiered on Broadway at the Longacre Theatre in October 2018.\nA film adaptation, starring Meryl Streep and James Corden, and produced/directed by Ryan Murphy, was released on Netflix on December 11, 2020."
   plot: "Eleanor!: The Eleanor Roosevelt Story is celebrating its opening night on Broadway with its lead cast members Dee Dee Allen and Barry Glickman (\"Changing Lives\"). The musical is bashed by The New York Times because Dee Dee and Barry are self-absorbed narcissists who do not understand their characters, and the show closes the same night. To improve their image, the actors decide to take up \"a cause\" that will make them appear selfless. They team up with two other washed-up actors — Trent Oliver, a Juilliard School graduate down on his luck who has just been cast in the non-Equity tour of Godspell, and Angie Dickinson, a life-long chorus girl who just quit after 20 years in the musical Chicago. Searching on Twitter, they find Emma, an Indiana teenager whose prom has been cancelled because she wanted to bring her girlfriend as her date. Seizing the opportunity, the actors decide to go to Indiana to help (\"Changing Lives (Reprise)\").\nIn Indiana, Emma faces bullying, but she reminds herself that not everyone is this cruel (\"Just Breathe\"). Mr. Hawkins, the school principal and Emma's ally, informs her that he has spoken to the state attorney general in hopes of reinstating the prom. The school holds a meeting with the homophobic PTA, but just as Emma and Mr. Hawkins begin to make progress, Dee Dee, Barry, Angie, and Trent barge in with protest signs in support of Emma. Dee Dee reminds everyone what a good person she is for doing this while claiming that this isn't about herself, humiliating Emma(\"It's Not About Me\"). \nAfter the meeting, it is revealed that the girl Emma wants to take to prom is Alyssa, a popular but closeted student and the daughter of Mrs. Greene, the head of the PTA. The two argue as Alyssa blames Emma for all the publicity around the prom but Emma reassures her that she didn't want this and just wants to be with her (\"Dance with You\"). The actors attempt to hold a rally to inspire action for Emma but can only book the halftime show at a monster truck rally. They perform alongside the non-Equity tour cast of Godspell (\"The Acceptance Song\"). Their performance is unsuccessful as the crowd boos them offstage.\nThe attorney general orders the PTA to organize a new prom. Emma thanks the actors, and Mr. Hawkins and Dee Dee go to Applebee's to celebrate, while students begin to \"prompose\" to each other. Emma invites Alyssa to the prom, and she agrees, promising to come out to be with her (\"You Happened\"). At Applebee's, Mr. Hawkins, a huge fan of Dee Dee's, tells her how much she inspires him (\"We Look to You\"). \nBarry helps Emma get ready for the prom and reveals he didn't have the opportunity to go to prom either after running away from home. Meanwhile, across town, other teens prepare for the prom (\"Tonight Belongs to You\"). As Emma waits outside the gym, she asks Barry to walk her in because she is nervous. As they enter, they realize that the school gym is empty. Mr. Hawkins, who is inside desperately trying to resolve the issue, reveals that the PTA lied to him and have secretly moved the prom across town. Dee Dee panics that the fake prom will be bad press for her, which angers Mr. Hawkins as he realizes Dee Dee's true intentions. Emma calls Alyssa who tells her she knew nothing about the other prom. Emma asks her to come and be with her, but she refuses to come out. Devastated, Emma runs out of the gym, asking all the actors to just go home.\n\nFollowing the fake prom, the media frenzy around the whole event increases. The actors encourage Emma to step up and become the face of the story, but she is too scared. Angie encourages her with a quick lesson about \"zazz\", which she complements with a story about Bob Fosse and the original production of Chicago (\"Zazz\"). Dee Dee returns to talk to Mr. Hawkins, who berates her for being so self-centered. She performs his favorite song to make it up to him and vows to begin thinking of others (\"The Lady's Improving\"). Trent decides that he may be able to change the minds …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-musical-03"
+    award: "tony"
+    year: 2019
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "The Prom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-book-of-a-musical-04"
+    award: "tony"
+    year: 2019
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "The Prom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-original-score-music-and-or-lyrics-written-for-the-theatre-03"
+    award: "tony"
+    year: 2019
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "The Prom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: "Lyrics: Chad Beguelin; Music: Matthew Sklar"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Caitlin Kinnunen"
+    recipient_type: "person"
+    person_id: "13976"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-musical-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-direction-of-a-musical-04"
+    award: "tony"
+    year: 2019
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -531,7 +636,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -548,6 +653,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Prom
@@ -689,7 +797,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Musical | The Prom | nominated |
+| 2019 | Best Book of a Musical | The Prom | nominated |
+| 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | The Prom | nominated |
+| 2019 | Best Performance by an Actor in a Leading Role in a Musical | Brooks Ashmanskas | nominated |
+| 2019 | Best Performance by an Actress in a Leading Role in a Musical | Caitlin Kinnunen | nominated |
+| 2019 | Best Performance by an Actress in a Leading Role in a Musical | Beth Leavel | nominated |
+| 2019 | Best Direction of a Musical | Casey Nicholaw | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -710,7 +830,7 @@ Following the fake prom, the media frenzy around the whole event increases. The 
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -719,3 +839,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Prom (musical)](https://en.wikipedia.org/wiki/The_Prom_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

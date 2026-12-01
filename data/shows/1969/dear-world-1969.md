@@ -417,7 +417,37 @@ wikipedia:
   summary: "Dear World is a musical with music and lyrics by Jerry Herman and book by Jerome Lawrence and Robert E. Lee. With its opening, Herman became the first composer-lyricist in history to have three productions running simultaneously on Broadway. It starred Angela Lansbury, who won the Tony Award for Leading Actress in a Musical in 1969 for her performance as the Countess Aurelia. \nBased on The Madwoman of Chaillot by French dramatist Jean Giraudoux, as adapted by Maurice Valency, the plot follows the eccentric Countess Aurelia and her struggles against the straitlaced authority figures in her life. She and her Chaillot cohort defend their Parisian neighborhood against scheming and corrupt developers. The forces of idealism, love, and poetry win over those of greed, materialism, and science."
   plot: "A corporation has discovered oil under the streets of Paris, directly under a bistro. The Countess Aurelia (known as The Madwoman of Chaillot) lives in the bistro's basement, driven mad because of a lost lover and reminiscing about her past. When the corporation decides to blow up the bistro to get the oil, a young executive, Julian, helps to foil the plan because he has fallen in love with Nina, the bistro's waitress. Aurelia lures the corporation executives to the underground in the sewer system."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actress-musical-00"
+    award: "tony"
+    year: 1969
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Dear World"
+    production_ids:
+      - "bway-4205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-scenic-designer-03"
+    award: "tony"
+    year: 1969
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Dear World"
+    production_ids:
+      - "bway-4205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -432,7 +462,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -446,6 +476,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dear World
@@ -602,7 +635,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actress (Musical) | Angela Lansbury | won |
+| 1969 | Scenic Designer | Oliver Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -619,7 +659,7 @@ A corporation has discovered oil under the streets of Paris, directly under a bi
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -627,3 +667,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear World](https://en.wikipedia.org/wiki/Dear_World) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -500,7 +500,157 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Death Becomes Her"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-book-of-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Death Becomes Her"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-original-score-music-and-or-lyrics-written-for-the-theatre-02"
+    award: "tony"
+    year: 2025
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "Death Becomes Her"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: "Music & Lyrics: Julia Mattison and Noel Carey"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actress-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Megan Hilty"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actress-in-a-leading-role-in-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Jennifer Simard"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-scenic-design-of-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-costume-design-of-a-musical-00"
+    award: "tony"
+    year: 2025
+    category: "Best Costume Design of a Musical"
+    result: "won"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-lighting-design-of-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-direction-of-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-choreography-03"
+    award: "tony"
+    year: 2025
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -522,7 +672,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -534,6 +684,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Death Becomes Her
@@ -612,7 +765,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Musical | Death Becomes Her | nominated |
+| 2025 | Best Book of a Musical | Death Becomes Her | nominated |
+| 2025 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Death Becomes Her | nominated |
+| 2025 | Best Performance by an Actress in a Leading Role in a Musical | Megan Hilty | nominated |
+| 2025 | Best Performance by an Actress in a Leading Role in a Musical | Jennifer Simard | nominated |
+| 2025 | Best Scenic Design of a Musical | Derek McLane | nominated |
+| 2025 | Best Costume Design of a Musical | Paul Tazewell | won |
+| 2025 | Best Lighting Design of a Musical | Justin Townsend | nominated |
+| 2025 | Best Direction of a Musical | Christopher Gattelli | nominated |
+| 2025 | Best Choreography | Christopher Gattelli | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -632,7 +800,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -642,3 +810,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

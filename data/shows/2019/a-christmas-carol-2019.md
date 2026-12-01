@@ -244,7 +244,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-original-score-music-and-or-lyrics-written-for-the-theatre-00"
+    award: "tony"
+    year: 2020
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "won"
+    recipient: "A Christmas Carol (2019)"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Carol (2019)"
+    production_ids:
+      - "bway-333302"
+    note: "Music: Christopher Nightingale"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Play"
+    result: "won"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "A Christmas Carol (2019)"
+    production_ids:
+      - "bway-333302"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-costume-design-of-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Costume Design of a Play"
+    result: "won"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "A Christmas Carol (2019)"
+    production_ids:
+      - "bway-333302"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Play"
+    result: "won"
+    recipient: "Hugh Vanstone"
+    recipient_type: "person"
+    person_id: "47745"
+    productions:
+      - "A Christmas Carol (2019)"
+    production_ids:
+      - "bway-333302"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Play"
+    result: "won"
+    recipient: "Simon Baker"
+    recipient_type: "person"
+    person_id: "100271"
+    productions:
+      - "A Christmas Carol (2019)"
+    production_ids:
+      - "bway-333302"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -259,7 +334,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -271,6 +346,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Christmas Carol
@@ -379,7 +457,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | A Christmas Carol (2019) | won |
+| 2020 | Best Scenic Design of a Play | Rob Howell | won |
+| 2020 | Best Costume Design of a Play | Rob Howell | won |
+| 2020 | Best Lighting Design of a Play | Hugh Vanstone | won |
+| 2020 | Best Sound Design of a Play | Simon Baker | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -396,7 +484,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -404,3 +492,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

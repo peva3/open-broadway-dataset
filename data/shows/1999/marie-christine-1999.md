@@ -439,7 +439,82 @@ wikipedia:
   summary: "Marie Christine is a musical with music, lyrics, and book by Michael John LaChiusa. It opened on Broadway in 1999. While loosely based on the Greek play Medea, it is set in the 1890s, in New Orleans and Chicago, and draws heavily on the biographies of (and the mythology about) a historical mother and daughter, both named Marie Laveau, who were famous practitioners of voodoo."
   plot: "Prelude (A Prison)\nIn New Orleans in 1899, Marie Christine, a racially mixed woman, is in prison without a trial to face death. The prisoners ask her to tell her story (\"Before the Morning\"). Three of the prisoners, acting as a Greek chorus, follow her as she tells of her mother, also named Marie Christine, who was a practitioner of voodoo magic and used it to help people who believed in the craft (\"Mamzell' Marie\"). Her mother warned her that although they know magic, they are still human and can make great mistakes (\"Ton Grandpère est le Soleil (Your Grandfather Is the Sun)\")\n\nAct I (1894)\nIn 1894, Marie meets Dante Keyes at Blue Rose Park on Lake Pontchartrain, just outside of New Orleans (\"Beautiful\"). She is instantly drawn to him, although he is a white sea captain who, while charming, is often rude (\"In An Instant\").\nMarie tells him of her two brothers, Jean and Paris, who are her caretakers since both her parents are dead. Their mother is held in low esteem in the brothers' eyes, due to her use of magic, which they disapprove of. Their white father left their mother and had Paris and Jean work as his servants, which made them quite wealthy. The brothers also have care of the dowry left to Marie, and they want her to marry a man worthy of her. Marie feels trapped by them. Jean is having a party later in the month to celebrate his engagement to Beatrice, a woman of class and stature befitting a man of his social standing. Both brothers are leaving for a month to resolve other matters. After they leave, Marie confides in her maid, Lisette, that women can control men if they know how (\"Way Back to Paradise\").\nMarie is increasingly enthralled by Dante (\"When You Look At a Man\"), who arrogantly tells of his skills as a sea captain (\"The Storm\"). His ship being driven off course by a storm, its cargo of fruit has spoiled due to the time lost. He is trying to get the money he and his crew are owed, and Marie offers to get it for him. She reveals her magic and how, like her mother, she helps those who ask her for her services (\"C'est L'Amour\" / \"To Find a Lover\"). Dante is skeptical of magic, and tells her of his travels (\"Nothing Beats Chicago\"). Marie has never left New Orleans and wishes to explore the world. In a rare moment of vulnerability, Dante reveals the loneliness of life at sea, although when he is on land, he hears the ocean calling to him (\"Ocean Is Different\"). To cover up his inner feelings, Dante tells Marie of his sexual exploits, and as they dance, he seduces her and they make love in the park (\"Danced With a Girl\").  Lisette attempts to find Marie (\"Tout Mi Mi\") and Marie realizes that Dante could be her means of escaping her confining life. An apparition of her mother warns her of the dangers of giving into her passions (\"Miracles and Mysteries\"). Lisette discovers Marie and Dante together (\"Tout Mi Mi (Reprise)\") and Marie sharply orders her away. Marie invites Dante to live in her guest house while her brothers are away, and Dante reveals that he can no longer hear the ocean calling to him, as he has fallen in love with Marie (\"I Don't Hear the Ocean\").\nA month later, Marie's servants gossip in code about Dante (\"Bird Inside the House\"). Paris and Jean return home and confront Marie about Dante. The town is abuzz with the scandal, and they implore her to send him away. She refuses, and Paris harshly reminds her of how their own father forced them to be servants. Paris leaves, and, alone with Marie, Jean pleads with his sister (\"All Eyes Look Upon You\"). She agrees to his wishes and rushes out.\nLisette walks in on the servants gossiping about Dante's imminent departure and Marie's newly-discovered pregnancy. As the servants leave, Dante corners Lisette and attempts to seduce her (\"Danced With a Girl (Reprise)\"). As Lisette, attempting to foil Dante's advances, reveals (in French) Marie's pregnancy, Marie walks in, commands Lisette to leave, and tells Dante (who, not understanding French, still does not …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-actress-musical-04"
+    award: "tony"
+    year: 2000
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Marie Christine"
+    production_ids:
+      - "bway-5880"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-book-musical-02"
+    award: "tony"
+    year: 2000
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Michael John LaChiusa"
+    recipient_type: "person"
+    person_id: "78818"
+    productions:
+      - "Marie Christine"
+    production_ids:
+      - "bway-5880"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-lighting-designer-02"
+    award: "tony"
+    year: 2000
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher & Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Marie Christine"
+    production_ids:
+      - "bway-5880"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-orchestrations-02"
+    award: "tony"
+    year: 2000
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Marie Christine"
+    production_ids:
+      - "bway-5880"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-original-musical-score-02"
+    award: "tony"
+    year: 2000
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Marie Christine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Marie Christine"
+    production_ids:
+      - "bway-5880"
+    note: "Music and lyrics by Michael John LaChiusa"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -451,7 +526,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -468,6 +543,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Marie Christine
@@ -626,7 +704,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actress (Musical) | Audra McDonald | nominated |
+| 2000 | Book (Musical) | Michael John LaChiusa | nominated |
+| 2000 | Lighting Designer | Jules Fisher & Peggy Eisenhauer | nominated |
+| 2000 | Orchestrations | Jonathan Tunick | nominated |
+| 2000 | Original Musical Score | Marie Christine | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -649,7 +737,7 @@ Lisette walks in on the servants gossiping about Dante's imminent departure and 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -658,3 +746,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marie Christine](https://en.wikipedia.org/wiki/Marie_Christine) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

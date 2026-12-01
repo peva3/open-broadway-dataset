@@ -415,7 +415,22 @@ wikipedia:
   summary: "The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. It debuted on October 16, 1939, at the Music Box Theatre in New York City, where it ran until 1941, closing after 739 performances. It then enjoyed a number of New York and London revivals. The first London production was staged at The Savoy Theatre starring Robert Morley and Coral Browne."
   plot: "The play is set in the small town of Mesalia, Ohio in the weeks leading to Christmas in the late 1930s. The famously outlandish New York City radio wit Sheridan Whiteside ('Sherry' to his friends) is invited to dine at the house of the well-to-do factory owner Ernest W. Stanley and his family. But before Whiteside can enter the house, he slips on a patch of ice outside the Stanleys' front door and injures his hip. Confined to the Stanleys' home, Whiteside is looked after by several professionals: Dr. Bradley, the absent-minded town physician, Miss Preen, his frantic nurse, and Maggie Cutler, his faithful secretary.\nConfined to the house for a month, Whiteside drives his hosts mad by viciously insulting them, monopolizing their house and staff, running up large phone bills, and receiving many bizarre guests, including paroled convicts, and the eccentric Professor Metz, who brings him a glass-encased cockroach colony.  Although he earns the intense dislike of Mr. Stanley, Whiteside manages to befriend his adult children, June and Richard, as well as his wildly eccentric older sister, Harriet Stanley.\nHe also befriends local newspaperman and aspiring playwright Bert Jefferson but soon learns that Maggie has fallen in love with Bert, and plans to leave her job to marry him.  Unable to bear the thought of losing his secretary, Whiteside invites his friend, the glamorous and loose-living actress Lorraine Sheldon, to Mesalia to look at Bert's new play, hoping she can break up the marriage plans.  Dr. Bradley tells Whiteside he was mistaken in his diagnosis, and Whiteside is well enough to leave.  Whiteside buys the doctor's silence by pretending to want to work on a book with him, and for the rest of the play keeps brushing him off.\nWhiteside encourages June Stanley to elope with a young union organizer whom her father disapproves of, and Richard to run away and pursue his dream of becoming a photographer. Lorraine arrives, and Maggie instantly suspects Whiteside's efforts to interfere with her and Bert.  Whiteside and Maggie then receive a visit from their friend, noted British actor and playwright Beverly Carlton.  Maggie learns Beverly can do a great impression of Lord Bottomley, an English lord whom Lorraine is desperate to marry.  She gets Beverly to call Lorraine from the train station and pretend to be Lord Bottomley proposing, to get Lorraine to leave.  However, Whiteside soon sees through the ruse and when Lorraine realizes Maggie's involvement, she starts to seduce Bert as revenge.\nThe next day, Christmas, Bert is enthralled with Lorraine, and Maggie, hurt by Whiteside's betrayal, tells him she is quitting.  Feeling guilty, Sherry tries to think of a way to get Lorraine out of Mesalia.  He gets help from an unexpected visit by his friend, movie comedian Banjo.  Mr. Stanley, however, furious at Whiteside's interference with his family, has now ordered Sherry's eviction from the house and gives him fifteen minutes to leave.  All looks hopeless until an Egyptian mummy case is delivered to Whiteside (a Christmas gift from the Khedive of Egypt).  Whiteside and Banjo manage to trick Lorraine into the mummy case and shut her inside.  Sherry then sees a photo of Harriet Stanley when she was younger, and recognizes her as a famous axe murderer.  Using this information, he blackmails Mr. Stanley into helping them get the case onto Banjo's plane.\nWhiteside now stands, telling Maggie she is free to marry Bert and prepares to return to New York by train.  Unfortunately, as he is leaving the house, he slips on another patch of ice, injuring himself again.  He is carried back inside the house screaming as the curtain falls."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actress-play-03"
+    award: "tony"
+    year: 2001
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Jean Smart"
+    recipient_type: "person"
+    person_id: "53754"
+    productions:
+      - "The Man Who Came to Dinner"
+    production_ids:
+      - "bway-311860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -428,7 +443,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -445,6 +460,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Man Who Came to Dinner
@@ -587,7 +605,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actress (Play) | Jean Smart | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -608,7 +632,7 @@ Whiteside now stands, telling Maggie she is free to marry Bert and prepares to r
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -617,3 +641,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

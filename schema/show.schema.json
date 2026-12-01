@@ -6,232 +6,767 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "schema_version", "id", "title", "slug", "aliases", "show_type",
-    "production_type", "is_revival", "status", "dates", "counts",
-    "runtime_minutes", "venues", "people", "box_office", "wikipedia",
-    "awards", "source_material", "adaptations", "recordings", "flags",
-    "gaps", "sources"
+    "schema_version",
+    "id",
+    "title",
+    "slug",
+    "aliases",
+    "show_type",
+    "production_type",
+    "is_revival",
+    "status",
+    "dates",
+    "counts",
+    "runtime_minutes",
+    "venues",
+    "people",
+    "box_office",
+    "wikipedia",
+    "awards",
+    "source_material",
+    "adaptations",
+    "recordings",
+    "flags",
+    "gaps",
+    "sources"
   ],
   "properties": {
-    "schema_version": {"const": 2},
-    "id": {"type": "string", "pattern": "^(bway-|pb-)"},
-    "title": {"type": "string", "minLength": 1},
-    "slug": {"type": "string", "minLength": 1},
-    "aliases": {"type": "array", "items": {"type": "string"}},
-    "show_type": {"type": ["string", "null"]},
-    "production_type": {"type": ["string", "null"]},
-    "is_revival": {"type": "boolean"},
-    "status": {"enum": ["closed", "open-ended", "never-opened"]},
+    "schema_version": {
+      "const": 2
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(bway-|pb-)"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "show_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "production_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "is_revival": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "closed",
+        "open-ended",
+        "never-opened"
+      ]
+    },
     "dates": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["preview_start", "opening", "closing"],
+      "required": [
+        "preview_start",
+        "opening",
+        "closing"
+      ],
       "properties": {
-        "preview_start": {"$ref": "#/$defs/date"},
-        "opening": {"$ref": "#/$defs/date"},
-        "closing": {"$ref": "#/$defs/date"}
+        "preview_start": {
+          "$ref": "#/$defs/date"
+        },
+        "opening": {
+          "$ref": "#/$defs/date"
+        },
+        "closing": {
+          "$ref": "#/$defs/date"
+        }
       }
     },
     "counts": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["previews", "performances", "intermissions"],
+      "required": [
+        "previews",
+        "performances",
+        "intermissions"
+      ],
       "properties": {
-        "previews": {"type": ["integer", "null"]},
-        "performances": {"type": ["integer", "null"]},
-        "intermissions": {"type": ["integer", "null"]}
+        "previews": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "performances": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "intermissions": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
       }
     },
-    "runtime_minutes": {"type": ["integer", "null"]},
+    "runtime_minutes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
     "venues": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["broadway", "pre_broadway", "tours"],
+      "required": [
+        "broadway",
+        "pre_broadway",
+        "tours"
+      ],
       "properties": {
-        "broadway": {"type": "array", "items": {"$ref": "#/$defs/venue"}},
+        "broadway": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/venue"
+          }
+        },
         "pre_broadway": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["flagged", "engagements"],
+          "required": [
+            "flagged",
+            "engagements"
+          ],
           "properties": {
-            "flagged": {"type": "boolean"},
-            "engagements": {"type": "array", "items": {"$ref": "#/$defs/venue"}}
+            "flagged": {
+              "type": "boolean"
+            },
+            "engagements": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/venue"
+              }
+            }
           }
         },
-        "tours": {"type": "array", "items": {"$ref": "#/$defs/venue"}}
+        "tours": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/venue"
+          }
+        }
       }
     },
     "people": {
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "cast", "understudies", "swings", "standbys", "creative",
-        "producers", "crew", "orchestra", "replacements"
+        "cast",
+        "understudies",
+        "swings",
+        "standbys",
+        "creative",
+        "producers",
+        "crew",
+        "orchestra",
+        "replacements"
       ],
       "properties": {
-        "cast": {"type": "array", "items": {"$ref": "#/$defs/cast_member"}},
-        "understudies": {"type": "array", "items": {"$ref": "#/$defs/understudy"}},
-        "swings": {"type": "array"},
-        "standbys": {"type": "array"},
-        "creative": {"type": "array", "items": {"$ref": "#/$defs/creative"}},
-        "producers": {"type": "array", "items": {"$ref": "#/$defs/credit"}},
-        "crew": {"type": "array", "items": {"$ref": "#/$defs/credit"}},
-        "orchestra": {"type": "array", "items": {"$ref": "#/$defs/orchestra"}},
-        "replacements": {"type": "array"}
+        "cast": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cast_member"
+          }
+        },
+        "understudies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/understudy"
+          }
+        },
+        "swings": {
+          "type": "array"
+        },
+        "standbys": {
+          "type": "array"
+        },
+        "creative": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/creative"
+          }
+        },
+        "producers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/credit"
+          }
+        },
+        "crew": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/credit"
+          }
+        },
+        "orchestra": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/orchestra"
+          }
+        },
+        "replacements": {
+          "type": "array"
+        }
       }
     },
     "box_office": {
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "source", "first_week", "last_week", "weeks", "total_gross",
-        "total_attendance", "total_performances", "average_ticket",
-        "average_capacity_pct", "best_week", "best_week_gross",
-        "coverage_end", "weekly"
+        "source",
+        "first_week",
+        "last_week",
+        "weeks",
+        "total_gross",
+        "total_attendance",
+        "total_performances",
+        "average_ticket",
+        "average_capacity_pct",
+        "best_week",
+        "best_week_gross",
+        "coverage_end",
+        "weekly"
       ],
       "properties": {
-        "source": {"type": ["string", "null"]},
-        "first_week": {"$ref": "#/$defs/date"},
-        "last_week": {"$ref": "#/$defs/date"},
-        "weeks": {"type": "integer", "minimum": 0},
-        "total_gross": {"type": ["integer", "null"]},
-        "total_attendance": {"type": ["integer", "null"]},
-        "total_performances": {"type": ["integer", "null"]},
-        "average_ticket": {"type": ["number", "null"]},
-        "average_capacity_pct": {"type": ["number", "null"]},
-        "best_week": {"$ref": "#/$defs/date"},
-        "best_week_gross": {"type": ["integer", "null"]},
-        "coverage_end": {"$ref": "#/$defs/date"},
-        "weekly": {"type": "array", "items": {"$ref": "#/$defs/week"}}
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "first_week": {
+          "$ref": "#/$defs/date"
+        },
+        "last_week": {
+          "$ref": "#/$defs/date"
+        },
+        "weeks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_gross": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "total_attendance": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "total_performances": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "average_ticket": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "average_capacity_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "best_week": {
+          "$ref": "#/$defs/date"
+        },
+        "best_week_gross": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "coverage_end": {
+          "$ref": "#/$defs/date"
+        },
+        "weekly": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/week"
+          }
+        }
       }
     },
     "wikipedia": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["title", "url", "pageid", "match_score", "summary", "plot", "awards_text"],
+      "required": [
+        "title",
+        "url",
+        "pageid",
+        "match_score",
+        "summary",
+        "plot",
+        "awards_text"
+      ],
       "properties": {
-        "title": {"type": ["string", "null"]},
-        "url": {"type": ["string", "null"]},
-        "pageid": {"type": ["integer", "null"]},
-        "match_score": {"type": ["integer", "null"]},
-        "summary": {"type": ["string", "null"]},
-        "plot": {"type": ["string", "null"]},
-        "awards_text": {"type": ["string", "null"]}
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pageid": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "match_score": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "plot": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "awards_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
-    "awards": {"type": "array", "items": {"type": "object"}},
+    "awards": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/award"
+      }
+    },
     "source_material": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["work", "author"],
+      "required": [
+        "work",
+        "author"
+      ],
       "properties": {
-        "work": {"type": ["string", "null"]},
-        "author": {"type": ["string", "null"]}
+        "work": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
-    "adaptations": {"type": "array", "items": {"type": "object"}},
-    "recordings": {"type": "array", "items": {"type": "object"}},
-    "flags": {"type": "array", "items": {"type": "string"}},
-    "gaps": {"type": "array", "items": {"type": "string"}},
+    "adaptations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "recordings": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "sources": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "fields"],
+        "required": [
+          "id",
+          "fields"
+        ],
         "properties": {
-          "id": {"type": "string"},
-          "fields": {"type": "array", "items": {"type": "string"}}
+          "id": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
         }
       }
     }
   },
   "$defs": {
     "date": {
-      "type": ["string", "null"],
+      "type": [
+        "string",
+        "null"
+      ],
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
     },
     "venue": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "city", "start", "end", "note"],
+      "required": [
+        "name",
+        "city",
+        "start",
+        "end",
+        "note"
+      ],
       "properties": {
-        "name": {"type": "string"},
-        "city": {"type": ["string", "null"]},
-        "start": {"$ref": "#/$defs/date"},
-        "end": {"$ref": "#/$defs/date"},
-        "note": {"type": ["string", "null"]}
+        "name": {
+          "type": "string"
+        },
+        "city": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "start": {
+          "$ref": "#/$defs/date"
+        },
+        "end": {
+          "$ref": "#/$defs/date"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "cast_member": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["character", "performer", "person_id", "billing", "start", "end", "note"],
+      "required": [
+        "character",
+        "performer",
+        "person_id",
+        "billing",
+        "start",
+        "end",
+        "note"
+      ],
       "properties": {
-        "character": {"type": "string"},
-        "performer": {"type": "string"},
-        "person_id": {"type": "string"},
-        "billing": {"type": ["integer", "null"]},
-        "start": {"$ref": "#/$defs/date"},
-        "end": {"$ref": "#/$defs/date"},
-        "note": {"type": ["string", "null"]}
+        "character": {
+          "type": "string"
+        },
+        "performer": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "billing": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "start": {
+          "$ref": "#/$defs/date"
+        },
+        "end": {
+          "$ref": "#/$defs/date"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "understudy": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["character", "performer", "person_id", "covers", "start", "end"],
+      "required": [
+        "character",
+        "performer",
+        "person_id",
+        "covers",
+        "start",
+        "end"
+      ],
       "properties": {
-        "character": {"type": "string"},
-        "performer": {"type": "string"},
-        "person_id": {"type": "string"},
-        "covers": {"type": ["array", "null"], "items": {"type": "string"}},
-        "start": {"$ref": "#/$defs/date"},
-        "end": {"$ref": "#/$defs/date"}
+        "character": {
+          "type": "string"
+        },
+        "performer": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "covers": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "start": {
+          "$ref": "#/$defs/date"
+        },
+        "end": {
+          "$ref": "#/$defs/date"
+        }
       }
     },
     "creative": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["department", "role", "name", "person_id"],
+      "required": [
+        "department",
+        "role",
+        "name",
+        "person_id"
+      ],
       "properties": {
-        "department": {"enum": ["music", "direction", "design"]},
-        "role": {"type": "string"},
-        "name": {"type": "string"},
-        "person_id": {"type": "string"}
+        "department": {
+          "enum": [
+            "music",
+            "direction",
+            "design"
+          ]
+        },
+        "role": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        }
       }
     },
     "credit": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["role", "name", "person_id"],
+      "required": [
+        "role",
+        "name",
+        "person_id"
+      ],
       "properties": {
-        "role": {"type": "string"},
-        "name": {"type": "string"},
-        "person_id": {"type": "string"}
+        "role": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        }
       }
     },
     "orchestra": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["instrument", "performer", "person_id", "chair"],
+      "required": [
+        "instrument",
+        "performer",
+        "person_id",
+        "chair"
+      ],
       "properties": {
-        "instrument": {"type": "string"},
-        "performer": {"type": "string"},
-        "person_id": {"type": "string"},
-        "chair": {"type": ["string", "null"]}
+        "instrument": {
+          "type": "string"
+        },
+        "performer": {
+          "type": "string"
+        },
+        "person_id": {
+          "type": "string"
+        },
+        "chair": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
       }
     },
     "week": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["week", "gross", "attendance", "capacity_pct", "performances"],
+      "required": [
+        "week",
+        "gross",
+        "attendance",
+        "capacity_pct",
+        "performances"
+      ],
       "properties": {
-        "week": {"$ref": "#/$defs/date"},
-        "gross": {"type": ["integer", "null"]},
-        "attendance": {"type": ["integer", "null"]},
-        "capacity_pct": {"type": ["number", "null"]},
-        "performances": {"type": ["integer", "null"]}
+        "week": {
+          "$ref": "#/$defs/date"
+        },
+        "gross": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "attendance": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "capacity_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "performances": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "award": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "award",
+        "year",
+        "category",
+        "result",
+        "recipient",
+        "recipient_type",
+        "person_id",
+        "productions",
+        "production_ids",
+        "note",
+        "source",
+        "url"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "award": {
+          "const": "tony"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "result": {
+          "enum": [
+            "won",
+            "nominated",
+            "honored"
+          ]
+        },
+        "recipient": {
+          "type": "string"
+        },
+        "recipient_type": {
+          "enum": [
+            "person",
+            "show",
+            "other"
+          ]
+        },
+        "person_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "productions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "production_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "const": "tonyawards"
+        },
+        "url": {
+          "type": "string"
+        }
       }
     }
   }

@@ -570,7 +570,82 @@ wikipedia:
   summary: "The Sisters Rosensweig is a play by Wendy Wasserstein. The play focuses on three Jewish-American sisters and their lives. It \"broke theatrical ground by concentrating on a non-traditional cast of three middle-aged women.\" Wasserstein received the William Inge Award for Distinguished Achievement in American Theatre for this play."
   plot: "Sara, who lives in London, is a representative for a major Hong Kong bank and is about to turn 54. Her sisters, Gorgeous Teitelbaum and Pfeni Rosensweig, arrive to help celebrate the birthday. Gorgeous is Dr. Gorgeous with a radio-advice program; Pfeni is a world traveler. Various friends and boyfriends also arrive for the party. In particular, Mervyn, a friend of Pfeni's boyfriend Geoffrey, falls instantly in love with Sara."
   awards_text: "1992–1993 season – Best Broadway Play (winner)\n1992–1993 season – Best Actor (Play) - Robert Klein (winner)\n1992–1993 season – Best Actress (Play) - Madeline Kahn (winner)\n1992–1993 season – Best Actress (Play) - Jane Alexander (nominee)\n1992–1993 season – Best Director (Play) (winner)\n\n1993 Best Play (nominee)\n1993 Best Actress in a Play - Madeline Kahn (winner)\n1993 Best Actress in a Play - Jane Alexander (nominee)\n1993 Best Costume Design - Jane Greenwood (nominee)\n1993 Best Direction of a Play (nominee)\n\n1993 Outstanding New Play (nominee)\n1993 Outstanding Actress in a Play - Jane Alexander (winner)\n1993 Outstanding Featured Actor in a Play - Robert Klein (nominee)\n1993 Outstanding Featured Actress in a Play - Madeline Kahn (winner)\n1993 Outstanding Director of a Play (nominee)"
-awards: []
+awards:
+  - id: "tony-1993-actress-play-00"
+    award: "tony"
+    year: 1993
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Madeline Kahn"
+    recipient_type: "person"
+    person_id: "71322"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-play-01"
+    award: "tony"
+    year: 1993
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-costume-designer-01"
+    award: "tony"
+    year: 1993
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-play-03"
+    award: "tony"
+    year: 1993
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-play-01"
+    award: "tony"
+    year: 1993
+    category: "Play"
+    result: "nominated"
+    recipient: "The Sisters Rosensweig"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: "by Wendy Wasserstein. Produced by Lincoln Center Theatre, André Bishop, and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -583,7 +658,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -600,6 +675,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Sisters Rosensweig
@@ -727,7 +805,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actress (Play) | Madeline Kahn | won |
+| 1993 | Actress (Play) | Jane Alexander | nominated |
+| 1993 | Costume Designer | Jane Greenwood | nominated |
+| 1993 | Director (Play) | Daniel Sullivan | nominated |
+| 1993 | Play | The Sisters Rosensweig | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -743,7 +831,7 @@ Sara, who lives in London, is a representative for a major Hong Kong bank and is
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -752,3 +840,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sisters Rosensweig](https://en.wikipedia.org/wiki/The_Sisters_Rosensweig) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -211,7 +211,22 @@ wikipedia:
   summary: "Sly Fox is a comedic play by Larry Gelbart, based on Ben Jonson's Volpone (The Fox), updating the setting from Renaissance Venice to 19th century San Francisco, and changing the tone from satire to farce.\nThe play revolves around the character of the very wealthy Foxwell J. Sly, and his indentured servant Simon Able. Sly has the town duped into believing that he is dying, and four citizens vie for his inheritance. Jethro Crouch is willing to will away his son’s inheritance to Sly on the promise that he receives Sly’s money after Sly has died; Abner Truckle solicits his wife to Sly under the impression that it will sway Sly to name him as his heir; Lawyer Craven defends the dignity of Sly in court after the Captain discovers him molesting Mrs. Truckle, for the same promise of riches; Merrilee Fancy, the most popular harlot in the bay town, finds herself in the family way and hopes to marry Sly for his wealth. None of them realize the trick, and even Able, Sly’s closest confidant and student, is unable to outfox the master of deception.\nIt premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed by Arthur Penn, the play featured George C. Scott, Bob Dishy, Hector …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actor-featured-role-play-01"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Bob Dishy"
+    recipient_type: "person"
+    person_id: "11974"
+    productions:
+      - "Sly Fox"
+    production_ids:
+      - "bway-323337"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -227,7 +242,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -241,6 +256,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sly Fox
@@ -355,7 +373,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Featured Role – Play) | Bob Dishy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -373,7 +397,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -381,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sly Fox](https://en.wikipedia.org/wiki/Sly_Fox) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

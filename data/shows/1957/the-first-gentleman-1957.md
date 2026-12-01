@@ -293,7 +293,45 @@ wikipedia:
   summary: "The First Gentleman is a 1945 historical play by the British writer Norman Ginsbury. It portrays the relationship between the future George IV, his daughter Princess Charlotte of Wales and her husband Leopold. It is set during the Regency era and features many other prominent figures of the time. It takes place between 1814 and 1819, set primarily at Carlton House and Brighton Pavilion.\nIts West End run lasted for 553 performances between 18 July 1945 and 16 November 1946, originally at the New Theatre before transferring to the Savoy. The cast included Robert Morley as Prince George, Wendy Hiller as Charlotte, Philip Friend as Leopold, Amy Frank as Caroline of Brunswick and Robert Beaumont as William, Prince of Orange. The music was by Herbert Griffiths."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-costume-designer-00"
+    award: "tony"
+    year: 1958
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Motley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The First Gentleman"
+    production_ids:
+      - "bway-321290"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-costume-designer-02"
+    award: "tony"
+    year: 1958
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Motley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Look Back in Anger"
+      - "Look Homeward, Angel"
+      - "Shinbone Alley"
+      - "The Country Wife"
+      - "The First Gentleman"
+    production_ids:
+      - "bway-321299"
+      - "bway-322952"
+      - "bway-7118"
+      - "bway-323499"
+      - "bway-321290"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -308,7 +346,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -322,6 +360,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The First Gentleman
@@ -441,7 +482,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Costume Designer | Motley | won |
+| 1958 | Costume Designer | Motley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -458,7 +506,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -466,3 +514,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The First Gentleman (play)](https://en.wikipedia.org/wiki/The_First_Gentleman_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -174,7 +174,112 @@ wikipedia:
   summary: "The Real Thing is a play by Tom Stoppard that was first performed in 1982. The play focuses on the relationship between Henry and Annie, an actress and member of a group fighting to free Brodie, a Scottish soldier imprisoned for burning a memorial wreath during a protest.\nThe Real Thing examines the nature of honesty and uses various constructs, including a play within a play, to explore the theme of reality versus appearance. It has been described as one of Stoppard's \"most popular, enduring and autobiographical plays.\""
   plot: "Setting: London in 1982"
   awards_text: "Awards\n1982 Evening Standard Award for Best Play\n1984 Drama Desk Award for Outstanding New Play\n1984 New York Drama Critics' Circle Award for Best Play\n1984 Tony Award for Best Play\n2000 Drama Desk Award for Outstanding Revival of a Play\n2000 Tony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-1984-actor-play-00"
+    award: "tony"
+    year: 1984
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Jeremy Irons"
+    recipient_type: "person"
+    person_id: "54732"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-play-00"
+    award: "tony"
+    year: 1984
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-featured-role-play-00"
+    award: "tony"
+    year: 1984
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Christine Baranski"
+    recipient_type: "person"
+    person_id: "17891"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-costume-designer-02"
+    award: "tony"
+    year: 1984
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Anthea Sylbert"
+    recipient_type: "person"
+    person_id: "6110"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-director-play-00"
+    award: "tony"
+    year: 1984
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-play-00"
+    award: "tony"
+    year: 1984
+    category: "Play"
+    result: "won"
+    recipient: "The Real Thing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: "by Tom Stoppard. Produced by Emanuel Azenberg, The Shubert Organization, Icarus Productions, Byron Goldman, Ivan Bloch, Roger Berlind, and Michael Codron"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-scenic-designer-03"
+    award: "tony"
+    year: 1984
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-323848"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -189,7 +294,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -203,6 +308,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Real Thing
@@ -313,7 +421,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Play) | Jeremy Irons | won |
+| 1984 | Actress (Play) | Glenn Close | won |
+| 1984 | Actress (Featured Role – Play) | Christine Baranski | won |
+| 1984 | Costume Designer | Anthea Sylbert | nominated |
+| 1984 | Director (Play) | Mike Nichols | won |
+| 1984 | Play | The Real Thing | won |
+| 1984 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -330,7 +450,7 @@ Setting: London in 1982
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -338,3 +458,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

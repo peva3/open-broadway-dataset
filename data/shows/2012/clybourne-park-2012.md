@@ -250,7 +250,67 @@ wikipedia:
   summary: "Clybourne Park is a 2010 play by Bruce Norris inspired by Lorraine Hansberry's play A Raisin in the Sun (1959). It portrays fictional events set during and after the Hansberry play, and is loosely based on historical events that took place in the city of Chicago. It premiered in February 2010 at Playwrights Horizons in New York. The play received its UK premiere at the Royal Court Theatre in London in a production directed by Dominic Cooke. The play received its Chicago premiere at Steppenwolf Theatre Company in a production directed by Steppenwolf ensemble member Amy Morton. As described by The Washington Post, the play \"applies a modern twist to the issues of race and housing and aspirations for a better life.\" Clybourne Park was awarded the 2011 Pulitzer Prize for Drama and the 2012 Tony Award for Best Play."
   plot: "Grieving parents Bev and Russ are planning to sell their home in the white middle-class Chicago neighborhood of Clybourne Park. They receive a visit from their local clergyman, Jim, as well as their neighbor Karl and his deaf, pregnant wife Betsy. Karl informs them that the family buying their house is Black, and pleads with Russ to back out of the deal, for fear that falling area property values will drive the Lindners' neighbors away and isolate them if Black residents move in. It becomes apparent that the Black family moving in are the Youngers, the protagonists of A Raisin in the Sun, and the neighbor is Karl Lindner, the minor character from that play who attempted to buyout the Youngers into abandoning their plans to move into the neighborhood. The action is taking place approximately an hour following Karl Lindner's departure from the Youngers' Hamilton Park residence, where they have rejected his first buyout attempt.  As arguments ensue about the potential problems of integrating the neighborhood, both couples awkwardly call on Russ and Bev's Black housekeeper Francine, and her husband, Albert, to express their opposing views. Russ finally snaps and throws everyone out of the house, saying he no longer cares about his neighbors, due to their shunning of his son Kenneth, a Korean War veteran who later committed suicide inside the house.\n\nSet in the same home as Act I, the same actors reappear playing different characters. In the intervening fifty years, Clybourne Park has become an all-Black neighborhood, which is now gentrifying. A white couple, Steve and Lindsey (played by the same actors who played Karl and Betsy in Act I), are seeking to buy, raze and rebuild the house at a larger scale, and are being forced to negotiate local housing regulations with a Black couple, Kevin and Lena (played by the same actors as Francine and Albert), who represent the housing board. Lena is related to the  Younger family (and named after matriarch Lena Younger), and is unwilling to have the house torn down. Steve and Lindsey's lawyer, Kathy (played by Bev) is revealed to be the daughter of Karl and Betsy, and mentions that her family moved out of the neighborhood around the time of her birth. A cordial discussion of housing codes soon degenerates into one of racial issues, instigated by a concerned Steve, who feels that the mask of \"political correctness\" is allowing for a more subtle kind of prejudice against them. The alternating disgust and dismissal that follows reveals resentments from both parties, and several awkward comments lead to Steve being goaded into telling a racist, homophobic joke that offends both Kevin and the other lawyer, Tom (played by Jim), who is gay. The discussion is interrupted several times by Dan (played by Russ), a workman who has found Kenneth's army trunk buried in the back yard. As fighting erupts and the two couples turn on each other and themselves, Dan opens the trunk and finds Kenneth's suicide note.\nIn a short coda, we see Bev back in 1957, catching her son awake late at night, dressed in his army uniform. He claims to be dressing for a job interview, though it is clear that he is in the act of writing his suicide note. Leaving him to tend to the house, Bev observes that \"I really believe things are about to change for the better.\"\n\nHansberry's parents bought a house in the white neighborhood known as the Washington Park Subdivision, which gave rise to a legal case (Hansberry v. Lee, 311 U.S. 32 [1940]). The Hansberry family home, a red brick three-floor at 6140 S. Rhodes, which they bought in 1937, is up for landmark status before the Chicago City Council's Committee on Historical Landmarks Preservation."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-featured-role-play-04"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Jeremy Shamos"
+    recipient_type: "person"
+    person_id: "54754"
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-play-02"
+    award: "tony"
+    year: 2012
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Pam MacKinnon"
+    recipient_type: "person"
+    person_id: "86599"
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-play-00"
+    award: "tony"
+    year: 2012
+    category: "Play"
+    result: "won"
+    recipient: "Clybourne Park"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: "Author: Bruce Norris; Producers: Jujamcyn Theaters, Jane Bergère, Roger Berlind/Quintet Productions, Eric Falkenstein/Dan Frishwasser, Ruth Hendel/Harris Karma Productions, JTG Theatricals, Daryl Roth, Jon B. Platt, Center Theatre Group, Lincoln Center Theater, Playwrights Horizons"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-scenic-design-play-02"
+    award: "tony"
+    year: 2012
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Daniel Ostling"
+    recipient_type: "person"
+    person_id: "21030"
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -262,7 +322,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -279,6 +339,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Clybourne Park
@@ -384,7 +447,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Featured Role – Play) | Jeremy Shamos | nominated |
+| 2012 | Director (Play) | Pam MacKinnon | nominated |
+| 2012 | Play | Clybourne Park | won |
+| 2012 | Scenic Design (Play) | Daniel Ostling | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -404,7 +476,7 @@ Hansberry's parents bought a house in the white neighborhood known as the Washin
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -413,3 +485,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Clybourne Park](https://en.wikipedia.org/wiki/Clybourne_Park) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

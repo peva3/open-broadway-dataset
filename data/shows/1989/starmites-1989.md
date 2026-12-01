@@ -315,7 +315,97 @@ wikipedia:
   summary: "Starmites is a musical with music and lyrics by Barry Keating and a book by Stuart Ross and Barry Keating. It was first presented in 1980 off-off-Broadway by the Ark Theatre Company. It opened off-Broadway in 1987 and on-Broadway on April 27, 1989, where it ran for 60 performances. It received six nominations at the 43rd Tony Awards, including Best Musical, and won zero."
   plot: "Eleanor, a shy teenager from the 80s, creates and explores a dream world (Innerspace) featuring various fictional characters and settings pulled from her large sci-fi comic book collection.  The bulk of the show follows Eleanor's self-insert character Milady and her misadventures with the Starmites, a troupe of spacefaring rogues that are portrayed as an old school boy band."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actor-musical-01"
+    award: "tony"
+    year: 1989
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Gabriel Barre"
+    recipient_type: "person"
+    person_id: "37425"
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actor-musical-02"
+    award: "tony"
+    year: 1989
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Brian Lane Green"
+    recipient_type: "person"
+    person_id: "12892"
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actress-musical-03"
+    award: "tony"
+    year: 1989
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Sharon McNight"
+    recipient_type: "person"
+    person_id: "99537"
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-choreographer-01"
+    award: "tony"
+    year: 1989
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Michele Assaf"
+    recipient_type: "person"
+    person_id: "79373"
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-director-musical-01"
+    award: "tony"
+    year: 1989
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Larry Carpenter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-musical-02"
+    award: "tony"
+    year: 1989
+    category: "Musical"
+    result: "nominated"
+    recipient: "Starmites"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: "Produced by Hinks Shimberg, Mary Keil, and Steven Warnick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -328,7 +418,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -345,6 +435,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Starmites
@@ -479,7 +572,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actor (Musical) | Gabriel Barre | nominated |
+| 1989 | Actor (Musical) | Brian Lane Green | nominated |
+| 1989 | Actress (Musical) | Sharon McNight | nominated |
+| 1989 | Choreographer | Michele Assaf | nominated |
+| 1989 | Director (Musical) | Larry Carpenter | nominated |
+| 1989 | Musical | Starmites | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -495,7 +599,7 @@ Eleanor, a shy teenager from the 80s, creates and explores a dream world (Inners
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -504,3 +608,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Starmites](https://en.wikipedia.org/wiki/Starmites) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

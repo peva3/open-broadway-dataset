@@ -128,7 +128,67 @@ wikipedia:
   summary: "The Good Doctor is a comedy with music written by Neil Simon. It is a series of short plays based on short stories and other works of Russian writer Anton Chekhov, framed by a writer commenting on them."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-actor-featured-role-play-01"
+    award: "tony"
+    year: 1974
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "The Good Doctor"
+    production_ids:
+      - "bway-321746"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-featured-role-play-00"
+    award: "tony"
+    year: 1974
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Frances Sternhagen"
+    recipient_type: "person"
+    person_id: "34832"
+    productions:
+      - "The Good Doctor"
+    production_ids:
+      - "bway-321746"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-lighting-designer-04"
+    award: "tony"
+    year: 1974
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "The Good Doctor"
+    production_ids:
+      - "bway-321746"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-original-musical-score-01"
+    award: "tony"
+    year: 1974
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Good Doctor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Good Doctor"
+    production_ids:
+      - "bway-321746"
+    note: "Music by Peter Link, lyrics by Neil Simon"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -144,7 +204,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -158,6 +218,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Good Doctor
@@ -252,7 +315,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actor (Featured Role – Play) | René Auberjonois | nominated |
+| 1974 | Actress (Featured Role – Play) | Frances Sternhagen | won |
+| 1974 | Lighting Designer | Tharon Musser | nominated |
+| 1974 | Original Musical Score | The Good Doctor | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -270,7 +342,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -278,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Good Doctor (play)](https://en.wikipedia.org/wiki/The_Good_Doctor_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

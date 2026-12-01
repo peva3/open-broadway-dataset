@@ -146,7 +146,37 @@ wikipedia:
   summary: "The Floating Light Bulb is a 1981 Broadway play by Woody Allen. Semi-autobiographical, it focuses on a lower middle class family living in Canarsie, Brooklyn, New York City, in 1945."
   plot: "Matriarch Enid Pollack, who once aspired to be a dancer in George White's Scandals, spends her days hounding neighbors with telephone business schemes in order to support the family. Her philandering husband Max is a gambler, furtively planning his escape from his marriage. Stuttering teenaged son Paul is a frail, bright, shy boy who tries to perfect magic tricks — including a floating light bulb illusion — in his bedroom.\nWhen talent agent Jerry Wexler arrives at the house, seemingly to audition Paul, Enid seizes the opportunity for Paul to shine in the spotlight that eluded her, only to have her hopes dashed when she realizes Wexler is more interested in wooing her than signing her son as a client."
   awards_text: "The Tony Award is presented by the American Theatre Wing and The Broadway League. Considered the highest honor in US theatre."
-awards: []
+awards:
+  - id: "tony-1981-actor-play-03"
+    award: "tony"
+    year: 1981
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jack Weston"
+    recipient_type: "person"
+    person_id: "50744"
+    productions:
+      - "The Floating Light Bulb"
+    production_ids:
+      - "bway-323742"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actor-featured-role-play-00"
+    award: "tony"
+    year: 1981
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Brian Backer"
+    recipient_type: "person"
+    person_id: "12799"
+    productions:
+      - "The Floating Light Bulb"
+    production_ids:
+      - "bway-323742"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -161,7 +191,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -175,6 +205,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Floating Light Bulb
@@ -277,7 +310,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actor (Play) | Jack Weston | nominated |
+| 1981 | Actor (Featured Role – Play) | Brian Backer | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -295,7 +335,7 @@ When talent agent Jerry Wexler arrives at the house, seemingly to audition Paul,
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -303,3 +343,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Floating Light Bulb](https://en.wikipedia.org/wiki/The_Floating_Light_Bulb) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

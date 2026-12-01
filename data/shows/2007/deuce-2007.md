@@ -266,7 +266,22 @@ wikipedia:
   summary: "Deuce is a play by Terrence McNally which ran on Broadway in 2007."
   plot: "Two former successful tennis partners, now retired, reunite to be honored at a women's quarterfinals match at the US Open. As the two women watch the match, they reminisce about athletes including Althea Gibson and Babe Didrikson Zaharias and complain about the lack of form and scanty dress of the players, while commentators Kelly Short and Ryan Becker share patter, and a starstruck middle-aged fan offers soliloquies about his idols."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actress-play-03"
+    award: "tony"
+    year: 2007
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Deuce"
+    production_ids:
+      - "bway-11367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -279,7 +294,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -296,6 +311,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Deuce
@@ -418,7 +436,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actress (Play) | Angela Lansbury | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -434,7 +458,7 @@ Two former successful tennis partners, now retired, reunite to be honored at a w
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -443,3 +467,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Deuce (play)](https://en.wikipedia.org/wiki/Deuce_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

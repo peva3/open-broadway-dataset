@@ -408,7 +408,67 @@ wikipedia:
   summary: "The Most Happy Fella is a 1956 musical with a book, music, and lyrics by Frank Loesser. The story, about a romance between an older man and younger woman, is based on the 1924 play They Knew What They Wanted by Sidney Howard. The show is described by some theatre historians and critics as operatic. The original Broadway production ran for 14 months and it has enjoyed several revivals, including one staged by the New York City Opera.\nIt was broadcast in a live telecast of The Ed Sullivan Show on Sunday, October 28, 1956, the night of Elvis Presley's second appearance on that show. That broadcast was seen in some 168 stations in North America and garnered a 34.6 rating, a 57% share, with an estimated audience of 56.5 million viewers."
   plot: "Act 1\nIn the Golden Gate Restaurant in San Francisco in 1927, tired and harassed young waitress Cleo commiserates with her friend. Cleo's feet hurt (\"Ooh My Feet\") and her friend has had to fend off the cashier's advances (\"I Know How It Is\"). As they clean up (\"Seven Million Crumbs\"), Cleo's friend finds a jeweled tie pin and a note addressed to the friend as \"Rosabella\", written in odd broken English (\"I Don't Know (The Letter)\"). She decides to answer, thinking of the possibilities (\"Somebody, Somewhere\").\nIn Napa, the mailman has a letter for Tony Esposito, who has been enjoying a \"mail order love affair\" for the past four months. Tony, a large and hearty older Italian immigrant and a successful grape farmer, happily shows the crowd the picture of his \"girlfriend\" (\"The Most Happy Fella\"). Meek farmhand Herman expresses admiration of his boss's initiative in pursuing Rosabella (\"Standing on the Corner\"). But as Tony prepares to send his own picture in return, his sister Marie points out that he is too old and unattractive for a beautiful young woman like Rosabella, and he accepts that she is probably right. At that moment Joe, the young, handsome and nomadic farm foreman, arrives to tell Tony that he plans to leave town and travel somewhere else (\"Joey, Joey, Joey\"). Tony sees his opportunity and asks Joe for a photograph as a memento, then sends it as his own to his beloved (\"Rosabella\").\nSeveral weeks later, Rosabella has agreed to come to Napa and marry Tony (\"Abbondanza\"), but as he prepares to leave for the bus station to collect her, imagining their future together (\"Plenty Bambini\"), he discovers to his horror that Joe has remained in town longer than planned to attend the wedding (\"Spozalizio\"). Rosabella arrives at the farm with the postman (\"Special Delivery,\" \"Benvenuta\") and meets Joe (\"Aren't You Glad?\"), only to discover that he is not Tony. Upset at the subterfuge, she starts to leave. However, Tony has been injured in a truck accident en route to the bus station, and he pleads with Rosabella to stay and marry him immediately in case he does not live. She relents (\"No Home, No Job\") and they marry. Joe, who now must stay to run the ranch during Tony's convalescence, is upset but tries to comfort her (\"Don't Cry\"), and in a moment of mutual weakness they embrace.\n\nAct 2\nA week later (\"Fresno Beauties\"), Joe and Rosabella regret their indiscretion (\"Cold and Dead\"), and at the encouragement of Tony's doctor (\"Love and Kindness\"), the newlywed couple makes a fresh start (\"Happy to Make Your Acquaintance\"). Cleo arrives in Napa, revealing that Tony has sent for her and offered her a job to keep Rosabella company, and she immediately takes a dislike to Marie (\"I Don't Like This Dame\") but hits it off with fellow Texan Herman (\"Big D\"). As time passes, Tony and Rosabella grow closer, Marie feels increasingly lonely, and Joe longs to travel again (\"How Beautiful the Days\"). Marie tries to convince Tony that the age difference between him and Rosabella is too great (\"Young People\"), and he believes her even though Rosabella herself indicates otherwise (\"Warm All Over\"). Cleo and Herman also grow closer, though she is frustrated by his passive, compliant nature (\"I Like Everybody\"). She urges Rosabella to tell Tony of her feelings, as Tony is treating her like a child rather than a wife (\"I Love Him/I Know How it Is\"). Tony, overjoyed by Rosabella's expression of love (\"Like a Woman Loves a Man\"), discards his cane (\"My Heart Is So Full of You\"). Later Rosabella collapses at a party (\"Hoedown\"), and the doctor tells her she is pregnant (with Joe's child). She is upset by this news, and Cleo rushes her away before she can tell the still-overjoyed Tony (\"Mamma, Mamma\").\n\nAct 3\nIn Tony's barn a short time later, Cleo hints to Herman that she may be leaving (\"Goodbye, Darlin'\") but he remains unbelievingly cheerful, to her frustration. As the preparations for the wedding party are taking place, the doctor asks the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1992-actress-musical-03"
+    award: "tony"
+    year: 1992
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Sophie Hayden"
+    recipient_type: "person"
+    person_id: "100609"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1992
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Scott Waara"
+    recipient_type: "person"
+    person_id: "99076"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1992
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Liz Larson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-revival-01"
+    award: "tony"
+    year: 1992
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Most Happy Fella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: "Produced by the Goodspeed Opera House, Center Theatre Group/Ahmanson Theatre, Lincoln Center Theatre, The Shubert Organization, and Japan Satellite Broadcasting/Stagevision"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -420,7 +480,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -437,6 +497,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Most Happy Fella
@@ -584,7 +647,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actress (Musical) | Sophie Hayden | nominated |
+| 1992 | Actor (Featured Role – Musical) | Scott Waara | won |
+| 1992 | Actress (Featured Role – Musical) | Liz Larson | nominated |
+| 1992 | Revival | The Most Happy Fella | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -608,7 +680,7 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -617,3 +689,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

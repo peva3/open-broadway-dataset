@@ -311,7 +311,82 @@ wikipedia:
   summary: "Act One is a play written by James Lapine, based on Moss Hart's 1959 autobiography of the same title. The play premiered on Broadway in 2014."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-play-04"
+    award: "tony"
+    year: 2014
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-costume-design-play-01"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-play-01"
+    award: "tony"
+    year: 2014
+    category: "Play"
+    result: "nominated"
+    recipient: "Act One"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: "Author: James Lapine Producers: Lincoln Center Theater, André Bishop, Adam Siegel, Hattie K. Jutagir"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-play-00"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-sound-design-play-02"
+    award: "tony"
+    year: 2014
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -325,7 +400,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -342,6 +417,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Act One
@@ -467,7 +545,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Play) | Tony Shalhoub | nominated |
+| 2014 | Costume Design (Play) | Jane Greenwood | nominated |
+| 2014 | Play | Act One | nominated |
+| 2014 | Scenic Design (Play) | Beowulf Boritt | won |
+| 2014 | Sound Design (Play) | Dan Moses Schreier | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -484,7 +572,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -493,3 +581,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Act One (play)](https://en.wikipedia.org/wiki/Act_One_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

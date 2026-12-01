@@ -147,7 +147,67 @@ wikipedia:
   summary: "Sleuth is a 1970 play written by Anthony Shaffer. The Broadway production received the Tony Award for Best Play, and Anthony Quayle and Keith Baxter received the Drama Desk Award for Outstanding Performance. The play was adapted for feature films in 1972, 2007 and 2014."
   plot: "The play is set in the Wiltshire manor house of Andrew Wyke, an immensely successful mystery writer. Wyke's home reflects his obsession with the inventions and deceptions of fiction and his fascination with games and game-playing. He lures his wife's lover Milo Tindle to the house and persuades him to stage a robbery of her jewellery. This proposal sets off a chain of events that leaves the audience trying to decipher where Wyke's imagination ends and reality begins.\nShaffer said the play was partially inspired by one of his friends, composer Stephen Sondheim, whose intense interest in game-playing is mirrored by the character of Wyke, and by mystery writer John Dickson Carr, whose stories featured complex plots and seemingly \"impossible\" crimes."
   awards_text: "Sleuth received the 1971 Tony Award for Best Play, and received nominations for Best Direction of a Play (Clifford Williams) and Best Lighting Design (William Ritman). Anthony Quayle and Keith Baxter received the Drama Desk Award for Outstanding Performance. Sleuth also received the Mystery Writers of America Edgar Award for Best Play."
-awards: []
+awards:
+  - id: "tony-1971-director-play-03"
+    award: "tony"
+    year: 1971
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Clifford Williams"
+    recipient_type: "person"
+    person_id: "19124"
+    productions:
+      - "Sleuth"
+    production_ids:
+      - "bway-323234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-lighting-designer-02"
+    award: "tony"
+    year: 1971
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "William Ritman"
+    recipient_type: "person"
+    person_id: "111395"
+    productions:
+      - "Sleuth"
+    production_ids:
+      - "bway-323234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-play-00"
+    award: "tony"
+    year: 1971
+    category: "Play"
+    result: "won"
+    recipient: "Sleuth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sleuth"
+    production_ids:
+      - "bway-323234"
+    note: "by Anthony Shaffer. Produced by Helen Bonfils, Morton Gottlieb, and Michael White"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-producer-play-00"
+    award: "tony"
+    year: 1971
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Helen Bonfils, Morton Gottlieb, and Michael White"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sleuth"
+    production_ids:
+      - "bway-323234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -162,7 +222,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -176,6 +236,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sleuth
@@ -277,7 +340,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Director (Play) | Clifford Williams | nominated |
+| 1971 | Lighting Designer | William Ritman | nominated |
+| 1971 | Play | Sleuth | won |
+| 1971 | Producer (Play) | Helen Bonfils, Morton Gottlieb, and Michael White | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -295,7 +367,7 @@ Shaffer said the play was partially inspired by one of his friends, composer Ste
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -303,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sleuth (play)](https://en.wikipedia.org/wiki/Sleuth_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

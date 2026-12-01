@@ -265,7 +265,202 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2024-best-play-00"
+    award: "tony"
+    year: 2024
+    category: "Best Play"
+    result: "won"
+    recipient: "Stereophonic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: "Author: David Adjmi"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-original-score-music-and-or-lyrics-written-for-the-theatre-04"
+    award: "tony"
+    year: 2024
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "Stereophonic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: "Music & Lyrics: Will Butler"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-play-00"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "won"
+    recipient: "Will Brill"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-play-01"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Eli Gelb"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-play-03"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Tom Pecinka"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-featured-role-in-a-play-02"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Juliana Canfield"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-featured-role-in-a-play-04"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Sarah Pidgeon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-scenic-design-of-a-play-00"
+    award: "tony"
+    year: 2024
+    category: "Best Scenic Design of a Play"
+    result: "won"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-costume-design-of-a-play-02"
+    award: "tony"
+    year: 2024
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Enver Chakartash"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-lighting-design-of-a-play-03"
+    award: "tony"
+    year: 2024
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Jiyoun Chang"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-sound-design-of-a-play-00"
+    award: "tony"
+    year: 2024
+    category: "Best Sound Design of a Play"
+    result: "won"
+    recipient: "Ryan Rumery"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-direction-of-a-play-00"
+    award: "tony"
+    year: 2024
+    category: "Best Direction of a Play"
+    result: "won"
+    recipient: "Daniel Aukin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-orchestrations-03"
+    award: "tony"
+    year: 2024
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Will Butler and Justin Craig"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -287,7 +482,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -299,6 +494,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Stereophonic
@@ -377,7 +575,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Best Play | Stereophonic | won |
+| 2024 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Stereophonic | nominated |
+| 2024 | Best Performance by an Actor in a Featured Role in a Play | Will Brill | won |
+| 2024 | Best Performance by an Actor in a Featured Role in a Play | Eli Gelb | nominated |
+| 2024 | Best Performance by an Actor in a Featured Role in a Play | Tom Pecinka | nominated |
+| 2024 | Best Performance by an Actress in a Featured Role in a Play | Juliana Canfield | nominated |
+| 2024 | Best Performance by an Actress in a Featured Role in a Play | Sarah Pidgeon | nominated |
+| 2024 | Best Scenic Design of a Play | David Zinn | won |
+| 2024 | Best Costume Design of a Play | Enver Chakartash | nominated |
+| 2024 | Best Lighting Design of a Play | Jiyoun Chang | nominated |
+| 2024 | Best Sound Design of a Play | Ryan Rumery | won |
+| 2024 | Best Direction of a Play | Daniel Aukin | won |
+| 2024 | Best Orchestrations | Will Butler and Justin Craig | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -397,7 +613,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -407,3 +623,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

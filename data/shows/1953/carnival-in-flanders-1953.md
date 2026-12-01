@@ -429,7 +429,22 @@ wikipedia:
   summary: "Carnival in Flanders is a musical with a book by Preston Sturges, lyrics by Johnny Burke, and music by Jimmy Van Heusen.\nBased on the 1934 French comedy film La Kermesse Héroïque, it is set in 1616 in the small Flemish village of Flackenburg, where a Spanish duke and his entourage descend upon the community. The mayor plays dead, hoping that his ruse will force the visitors to depart, but the duke sets his sights on the man's \"widow\" and begins to woo her. The musical had a brief run on Broadway in 1953.\nThe musical is the source of the song \"Here's That Rainy Day\", which has become a standard."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1954-actress-musical-00"
+    award: "tony"
+    year: 1954
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Dolores Gray"
+    recipient_type: "person"
+    person_id: "23809"
+    productions:
+      - "Carnival in Flanders"
+    production_ids:
+      - "bway-3859"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -445,7 +460,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -459,6 +474,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Carnival in Flanders
@@ -605,7 +623,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Actress (Musical) | Dolores Gray | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -623,7 +647,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -631,3 +655,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carnival in Flanders (musical)](https://en.wikipedia.org/wiki/Carnival_in_Flanders_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

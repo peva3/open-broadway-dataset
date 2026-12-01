@@ -410,7 +410,37 @@ wikipedia:
   summary: "Five Guys Named Moe is a musical with a book by Clarke Peters and lyrics and music by Louis Jordan and others. The musical is based on an earlier musical short of the same name by Louis Jordan from 1943. It had its UK debut at the Cottesloe Theatre at the National Theatre followed by a short run at the Theatre Royal Stratford East, before moving to the West End for over four years in, and finally premiering on Broadway in 1992. It was revived in 2010 at Edinburgh Festival, starring Peters himself, and returned later in 2010 to the theatre in which it originally premiered. The musical won the Laurence Olivier Award for Best Entertainment."
   plot: "Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Four-Eyed Moe, Eat Moe, No Moe, and Little Moe emerging from his 1930s-style radio to comfort him. They sing the hit songs of songwriter and saxophonist Louis Jordan, whose new slant on jazz paved the way for rock and roll in the 1950s."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1992-book-musical-02"
+    award: "tony"
+    year: 1992
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Five Guys Named Moe"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Five Guys Named Moe"
+    production_ids:
+      - "bway-4549"
+    note: "by Clarke Peters"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-musical-02"
+    award: "tony"
+    year: 1992
+    category: "Musical"
+    result: "nominated"
+    recipient: "Five Guys Named Moe"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Five Guys Named Moe"
+    production_ids:
+      - "bway-4549"
+    note: "Produced by Cameron Mackintosh"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -422,7 +452,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -439,6 +469,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Five Guys Named Moe
@@ -572,7 +605,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Book (Musical) | Five Guys Named Moe | nominated |
+| 1992 | Musical | Five Guys Named Moe | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -587,7 +627,7 @@ Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Fo
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -596,3 +636,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Five Guys Named Moe](https://en.wikipedia.org/wiki/Five_Guys_Named_Moe) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

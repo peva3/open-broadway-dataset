@@ -400,7 +400,127 @@ wikipedia:
   summary: "Memphis is a musical with music by David Bryan, lyrics by Bryan and Joe DiPietro, and a book by DiPietro.\nThe show is loosely based on the story of Memphis disc jockey Dewey Phillips, one of the first white DJs to play black music in the 1950s. It ran on Broadway from October 19, 2009, to August 5, 2012, winning four Tony Awards, including Best Musical. The show was staged at the Strand Theatre in Boston, Massachusetts during the 2018–2019 season, North Shore Music Theatre in Beverly, Massachusetts and TheatreWorks in Mountain View, California during the 2003–04 season, as well as the 5th Avenue Theatre in Seattle during the 2008–2009 season."
   plot: "There's a party at Delray's, an underground black Rock and Roll bar in 1950s Memphis (\"Underground\"). Huey Calhoun, a white man, arrives on the scene. The regulars begin to leave, but Huey convinces them to stay, claiming he is there for the music (\"The Music of My Soul\").  Later, Huey is about to be fired from his job as a stock boy at a local department store, but he makes a deal with the owner, if he can sell 5 records by playing them over the speakers, he can have a sales job. Huey plays a rock & roll hit (\"Scratch My Itch\"). He sells 29 records in five minutes, but the store owner fires him anyway, incensed at the type of music being played.\nHuey returns to Delray's club, and begins flirting with Felicia, Delray's talented sister, and promises to get her on the radio (\"Ain't Nothin' But a Kiss\"). Huey then proceeds to apply for DJ jobs at various local white radio stations (\"Hello My Name is Huey\"). One of the owners, Mr. Simmons, invites him in, saying he'll show him what a 'real' DJ looks like. Huey hijacks the mic, and plays another African-American rock song (\"Everybody Wants to be Black on Saturday Night\").\nMr. Simmons is about to have Huey thrown out, but then dozens of teenagers start calling in demanding more of Huey and his music (\"That's Not Possible\"). Mr. Simmons agrees to give him a two-week trial, and if he's successful he'll get hired full-time. After a few days Huey is told to read an advertisement for beer, but he is illiterate. Huey asks Bobby, a friend of Delray's with a janitor position, to tell him what it says. He forgets the exact words almost immediately and begins to improvise, ending with the phrase \"Hockadoo!\".\nMr. Simmons again almost fires Huey, until the manager of the store advertised calls in saying that he wants Huey to do all of his advertisements, seeing as his stock sold out in minutes. Huey's station gains immediate popularity, as does his new catch phrase, even though no one understands what it means...including Huey.\nWhile on the radio, Huey encourages white people to go down to black churches (\"Make Me Stronger\"), and they begin to. Meanwhile, Delray has saved enough money to put Felicia's voice on the record, and she travels to Huey's house to tell him this. He is overjoyed and promises to play it the next day. Huey's prejudiced mother, however, breaks the record, which leaves Felicia heartbroken, but Huey tells her to come down to the radio station anyway (\"Colored Woman\").\nThe next day, Huey brings in a band and back-up singers to play for Felicia live. Despite her reservations, Felicia sings and becomes an instant sensation (\"Someday\"). Felicia and Huey's relationship begins to grow, and Delray is becoming more and more infuriated with Huey. He warns him of the danger of what he is doing, threatening to harm Huey if anything happens to Felicia (\"She's My Sister\"). Huey's radio popularity grows more and more as white teens and black teens begin to accept each other (\"Radio\"). Huey and Felicia have been carrying on a secret relationship since the day she sang live on the radio.\nTwo years later Huey proposes to Felicia on the way to a party at Delray's. She says no because of laws and prejudice, but admits that without those obstacles she would accept. As the two share a kiss, a gang of white men pass by, spotting this. They hold Huey down as they beat Felicia with a bat. Huey manages to carry her into the club, crying out for help. Delray tries to go after Huey, for he promised to harm Huey should Felicia get hurt because of him, but Gator, a friend who has not spoken since he saw his father lynched as a child, calms him and sends out a prayer for change as Delray takes Felicia outside and gets her into the ambulance they called (\"Say a Prayer\").\n\nTime has passed, and Huey is about to open his new TV show, a rock and roll variety show featuring all-black dancers (\"Crazy Little Huey\"). Felicia is supposed to be his first guest, but she backs out at the last minute, fearing that …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actor-musical-03"
+    award: "tony"
+    year: 2010
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Chad Kimball"
+    recipient_type: "person"
+    person_id: "15769"
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-actress-musical-02"
+    award: "tony"
+    year: 2010
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Montego Glover"
+    recipient_type: "person"
+    person_id: "81746"
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-book-musical-00"
+    award: "tony"
+    year: 2010
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Joe DiPietro"
+    recipient_type: "person"
+    person_id: "56292"
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-costume-design-musical-01"
+    award: "tony"
+    year: 2010
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-director-musical-01"
+    award: "tony"
+    year: 2010
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-musical-00"
+    award: "tony"
+    year: 2010
+    category: "Musical"
+    result: "won"
+    recipient: "Memphis"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: "Producers: Junkyard Dog Productions, Barbara and Buddy Freitag, Marleen and Kenny Alhadeff, Latitude Link, Jim and Susan Blair, Demos Bizar Entertainment, Land Line Productions, Apples and Oranges Productions, Dave Copley, Dancap Productions, Inc., Alex and Katya Lukianov, Tony Ponturo, 2 Guys Productions, Richard Winkler, Lauren Doll, Eric and Marsi Gardiner, Linda and Bill Potter, Broadway Acro…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-orchestrations-00"
+    award: "tony"
+    year: 2010
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Daryl Waters & David Bryan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-original-musical-score-00"
+    award: "tony"
+    year: 2010
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Memphis"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Memphis"
+    production_ids:
+      - "bway-324655"
+    note: "Music: David Bryan Lyrics: Joe DiPietro, David Bryan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -414,7 +534,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -428,6 +548,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Memphis: A New Musical
@@ -590,7 +713,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actor (Musical) | Chad Kimball | nominated |
+| 2010 | Actress (Musical) | Montego Glover | nominated |
+| 2010 | Book (Musical) | Joe DiPietro | won |
+| 2010 | Costume Design (Musical) | Paul Tazewell | nominated |
+| 2010 | Director (Musical) | Christopher Ashley | nominated |
+| 2010 | Musical | Memphis | won |
+| 2010 | Orchestrations | Daryl Waters & David Bryan | won |
+| 2010 | Original Musical Score | Memphis | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -614,7 +750,7 @@ Time has passed, and Huey is about to open his new TV show, a rock and roll vari
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -622,3 +758,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Memphis (musical)](https://en.wikipedia.org/wiki/Memphis_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

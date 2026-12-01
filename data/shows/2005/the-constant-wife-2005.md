@@ -270,7 +270,67 @@ wikipedia:
   summary: "The Constant Wife, a play written in 1926 by W. Somerset Maugham, is a comedy whose modern and amusing take on marriage and infidelity gives a quick-witted, alternative view on how to deal with an extramarital affair.\nA \"sparkling comedy of ill manners\", The Constant Wife features the resourceful and charming Constance Middleton, who has long known that her husband had been having an affair with her best friend, Marie-Louise. When the affair is publicly acknowledged, rather than reprimanding or divorcing him, she embraces the opportunity to create an independent life, starting a new job, paying her husband for room and board, and taking on her own lover.\nThe Constant Wife was later published for general sale in April 1927."
   plot: "Called one of Maugham's \"most clever and captivating creations\", Constance is the calm, intelligent, and self-possessed wife of John Middleton, a successful London doctor. Knowing full well of her husband's infidelity with her best friend Marie-Louise, Constance purposefully pretends that she has no idea of the affair. When Marie-Louise's jealous husband publicly confronts Constance about their spouses' affair, Constance protects both her husband and Marie-Louise by cleverly lying to disprove his evidence. She later reveals to her family that she has known of the affair all along, and further confounds them by demonstrating a total lack of sentiment on the subject of matrimony. Resolving to establish her own economic independence (\"which she considers the only real independence\"), she goes into business as an interior decorator with her friend Barbara. After taking London by storm in her new role, she determines to pay her husband for her room and board, and then announces she is going off for an Italian vacation with a longtime admirer. Her husband is, in turn, shocked and outraged at this turn of events, but finally capitulates to her outrageous charm—and to their unusual arrangement—as the curtain falls."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actress-play-01"
+    award: "tony"
+    year: 2006
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Kate Burton"
+    recipient_type: "person"
+    person_id: "62001"
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-play-04"
+    award: "tony"
+    year: 2006
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Lynn Redgrave"
+    recipient_type: "person"
+    person_id: "70465"
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-costume-design-play-01"
+    award: "tony"
+    year: 2006
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Michael Krass"
+    recipient_type: "person"
+    person_id: "78863"
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-revival-play-01"
+    award: "tony"
+    year: 2006
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Constant Wife"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -283,7 +343,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -300,6 +360,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Constant Wife
@@ -432,7 +495,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actress (Play) | Kate Burton | nominated |
+| 2006 | Actress (Play) | Lynn Redgrave | nominated |
+| 2006 | Costume Design (Play) | Michael Krass | nominated |
+| 2006 | Revival (Play) | The Constant Wife | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -448,7 +520,7 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -457,3 +529,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

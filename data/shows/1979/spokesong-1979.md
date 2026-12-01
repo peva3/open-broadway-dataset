@@ -147,7 +147,22 @@ wikipedia:
   summary: "Spokesong, or The Common Wheel, usually shortened to Spokesong, is a play with music. It uses a script and lyrics by Stewart Parker and music by Jimmy Kennedy. The song \"Daisy Bell\" by Harry Dacre is also sung numerous times during the show. While labeled as a play, theatre scholar Thomas Hischak asserts that this work is difficult to categorize; writing \"it was almost a musical, yet it used the songs in a very Brechtian manner\". It premiered at the Dublin Theatre Festival in 1975, and was subsequently staged in the West End in London in 1977 and on Broadway in 1979. Parker won the 1976 Standard Theatre Award for Most Promising Playwright for his work on Spokesong. Actor Joseph Maher was nominated for a Tony Award for his performance as The Trick Cyclist in the New York production."
   plot: "Spokesong is set in two time periods. The first time period is 1970s Belfast,  which focuses on the character of Frank who runs a bicycle shop founded long ago by his dead grandparents. This time period has a central love triangle between Frank, his girlfriend (the schoolteacher Daisy), and his half-brother (the leftist journalist Julian). Frank believes that the problems of the world he lives in are all connected to the automobile and that if man would return to exclusively using the bicycle to travel the world would be a better place. The second time period takes place 80 years in the past and is focused on Frank's grandparents, Francis and Kitty, while they are young. The Trick Cyclist floats between both time periods and acts as a master of ceremonies."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actor-featured-role-play-02"
+    award: "tony"
+    year: 1979
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Joseph Maher"
+    recipient_type: "person"
+    person_id: "59807"
+    productions:
+      - "Spokesong"
+    production_ids:
+      - "bway-2846"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -163,7 +178,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -177,6 +192,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Spokesong
@@ -280,7 +298,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Featured Role – Play) | Joseph Maher | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -298,7 +322,7 @@ Spokesong is set in two time periods. The first time period is 1970s Belfast,  w
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -306,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spokesong](https://en.wikipedia.org/wiki/Spokesong) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

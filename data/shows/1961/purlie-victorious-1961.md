@@ -186,7 +186,22 @@ wikipedia:
   summary: "Purlie Victorious (A Non-Confederate Romp through the Cotton Patch) is a three-act comedic stage play written by American actor Ossie Davis. It tells the fictional story of Reverend Purlie Victorious Judson, a dynamic traveling preacher returning to rural Georgia to save his small hometown church. The play—starring Davis himself in the title role—premiered on Broadway in 1961 and ran for 261 performances.\nThe play was revived on Broadway in 2023 at the Music Box Theatre directed by Kenny Leon, its first major New York production since the original production closed in 1962."
   plot: "The 2023 revival performs the show without intermission.\nAct I\nPurlie Victorious Judson returns to his small hometown in Georgia, with Lutiebelle Gussie Mae Jenkins and a plan to win back his family inheritance from Ol’ Cap’n Cotchipee, the plantation owner. Purlie’s dream is to buy back Big Bethel, the community’s church, so that he can preach freedom to the cotton pickers. Purlie shares his plan with his brother Gitlow and sister-in-law Missy, who despite their initial skepticism agree to help. Later that afternoon, in the back office of the village commissary, Idella is tending to Charlie, Ol’ Cap’n Cotchipee’s son, who got a black eye in a barroom brawl the previous night over his support of racial integration. Ol’ Cap’n Cotchipee does not share or respect his son’s progressive values and arrives to punish Charlie. Charlie distracts his father by delivering the cotton and commissary reports. Every negro family is in debt, and Charlie challenges his father’s “cheating” ways. Ol’ Cap’n becomes agitated, and Charlie holds his ground; Gitlow comes into the commisary and gives evasive answers when Ol' Cap'n asks him whether or not he joins Charlie in supporting racial integration. Ol’ Cap’n runs him off and then collapses due to the stress; Gitlow tries to comfort him by singing old spirituals.\nAct II\nIt is time for Purlie’s plan. Gitlow lets Purlie and Lutiebelle into the back door of the commissary. Lutiebelle is dressed up as Purlie’s deceased Cousin Bee, whom she will pretend to be to win back the family inheritance. Purlie and Lutiebelle rehearse one last time before Ol’ Cap’n arrives. All does not go according to plan, but Purlie jumps in and wins Ol’ Cap’n over with flattery. Ol' Cap'n agrees to give the money, but when he asks Lutiebelle to sign a receipt, Lutiebelle accidentally signs her real name, rather than signing as Cousin Bee. This exposes their ruse, and a fight ensues. The sheriff is called, but Purlie and Lutiebelle escape.\nTwo days later, Purlie returns to Missy and Gitlow’s shack. Idella is there looking for Charlie, who is missing. Missy thanks her for getting Ol’ Cap’n to drop the charges against Purlie and encourages Purlie to ask Lutiebelle to marry him. He is determined to get his Church back. Gitlow returns bragging that he has secured the $500 inheritance from Ol’ Cap’n, in exchange for Lutiebelle working at the house. Purlie fumes. Lutiebelle enters in a disheveled state. Ol’ Cap’n has cornered her in the pantry. Furious, Purlie heads up to the house to confront Ol’ Cap’n.\nAct III\nLater that night, Lutiebelle and Missy wait at the shack for Purlie to return. Gitlow arrives without news. He suspects Purlie has fled rather than confront Ol’ Cap’n. Lutiebelle and Missy worry. Finally, Purlie returns with $500 and Ol’ Cap’n’s bull whip. Purlie tells the others how he sought vengeance on Ol’ Cap’n. The others celebrate his victory until Idella arrives and reveals the truth about how Purlie has secured the money. During a final confrontation with Ol' Cap'n, it is revealed that when Charlie purchased Big Bethel, against his father's orders, he registered the deed in Purlie's name, shocking Ol' Cap'n into dying of a heart attack.\nEpilogue\nThe play concludes with Purlie at the pulpit in Big Bethel during a funeral for Ol' Cap'n, offering a unique and heartfelt blessing for unity and freedom for all."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-featured-role-play-01"
+    award: "tony"
+    year: 1962
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Godfrey M. Cambridge"
+    recipient_type: "person"
+    person_id: "41192"
+    productions:
+      - "Purlie Victorious"
+    production_ids:
+      - "bway-323046"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -201,7 +216,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -215,6 +230,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Purlie Victorious
@@ -319,7 +337,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Featured Role – Play) | Godfrey M. Cambridge | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -345,7 +369,7 @@ The play concludes with Purlie at the pulpit in Big Bethel during a funeral for 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -353,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Purlie Victorious](https://en.wikipedia.org/wiki/Purlie_Victorious) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

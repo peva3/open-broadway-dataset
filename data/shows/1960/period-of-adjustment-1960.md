@@ -169,7 +169,37 @@ wikipedia:
   summary: "Period of Adjustment (subtitled High Point is Built Over a Cavern) is a 1960 play by Tennessee Williams that was adapted in the film version of 1962.\nBoth the stage and film versions are set on Christmas Eve and tell the gentle, light-hearted story of two couples, one newlywed and the other married for five years, both experiencing pains and difficulties in their relationships. The two male characters are veterans of the Korean War. The younger of the two experiences post traumatic stress (shellshock, battle fatigue, combat stress reaction), and the older man suffers from feelings of inadequacy towards his wife, the daughter of his boss. However, the observance of each other’s troubles brings both couples to realize what they have and to reconcile their own relationships.\nWilliams wrote the first draft of the play in November 1958 \"in a rush of activity partly induced by drugs.\" It was workshopped for a week in December 1958 and officially premiered at the Helen Hayes Theatre on Broadway on November 10, 1960. It was presented  directed by George Roy Hill, the stage settings and lighting were by Jo Mielziner, the costumes were by Patricia Zipprodt, General Manager Joseph Harris, …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-actress-play-02"
+    award: "tony"
+    year: 1961
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Barbara Baxley"
+    recipient_type: "person"
+    person_id: "8128"
+    productions:
+      - "Period of Adjustment"
+    production_ids:
+      - "bway-323028"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actress-featured-role-play-03"
+    award: "tony"
+    year: 1961
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Rosemary Murphy"
+    recipient_type: "person"
+    person_id: "96296"
+    productions:
+      - "Period of Adjustment"
+    production_ids:
+      - "bway-323028"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -185,7 +215,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -199,6 +229,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Period of Adjustment
@@ -304,7 +337,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actress (Play) | Barbara Baxley | nominated |
+| 1961 | Actress (Featured Role – Play) | Rosemary Murphy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -322,7 +362,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -330,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Period of Adjustment](https://en.wikipedia.org/wiki/Period_of_Adjustment) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -257,7 +257,52 @@ wikipedia:
   summary: "Stones in His Pockets is a two-hander written in 1996 by Marie Jones for the DubbleJoint Theatre Company in Dublin, Ireland.\nThe play is a tragicomedy about a small rural town in Ireland where many of the townspeople are extras in a Hollywood film. The story centres on Charlie Conlon and Jake Quinn, who, like much of the town, are employed as extras for the filming.  The key point in the play is when a local teenager commits suicide, by drowning himself with stones in his pockets, after he is humiliated by one of the film stars. The script calls upon the cast of two to perform all 15 characters (men and women), often switching gender and voice swiftly and with minimal costume change – a hat here, a jacket there. Comedy also derives from the efforts of the production crew to create the proper \"Irish feel\" – a romanticised ideal that often conflicts with the reality of daily life.\nThe play was first shown in Belfast in 1996 and went on to The Edinburgh Festival fringe and to have a successful run in London's West End. The original cast of Conleth Hill and Sean Campion later took the show to Broadway. Having won the Irish Times/ESB Irish Theatre Award for Best Production in 1999, the …"
   plot: "The drama is set in a rural town in County Kerry, Ireland, that is overrun by a Hollywood film crew. The play centres around two friends, Charlie Conlon and Jake Quinn, employed as extras on the film. Charlie has aspirations to get his script made into a movie. Jake has recently returned from New York and is mesmerised, along with everyone else, by the star of the movie, Caroline. Caroline is a famous, beautiful American movie star that fails to ever successfully conquer the Irish accent. Caroline and the other American crew members do not attempt to accurately portray the town and people and only care about finishing the movie on time. Most of the locals are initially excited at the opportunity to be a part of a major film and distracted by the novelty. However, as the film continues they begin to feel abused and the glamour begins to wear off. After a night in the pub, a local teenager, Sean Harkin, is humiliated by Caroline and thrown out into the street for trying to socialise with her. The first act ends when Sean commits suicide by drowning himself with stones in his pockets. The second act continues the story with the town devastated by the loss. Jake begins to blame himself for not reaching out to the boy and Charlie tries to console him and let him not lose hope. Conflict arises when the film crew is hesitant about letting the extras have a break for Sean's funeral. It becomes even more apparent to the town that the film crew has their own agenda and no concern for the people. Jake and Charlie decide to rewrite Charlie's script and make it about Sean's story instead. They present their idea to the American director who in turn tells them the story is not romantic or commercial enough."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actor-play-01"
+    award: "tony"
+    year: 2001
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Seán Campion"
+    recipient_type: "person"
+    person_id: "99397"
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-play-02"
+    award: "tony"
+    year: 2001
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Conleth Hill"
+    recipient_type: "person"
+    person_id: "19427"
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-play-02"
+    award: "tony"
+    year: 2001
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Ian McElhinney"
+    recipient_type: "person"
+    person_id: "47942"
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -270,7 +315,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -287,6 +332,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Stones in His Pockets
@@ -401,7 +449,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Play) | Seán Campion | nominated |
+| 2001 | Actor (Play) | Conleth Hill | nominated |
+| 2001 | Director (Play) | Ian McElhinney | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -417,7 +473,7 @@ The drama is set in a rural town in County Kerry, Ireland, that is overrun by a 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -426,3 +482,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stones in His Pockets](https://en.wikipedia.org/wiki/Stones_in_His_Pockets) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

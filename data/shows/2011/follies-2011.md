@@ -523,7 +523,127 @@ wikipedia:
   summary: "Follies is a musical with music and lyrics by Stephen Sondheim and a book by James Goldman.\nThe plot centers on a crumbling Broadway theater, now scheduled for demolition, previously home to a musical revue (based on the Ziegfeld Follies). The evening follows a reunion of the Weismann Girls who performed during the interwar period. Several of the former showgirls perform their old numbers, often accompanied by the ghosts of their younger selves. The score offers a pastiche of 1920s and 1930s musical styles, evoking a nostalgic tone.\nThe original Broadway production, directed by Harold Prince and Michael Bennett, with choreography by Bennett, opened April 4, 1971. The musical was nominated for 11 Tony Awards and won seven at the 26th Tony Awards. The original production, among the most costly on Broadway, ran for over 500 performances but ultimately lost its entire investment. The musical has had a number of major revivals, and several of its songs have become standards, including \"Broadway Baby\", \"I'm Still Here\", \"Too Many Mornings\", \"Could I Leave You?\", and \"Losing My Mind\"."
   plot: "In 1971, on the soon-to-be-demolished stage of the Weismann Theatre, a reunion is being held to honor the Weismann's Follies shows past and the chorus girls who performed there every year between the two world wars. The once resplendent theater is now little but planks and scaffolding (\"Prologue\"/\"Overture\"). As the ghosts of the young showgirls slowly drift through the theater, a majordomo enters with his entourage of waiters and waitresses. They pass through the spectral showgirls without seeing them.\nSally Durant Plummer, \"blond, petite, sweet-faced\" and at 49 \"still remarkably like the girl she was thirty years ago\", a former Weismann girl, is the first guest to arrive, and her ghostly youthful counterpart moves towards her. Phyllis Rogers Stone, a stylish and elegant woman, arrives with her husband Ben, a renowned philanthropist and politician. As their younger counterparts approach them, Phyllis comments to Ben about their past. He feigns a lack of interest; there is an underlying tension in their relationship. As more guests arrive, Sally's husband, Buddy, enters. He is a salesman, in his early 50s, appealing and lively, whose smiles cover inner disappointment.\nFinally, Weismann enters to greet his guests. Roscoe, the old master of ceremonies, introduces the former showgirls (\"Beautiful Girls\"). Former Weismann performers at the reunion include Max and Stella Deems, who lost their radio jobs and became store owners in Miami; Solange La Fitte, a coquette, who is vibrant and flirtatious even at 66; Hattie Walker, who has outlived five younger husbands; Vincent and Vanessa, former dancers who now own an Arthur Murray franchise; Heidi Schiller, for whom Franz Lehár once wrote a waltz (\"or was it Oscar Straus?\" Facts never interest her; what matters is the song!); and Carlotta Campion, a film star who has embraced life and benefited from every experience.\nAs the guests reminisce, the stories of Ben, Phyllis, Buddy, and Sally unfold. Phyllis and Sally were roommates while in the Follies, and Ben and Buddy were best friends at school in New York. When Sally sees Ben, her former lover, she greets him self-consciously (\"Don't Look at Me\"). Buddy and Phyllis join their spouses and the foursome reminisces about the old days of their courtship and the theater, their memories vividly coming to life in the apparitions of their young counterparts (\"Waiting For The Girls Upstairs\"). Each of the four is shaken at the realization of how life has changed them. Elsewhere, Willy Wheeler (portly, in his sixties) cartwheels for a photographer. Emily and Theodore Whitman, ex-vaudevillians in their seventies, perform an old routine (\"The Rain on the Roof\"). Solange proves she is still fashionable at what she claims is 66 (\"Ah, Paris!\"), and Hattie Walker performs her old showstopping number (\"Broadway Baby\").\nBuddy warns Phyllis that Sally is still in love with Ben, and she is shaken by how the past threatens to repeat itself. Sally is awed by Ben's apparently glamorous life, but Ben wonders if he made the right choices and considers how things might have been (\"The Road You Didn't Take\"). Sally tells Ben how her days have been spent with Buddy, trying to convince him (and herself) that she is happily married. (\"In Buddy's Eyes\"). However, it is clear that Sally is still in love with Ben – even though their affair ended badly when Ben decided to marry Phyllis. She shakes loose from the memory and begins to dance with Ben, who is touched by the memory of the Sally he once cast aside.\nPhyllis interrupts this tender moment and has a biting encounter with Sally. Before she has a chance to really let loose, they are both called on to participate in another performance – Stella Deems gets Sally, Phyllis, Emily, Hattie, and some others to perform an old number (\"Who's That Woman?\"), as they are mirrored by their younger selves. Afterward, Phyllis and Ben angrily discuss their lives and relationship, which has become numb and emotionless. Sally is …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-musical-04"
+    award: "tony"
+    year: 2012
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Ron Raines"
+    recipient_type: "person"
+    person_id: "95676"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actress-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-costume-design-musical-00"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-lighting-design-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-revival-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: "Producers: The John F. Kennedy Center for the Performing Arts, David M. Rubenstein, Michael M. Kaiser, Max A. Woodward, Nederlander Presentations, Inc., Adrienne Arsht, HRH Foundation, Allan Williams"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Kai Harada"
+    recipient_type: "person"
+    person_id: "61692"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -536,7 +656,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -553,6 +673,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Follies
@@ -701,7 +824,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Musical) | Danny Burstein | nominated |
+| 2012 | Actor (Musical) | Ron Raines | nominated |
+| 2012 | Actress (Musical) | Jan Maxwell | nominated |
+| 2012 | Actress (Featured Role – Musical) | Jayne Houdyshell | nominated |
+| 2012 | Costume Design (Musical) | Gregg Barnes | won |
+| 2012 | Lighting Design (Musical) | Natasha Katz | nominated |
+| 2012 | Revival (Musical) | Follies | nominated |
+| 2012 | Sound Design (Musical) | Kai Harada | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -722,7 +858,7 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -731,3 +867,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

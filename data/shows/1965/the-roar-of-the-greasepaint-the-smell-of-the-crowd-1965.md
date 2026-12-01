@@ -275,7 +275,103 @@ wikipedia:
   summary: "The Roar of the Greasepaint – The Smell of the Crowd is a musical with a book, music, and lyrics by Leslie Bricusse and Anthony Newley. The musical is best known for introducing the standards \"Look at That Face\", \"A Wonderful Day Like Today\", \"Who Can I Turn To?\", \"Feeling Good\", and \"The Joker\". The show title is a transposition of the phrase \"the smell of the greasepaint, the roar of the crowd,\" referring to the experience of theatre performers."
   plot: "Resembling a music hall production more than a book musical, the allegorical plot examines the maintenance of the status quo between the upper and lower classes of British society in the 1960s. The two main characters are Sir and Cocky. Since Sir is forever changing the rules of the game of life, downtrodden young Cocky always gets the short end of the stick. Assisting Sir is his eager disciple Kid, anxious to pick up bits of wisdom while helping keep Cocky in his place.  Cocky tries to beat Sir at the game, first by getting a job, and then with love, but Sir bests him both times. Cocky is re-inspired when he sees a new character, the Negro, win the game behind his and Sir's backs. By ignoring the rules, Cocky manages to win, but neither he nor Sir can function without the other. The show ends with both of them frozen in a pose arguing which way to go next."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actor-musical-02"
+    award: "tony"
+    year: 1965
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Cyril Ritchard"
+    recipient_type: "person"
+    person_id: "20275"
+    productions:
+      - "The Roar of the Greasepaint"
+      - "The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-costume-designer-03"
+    award: "tony"
+    year: 1965
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Freddy Wittop"
+    recipient_type: "person"
+    person_id: "36774"
+    productions:
+      - "The Roar of the Greasepaint"
+      - "The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-director-musical-02"
+    award: "tony"
+    year: 1965
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Anthony Newley"
+    recipient_type: "person"
+    person_id: "6222"
+    productions:
+      - "The Roar of the Greasepaint"
+      - "The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-original-musical-score-01"
+    award: "tony"
+    year: 1965
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Leslie Bricusse and Anthony Newley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Roar of the Greasepaint"
+      - "The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-producer-musical-03"
+    award: "tony"
+    year: 1965
+    category: "Producer (Musical)"
+    result: "nominated"
+    recipient: "David Merrick"
+    recipient_type: "person"
+    person_id: "22057"
+    productions:
+      - "The Roar of the Greasepaint"
+      - "The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-scenic-designer-02"
+    award: "tony"
+    year: 1965
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Sean Kenny"
+    recipient_type: "person"
+    person_id: "99145"
+    productions:
+      - "The Roar of the Greasepaint"
+      - "The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -290,7 +386,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -304,6 +400,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Roar of the Greasepaint - The Smell of the Crowd
@@ -433,7 +532,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actor (Musical) | Cyril Ritchard | nominated |
+| 1965 | Costume Designer | Freddy Wittop | nominated |
+| 1965 | Director (Musical) | Anthony Newley | nominated |
+| 1965 | Original Musical Score | Leslie Bricusse and Anthony Newley | nominated |
+| 1965 | Producer (Musical) | David Merrick | nominated |
+| 1965 | Scenic Designer | Sean Kenny | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -450,7 +560,7 @@ Resembling a music hall production more than a book musical, the allegorical plo
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -458,3 +568,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Roar of the Greasepaint – The Smell of the Crowd](https://en.wikipedia.org/wiki/The_Roar_of_the_Greasepaint_%E2%80%93_The_Smell_of_the_Crowd) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

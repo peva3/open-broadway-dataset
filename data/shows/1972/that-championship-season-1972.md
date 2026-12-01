@@ -165,7 +165,82 @@ wikipedia:
   summary: "That Championship Season is a 1972 play by Jason Miller. It was the recipient of the 1973 Pulitzer Prize for Drama and the 1973 Tony Award for Best Play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actor-play-03"
+    award: "tony"
+    year: 1973
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Paul Sorvino"
+    recipient_type: "person"
+    person_id: "88004"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-play-00"
+    award: "tony"
+    year: 1973
+    category: "Director (Play)"
+    result: "won"
+    recipient: "A.J. Antoon"
+    recipient_type: "person"
+    person_id: "229"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-lighting-designer-02"
+    award: "tony"
+    year: 1973
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Ian Calderon"
+    recipient_type: "person"
+    person_id: "47902"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-play-00"
+    award: "tony"
+    year: 1973
+    category: "Play"
+    result: "won"
+    recipient: "That Championship Season"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: "by Jason Miller. Produced by the New York Shakespeare Festival--Joseph Papp"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-scenic-designer-03"
+    award: "tony"
+    year: 1973
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -181,7 +256,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -195,6 +270,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # That Championship Season
@@ -306,7 +384,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Play) | Paul Sorvino | nominated |
+| 1973 | Director (Play) | A.J. Antoon | won |
+| 1973 | Lighting Designer | Ian Calderon | nominated |
+| 1973 | Play | That Championship Season | won |
+| 1973 | Scenic Designer | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -324,7 +412,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -332,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That Championship Season](https://en.wikipedia.org/wiki/That_Championship_Season) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

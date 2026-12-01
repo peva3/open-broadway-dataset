@@ -257,7 +257,82 @@ wikipedia:
   summary: "Frozen is a play by British playwright Bryony Lavery that presents the disappearance of a 10-year-old girl, Rhona Shirley, and the aftermath of her death. The play follows Rhona's mother and the killer over the years that follow. They are linked by a doctor who is studying what causes men to commit such crimes. The themes of the play include emotional paralysis and forgiveness.\nIn 2022, The Independent included Frozen on its list of the 40 best plays ever written."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actress-play-04"
+    award: "tony"
+    year: 2004
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Swoosie Kurtz"
+    recipient_type: "person"
+    person_id: "102441"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-11478"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actor-featured-role-play-00"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: "12850"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-11478"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actor-featured-role-play-05"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brí­an F. O'Byrne"
+    recipient_type: "person"
+    person_id: "12850"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-11478"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-play-01"
+    award: "tony"
+    year: 2004
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Doug Hughes"
+    recipient_type: "person"
+    person_id: "25587"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-11478"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-play-03"
+    award: "tony"
+    year: 2004
+    category: "Play"
+    result: "nominated"
+    recipient: "Frozen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-11478"
+    note: "Author: Bryony Lavery; Producers: MCC Theater, Robert LuPone, Bernard Telsey, William Cantler, John G. Schultz, Hal Newman, Zollo/Paleologos and Jeffrey Sine, Roy Gabay, Lorie Cowen Levy and Beth Smith, Peggy Hill, Thompson H. Rogers, Swinsky/Filerman/Hendel, Sirkin/Mills/Baldassare, Darren Bagert"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -271,7 +346,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -288,6 +363,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Frozen
@@ -415,7 +493,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actress (Play) | Swoosie Kurtz | nominated |
+| 2004 | Actor (Featured Role – Play) | Brían F. O'Byrne | won |
+| 2004 | Actor (Featured Role – Play) | Brí­an F. O'Byrne | nominated |
+| 2004 | Director (Play) | Doug Hughes | nominated |
+| 2004 | Play | Frozen | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -432,7 +520,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -441,3 +529,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frozen (play)](https://en.wikipedia.org/wiki/Frozen_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -319,7 +319,127 @@ wikipedia:
   summary: "Rosencrantz and Guildenstern Are Dead is an absurdist, existential tragicomedy by Tom Stoppard, first staged at the Edinburgh Festival Fringe in 1966. The play expands upon the exploits of two minor characters from Shakespeare's Hamlet, the courtiers Rosencrantz and Guildenstern, and the main setting is Denmark.\nThe action of Stoppard's play takes place mainly \"in the wings\" of Shakespeare's Hamlet, with brief appearances of major characters from Hamlet who enact fragments of the original's scenes. Between these episodes, the two protagonists voice their confusion at the progress of events occurring onstage without them in Hamlet, of which they have no direct knowledge.\nComparisons have been drawn with Samuel Beckett's Waiting for Godot,\nfor the presence of two central characters who almost appear to be two halves of a single character. Many plot features are similar as well: the characters pass time by playing Questions, impersonating other characters, and interrupting each other or remaining silent for long periods of time."
   plot: "Rosencrantz and Guildenstern are betting on coin flips. Rosencrantz, who bets heads each time, wins 92 flips in a row. The extreme unlikeliness of this event according to the laws of probability leads Guildenstern to suggest that they may be \"within un-, sub- or supernatural forces\". It is revealed that the duo are journeying to court on the orders of the King. Guildenstern theorizes on the nature of reality, focusing on how an event becomes increasingly real as more people witness it.\nA troupe of Tragedians arrives and offers the two men a show. They seem capable only of performances involving bloodbaths. The next two scenes at court are from the plot of Hamlet. The first, involving Hamlet and Ophelia, takes place offstage in Hamlet—the stage directions repeat exactly the words with which Ophelia describes the event to Polonius in Hamlet. The second is taken directly from Hamlet: Rosencrantz and Guildenstern's first appearance in that play. The Danish king and queen, Claudius and Gertrude, ask the two to discover the nature of Hamlet's recent madness. The royal couple demonstrate an inability to distinguish the two courtiers from one another, as do the characters themselves (to their irritation).\nRosencrantz and Guildenstern attempt to practise for their meeting with the Prince by one pretending to be Hamlet and the other asking him questions, but they glean no new information from it. The act closes with another scene from Hamlet in which they finally meet the Prince face to face.\n\nThe conversation ends between Rosencrantz, Guildenstern, and Hamlet. Guildenstern tries to be optimistic, while Rosencrantz admits that the pair made no progress and Hamlet entirely outwitted them.\nThe Player returns to the stage. He is angry that the pair did not stay to watch their play earlier because, without an audience, his Tragedians are nothing. He tells them to stop questioning their existence because life appears too chaotic to comprehend upon examination. The Player, Rosencrantz, and Guildenstern lose themselves in another illogical conversation that demonstrates the limits of language. The Player leaves to prepare for his production of The Murder of Gonzago, set to be put on in front of Hamlet and the King and Queen.\nClaudius and Gertrude enter and begin another short scene taken directly from Hamlet: they ask about the duo's encounter with the Prince, and Rosencrantz and Guildenstern inform them about his interest in the Tragedians' production. After Claudius and Gertrude leave, Rosencrantz and Guildenstern contemplate their job. They see Hamlet walk by but fail to seize the opportunity to interrogate him.\nThe Tragedians return and perform their dress rehearsal of The Murder of Gonzago. Their play moves beyond the scope of what the reader sees in Hamlet; characters resembling Rosencrantz and Guildenstern are seen taking a sea voyage and meeting their deaths at the hands of English courtiers, foreshadowing the duo's true fate. Rosencrantz does not quite make the connection, but Guildenstern is frightened into a verbal attack on the Tragedians' inability to capture the real essence of death. The stage becomes dark.\nWhen the stage is once again visible, Rosencrantz and Guildenstern lie in the same position as had the actors portraying their deaths. The duo are upset that they have become the pawns of the royal couple. Claudius enters again and tells them to find where Hamlet has hidden Polonius's corpse. After many false starts, they eventually find Hamlet, who leaves with Claudius.\nRosencrantz is delighted to find that his mission is complete, but Guildenstern knows it has not ended. Hamlet enters, speaking with a Norwegian soldier. Rosencrantz decides that he is happy to accompany Hamlet to England because it means freedom from the orders of the Danish court. Guildenstern understands that wherever they go, they are still trapped in this world.\n\nRosencrantz and Guildenstern find themselves on a ship that has already set sail. The pair …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actor-featured-role-play-01"
+    award: "tony"
+    year: 1968
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Paul Hecht"
+    recipient_type: "person"
+    person_id: "87682"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actor-featured-role-play-02"
+    award: "tony"
+    year: 1968
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actor-featured-role-play-03"
+    award: "tony"
+    year: 1968
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "John Wood"
+    recipient_type: "person"
+    person_id: "58856"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-costume-designer-00"
+    award: "tony"
+    year: 1968
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Desmond Heeley"
+    recipient_type: "person"
+    person_id: "23182"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-director-play-02"
+    award: "tony"
+    year: 1968
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Derek Goldby"
+    recipient_type: "person"
+    person_id: "23118"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-play-00"
+    award: "tony"
+    year: 1968
+    category: "Play"
+    result: "won"
+    recipient: "Rosencrantz and Guildenstern Are Dead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: "by Tom Stoppard. Produced by the David Merrick Arts Foundation"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-producer-play-00"
+    award: "tony"
+    year: 1968
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "David Merrick Arts Foundation"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-scenic-designer-00"
+    award: "tony"
+    year: 1968
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Desmond Heeley"
+    recipient_type: "person"
+    person_id: "23182"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -334,7 +454,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -348,6 +468,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rosencrantz and Guildenstern Are Dead
@@ -481,7 +604,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actor (Featured Role – Play) | Paul Hecht | nominated |
+| 1968 | Actor (Featured Role – Play) | Brian Murray | nominated |
+| 1968 | Actor (Featured Role – Play) | John Wood | nominated |
+| 1968 | Costume Designer | Desmond Heeley | won |
+| 1968 | Director (Play) | Derek Goldby | nominated |
+| 1968 | Play | Rosencrantz and Guildenstern Are Dead | won |
+| 1968 | Producer (Play) | David Merrick Arts Foundation | won |
+| 1968 | Scenic Designer | Desmond Heeley | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -509,7 +645,7 @@ Rosencrantz and Guildenstern find themselves on a ship that has already set sail
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -517,3 +653,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rosencrantz and Guildenstern Are Dead](https://en.wikipedia.org/wiki/Rosencrantz_and_Guildenstern_Are_Dead) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

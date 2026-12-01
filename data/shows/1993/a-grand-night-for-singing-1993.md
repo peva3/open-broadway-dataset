@@ -273,7 +273,37 @@ wikipedia:
   summary: "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.   The show had an original cabaret production and a subsequent Broadway engagement where it was nominated for two Tony® Awards.\nFeaturing songs from Carousel, Oklahoma!, The King and I, South Pacific, Cinderella, The Sound of Music, Allegro, Me and Juliet, State Fair, Pipe Dream and Flower Drum Song, it originally was presented at Rainbow & Stars, the cabaret venue at The Rainbow Room restaurant atop Rockefeller Center.\nThe original production titled, \"A Grand Night For Singing!  The Rodgers & Hammerstein Revue Celebrating the 50th Anniversary of their Historic Collaboration,\" (www.AGrandNightForSinging.com) ran for 1 preview plus 60 performances from March 2, 1993 to April 10, 1993 at Rainbow & Stars where The New York Times called the show a \"radiant new revue\" and a \"musical masterstroke.\"  This original production starred Victoria Clark, Jason Graae, Martin Vidnovic, Lynne Wintersteller, and Karen Ziemba with musical direction by Fred Wells and direction by Walter Bobbie.  It was part of a ten year series of musical revues conceived and produced by …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-book-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "A Grand Night for Singing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Grand Night for Singing"
+    production_ids:
+      - "bway-4895"
+    note: "by Walter Bobbie"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Musical"
+    result: "nominated"
+    recipient: "A Grand Night for Singing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Grand Night for Singing"
+    production_ids:
+      - "bway-4895"
+    note: "Produced by Roundabout Theatre Co., Todd Haimes, Artistic Director"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -286,7 +316,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -303,6 +333,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Grand Night for Singing
@@ -440,7 +473,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Book (Musical) | A Grand Night for Singing | nominated |
+| 1994 | Musical | A Grand Night for Singing | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -456,7 +496,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -465,3 +505,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Grand Night for Singing](https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -319,7 +319,22 @@ wikipedia:
   summary: "Merrily We Roll Along is a musical with music and lyrics by Stephen Sondheim and a book by George Furth. It is based on the 1934 play of the same name by George S. Kaufman and Moss Hart.\nThe show tells the story of how three friends' lives and friendship devolve over the course of 20 years; it focuses particularly on Franklin Shepard, a talented composer of musicals who, over those 20 years, abandons his friends and songwriting career to become a producer of Hollywood movies. Like the play on which it is based, the show's story moves in reverse chronology, beginning in 1976 at the friends' lowest moment and ending in 1957, at their youthful best.\nMerrily premiered on Broadway on November 16, 1981, in a production directed by frequent Sondheim collaborator Hal Prince, with a cast almost exclusively of teenagers and young adults. However, the show was not the success the previous Sondheim–Prince collaborations had been: after a chaotic series of preview performances, it opened to widely negative reviews, and closed after 16 performances and 44 previews.\nIn subsequent years, the show has been extensively rewritten and enjoyed several notable productions, including an Off-Broadway …"
   plot: "This is a synopsis of the current, revised version of the show since the 1994 York Theatre production, not the original one performed on Broadway in 1981. The plot revolves around Frank Shepard, a famous songwriter and eventual film producer (\"Overture/Merrily We Roll Along\"). Moving backwards across 20 years, the show details Frank's rise from a penniless dreamy-eyed composer to a wealthy film-producing sell-out, and what he lost to get there."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-original-musical-score-03"
+    award: "tony"
+    year: 1982
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Merrily We Roll Along"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Merrily We Roll Along"
+    production_ids:
+      - "bway-5979"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -334,7 +349,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -348,6 +363,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Merrily We Roll Along
@@ -485,7 +503,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Original Musical Score | Merrily We Roll Along | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -502,7 +526,7 @@ This is a synopsis of the current, revised version of the show since the 1994 Yo
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -510,3 +534,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merrily We Roll Along (musical)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

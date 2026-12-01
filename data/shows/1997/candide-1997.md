@@ -501,7 +501,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1997-actor-musical-02"
+    award: "tony"
+    year: 1997
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1997
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-costume-designer-00"
+    award: "tony"
+    year: 1997
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Judith Dolan"
+    recipient_type: "person"
+    person_id: "60683"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-revival-musical-02"
+    award: "tony"
+    year: 1997
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Candide"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: "Produced by Livent, , Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -515,7 +575,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -527,6 +587,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Candide
@@ -695,7 +758,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actor (Musical) | Jim Dale | nominated |
+| 1997 | Actress (Featured Role – Musical) | Andrea Martin | nominated |
+| 1997 | Costume Designer | Judith Dolan | won |
+| 1997 | Revival (Musical) | Candide | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -711,7 +783,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -719,3 +791,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

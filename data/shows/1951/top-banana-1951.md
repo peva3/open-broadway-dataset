@@ -491,7 +491,22 @@ wikipedia:
   summary: "Top Banana is a musical with music and lyrics by Johnny Mercer and book by Hy Kraft which premiered on Broadway in 1951. The show was written as a star vehicle for comedian Phil Silvers, who played the host of a television variety show program. Silvers won the Tony Award for Best Performance by a Leading Actor in a Musical in 1952."
   plot: "Setting: New York City\nJerry Biffle is the star of the Blendo Soap Program.  He has been invited to participate in an autograph-signing party for his new book at an important department store.  Jerry meets Sally Peters, one of the department-store models, and makes her part of his TV troupe.  As part of his campaign to court Sally, Jerry gets Cliff Lane, the tenor of his TV company, to sing to her over the phone.  When Sally and Cliff meet, they fall in love, with Biffle ignorant of the complications.\nBiffle engineers a big publicity wedding between Cliff and \"a girl\", not knowing that the woman is Sally.  To further complicate his life, Jerry learns that he is about to lose his sponsor.  The publicity elopement between his girl and Cliff almost shatters his entire career and life.\nWhen it seems that his whole world will cave in, Jerry's sponsor comes up with a new format for the Blendo program, and as far as Jerry is concerned, the day is saved."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1952-actor-musical-00"
+    award: "tony"
+    year: 1952
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Phil Silvers"
+    recipient_type: "person"
+    person_id: "89628"
+    productions:
+      - "Top Banana"
+    production_ids:
+      - "bway-7598"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -508,7 +523,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -523,6 +538,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Top Banana
@@ -674,7 +692,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1952 | Actor (Musical) | Phil Silvers | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -695,7 +719,7 @@ When it seems that his whole world will cave in, Jerry's sponsor comes up with a
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -704,3 +728,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Top Banana (musical)](https://en.wikipedia.org/wiki/Top_Banana_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

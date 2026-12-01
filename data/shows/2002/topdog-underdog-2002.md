@@ -233,7 +233,37 @@ wikipedia:
   summary: "Topdog/Underdog is a play by American playwright Suzan-Lori Parks that premiered in 2001 off-Broadway in New York City. The next year it opened on Broadway, at the Ambassador Theatre, where it played for several months. In 2002, Parks received the Pulitzer Prize for Drama and the Outer Critics Circle Award for the play; it received other awards for the director and cast. In 2023, it won the Tony Award for Best Revival of a Play."
   plot: "The play chronicles the adult lives of two African-American brothers as they cope with poverty, racism, work, women, and their troubled upbringings. Lincoln lives with Booth, his younger brother, after being thrown out by his wife. Booth reminds Lincoln that his presence was meant to be a temporary arrangement. But  Lincoln, who works at an arcade as a whiteface Abraham Lincoln impersonator, is their only source of income.\nWhile the work is honest, both brothers find it humiliating. Booth repeatedly attempts to persuade Lincoln to return to running games of three-card monte. Lincoln had sworn off the hustle after one of his crew had been shot dead, believing he would be next. Idolizing his brother's former glory, Booth aspires to become a three-card monte card sharp, frequently practicing the routine in his apartment, although his act is awkward; his own talent lies in shoplifting.\nBooth is preoccupied with a woman named Grace whom he tries to impress with shoplifted luxuries. He boasts to his brother about their relationship, but in truth she spurns his advances. Lincoln reveals that his wife Cookie had misread his depression as lack of interest in her, before she threw him out and slept with Booth. In the present, Lincoln is about to be laid off, replaced at his job by a wax model. Booth suggests that Lincoln save his job by vividly acting out Abraham Lincoln's death throes after the customers shoot him with the provided blank—an idea they rehearse before abandoning.\nThe brothers reflect on their past together: Their parents deserted them as teenagers. Each parent, before leaving with a new lover, left one brother $500 in cash, which they refer to as their \"inheritance\". Lincoln spent his; Booth saved and hid his, never even opening the stocking that held it.\nAfter losing his job at the arcade, Lincoln returns to three-card monte the next day and comes home exuberant. Meanwhile, Booth boasts that Grace has proposed marriage to him. Lincoln suggests that Booth find employment in order to keep Grace, calling his card shark abilities \"double left-handed.\" Insulted, Booth challenges him to a game of three-card monte. Lincoln leads him to believe that he can win, inducing Booth to wager his $500 inheritance on the game before beating him. Laughing, Lincoln explains that the conceit behind three-card monte is that the dealer always decides when he wins. Over Booth's protests, he tries to open the stocking containing the inheritance. An agitated Booth reveals that he had shot Grace. Lincoln attempts to return the inheritance, but Booth dares him to open it instead.\nAs Lincoln cuts the stocking, Booth brings a gun to Lincoln's neck and shoots him. Booth rants at his brother's corpse for mocking him and stealing his inheritance, before crumpling and sobbing over the dead body."
   awards_text: "2001-2002 Obie Award, Performance (Wright) and Direction (Wolfe) (winners)\n\n2002 Pulitzer Prize for Drama\n2002 Outer Critics Circle Award, Outstanding Director of a Play (Wolfe)\n2001-2002 Outer Critics Circle Award, Outstanding John Glassner Award, Playwriting, Parks (winner)\n2001-2002 Outer Critics Circle Award, Outstanding Special Achievement Award. Wright (winner)\n2001-2002 Outer Critics Circle Award, Outstanding Special Achievement Award, Mos Def (winner)\n2002 Lucille Lortel Award, Outstanding Actor, Jeffrey Wright (nominee)\n2002 Drama Desk Award, Outstanding Play (nominee)\n2002 Drama Desk Award, Outstanding Actor, Jeffrey Wright (nominee)\n2002 Tony Award, Best Play (nominee)\n2002 Tony Award, Best Actor in Play (Wright) (nominee)"
-awards: []
+awards:
+  - id: "tony-2002-actor-play-04"
+    award: "tony"
+    year: 2002
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jeffrey Wright"
+    recipient_type: "person"
+    person_id: "54370"
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "bway-311838"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-play-03"
+    award: "tony"
+    year: 2002
+    category: "Play"
+    result: "nominated"
+    recipient: "Topdog/Underdog"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "bway-311838"
+    note: "by Suzan-Lori Parks. Producers: Carole Shorenstein Hays, Waxman Williams Entertainment, Bob Boyett, Freddy De Mann, Susan Dietz/Ina Meibach, Scott E. Nederlander, Ira Pittelman, Hits Magazine, Kelpie Arts, Rick Steiner/Frederic H. Mayerson, The Public Theater/New York Shakespeare Festival"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -246,7 +276,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -263,6 +293,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Topdog / Underdog
@@ -377,7 +410,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Play) | Jeffrey Wright | nominated |
+| 2002 | Play | Topdog/Underdog | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -398,7 +438,7 @@ As Lincoln cuts the stocking, Booth brings a gun to Lincoln's neck and shoots hi
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -407,3 +447,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Topdog/Underdog](https://en.wikipedia.org/wiki/Topdog/Underdog) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

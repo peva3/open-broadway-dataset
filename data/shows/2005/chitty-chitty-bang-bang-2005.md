@@ -760,7 +760,82 @@ wikipedia:
   summary: "Chitty Chitty Bang Bang is a stage musical with music and lyrics written by Richard M. and Robert B. Sherman and a book by Jeremy Sams. It is based on the 1968 film of the same name starring Dick Van Dyke, Sally Ann Howes and Lionel Jeffries with screenplay by Roald Dahl, Ken Hughes, and Richard Maibaum. The 1968 film was based in turn on the book of the same name by Ian Fleming. The musical's world premiere was staged at the London Palladium on April 16, 2002, directed by Adrian Noble before the show opened on Broadway in 2005."
   plot: "The junkyard manager Coggins recounts the last race of the British champion race car, the Paragon Panther, which was contested against the Vulgarian Vulture in the 1910 British Grand Prix: the Panther crashed after Vulgarian spies sabotaged it (\"Opening\"). Years later, the Panther sits in a junkyard, forgotten by all save the young siblings Jeremy and Jemima Potts, who are enamored with Coggins' tales and the car's history. They are shocked when Coggins tells them he plans to scrap it, but he promises to save the Panther for them if they can purchase and move it within a few weeks. Truly Scrumptious, daughter of the wealthy Lord Scrumptious, arrives at the junkyard seeking a spare part, but upon finding the truant children, takes them home to their father, the widowed inventor Caractacus. Meanwhile, two Vulgarian spies, Boris and Goran, acting under the direction of their leader, autocratic Baron Bomburst, have discovered the location of the Panther and make plans to purchase the car before the children.\nTruly arrives at the Potts household, an old windmill, with the children and lectures Caractacus on their improper upbringing before leaving; as he prepares a meal for the children (\"You Two\"), they tell him about the plans to scrap the Panther and he promises to purchase the car for them. Caractacus's father, Grandpa Potts, recounts the family's troubles (\"Them Three\") and after trying some of his son's inventions, realizes he has devised a candy that can be played like a flute. The next day, Caractacus goes to Lord Scrumptious's candy factory to sell the design and raise the money needed for the Panther. Truly helps the Potts family make their sales pitch (\"Toot Sweets\"), but the demonstration ends in disaster as the musical boiled sweets unintentionally summon many stray dogs who invade the factory. Boris and Goran decide to pass themselves off as locals (\"Think Vulgar\" / \"Act English\") as they realize the patriotic Coggins will never sell the Panther to Vulgarians. Dispirited from the Scrumptious Sweet Factory debacle, Caractacus sings a lullaby to the children (\"Hushabye Mountain\") and decides to try selling another invention tomorrow.\nIn the morning, Caractacus brings another invention, his automatic hair-cutting machine, to a local fair (\"Come to the Funfair\"), but the first demonstration again goes awry, as the hapless inventor's machine shaves the prospective client nearly bald. Caractacus escapes the wrathful client by joining a spirited morris dance group (\"Me Ol' Bamboo\") and the hair-cutting machine is sold instead to a turkey farmer, who plans to use it to pluck and cook his birds, giving Caractacus the money he needs to purchase the Panther. After purchasing the derelict racer and towing it home, Caractacus performs an intensive restoration while Grandpa and the children maintain the household (\"Posh!\"); after several days, Caractacus emerges from the workshop with the beautifully refurbished car, which they decide to take for a drive with Truly. Collectively, they rename the car Chitty Chitty Bang Bang for the unusual noises made by the engine (\"Chitty Chitty Bang Bang\"), and the four go for a seaside picnic.\nDuring the picnic, the children confess their love to Truly (\"Truly Scrumptious\"), who reciprocates and realizes she has feelings for Caractacus as well; distracted by their emotions, the adults fail to notice they have become stranded by the rising tide, but Chitty demonstrates its amphibious capabilities by transforming into a boat (\"Chitty Chitty Bang Bang\" (nautical reprise)) as the Vulgarians attempt to capture the car and the Potts make a clean escape with Truly. Learning the car is also a boat both infuriates Baron Bomburst and renews his desire to own it. The Vulgarians arrive at the Potts family windmill first, though, and believing mistakenly that Grandpa is responsible for the wonders of Chitty, they hook his hut from an airship, kidnapping him inside. The rest of the family arrive with Truly …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actress-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Erin Dilly"
+    recipient_type: "person"
+    person_id: "31373"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-lighting-design-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -772,7 +847,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -789,6 +864,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Chitty Chitty Bang Bang
@@ -986,7 +1064,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actress (Musical) | Erin Dilly | nominated |
+| 2005 | Actor (Featured Role – Musical) | Marc Kudisch | nominated |
+| 2005 | Actress (Featured Role – Musical) | Jan Maxwell | nominated |
+| 2005 | Lighting Design (Musical) | Mark Henderson | nominated |
+| 2005 | Scenic Design (Musical) | Anthony Ward | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1004,7 +1092,7 @@ During the picnic, the children confess their love to Truly ("Truly Scrumptious"
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1013,3 +1101,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chitty Chitty Bang Bang (musical)](https://en.wikipedia.org/wiki/Chitty_Chitty_Bang_Bang_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -4681,7 +4681,187 @@ wikipedia:
   summary: "Les Misérables (, French: [le mizeʁabl]), colloquially known as Les Mis or Les Miz (), is a sung-through musical based on the 1862 novel by Victor Hugo. It is one of the most popular and highest-grossing stage musicals of all time. Set in early 19th-century France, Les Misérables tells the story of Jean Valjean, a French convict, and his journey of redemption. After stealing a loaf of bread for his sister's starving child, Valjean is imprisoned for 19 years and released in 1815. When a bishop inspires him with a tremendous act of mercy, Valjean breaks his parole, changes his name and starts his life anew. He becomes wealthy and adopts an orphan, Cosette. A police inspector named Javert pursues Valjean over the decades in a single-minded quest for \"justice.\" The plot leads the characters to Paris, where they are swept up in the events of a revolutionary period in France, as a group of young idealists attempts to overthrow the government from a street barricade.\nThe musical was conceived in the late 1970s by French librettist Alain Boublil, and the original French work features music by Claude-Michel Schönberg, lyrics by Boublil and Jean-Marc Natel, and a book by Boublil and …"
   plot: "In 1815 France, Jean Valjean, \"Prisoner 24601\", is released on parole by guard Javert after 19 years of hard labor in prison for stealing bread (\"Work Song (Look Down)\"). Marked by his yellow ticket of leave (\"On Parole\"), Valjean is shunned and cannot find decent work until the Bishop of Digne offers him shelter. Valjean steals the Bishop's silver, but the Bishop pretends to have given it to him and also gives him a pair of silver candlesticks (\"Valjean Arrested, Valjean Forgiven\"). Valjean vows to start an honest life (\"Valjean's Soliloquy (What Have I Done?)\"). He tears up his ticket, breaking parole.\n\nBy 1823, Valjean is living disguised as Monsieur Madeleine, a factory owner and the mayor of Montreuil-sur-Mer. Fantine, a single mother working at Valjean's factory, is fired after a disagreement with the lustful foreman and sinks into poverty (\"At the End of the Day\"; \"I Dreamed a Dream\"), selling her locket and hair, and becoming a prostitute (\"Lovely Ladies\"). When she fights back against an abusive customer, Javert, now a police inspector, arrests her. Valjean intervenes and takes her to a hospital (\"Fantine's Arrest\").\nWhen Valjean rescues a man pinned by a runaway cart, Javert, who has pursued him over the years, suspects his true identity. Learning an innocent man is about to be jailed in his place, Valjean confesses (\"Who Am I?\"). At the hospital, Fantine dies after Valjean promises to rescue her daughter Cosette from the thieving Thénardiers, innkeepers who are paid to raise her (\"Fantine's Death (Come to Me)\"). Valjean escapes Javert (\"The Confrontation\"). In Montfermeil, the Thénardiers use Cosette as a servant, treating her cruelly, while extorting money from Fantine (\"Castle on a Cloud\"; \"Master of the House\"). Valjean pays them 1,500 francs to release Cosette (\"The Bargain\") and takes her to Paris (\"The Waltz of Treachery\").\nIn 1832 Paris, unrest grows with the impending death of the merciful General Lamarque. Student revolutionaries Marius Pontmercy and Enjolras prepare for an uprising. The Thénardiers, who have lost their inn and now lead a gang of street criminals, plot scams. Their daughter Éponine befriends the streetwise urchin Gavroche (\"Look Down\"). She secretly loves Marius, but he falls instantly for Cosette when he meets her with Valjean, whom the Thénardiers attempt to rob (\"The Robbery\"). Valjean is recognised, but he and Cosette escape; Javert vows to recapture him (\"Stars\"). Marius persuades Éponine to help him find Cosette (\"Éponine's Errand\").\nAs Enjolras rallies the students (\"The ABC Café/Red and Black\"), Marius pines for Cosette. News of Lamarque's death sparks plans for revolution (\"Do You Hear the People Sing?\"). Cosette confronts Valjean about his secrets (\"In My Life\"). Éponine finds Cosette, and Marius and Cosette confess their love (\"A Heart Full of Love\"). Thénardier and his gang arrive to rob Valjean's house but are foiled by Éponine's warning (\"The Attack on Rue Plumet\"). Believing Javert has found him, Valjean plans to flee with Cosette. On the eve of the 1832 Paris Uprising, Enjolras exhorts all of Paris to join the revolution. Éponine acknowledges in anguish that Marius will never love her. Javert plans to spy on the students and rebels, who steel themselves for battle (\"One Day More\").\n\nThe students build a barricade; Marius discovers that Éponine has disguised herself as a boy to join the rebels (\"Building the Barricade\"). To keep her safe, he sends her to deliver a farewell letter to Cosette (\"On My Own\"). Valjean intercepts the letter and learns about Marius and Cosette's romance. The French army arrives, demanding surrender (\"At the Barricade\"). Javert, disguised as a rebel, is exposed as a spy by young Gavroche (\"Little People\"). Wounded during the fighting, Éponine, confessing her love for Marius, dies in his arms (\"A Little Fall of Rain (Eponine's Death)\").\nValjean arrives disguised as a soldier, hoping to protect Marius (\"Night of Anguish\"). He saves Enjolras from a …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-actor-musical-02"
+    award: "tony"
+    year: 1987
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Terrence Mann"
+    recipient_type: "person"
+    person_id: "103492"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actor-musical-03"
+    award: "tony"
+    year: 1987
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Colm Wilkinson"
+    recipient_type: "person"
+    person_id: "19385"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Michael Maguire"
+    recipient_type: "person"
+    person_id: "78928"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Frances Ruffelle"
+    recipient_type: "person"
+    person_id: "34809"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-book-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: "by Alain Boublil and Claude-Michel Schönberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-costume-designer-03"
+    award: "tony"
+    year: 1987
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Andreane Neofitou"
+    recipient_type: "person"
+    person_id: "4607"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-director-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Trevor Nunn and John Caird"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-lighting-designer-00"
+    award: "tony"
+    year: 1987
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Musical"
+    result: "won"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: "Produced by Cameron Mackintosh"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-original-musical-score-00"
+    award: "tony"
+    year: 1987
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: "Music by Claude-Michel Schönberg, lyrics by Herbert Kretzmer and Alain Boublil"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-scenic-designer-00"
+    award: "tony"
+    year: 1987
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -4695,7 +4875,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -4713,6 +4893,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Les Miserables
@@ -4905,7 +5088,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 8 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actor (Musical) | Terrence Mann | nominated |
+| 1987 | Actor (Musical) | Colm Wilkinson | nominated |
+| 1987 | Actor (Featured Role – Musical) | Michael Maguire | won |
+| 1987 | Actress (Featured Role – Musical) | Frances Ruffelle | won |
+| 1987 | Actress (Featured Role – Musical) | Judy Kuhn | nominated |
+| 1987 | Book (Musical) | Les Misérables | won |
+| 1987 | Costume Designer | Andreane Neofitou | nominated |
+| 1987 | Director (Musical) | Trevor Nunn and John Caird | won |
+| 1987 | Lighting Designer | David Hersey | won |
+| 1987 | Musical | Les Misérables | won |
+| 1987 | Original Musical Score | Les Misérables | won |
+| 1987 | Scenic Designer | John Napier | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -4929,7 +5129,7 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -4939,3 +5139,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

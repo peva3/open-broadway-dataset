@@ -425,7 +425,37 @@ wikipedia:
   summary: "Burn This (stylized as Burn/This for the 2019 revival) is a play by Lanford Wilson. Like much of Wilson's work, the play includes themes of gay identity and relationships."
   plot: "The play begins shortly after the funeral of Robbie, a young, gay dancer who drowned in a boating accident with his lover Dom. In attendance were Robbie's roommates: his sensitive dance partner and choreographer, Anna, and confident, gay advertising executive Larry. Soon joining them in Robbie's lower Manhattan loft are screenwriter Burton (Anna's longtime lover) and Pale (Robbie's cocaine-snorting, hyperactive restaurant manager brother). In the face of their shared tragedy, the quartet attempts to make sense of their lives and reconsider their own identities and relationships. Anna learns to be independent and self-confident. She begins to pursue her interest in choreography and begins a relationship with Pale, ending her dispassionate relationship with her longtime boyfriend."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actress-play-00"
+    award: "tony"
+    year: 1988
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Joan Allen"
+    recipient_type: "person"
+    person_id: "55811"
+    productions:
+      - "Burn This"
+    production_ids:
+      - "bway-323918"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actor-featured-role-play-02"
+    award: "tony"
+    year: 1988
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lou Liberatore"
+    recipient_type: "person"
+    person_id: "68905"
+    productions:
+      - "Burn This"
+    production_ids:
+      - "bway-323918"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -438,7 +468,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -455,6 +485,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Burn This
@@ -571,7 +604,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actress (Play) | Joan Allen | won |
+| 1988 | Actor (Featured Role – Play) | Lou Liberatore | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -587,7 +627,7 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -596,3 +636,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn This](https://en.wikipedia.org/wiki/Burn_This) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -308,7 +308,52 @@ wikipedia:
   summary: "Frost/Nixon is a 2006 British historical play by Peter Morgan. The play is based on a series of controversial televised interviews granted by former U.S. president Richard Nixon to English broadcaster David Frost in 1977. The interviews focused on Nixon's administration, including his role in the Watergate scandal that ultimately led to his resignation as president."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actor-play-00"
+    award: "tony"
+    year: 2007
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-director-play-01"
+    award: "tony"
+    year: 2007
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-play-01"
+    award: "tony"
+    year: 2007
+    category: "Play"
+    result: "nominated"
+    recipient: "Frost/Nixon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: "Author: Peter Morgan; Producers: Arielle Tepper Madover, Matthew Byam Shaw, Robert Fox, Act Productions, David Binder, Debra Black, Annette Niemtzow/Harlene Freezer, The Weinstein Company, The Donmar Warehouse"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -322,7 +367,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -339,6 +384,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Frost/Nixon
@@ -470,7 +518,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Play) | Frank Langella | won |
+| 2007 | Director (Play) | Michael Grandage | nominated |
+| 2007 | Play | Frost/Nixon | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -487,7 +543,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -496,3 +552,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frost/Nixon (play)](https://en.wikipedia.org/wiki/Frost/Nixon_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

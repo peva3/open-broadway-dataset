@@ -413,7 +413,82 @@ wikipedia:
   summary: "Two Gentlemen of Verona is a rock musical, with a book by John Guare and Mel Shapiro, lyrics by Guare and music by Galt MacDermot, based on the Shakespeare comedy of the same name.\nThe original Broadway production, in 1971, won the Tony Awards for Best Musical and Best Book of a Musical. A London production followed in 1973. The Public Theater revived the piece in 2005."
   plot: "Proteus and Valentine, lifelong friends, each leave their rural hometown of Verona to experience life in the city of Milan. Valentine strikes out on his own, arriving first; he falls in love with Sylvia, and makes plans to win her hand. However, her father, the Duke of Milan, has betrothed her to the wealthy but undesirable Thurio. Antonio, a Veronese nobleman, then decides to send his son Proteus to the Duke's court in Milan, to experience a more well-rounded life. After his arrival in Milan, Proteus also sets his sights on Sylvia, disregarding his loyalty to both Valentine and Julia (his sweetheart back home). Valentine admits his own plans to elope with Sylvia. Proteus tells the Duke of their plans, gaining favor for himself - and causing Valentine's banishment from the court. Meanwhile, in Verona, Julia asks her maid Lucetta for help in deciding upon which of the two she should fall in love with. Julia disguises herself as a page named Sebastian so she can travel to Milan - accompanied by Lucetta, in the male guise of Caesario - to be reunited with Proteus. After arriving at court, she witnesses Proteus and Thurio wooing Sylvia.\nWhile traveling to Mantua, the exiled Valentine is kidnapped by outlaws, who have been banished also. They demand that Valentine become their king, but if he refuses, they intend to kill him; Valentine accepts. In Milan, Julia (disguised as Sebastian) delivers to Sylvia the ring Proteus gave her, on his behalf (not realizing the page was actually his Veronese girlfriend). Sylvia enlists her friend Sir Eglamour to help her escape her betrothal to Thurio, and to find Valentine instead. However, while traveling through the forest, they are overtaken by a band of outlaws. Eglamour runs away, leaving Sylvia to fend for herself.\nBy then, the Duke, Proteus, and Thurio, along with the disguised Julia, organize a search party for Sylvia. Proteus wrests Sylvia away from the outlaws. Proteus demands that Sylvia give him some sign of her favor for freeing her, but she refuses. He tries to rape her, but the hidden Valentine emerges and stops him. Proteus apologizes, and Valentine offers to give him Sylvia as a token of their friendship. \"Sebastian\" (Julia) faints, revealing her true identity. Proteus decides he really loves Julia more than Sylvia, taking her instead. The Duke realizes that Thurio is a thug, and recognizes Valentine is much nobler and should marry Sylvia. Valentine asks for clemency for the outlaws, and suggests that his marriage to Sylvia and Proteus' marriage to Julia should take place on the same day."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1972-actor-musical-01"
+    award: "tony"
+    year: 1972
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Clifton Davis"
+    recipient_type: "person"
+    person_id: "19128"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actress-musical-01"
+    award: "tony"
+    year: 1972
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Jonelle Allen"
+    recipient_type: "person"
+    person_id: "59224"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-book-musical-00"
+    award: "tony"
+    year: 1972
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Two Gentlemen of Verona"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: "by John Guare and Mel Shapiro"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-choreographer-02"
+    award: "tony"
+    year: 1972
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jean Erdman"
+    recipient_type: "person"
+    person_id: "53538"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-original-musical-score-03"
+    award: "tony"
+    year: 1972
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Two Gentlemen of Verona"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: "Music by Galt MacDermot, lyrics by John Guare"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -427,7 +502,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -441,6 +516,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Two Gentlemen of Verona
@@ -598,7 +676,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actor (Musical) | Clifton Davis | nominated |
+| 1972 | Actress (Musical) | Jonelle Allen | nominated |
+| 1972 | Book (Musical) | Two Gentlemen of Verona | won |
+| 1972 | Choreographer | Jean Erdman | nominated |
+| 1972 | Original Musical Score | Two Gentlemen of Verona | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -616,7 +704,7 @@ By then, the Duke, Proteus, and Thurio, along with the disguised Julia, organize
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -624,3 +712,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Gentlemen of Verona (musical)](https://en.wikipedia.org/wiki/Two_Gentlemen_of_Verona_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -493,7 +493,52 @@ wikipedia:
   summary: "Pickwick is a musical with a book by Wolf Mankowitz, music by Cyril Ornadel, and lyrics by Leslie Bricusse. Based on the 1837 novel The Pickwick Papers by Charles Dickens, it is set in and around London and Rochester in 1828.\nProduced by Bernard Delfont, Pickwick premiered in the West End in 1963, with Harry Secombe in the lead role and choreography by Gillian Lynne."
   plot: "Set in England in 1828, the story centres on wealthy Samuel Pickwick and his valet Sam Weller, who are in a debtors' prison where they recall the misadventures that led to their imprisonment.\nOn the previous Christmas Eve, Pickwick introduced his friend Wardle, Wardle's daughters, Emily and Isabella, and their Aunt Rachael to Nathaniel Winkle, Augustus Snodgrass, and Tracy Tupman, three members of the Pickwick Club. They were soon joined by Alfred Jingle, who tricked Tupman into paying for his ticket to a ball that evening. Upon learning Rachael is an heiress, Jingle set out to win her hand and eventually succeeded.\nPickwick engages Sam Weller as his valet and, through a series of misunderstandings, he inadvertently leads his landlady, Mrs. Bardell, to believe he has proposed marriage to her. Pickwick is charged with breach of promise and hauled into court, where he is found guilty as charged and sentenced to prison when he stubbornly refuses to pay her compensation."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actor-musical-03"
+    award: "tony"
+    year: 1966
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Harry Secombe"
+    recipient_type: "person"
+    person_id: "44378"
+    productions:
+      - "Pickwick"
+    production_ids:
+      - "bway-2686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1966
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Roy Castle"
+    recipient_type: "person"
+    person_id: "96498"
+    productions:
+      - "Pickwick"
+    production_ids:
+      - "bway-2686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1966
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Charlotte Rae"
+    recipient_type: "person"
+    person_id: "17365"
+    productions:
+      - "Pickwick"
+    production_ids:
+      - "bway-2686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -510,7 +555,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -525,6 +570,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Pickwick
@@ -677,7 +725,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actor (Musical) | Harry Secombe | nominated |
+| 1966 | Actor (Featured Role – Musical) | Roy Castle | nominated |
+| 1966 | Actress (Featured Role – Musical) | Charlotte Rae | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -697,7 +753,7 @@ Pickwick engages Sam Weller as his valet and, through a series of misunderstandi
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -706,3 +762,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pickwick (musical)](https://en.wikipedia.org/wiki/Pickwick_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

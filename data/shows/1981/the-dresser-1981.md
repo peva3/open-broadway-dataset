@@ -195,7 +195,37 @@ wikipedia:
   summary: "The Dresser is a 1980 West End and Broadway play by Ronald Harwood, which tells the story of an aging actor's personal assistant, who struggles to keep his charge's life together.\nHarwood based the play on his experiences as dresser to English Shakespearean actor-manager Sir Donald Wolfit, who is the model for the character \"Sir\" in the play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-actor-play-01"
+    award: "tony"
+    year: 1982
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tom Courtenay"
+    recipient_type: "person"
+    person_id: "105338"
+    productions:
+      - "The Dresser"
+    production_ids:
+      - "bway-323768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-play-02"
+    award: "tony"
+    year: 1982
+    category: "Play"
+    result: "nominated"
+    recipient: "The Dresser"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Dresser"
+    production_ids:
+      - "bway-323768"
+    note: "by Ronald Harwood. Produced by James M. Nederlander, Elizabeth I. McCann, Nelle Nugent, Warner Theater Productions, Inc., and Michael Codron"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -211,7 +241,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -225,6 +255,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Dresser
@@ -336,7 +369,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actor (Play) | Tom Courtenay | nominated |
+| 1982 | Play | The Dresser | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -354,7 +394,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -362,3 +402,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dresser](https://en.wikipedia.org/wiki/The_Dresser) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

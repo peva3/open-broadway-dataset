@@ -253,7 +253,37 @@ wikipedia:
   summary: "The Basic Training of Pavlo Hummel is a play by American playwright and screenwriter David Rabe.\nRabe's first play in his Vietnam War trilogy that continued with Sticks and Bones and Streamers, its story is bracketed by scenes depicting the death of the everyman-like title character, who mindlessly grabs at a live hand grenade tossed into the Saigon brothel he is visiting. A born loser who is drafted into the United States Army, Hummel immediately encounters difficulties with both his sergeants and fellow recruits, none of whom trust him. As he stumbles through basic training and comes ever closer to the battlefield, he is guided by Ardell, a mysteriously ambiguous character who seemingly is an officer but serves as Hummel's conscience and a Greek chorus-like figure as well. Although injured repeatedly, Hummel is so determined to be a soldier he passes up a chance to go home, a decision that ultimately proves fatal."
   plot: null
   awards_text: "Source: Playbill Vault\n\nAwards\n1971 Drama Desk Award for Most Promising Director – Jeff Bleckner\n1971 Drama Desk Award for Most Promising Playwright – David Rabe\n1971 Obie Award for Distinguished Direction – Jeff Bleckner\n1971 Theatre World Award – William Atherton\n1977 Drama Desk Award for Outstanding Actor in a Play – Al Pacino\n1977 Theatre World Award - Joe Fields\n1977 Tony Award for Best Actor in Play – Al Pacino\nNominations\n1977 Tony Award for Best Featured Actor in a Play – Joe Fields"
-awards: []
+awards:
+  - id: "tony-1977-actor-play-00"
+    award: "tony"
+    year: 1977
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Al Pacino"
+    recipient_type: "person"
+    person_id: "1651"
+    productions:
+      - "The Basic Training of Pavlo Hummel"
+    production_ids:
+      - "bway-323586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actor-featured-role-play-02"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Joe Fields"
+    recipient_type: "person"
+    person_id: "56316"
+    productions:
+      - "The Basic Training of Pavlo Hummel"
+    production_ids:
+      - "bway-323586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -269,7 +299,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -283,6 +313,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Basic Training of Pavlo Hummel
@@ -400,7 +433,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Play) | Al Pacino | won |
+| 1977 | Actor (Featured Role – Play) | Joe Fields | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -418,7 +458,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -426,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Basic Training of Pavlo Hummel](https://en.wikipedia.org/wiki/The_Basic_Training_of_Pavlo_Hummel) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

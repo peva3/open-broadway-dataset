@@ -304,7 +304,37 @@ wikipedia:
   summary: "Ah, Wilderness! is a comedy play by American playwright Eugene O'Neill that premiered on Broadway at the Guild Theatre on October 2, 1933. It differs from a typical O'Neill play in its happy ending for the central character, and depiction of a happy family in turn-of-the-century America.  It is O'Neill's only well-known comedy.\nThe play was successful in its first Broadway production and the touring production that followed. It has since become a staple of community repertory."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-actor-featured-role-play-02"
+    award: "tony"
+    year: 1998
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sam Trammell"
+    recipient_type: "person"
+    person_id: "98219"
+    productions:
+      - "Ah, Wilderness!"
+    production_ids:
+      - "bway-311587"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-revival-play-01"
+    award: "tony"
+    year: 1998
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Ah, Wilderness!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ah, Wilderness!"
+    production_ids:
+      - "bway-311587"
+    note: "Produced by Lincoln Center Theatre, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -318,7 +348,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -335,6 +365,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ah, Wilderness!
@@ -468,7 +501,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actor (Featured Role – Play) | Sam Trammell | nominated |
+| 1998 | Revival (Play) | Ah, Wilderness! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -485,7 +525,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -494,3 +534,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

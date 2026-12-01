@@ -223,7 +223,67 @@ wikipedia:
   summary: "The Crucifer of Blood is a play by Paul Giovanni that is adapted from the Arthur Conan Doyle novel The Sign of the Four. It depicts the character Irene St. Claire hiring the detective Sherlock Holmes to investigate the travails that her father and his three compatriots suffered over a pact made over a cursed treasure chest in colonial India during the Indian Rebellion of 1857."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-costume-designer-02"
+    award: "tony"
+    year: 1979
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The Crucifer of Blood"
+    production_ids:
+      - "bway-323377"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-director-play-02"
+    award: "tony"
+    year: 1979
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Paul Giovanni"
+    recipient_type: "person"
+    person_id: "87642"
+    productions:
+      - "The Crucifer of Blood"
+    production_ids:
+      - "bway-323377"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-lighting-designer-00"
+    award: "tony"
+    year: 1979
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Roger Morgan"
+    recipient_type: "person"
+    person_id: "95434"
+    productions:
+      - "The Crucifer of Blood"
+    production_ids:
+      - "bway-323377"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-scenic-designer-03"
+    award: "tony"
+    year: 1979
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Wulp"
+    recipient_type: "person"
+    person_id: "58865"
+    productions:
+      - "The Crucifer of Blood"
+    production_ids:
+      - "bway-323377"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -239,7 +299,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -253,6 +313,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Crucifer of Blood
@@ -368,7 +431,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Costume Designer | Ann Roth | nominated |
+| 1979 | Director (Play) | Paul Giovanni | nominated |
+| 1979 | Lighting Designer | Roger Morgan | won |
+| 1979 | Scenic Designer | John Wulp | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -386,7 +458,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -394,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucifer of Blood](https://en.wikipedia.org/wiki/The_Crucifer_of_Blood) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

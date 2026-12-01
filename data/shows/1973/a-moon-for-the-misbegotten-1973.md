@@ -137,7 +137,82 @@ wikipedia:
   summary: "A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is a sequel to O'Neill's Long Day's Journey into Night, with the Jim Tyrone character as an older version of Jamie Tyrone. He began drafting the play late in 1941, set it aside after a few months and returned to it a year later, completing the text in 1943 – his final work, as his failing health made it physically impossible for him to write. The play premiered on Broadway in 1957 and has had four Broadway revivals, plus a West End engagement."
   plot: "Set in a dilapidated Connecticut house in early September 1923, the play focuses on three characters: Josie, a domineering Irish woman with a quick tongue and a ruined reputation, her conniving father, tenant farmer  and bullying widower Phil Hogan, and James Tyrone, Jr., Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother.\nThe play begins with Mike, the last of Hogan's three sons, leaving the farm. As a joke during one of their drunken bouts, Tyrone threatens to sell his land to his hated neighbor, T. Steadman Harder, and evict Hogan. Hogan creates a scheme in which Josie will get Tyrone drunk, seduce him, and blackmail him. Josie and Tyrone court in the moonlight.\nThe scheme falls through when Josie finds out that Tyrone isn't going to sell the land to Harder after all. Tyrone tells Josie the story of how, after his mother died, he traveled back East on the train, and hired a blonde prostitute for $50 a night to overcome his grief.\nThe four-act play ends with James Tyrone leaving for New York to handle his mother's estate, apparently to die soon of complications from alcoholism."
   awards_text: "2007\nBest Actress in a Play, Eve Best (nominee)\n2000\nTony Award, Best Revival of a Play (nominee)\nTony Award, Best Actor in Play, Byrne (nominee)\nTony Award, Best Actress in a Play, Jones (nominee)\nTony Award, Best Featured Actor in a Play, Dotrice (winner)\n1984\nTony Award, Best Actress in a Play, Nelligan (nominee)\nTony Award, Best Lighting Design, Marc B. Weiss (nominee)\nTony Award, Best Direction of a Play (nominee)\nTony Award, Best Reproduction (nominee)\n1973\nAcademy Playhouse, Lake Forest, Illinois, Producers Marshall Migatz and William T. Gardner\n1974\nTony Award, Best Actor in Play, Robards (nominee)\nTony Award, Best Actress in a Play, Dewhurst (winner)\nTony Award, Best Featured Actor in a Play, Flanders (winner)\nTony Award, Best Lighting Design, Ben Edwards (nominee)\nTony Award, Best Direction of a Play, Quintero (winner)\nTony Award, Special Award, Elliot Martin (recipient)\nTony Award, Special Award, Lester Osterman Productions (recipient)\n1958\nTony Award, Best Actress in a Play, Hiller (nominee)"
-awards: []
+awards:
+  - id: "tony-1974-actor-play-02"
+    award: "tony"
+    year: 1974
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jason Robards"
+    recipient_type: "person"
+    person_id: "53178"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-323540"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-play-00"
+    award: "tony"
+    year: 1974
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Colleen Dewhurst"
+    recipient_type: "person"
+    person_id: "19352"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-323540"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actor-featured-role-play-00"
+    award: "tony"
+    year: 1974
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Ed Flanders"
+    recipient_type: "person"
+    person_id: "26560"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-323540"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-director-play-00"
+    award: "tony"
+    year: 1974
+    category: "Director (Play)"
+    result: "won"
+    recipient: "José Quintero"
+    recipient_type: "person"
+    person_id: "60421"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-323540"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-lighting-designer-03"
+    award: "tony"
+    year: 1974
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: "9169"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-323540"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -152,7 +227,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -166,6 +241,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Moon for the Misbegotten
@@ -261,7 +339,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actor (Play) | Jason Robards | nominated |
+| 1974 | Actress (Play) | Colleen Dewhurst | won |
+| 1974 | Actor (Featured Role – Play) | Ed Flanders | won |
+| 1974 | Director (Play) | José Quintero | won |
+| 1974 | Lighting Designer | Ben Edwards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -281,7 +369,7 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -289,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

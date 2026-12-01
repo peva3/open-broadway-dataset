@@ -606,7 +606,67 @@ wikipedia:
   summary: "Promises, Promises is a musical with music by Burt Bacharach, lyrics by Hal David and a book by Neil Simon. It is based on the 1960 film The Apartment, written by Billy Wilder and I. A. L. Diamond. The story concerns a junior executive at an insurance company who seeks to climb the corporate ladder by allowing his apartment to be used by his married superiors for trysts.\nThe musical premiered in 1968 on Broadway with choreography by Michael Bennett and direction by Robert Moore. It starred Jerry Orbach as Chuck Baxter and Jill O'Hara as Fran Kubelik. It closed after 1,281 performances. A West End production opened in 1969 featuring Tony Roberts and Betty Buckley. The cast album was nominated for the Grammy Award for Best Musical Theater Album, and two songs from the show (the title tune and \"I'll Never Fall in Love Again\") became hit singles for Dionne Warwick."
   plot: "Chuck Baxter is an ambitious bachelor and junior executive for a large insurance company, Consolidated Life, who expresses his frustrations and hopes for career advancement (\"Half as Big as Life\"). To curry favor with higher-ups in the company, he allows his apartment to be used for their romantic trysts in return for promises of promotion (\"Upstairs\"). Chuck has his own eye set on Fran Kubelik, a waitress in the company cafeteria whom he's always admired from a distance. While talking together she wonders if she will ever find someone to share her life with. Chuck hopes that she might notice him (\"You'll Think of Someone\").\nJ.D. Sheldrake, the company's powerful personnel director, notices the glowing reviews written by Chuck's superiors and deduces the reason for them.  He requests sole use of the apartment for his affairs in exchange for Chuck's long-awaited promotion and tickets to a basketball game (\"Our Little Secret\"). (In the 2010 revival, the song \"I Say a Little Prayer For You\" was added for a scene in which Fran tells female workmates about flowers she has received from a new \"mystery individual\".) Chuck asks Fran to attend the basketball game with him, and she agrees to meet him there after first having a drink with her soon-to-be ex-lover (\"She Likes Basketball\").\nFran's lover turns out to be the married Sheldrake. Fran wants to end the relationship, but Sheldrake talks her into spending the evening with him (\"Knowing When to Leave\"). Though Fran stands him up, Chuck forgives her. When he informs the other executives that his apartment is no longer available for their use, they express dismay (\"Where Can You Take a Girl?\"). Meanwhile,  Sheldrake wonders why he is drawn to affairs (\"Wanting Things\"). The scene shifts to the company Christmas party, where everyone is enjoying themselves (\"Turkey Lurkey Time\"). Miss Olsen, Sheldrake's secretary, reveals to Fran that she is simply the latest in a long line of Sheldrake's mistresses. The first-act curtain falls as Fran is driven to misery (\"A House is Not a Home\" in the 2010 revival), and Chuck discovers that Fran is the one Sheldrake has been taking to his apartment.\n\nA despondent Chuck spends Christmas Eve trying to drink away his troubles at a bar, where he meets another tipsy lonelyheart, Marge MacDougall, who agrees to come back to his apartment (\"A Fact Can Be a Beautiful Thing\"). In the meantime, at Chuck's apartment, Fran confronts Mr. Sheldrake about his earlier affairs. While he admits to the affairs, he declares his love for Fran, but tells her that he must leave in order to catch his train home to spend Christmas Eve with his family. A despairing Fran discovers Chuck's sleeping pills and takes the whole bottle (\"Whoever You Are\").\nWhen Chuck arrives with Marge, he discovers Fran on his bed.  After quickly disposing of Marge, a frantic Chuck gets his neighbor, Dr. Dreyfuss, to come over and together they save her life.  The next morning Chuck calls Sheldrake to let him know what happened. Sheldrake says he can't leave for the city without his wife knowing and asks Chuck to take care of Fran (\"Christmas Day\").\nOver the next few days Chuck and Dreyfuss try to keep Fran's spirits up to prevent a relapse into suicidal behavior (\"A Young Pretty Girl Like You\"). Chuck and Fran play gin rummy and discuss their problems, growing closer (\"I'll Never Fall In Love Again\"). Mr. Kirkeby, one of Chuck's former 'clients', discovers that Fran has been staying at Chuck's apartment, so as revenge for cutting him and the others off from using the apartment he tells Fran's overly protective brother where she has been staying.  Karl Kubelik then comes to the apartment to collect her, and believing that Chuck is the cause of her current state he punches Chuck.\nMiss Olsen soon discovers that Sheldrake's actions led to Fran almost killing herself. She quits her job and tells Mrs. Sheldrake all about her husband's affairs. She leaves him, resulting in his desperation to woo Fran …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actor-musical-02"
+    award: "tony"
+    year: 2010
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Sean Hayes"
+    recipient_type: "person"
+    person_id: "99137"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2010
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Katie Finneran"
+    recipient_type: "person"
+    person_id: "62755"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-choreographer-01"
+    award: "tony"
+    year: 2010
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-orchestrations-03"
+    award: "tony"
+    year: 2010
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -618,7 +678,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -635,6 +695,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Promises, Promises
@@ -813,7 +876,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actor (Musical) | Sean Hayes | nominated |
+| 2010 | Actress (Featured Role – Musical) | Katie Finneran | won |
+| 2010 | Choreographer | Rob Ashford | nominated |
+| 2010 | Orchestrations | Jonathan Tunick | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -835,7 +907,7 @@ Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing he
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -844,3 +916,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Promises, Promises (musical)](https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

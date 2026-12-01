@@ -272,7 +272,127 @@ wikipedia:
   summary: "Golden Boy is a drama by Clifford Odets. The play was initially produced on Broadway by The Group Theatre in 1937. Odets' biggest hit was made into a 1939 film of the same name, starring William Holden in his breakthrough role, and also served as the basis for a 1964 musical with Sammy Davis Jr."
   plot: "Joe Bonaparte, a young Italian American man and talented violinist, dreams of becoming a professional musician.  Joe, however, fights a boxing match for manager Tom Moody, which he wins. Joe's father, Mr. Bonaparte, has scraped up enough money to afford a top-of-the-line violin for Joe's 21st birthday. However, upon learning of Joe's fight from Joe's brother Frank, Mr. Bonaparte decides not to give Joe the violin. Two months later, Joe has become a successful boxer for Moody and Roxy Gottlieb, a prizefight promoter. However, Joe won't throw punches, attempting to protect his hands. Later, Joe prepares to go on a boxing tour, where Mr. Bonaparte presents Joe with the violin. Joe plays it, but tells his father to return it.\nSix months later, Joe's career continues to advance. Infamous gangster Eddie Fuseli approaches Moody and Roxy, demanding to be signed on as a partner, which Joe agrees to. Moody, believing Joe to be distracted by his fame, convinces his girlfriend Lorna to talk to Joe. She does so, and the pair profess their love to each other. Despite this, Lorna cannot bring herself to break off her relationship with Moody. Feeling that he has lost Lorna as well as his father's respect, Joe no longer holds back in the ring. In his next match, Joe defeats his opponent, but breaks a hand, thereby ruining any future career he may have had as a violinist.\nSix months later, Joe has become a top-ranked prizefighter. He has become disillusioned with his fame and his managers, and has become more vicious in the ring. After learning Lorna is engaged to Moody, Joe confronts her and they argue, where Lorna accuses Joe of being a killer like Fuseli. Disoriented, Joe is unable to stay focused against his opponent, but pulls through with a victory. Before the celebration begins, Joe learns his final blow has killed his opponent. Meanwhile, Joe's managers arrive at the Bonaparte home to wait for Joe and Lorna. Frank receives a call informing him that Joe and Lorna have died in a car accident. Mr. Bonaparte prepares to retrieve the body, saying he will bring Joe \"home ... where he belongs.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actor-featured-role-play-01"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-featured-role-play-04"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-costume-design-play-03"
+    award: "tony"
+    year: 2013
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-director-play-02"
+    award: "tony"
+    year: 2013
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-lighting-design-play-01"
+    award: "tony"
+    year: 2013
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-revival-play-01"
+    award: "tony"
+    year: 2013
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Golden Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-scenic-design-play-03"
+    award: "tony"
+    year: 2013
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-sound-design-play-03"
+    award: "tony"
+    year: 2013
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Peter John Still and Marc Salzberg"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -285,7 +405,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -302,6 +422,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Golden Boy
@@ -419,7 +542,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Featured Role – Play) | Danny Burstein | nominated |
+| 2013 | Actor (Featured Role – Play) | Tony Shalhoub | nominated |
+| 2013 | Costume Design (Play) | Catherine Zuber | nominated |
+| 2013 | Director (Play) | Bartlett Sher | nominated |
+| 2013 | Lighting Design (Play) | Donald Holder | nominated |
+| 2013 | Revival (Play) | Golden Boy | nominated |
+| 2013 | Scenic Design (Play) | Michael Yeargan | nominated |
+| 2013 | Sound Design (Play) | Peter John Still and Marc Salzberg | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -437,7 +573,7 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -446,3 +582,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

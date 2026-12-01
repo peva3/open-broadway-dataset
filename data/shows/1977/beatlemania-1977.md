@@ -180,7 +180,22 @@ wikipedia:
   summary: "Beatlemania was a Broadway musical revue focused on the music of the Beatles as it related to the events and changing attitudes of the tumultuous 1960s. A \"rockumentary,\" advertised as \"Not the Beatles, but an incredible simulation,\" it ran from May 1977 to October 1979 for a total of 1,006 performances."
   plot: "Beatlemania took the form of a roughly chronological history of the Beatles via their music. A total of 29 songs were performed during the show. Other than some unscripted onstage banter, there was very little dialogue during the production, which consisted mostly of exact re-enactments of the Beatles' music. The multimedia production was notable for its extensive use of backdrops, projected images on multiple screens, film, newspaper headlines, and video footage to evoke the 1960s and iconic Beatle moments."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-lighting-designer-01"
+    award: "tony"
+    year: 1978
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Beatlemania"
+    production_ids:
+      - "bway-2816"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +209,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Beatlemania
@@ -320,7 +338,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Lighting Designer | Jules Fisher | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -336,7 +360,7 @@ Beatlemania took the form of a roughly chronological history of the Beatles via 
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -344,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beatlemania (musical)](https://en.wikipedia.org/wiki/Beatlemania_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

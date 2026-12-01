@@ -453,7 +453,22 @@ wikipedia:
   summary: "Baby It's You! is a jukebox musical written by Floyd Mutrux and Colin Escott, featuring pop and rock hits of the 1960s, with a special emphasis on songs by the Shirelles and other acts signed to Scepter Records. The show \"tells the story of Florence Greenberg and Scepter Records, the label Greenberg started when she signed the Shirelles.\" After several tryouts and premieres, the show debuted on Broadway in April 2011, directed by Sheldon Epps."
   plot: "Florence Greenberg is an average New Jersey housewife. A talent show is held at her daughter's school, and a group of African-American girls are preparing to perform. Florence's daughter is surprised at their talent, quickly notifying her mother, and Florence decides to make the group recording artists. To accommodate them, she founds Scepter Records. After the success of the Shirelles, the new name of the group, Florence and Scepter Records go on to \"discover recording artists like the Kingsmen, the Isley Brothers and Dionne Warwick.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "Baby It's You!"
+    production_ids:
+      - "bway-329921"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -464,7 +479,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -481,6 +496,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Baby It's You!
@@ -643,7 +661,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Musical) | Beth Leavel | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -657,7 +681,7 @@ Florence Greenberg is an average New Jersey housewife. A talent show is held at 
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -666,3 +690,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Baby It's You!](https://en.wikipedia.org/wiki/Baby_It%27s_You%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

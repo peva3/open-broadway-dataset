@@ -272,7 +272,52 @@ wikipedia:
   summary: "Hands on a Hardbody is a musical based on S.R. Bindler's 1997 documentary film Hands on a Hardbody. The book is by Doug Wright, music by Trey Anastasio and Amanda Green, lyrics by Amanda Green. The documentary was adapted into a musical commissioned by La Jolla Playhouse, La Jolla, California."
   plot: "Ten contestants vie for a \"hardbody\" truck in Longview, Texas. The last contestant who has his or her hands on the truck wins it. The truck is a Nissan \"hardbody\" pickup (on stage). The lives of each contestant, along with the car dealer and a radio announcer are revealed during the \"hardbody\" contest."
   awards_text: "On April 30, the musical received three Tony Award nominations for the 67th Tony Awards. The musical received nine 58th Drama Desk Award nominations including Outstanding Musical, and won in the Outstanding Sound Design category. The production received three Outer Critics Circle Award nominations, including Outstanding New Broadway Musical, but did not win any awards.\nKeala Settle received a Theatre World Award for Outstanding Broadway or Off-Broadway Debut Performance. The musical received one nomination for the 31st Annual Fred and Adele Astaire Awards but did not win."
-awards: []
+awards:
+  - id: "tony-2013-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Keith Carradine"
+    recipient_type: "person"
+    person_id: "62967"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Keala Settle"
+    recipient_type: "person"
+    person_id: "62928"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-original-musical-score-02"
+    award: "tony"
+    year: 2013
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Hands on a Hardbody"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: "Music: Trey Anastasio and Amanda Green Lyrics: Amanda Green"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -284,7 +329,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -301,6 +346,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hands on a Hardbody
@@ -425,7 +473,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Featured Role – Musical) | Keith Carradine | nominated |
+| 2013 | Actress (Featured Role – Musical) | Keala Settle | nominated |
+| 2013 | Original Musical Score | Hands on a Hardbody | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -440,7 +496,7 @@ Ten contestants vie for a "hardbody" truck in Longview, Texas. The last contesta
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -449,3 +505,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hands on a Hardbody (musical)](https://en.wikipedia.org/wiki/Hands_on_a_Hardbody_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

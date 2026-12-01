@@ -256,7 +256,37 @@ wikipedia:
   summary: "Luther is a 1961 play by John Osborne depicting the life of Martin Luther, one of the foremost instigators of the Protestant Reformation. Albert Finney created the role of Luther, which he performed with the English Stage Company at the Theatre Royal, Nottingham,  the Théâtre Sarah Bernhardt, Paris, the Holland Festival, the Royal Court Theatre, London, the Phoenix Theatre, London, and the St. James Theatre, New York.\nThe original West End run at the Phoenix ended in March 1962, after 239 performances there, when Finney had to leave the cast to fulfill a contractual obligation with a film company.\nLuther won the Tony Award for Best Play in 1964."
   plot: "Act 1\nScene 1 – The Convent of the Augustinian Order of Eremites at Erfurt, 1505\nLuther is accepted into St. Augustine's Monastery in Erfurt. His father, Hans, expresses scepticism and scorn for excessive religion. Luther displays anguished guilt at what he believes to be his own imperfections and sins.\n\nScene 2 – The same. A year later\nLuther is preparing to conduct his first Mass as a priest. Another friar, Brother Weinand, tries to persuade him not to exaggerate his own wickedness, and gently dismisses Luther's anxiety as \"a few imaginary sins\". Luther, is tormented mentally by guilt and physically by constipation.\n\nScene 3 – Two hours later\nIn the refectory of the monastery after the celebration of Mass, Luther's father is a guest.  He has most reluctantly accepted his son's monastic vocation but has nevertheless made a generous donation to the monastery's  funds. He drinks too much at luncheon and his comments make clear his disappointment that his intellectually brilliant son has confined himself to a religious order.\n\nAct 2\n\nScene 1 – The Market Place, Jüterbog. 1517\nJohann Tetzel, described by Osborne as \"an ecclesiastical huckster\", addresses a crowd of local people, persuading them to part with their money in exchange for papal indulgences (originally a remission of penance in exchange for a pious donation, but by 1517 represented by such as Tetzel as complete absolution for all sins) .\n\nScene 2 – The Eremite Cloister, Wittenberg. 1517\nThe Vicar General of the Augustinian Order, Johann von Staupitz, has sent for Luther. Staupitz respects and admires the young friar, and has much sympathy for Luther's scorn of relics and outrage at indulgences. He counsels Luther to be moderate in his public criticisms.\n\nScene 3 – The steps of the Castle Church, Wittenberg. Eve of All Saints. 1517\nLuther preaches a sermon scorning scholarly sophistication and insisting that faith alone is the key to salvation. He then nails to the church door his 95 theses against indulgences, issued as a challenge to Tetzel or anyone else to engage him in theological debate.\n\nScene 4 – The Fugger Palace, Augsburg. October 1518\nCardinal Cajetan, the Papal Legate to Germany, has sent for Luther. The latter's views are by now seen by the Church as verging on heresy, and Cajetan tries, in vain, to persuade Luther to retract. Cajetan warns that Luther's views, if pursued, will cause the break-up of Christendom.\n\nScene 5 – A hunting lodge, Magliana, Italy. 1519\nPope Leo X dictates a decree ordaining that unless Luther recants his views, he will be a heretic and will be excommunicated.\n\nScene 6 – The Elster Gate, Wittenberg. 1520\nLuther has by now broken completely from the Roman Catholic Church. He preaches a sermon denouncing the Pope. He burns the papal decree of excommunication and prays for God's support.\n\nAct 3\nScene 1 – The Diet of Worms. 1521\nLuther engages in theological debate with Johann von Eck, who represents orthodoxy against Luther's revolutionary preachings. Luther demands that his opponents should refute his arguments by showing that the Bible contradicts them.  He rejects the authority of the Pope and of church councils.\n\nScene 2 – Wittenberg. 1525\nA knight, who has until this point merely announced to the audience the time and place of each scene, now has a long speech commenting on the civil disorder that has erupted in the wake of Luther's religious revolution. He engages Luther in conversation, and it emerges that Luther is hostile to the peasant uprising. The knight is deeply disillusioned. Luther prepares to marry an ex-nun.\n\nScene 3 – The Eremite Cloister, Wittenberg. 1530.\nLuther and his wife are living in the former monastery. Staupitz, now an old man, visits them, and looks round the building nostalgically. Luther expresses regret at turning Staupitz's world upside down. He is stung when he believes Staupitz disapproves of his siding with the princes against the peasants during the uprisings. Staupitz counsels moderation, as he …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actor-play-02"
+    award: "tony"
+    year: 1964
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Albert Finney"
+    recipient_type: "person"
+    person_id: "2076"
+    productions:
+      - "Luther"
+    production_ids:
+      - "bway-323090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-play-00"
+    award: "tony"
+    year: 1964
+    category: "Play"
+    result: "won"
+    recipient: "Luther"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Luther"
+    production_ids:
+      - "bway-323090"
+    note: "by John Osborne. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -271,7 +301,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -285,6 +315,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Luther
@@ -405,7 +438,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actor (Play) | Albert Finney | nominated |
+| 1964 | Play | Luther | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -460,7 +500,7 @@ Luther and his wife are living in the former monastery. Staupitz, now an old man
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -468,3 +508,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Luther (play)](https://en.wikipedia.org/wiki/Luther_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -329,7 +329,142 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actor-play-02"
+    award: "tony"
+    year: 1995
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Roger Rees"
+    recipient_type: "person"
+    person_id: "95455"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actress-play-02"
+    award: "tony"
+    year: 1995
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Eileen Atkins"
+    recipient_type: "person"
+    person_id: "28717"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actor-featured-role-play-03"
+    award: "tony"
+    year: 1995
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Jude Law"
+    recipient_type: "person"
+    person_id: "60649"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actress-featured-role-play-02"
+    award: "tony"
+    year: 1995
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Cynthia Nixon"
+    recipient_type: "person"
+    person_id: "20224"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-costume-designer-02"
+    award: "tony"
+    year: 1995
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Stephen Brimson Lewis"
+    recipient_type: "person"
+    person_id: "101212"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-director-play-03"
+    award: "tony"
+    year: 1995
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Sean Mathias"
+    recipient_type: "person"
+    person_id: "99150"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-lighting-designer-02"
+    award: "tony"
+    year: 1995
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-play-03"
+    award: "tony"
+    year: 1995
+    category: "Play"
+    result: "nominated"
+    recipient: "Indiscretions"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: "by Jean Cocteau. Produced by The Shubert Organization, Roger Berlind, Capital Cities/ABC, and Scott Rudin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-scenic-designer-02"
+    award: "tony"
+    year: 1995
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Stephen Brimson Lewis"
+    recipient_type: "person"
+    person_id: "101212"
+    productions:
+      - "Indiscretions"
+    production_ids:
+      - "bway-312511"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -344,7 +479,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -356,6 +491,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Indiscretions
@@ -471,7 +609,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actor (Play) | Roger Rees | nominated |
+| 1995 | Actress (Play) | Eileen Atkins | nominated |
+| 1995 | Actor (Featured Role – Play) | Jude Law | nominated |
+| 1995 | Actress (Featured Role – Play) | Cynthia Nixon | nominated |
+| 1995 | Costume Designer | Stephen Brimson Lewis | nominated |
+| 1995 | Director (Play) | Sean Mathias | nominated |
+| 1995 | Lighting Designer | Mark Henderson | nominated |
+| 1995 | Play | Indiscretions | nominated |
+| 1995 | Scenic Designer | Stephen Brimson Lewis | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -488,7 +640,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -496,3 +648,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

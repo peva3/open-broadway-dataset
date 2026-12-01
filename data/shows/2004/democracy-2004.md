@@ -333,7 +333,22 @@ wikipedia:
   summary: "Democracy is a play by Michael Frayn which premiered in London at the Royal National Theatre on September 9, 2003. Directed by Michael Blakemore, and starring Roger Allam as Willy Brandt and Conleth Hill as Günter Guillaume, it won the Evening Standard and Critics' Circle awards for Best Play.\nDemocracy premiered on Broadway at the Brooks Atkinson Theatre on November 18, 2004, and ran for 173 performances. It was nominated for the Tony Award and Drama Desk Award as Best Play.\nIt has also been staged in Copenhagen, Oslo, Stockholm, Helsinki (2005), Wellington, Vancouver, Toronto and Moscow (2016).\nA revival of the play, directed by Paul Miller at Sheffield's Crucible Theatre, transferred to London's Old Vic Theatre in 2012.\nThe play, based on actual events, deals with the decision West German chancellor Willy Brandt had to make about exposing the Communist spy Günter Guillaume who worked as his secretary and had heard some of the state's most important secrets."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-play-01"
+    award: "tony"
+    year: 2005
+    category: "Play"
+    result: "nominated"
+    recipient: "Democracy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Democracy"
+    production_ids:
+      - "bway-11461"
+    note: "Author: Michael Frayn; Producers: Boyett Ostar Productions, Nederlander Presentations, Inc., Jean Doumanian, Stephanie P. McClelland, Arielle Tepper, Amy Nederlander, Eric Falkenstein, Roy Furman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -347,7 +362,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -364,6 +379,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Democracy
@@ -494,7 +512,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Play | Democracy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -511,7 +535,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -520,3 +544,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Democracy (play)](https://en.wikipedia.org/wiki/Democracy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

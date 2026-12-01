@@ -514,7 +514,127 @@ wikipedia:
   summary: "Once on This Island is a coming-of-age one-act stage musical with a book and lyrics by Lynn Ahrens and music by Stephen Flaherty. It is based on the 1985 novel My Love, My Love; or, The Peasant Girl by Rosa Guy, a Caribbean-set retelling of Hans Christian Andersen's fairy tale The Little Mermaid. It concerns a peasant girl in the French Antilles who falls in love with a rich boy and makes a deal with the gods to save his life.\nThe original Broadway production ran from 1990 to 1991, and the West End production opened in 1994, where it won the 1995 Laurence Olivier Award for Best New Musical. The musical was revived on Broadway in a production that opened on December 3, 2017 at the Circle in the Square Theatre. The revival was showered with critical acclaim, with New York Times critic Jesse Green describing it as \"ravishing\" and The Huffington Post praising it for creating \"an aesthetic experience unlike anything seen on Broadway.\" It won the 2018 Tony Award for Best Revival of a Musical.\nA Disney film adaptation is currently in development for Disney+."
   plot: "One stormy night in the Antilles archipelago, thunder booms, making a small girl cry in fear. To comfort her, the village storytellers tell her the story of Ti Moune, a peasant girl who falls in love with a grand homme, Daniel Beauxhomme – a story of life, pain, love, grief, faith, and hope. In this story, four gods (consisting of Asaka: Mother of the Earth, Agwé: god of Water, Erzulie: goddess of Love, and Papa Ge: demon of Death) rule an island known as the Jewel of the Antilles where poor peasants worship them (Prologue/\"We Dance\"). The peasants, \"black as night\", live on one side of the island, and the grands hommes, lighter-skinned descendants of the original French planters and their slaves, live on the other. One night, Agwe unleashes a terrible storm upon the island, which in turn causes a disastrous flood, wiping out many villages. However, the gods save the life of a little orphan named Ti Moune by placing her in a tree above the flood's waves. She is found and subsequently adopted by the peasants Mama Euralie and Tonton Julian (\"One Small Girl\").\nYears afterwards, a grown-up Ti Moune prays to the gods to let her know her purpose, and to let her be like the fast-driving strangers on the roads near her village - the grands hommes (\"Waiting for Life\"). Hearing her plea, the gods laugh at her. However, Erzulie suggests that they give her love, because it is stronger than any of the other elements. Offended, Papa Ge proposes a bet to prove which is stronger: love or death. Agwe arranges for the car of Daniel Beauxhomme, a young grand homme, to crash during a storm so that Ti Moune may meet Daniel and restore him to health (\"And the Gods Heard Her Prayer/Rain\"). Despite the objections of the other peasants including her own parents, Ti Moune helps the intruder recover (\"Pray\"). Ti Moune falls in love with the stranger and as she cares for the unconscious boy, she imagines he loves her too. When Papa Ge comes to take Daniel's life, Ti Moune offers her life in exchange for Daniel's so that he will not die (\"Forever Yours\"). Papa Ge is angry but leaves, hinting he will return – sooner or later, as her life now belongs to him.\nTonton Julian travels to the other side of the Island to seek Daniel's family at the Hotel Beauxhomme. When he returns, he brings with him some of Daniel's people to take the boy back, as well as the story of Daniel's family: Four generations ago, during the Napoleonic era, a French aristocrat named Armand colonised the island. Although Armand had a wife, he had affairs with several natives, one of which bore him a son, named Beauxhomme. When Beauxhomme grew up, war broke out between the peasant locals and the French. The peasants won the war with Beauxhomme's help, after which he banished Armand back to France. Before leaving, however, Armand cursed Beauxhomme and his descendants saying their \"black blood will keep them forever on the island, while their hearts yearn forever for France.\" To this day the curse causes future Beauxhommes to alienate the peasants for reminding them of their homeland (\"The Sad Tale of the Beauxhommes\"). Ti Moune is tearfully separated from Daniel and tells her parents that she will go after Daniel to marry him, and though they are reluctant to let her go, they eventually give her their blessing (\"Ti Moune\"). The goddess Asaka tells Ti Moune not to fear, as the Earth will give her everything she needs on her journey to Daniel (\"Mama Will Provide\").\nTi Moune travels across the island (\"Waiting for Life (Reprise)\"), and the storytellers relate the many versions of her difficult journey to the city (including being forced to wear too-tight shoes), through the hotel gates and finding Daniel's room (\"Some Say\"). Daniel, still ill and unable to walk, does not remember her but believes her after she describes the scar on his chest. As they stay together, Erzulie gives them the gift of love (\"Human Heart\"). Daniel ignores the townspeople's gossiping (\"Pray (Reprise)\") over the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "La Chanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-book-musical-02"
+    award: "tony"
+    year: 1991
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Once on this Island"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: "by Lynn Ahrens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-choreographer-02"
+    award: "tony"
+    year: 1991
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-costume-designer-02"
+    award: "tony"
+    year: 1991
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Judy Dearing"
+    recipient_type: "person"
+    person_id: "60773"
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-musical-01"
+    award: "tony"
+    year: 1991
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-lighting-designer-02"
+    award: "tony"
+    year: 1991
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Allen Lee Hughes"
+    recipient_type: "person"
+    person_id: "3786"
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-musical-02"
+    award: "tony"
+    year: 1991
+    category: "Musical"
+    result: "nominated"
+    recipient: "Once on this Island"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: "Produced by The Shubert Organization, Capital Cities/ABC Inc., Suntory International, James Walsh, and Playwrights Horizons"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-original-musical-score-02"
+    award: "tony"
+    year: 1991
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Once on this Island"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Once on this Island"
+    production_ids:
+      - "bway-6398"
+    note: "Music by Stephen Flaherty, lyrics by Lynn Ahrens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -527,7 +647,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -544,6 +664,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Once On This Island
@@ -674,7 +797,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actress (Featured Role – Musical) | La Chanze | nominated |
+| 1991 | Book (Musical) | Once on this Island | nominated |
+| 1991 | Choreographer | Graciela Daniele | nominated |
+| 1991 | Costume Designer | Judy Dearing | nominated |
+| 1991 | Director (Musical) | Graciela Daniele | nominated |
+| 1991 | Lighting Designer | Allen Lee Hughes | nominated |
+| 1991 | Musical | Once on this Island | nominated |
+| 1991 | Original Musical Score | Once on this Island | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -693,7 +829,7 @@ Ti Moune travels across the island ("Waiting for Life (Reprise)"), and the story
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -702,3 +838,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once on This Island](https://en.wikipedia.org/wiki/Once_on_This_Island) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

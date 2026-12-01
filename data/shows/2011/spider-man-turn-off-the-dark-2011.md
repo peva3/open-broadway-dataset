@@ -1147,7 +1147,37 @@ wikipedia:
   summary: "Spider-Man: Turn Off the Dark is a musical with music and lyrics by Bono and the Edge of Irish rock band U2 and a book by Julie Taymor, Glen Berger, and Roberto Aguirre-Sacasa. Based on the Marvel Comics character Spider-Man, the story incorporates elements of the 2002 film Spider-Man, the 2004 film Spider-Man 2 and the Greek myth of Arachne. It tells Spider-Man's origin story, his romance with Mary Jane Watson, and his battles with the Green Goblin. It includes highly technical stunts, such as aerial combat scenes and actors swinging from \"webs\".\nThe Broadway production was notorious for its many troubles. Several actors were injured performing stunts and the opening night was repeatedly delayed, causing some critics to review the \"unfinished\" production in protest. Following negative reviews, Spider-Man: Turn Off the Dark suspended performances for a month to retool the show. Aguirre-Sacasa, a longtime Spider-Man comics writer, was brought in to revise the story and book. The director, Julie Taymor, whose vision had driven the concept of the musical, was replaced by the creative consultant Philip William McKinley. By the time Spider-Man: Turn Off the Dark officially opened on …"
   plot: "At Midtown High School in Queens, New York, local teenager Peter Parker gives a book report about Arachne, Goddess of the Weavers (\"The Myth of Arachne\"). As Peter gives his report, Arachne descends to the stage and tells the audience her story (\"Behold and Wonder\"). After class ends, Peter's enemy Flash Thompson and his friends gleefully torment the straight A student (\"Bullying by Numbers\"). Peter has a crush on his childhood friend Mary Jane Watson, but they both have unhappy lives (\"No More\"). Peter has lived with Uncle Ben and Aunt May ever since his parents Richard and Mary Parker died in a plane crash when he was a child, while Mary Jane endures abuse from her alcoholic father.\nA few days later, Peter and his classmates go on a field trip to the genetics laboratory of scientist Norman Osborn and his wife Emily, who explain what they hope to accomplish with their genetic research (\"D.I.Y. World\"). While Peter takes pictures of the lab for the school newspaper, the Osborns lock down the lab as a dangerous genetically altered spider has escaped. While the students and scientists panic, the spider lowers itself onto Peter's shoulder and bites him (\"Venom\").\nPeter soon becomes aware that, as a result of the spider's bite, he has spider-like powers along with a muscular physique, 20/20 vision and the ability to emit web strings from his wrists. He uses his powers at school to defeat Flash and his friends in a fistfight (\"Bouncing Off the Walls\"). After seeing Flash give Mary Jane a ride, Peter decides to buy a car to impress her. He enters a wrestling tournament and wins the grand prize of $1,000. Peter returns home only to learn that Uncle Ben has been shot by a thief. Arachne, who has been watching over Peter, encourages him to use his gift to defend the innocent from evil (\"Rise Above\"). Peter vows to avenge Uncle Ben's death by using his powers to save the world and notes that \"with great power comes great responsibility\".\nPeter makes a costume and takes on the persona of \"Spider-Man\" (\"NY Debut\"). The Daily Bugle begins to publish articles about Spider-Man while Peter is hired by editor-in-chief J. Jonah Jameson as a freelance photojournalist. Meanwhile, Norman Osborn begins thinking that Spider-Man stole his research as the military organization Viper Worldwide presses him to accelerate his project (\"Pull the Trigger\"). Norman contemplates the dilemma with Emily while Peter shares his first romantic moment with Mary Jane (\"Picture This\"). Norman decides to experiment on himself, causing an electrical surge that results in Emily's accidental death. Norman goes insane and mutates into the \"Green Goblin\".\n\nThe Green Goblin comes up with a plan to genetically alter other humans as he did himself (\"A Freak Like Me Needs Company\"). Through his experiments on his former employees, he creates six villains: Carnage, Electro, Kraven the Hunter, Lizard, Swarm, and Swiss Miss. That night, Mary Jane tells Peter that her love for him has grown and he admits that the feeling is mutual (\"If the World Should End\"). The Goblin and his new alliance of criminals go on a rampage through New York (\"Sinistereo\"). Spider-Man quickly defeats the Sinister Six as the citizens of New York cheer him on (\"Spider-Man!\"), unaware that the Goblin has managed to escape. The Goblin arrives at the headquarters of the Daily Bugle and tells Jameson to print his plans of dominating the world through genetic mutation. The Goblin also tells Jameson that he gave Spider-Man life, making Jameson believe Spider-Man is in league with the Goblin. That night, Arachne comes to Peter in a vision and explains that she is his guardian, along with the reminder that being a hero is his inescapable destiny (\"Turn Off the Dark\").\nPeter wants to spend more time with Mary Jane after missing the opening night of her play and considers taking time off from fighting crime. Upset over Peter's constant excuses, Mary Jane suggests they take a break from their relationship (\"I Just …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-costume-design-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Eiko Ishioka"
+    recipient_type: "person"
+    person_id: "28713"
+    productions:
+      - "Spider-Man Turn Off The Dark"
+    production_ids:
+      - "bway-324622"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-scenic-design-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "George Tsypin"
+    recipient_type: "person"
+    person_id: "39505"
+    productions:
+      - "Spider-Man Turn Off The Dark"
+    production_ids:
+      - "bway-324622"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1160,7 +1190,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1177,6 +1207,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Spider-Man Turn Off the Dark
@@ -1338,7 +1371,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Costume Design (Musical) | Eiko Ishioka | nominated |
+| 2012 | Scenic Design (Musical) | George Tsypin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1360,7 +1400,7 @@ Peter wants to spend more time with Mary Jane after missing the opening night of
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1369,3 +1409,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spider-Man: Turn Off the Dark](https://en.wikipedia.org/wiki/Spider-Man%3A_Turn_Off_the_Dark) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

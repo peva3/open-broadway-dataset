@@ -793,7 +793,202 @@ wikipedia:
   summary: "The Drowsy Chaperone is a Canadian musical with music and lyrics by Lisa Lambert and Greg Morrison, and a book by Bob Martin and Don McKellar.\nThe story concerns a middle-aged, asocial musical theater fan who, feeling \"blue\", decides to play for the audience an LP of his favorite musical, the fictional 1928 show The Drowsy Chaperone. As the record plays, the show – a parody of 1920s American musical comedy – comes to life onstage, as the man wryly comments on the music, story and actors. The fictional musical is about the intrigues surrounding an about-to-be-wed oil tycoon and a Broadway starlet.\nThe Drowsy Chaperone debuted in 1998 at The Rivoli in Toronto, and, after a 2005 run in Los Angeles, opened on Broadway on May 1, 2006. The show was nominated for multiple Broadway and West End theatre awards, winning five Tony Awards and seven Drama Desk Awards. The show has had major productions in Toronto, Los Angeles, New York, London, Melbourne and Japan, as well as two North American tours as well as Batemans Bay in New South Wales."
   plot: "Man in Chair, a mousy, agoraphobic Broadway fanatic, seeking to cure his \"non-specific sadness\", listens to a recording of the fictional 1928 musical comedy, The Drowsy Chaperone, as he drinks. As he listens to this rare recording, the characters appear in his dingy apartment, and it is transformed into an impressive Broadway set with seashell footlights, sparkling furniture, painted backdrops, and glitzy costumes. Man in Chair provides a running commentary throughout the show from the stage, though he is on the audience's side of the fourth wall, invisible to the other characters.\nIn the opening number, \"Fancy Dress\", the premise and characters of the show are introduced: it's the day of the wedding of oil tycoon Robert Martin and Broadway star Janet Van De Graaff, who plans to give up her career for married life. Those in attendance include aging hostess Mrs. Tottendale; her loyal employee known only as Underling; Robert's best man, George; Broadway producer Feldzieg, who is hoping to persuade Janet to forgo marriage and continue starring in Feldzieg's Follies; ditzy flapper Kitty, who hopes to take Janet's place in the Follies; two gangsters disguised as pastry chefs; self-proclaimed famed Latin lover Aldolpho; Janet's alcoholic Chaperone, who is supposed to keep her away from Robert until the wedding; and Trix, an aviatrix who Man in Chair suggests to be coded as lesbian. Throughout the show, Man in Chair reveals information about these characters’ fictional actors:\nRobert was played by Percy Hyman, the face of the fictional, cocaine-containing All Bright Toothpaste. Man in Chair expresses his admiration for Hyman, remarking he “[likes] to think of [Hyman] panting and sweating after a long dance routine”. The gangsters were played by John and Peter Tall. Kitty and Feldzieg were played by the acting couple Sadie and Jack Adler. The Chaperone was played by Dame Beatrice Stockwell, seemingly Man in Chair's icon. Janet was played by Jane Roberts, who was known as the “Oops Girl”, a girl whose “sexual energy was so strong it caused men around her to … spill their drinks, drive their cars into trees [and the works]”. Adolpho was played by Roman Bartelli. Trix is said to have been played by a black actress, which Man in Chair says was a progressive move for the time of the fictional production; no name is given for Trix’s actress.\nThe gangsters reveal to Feldzieg that their boss has invested in the Follies and wants to make sure the show is a financial success, which it presumably will not be without Janet. They tell Feldzieg that he must sabotage the wedding and make sure Janet stays in show business. Feldzieg enlists the vain, easily manipulated Aldolpho to seduce Janet and spoil her relationship with Robert.\nMeanwhile, in his room, Robert realizes that he is nervous about the wedding. To get rid of his cold feet, he tap dances, and George, who is also nervous, joins in the dance (“Cold Feets”). George notes that tap dancing could be injurious, so he suggests that Robert go roller skating in the garden instead, while wearing a blindfold to keep him from seeing Janet. As George hypes himself up, the show is briefly interrupted by Man in Chair receiving a call, which he ignores (“Wedding Bells #1”).\nOutside by the pool, Janet tells reporters that she is happy to be getting married and ostensibly doesn't want to be an actress anymore (\"Show Off\"), but her song evolves into a big production number with stage tricks and an encore.\nIn Janet's room, Janet is having doubts about whether Robert really loves her, and she asks the Chaperone for advice. The Chaperone responds with the extemporaneous \"As We Stumble Along\", a \"rousing anthem to alcoholism\", which, Man in Chair explains Beatrice Stockwell insisted on including in the show. More helpfully, the chaperone tells Janet that she is feeling \"drowsy\" and must take a nap, giving Janet the opportunity to ask Robert if he loves her. Janet leaves for the garden, and Aldolpho enters, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actor-musical-04"
+    award: "tony"
+    year: 2006
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-book-musical-00"
+    award: "tony"
+    year: 2006
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Bob Martin and Don McKellar"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-choreographer-03"
+    award: "tony"
+    year: 2006
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-costume-design-musical-00"
+    award: "tony"
+    year: 2006
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-director-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-lighting-design-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Ken Billington and Brian Monahan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-musical-02"
+    award: "tony"
+    year: 2006
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Drowsy Chaperone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: "Producers: Kevin McCollum, Roy Miller, Boyett Ostar Productions, Stephanie P. McClelland, Barbara Freitag, Jill Furman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-orchestrations-01"
+    award: "tony"
+    year: 2006
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Larry Blank"
+    recipient_type: "person"
+    person_id: "64649"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-original-musical-score-00"
+    award: "tony"
+    year: 2006
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Drowsy Chaperone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: "Music & Lyrics: Lisa Lambert and Greg Morrison"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-musical-00"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -805,7 +1000,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -822,6 +1017,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Drowsy Chaperone
@@ -988,7 +1186,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actor (Musical) | Bob Martin | nominated |
+| 2006 | Actress (Musical) | Sutton Foster | nominated |
+| 2006 | Actor (Featured Role – Musical) | Danny Burstein | nominated |
+| 2006 | Actress (Featured Role – Musical) | Beth Leavel | won |
+| 2006 | Book (Musical) | Bob Martin and Don McKellar | won |
+| 2006 | Choreographer | Casey Nicholaw | nominated |
+| 2006 | Costume Design (Musical) | Gregg Barnes | won |
+| 2006 | Director (Musical) | Casey Nicholaw | nominated |
+| 2006 | Lighting Design (Musical) | Ken Billington and Brian Monahan | nominated |
+| 2006 | Musical | The Drowsy Chaperone | nominated |
+| 2006 | Orchestrations | Larry Blank | nominated |
+| 2006 | Original Musical Score | The Drowsy Chaperone | won |
+| 2006 | Scenic Design (Musical) | David Gallo | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1009,7 +1225,7 @@ In Janet's room, Janet is having doubts about whether Robert really loves her, a
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1018,3 +1234,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Drowsy Chaperone](https://en.wikipedia.org/wiki/The_Drowsy_Chaperone) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

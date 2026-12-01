@@ -360,7 +360,22 @@ wikipedia:
   summary: "Chita Rivera: The Dancer's Life is a musical revue based on the life of Chita Rivera, with a book by Terrence McNally, original songs by Stephen Flaherty and Lynn Ahrens, and additional songs from various other composers' catalogs. It earned Rivera her ninth Tony Award nomination (for Best Actress in a Musical)."
   plot: "The show is divided into thematic sections during which \"Chita\" (Chita Rivera) shares anecdotes from her life.  Members of the ensemble play the part of various figures in her life.\n\nAct I\nChita remembers her father, a professional saxophonist who died when she was seven years old, playing \"Perfidia\" for her. \"Little Chita\" (played by a child) picks up the rhythm in this music in a dance which moves from the scene to the front of a large screen. Suddenly, the shadow of Chita appears behind her. The screen rises, revealing Chita, who continues the dance. (This sequence was altered for the touring version, which eliminated the \"Little Chita\" role.)\nAfter this introduction, Chita is shown in 2002 at the White House, where she is to be the first Latina-American to receive the Kennedy Center Honor. She begins to reminisce (\"The Secret O' Life\") and decides that \"the secret of life is enjoying the passage of time.\"\nThe next scene shows life at the Del Rivero family table in Washington, D.C., when Chita was a young child. Various family members react to Chita's \"Dancing on the Kitchen Table,\" and, when the table breaks, her parents decide to send Chita to dance class. This sequence transitions into one showing Chita at the barre in dance class, where she takes ballet lessons three times a week under the tutelage of her mentor, Doris W. Jones. Chita shares that Jones took her to New York City at age 17 to audition for George Balanchine, who bandages Chita's injury personally when he notices her bleeding through her toe shoe.\nAfter winning a scholarship to the School of American Ballet, Chita accompanies a friend to an audition for a tour of Call Me Madam, starring Elaine Stritch. Chita is hired, ending her career in classical ballet. As a young \"gypsy,\" Chita talks about her aspiration to get a \"crossover\" – a featured bit of dancing or business to do during a scenery change (\"Something to Dance About\"). Though Chita doesn't get a crossover in Call Me Madam, she does get lessons in stage presence from Stritch, who tells her to \"make them hear you!\" Still, Chita yearns for fame (\"I'm Available\").\nIn her first Broadway show, Seventh Heaven, she plays a prostitute (\"Camille, Colette, Fifi\"). Later, she appears in The Shoestring Review with Bea Arthur. Singing \"Garbage\", Chita reminisces about working with Arthur, who originally sang the number while Chita jumped in and out of a garbage bag – she jokes that the audience will have to \"[leave] the jumping to our imaginations.\"  The number segues into the title song of Can-Can, where Chita is now a member of the chorus. Later, she joins the cast of Mr. Wonderful (\"Mr. Wonderful\"), and she dates the young star, Sammy Davis Jr.\nChita recreates the audition that earned her the role of \"Anita\" in West Side Story, her first lead.  When the show's composer, Leonard Bernstein, finds Chita'a audition piece, \"My Man's Gone Now,\" laughable, he gives her \"A Boy Like That\" to sing. After several false starts, she lands the number and the role. Modern-day Chita then performs \"America\" from the show and tells of learning from West Side Story director/choreographer Jerome Robbins (\"Jerry gave me detail, style, and substance\") and Peter Gennaro (the choreographer of material for the Sharks gang in the show). She then performs \"The Dance at the Gym\" and \"Somewhere\" with the ensemble.\nA sequence devoted to Chita's various co-stars over the years, who all appear in silhouette, follows.  In Bye Bye Birdie there was Dick Van Dyke (for four performances, Van Dyke joined Rivera on stage) (\"Put On A Happy Face\" and \"Rosie\"). In The Rink Chita worked with Liza Minnelli (\"Don't Ah Ma Me\"). Antonio Banderas was her co-star in Nine, and Donald O'Connor co-starred with her in Bring Back Birdie. This segment ends with Chita's tribute to Gwen Verdon – \"as close as [she] will ever come to the magic of Charlie Chaplin\" (\"Hey, Big Spender\"). In the final section of Act I, Chita sings and dances \"Nowadays\" from Chicago, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actress-musical-04"
+    award: "tony"
+    year: 2006
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Chita Rivera: The Dancer's Life"
+    production_ids:
+      - "bway-8024"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -374,7 +389,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -392,6 +407,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Chita Rivera: The Dancer's Life
@@ -555,7 +573,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actress (Musical) | Chita Rivera | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -580,7 +604,7 @@ A sequence devoted to Chita's various co-stars over the years, who all appear in
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -590,3 +614,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chita Rivera: The Dancer's Life](https://en.wikipedia.org/wiki/Chita_Rivera%3A_The_Dancer%27s_Life) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

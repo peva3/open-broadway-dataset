@@ -243,7 +243,22 @@ wikipedia:
   summary: "Serious Money is a satirical play written by Caryl Churchill first staged in London in 1987. Its subject is the British stock market, specifically the London International Financial Futures and Options Exchange (LIFFE).  Often considered one of Churchill's finest plays along with Cloud 9 (1979) and Top Girls (1982), it is notable for being largely written in rhyming couplets."
   plot: "The plot follows Scilla and Jake who are enjoying the pleasures and the comforts of the upper class. But the story climaxes when Jake Todd turns up murdered during the first few scenes due to his underground trading.\nScilla takes it upon herself to find her brother's killer and the money he was dealing. She later finds out that he was being investigated by the Department of Trade and Industry. Though she does not find the killer, she finds the American business woman Marylou Banes with whom Jake was dealing. Marylou Banes offers her a fresh start. The story takes place around the stock market troubles in Britain.\nAside from that a second story follows Billy Corman's and Zac Zackerman's attempt to take over the Albion company from Duckett. In between this takeover Corman attempts to get Jacinta Condor and Nigel Ajibala [who are the foreigners with an interest in his takeover] to buy shares in his company. They support Corman but decide to give their bid to Duckett in the end.\nThe plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla happily working for Marylou Banes."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actress-featured-role-play-02"
+    award: "tony"
+    year: 1988
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Kate Nelligan"
+    recipient_type: "person"
+    person_id: "62097"
+    productions:
+      - "Serious Money"
+    production_ids:
+      - "bway-323904"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -256,7 +271,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -273,6 +288,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Serious Money
@@ -403,7 +421,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actress (Featured Role – Play) | Kate Nelligan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -422,7 +446,7 @@ The plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -431,3 +455,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Serious Money](https://en.wikipedia.org/wiki/Serious_Money) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

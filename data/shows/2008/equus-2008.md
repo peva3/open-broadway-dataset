@@ -359,7 +359,37 @@ wikipedia:
   summary: "Equus is a 1973 play by Peter Shaffer, about a child psychiatrist who attempts to treat a young man who has a pathological religious fascination with horses.\nShaffer was inspired to write Equus when he heard of a crime involving a 17-year-old boy who blinded 26 horses in a small town in northern England. He set out to construct a fictional account of what might have caused the incident, without knowing any of the details of the crime, and to evoke the same \"air of mystery\" and \"numinous\" qualities as his 1964 play The Royal Hunt of the Sun but in a more modern setting. The narrative of the play follows Dr. Martin Dysart's attempts  to understand the cause of the boy's (Alan Strang) actions while wrestling with his own sense of purpose and the nature of his work.\nThe original stage production ran at the National Theatre in London from 1973 to 1975, directed by John Dexter. Alec McCowen played Dysart, and Peter Firth played Alan Strang. The first Broadway production starred Anthony Hopkins as Dysart (later played by Richard Burton, Leonard Nimoy, and Anthony Perkins) and Firth as Alan. When Firth left for Broadway, Dai Bradley took over the role of Alan in the London production, …"
   plot: "Martin Dysart is a psychiatrist working in a psychiatric hospital. He begins with a monologue in which he outlines the case of 17-year-old Alan Strang, who has blinded six horses. He divulges his feeling that his occupation is not all that he wishes it to be and his dissatisfaction and disappointment with his life. Dysart finds that the supply of troubled young people for him to \"adjust\" back into \"normal\" living is never-ending, but he doubts the value of treating these youths, since they will simply return to a dull, normal life that lacks any commitment or \"worship\". He comments that while Strang's crime was extreme, just such extremity is needed to break free from the chains of existence.\nA court magistrate, Hesther Saloman, visits Dysart, believing that he has the skills to help Alan come to terms with what he did. At the hospital, Dysart struggles to engage with Alan, who at first responds to questioning by singing TV advertising jingles.\nDysart reveals a dream he has had, in a Homeric Grecian setting, in which he is a public official presiding over a mass ritual sacrifice. One after another, he slices open the abdomens of hundreds of children and pulls out their entrails. He becomes disgusted with what he is doing, but fears being murdered in the same manner if discovered as a \"non-believer\" by the other priests, and so continues. Eventually the other priests become aware of his misgivings and grab the knife from his hand, at which point he awakens from the dream.\nDysart interviews Alan's parents. He learns that, from an early age, Alan has been receiving conflicting views on religion from his parents. Alan's mother, Dora, is a devout Christian who has read to him daily from the Bible, but this practice has antagonized Alan's father Frank, a non-believer.\nSlowly, Dysart makes contact with Alan by playing a game where each of them asks a question, which must be answered honestly.\nDysart learns that Frank, concerned that Alan was taking far too much interest in the more violent aspects of the Bible, destroyed a violent picture of the crucifixion of Jesus that Alan had hung at the foot of his bed. Alan then replaced the picture with one of a horse, with large, staring eyes.\nAlan reveals to Dysart that, during his youth, his attraction to horses came about by way of his mother's Biblical tales, a horse story that she had read to him, Western films, and his grandfather's interest in horses and riding. Alan's sexual education began with his mother, who told him that he could find true love and contentment by way of religious devotion and marriage. During this time, Alan also began to develop a sexual attraction to horses, desiring to pet their coats, feel their muscular bodies, and smell their sweat. Alan reveals to Dysart that he had first encountered a horse at age six, on the beach. A rider approached him, and took him up on the horse. Alan was visibly excited, but his parents found him and Frank pulled him violently off the horse; the horse rider scoffed at Frank and rode off.\nDysart hypnotizes Alan, during which he reveals elements of his dream about human sacrifice. He begins to jog Alan's memory by filling in blanks and asking questions. Alan reveals that he wants to help captive horses by removing the bit, which enslaves them.\nAfter turning 17, Alan took a job working in a shop selling electrical goods, where he met Jill Mason, an outgoing and free-spirited young woman who works for a local stable owner. She visited the shop wanting to purchase blades for horse-clippers, which piqued Alan's interest. Jill suggested that Alan work for Harry Dalton, the owner of the stables, to which Alan agreed.\nDysart meets with Dalton, who tells him that he first held Alan to be a model worker, since he kept the stables immaculately clean and groomed the horses, including one named Nugget. Through Dysart's questioning, it becomes clear that Alan is erotically fixated on Nugget (or \"Equus\") and secretly takes him for midnight rides, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-lighting-design-play-01"
+    award: "tony"
+    year: 2009
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-311650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-sound-design-play-00"
+    award: "tony"
+    year: 2009
+    category: "Sound Design (Play)"
+    result: "won"
+    recipient: "Gregory Clarke"
+    recipient_type: "person"
+    person_id: "41954"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-311650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -372,7 +402,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -389,6 +419,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Equus
@@ -522,7 +555,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Lighting Design (Play) | David Hersey | nominated |
+| 2009 | Sound Design (Play) | Gregory Clarke | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -547,7 +587,7 @@ Dysart meets with Dalton, who tells him that he first held Alan to be a model wo
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -556,3 +596,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Equus (play)](https://en.wikipedia.org/wiki/Equus_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

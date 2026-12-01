@@ -338,7 +338,52 @@ wikipedia:
   summary: "Speed-the-Plow is a 1988 play by David Mamet that is a satirical dissection of the American movie business. As stated in The Producer's Perspective, \"this is a theme Mamet would revisit in his later films Wag the Dog (1997) and State and Main (2000)\". As quoted in The Producer's Perspective, Jack Kroll of Newsweek described Speed-the-Plow as \"another tone poem by our nation's foremost master of the language of moral epilepsy.\"\nThe play sets its context with an epigraph (not to be recited in performance) by William Makepeace Thackeray, from his novel Pendennis, contained in a frontispiece: It starts: \"Which is the most reasonable, and does his duty best: he who stands aloof from the struggle of life, calmly contemplating it, or he who descends to the ground, and takes his part in the contest?\""
   plot: "The play begins in the office of Hollywood producer Bobby Gould. Gould's longtime associate, Charlie Fox, has arrived with important news: movie star Doug Brown is interested in making a movie Fox had sent his way some time ago. Gould tells Fox about a book he has been asked to give a \"courtesy read\" to, meaning that it is not seriously being considered to be made into a film. Gould's secretary, Karen, arrives with coffee and the two men chat with her about the movie business.\nAfter Karen leaves, Fox teases Gould that he is attempting to seduce Karen. He thinks that Karen is neither a \"floozy\" nor an ambitious girl trying to sleep her way up the Hollywood ladder, so it would be hard for Gould to bed her. Gould thinks he can and the two make a five hundred dollar wager to that effect. Fox leaves, soon to be seeing Gould at their lunch appointment.\nKaren returns to discuss the lunch reservation. Gould tells her about the book he has been giving a \"courtesy read\". He offers Karen a chance to take part in the process by reading the book and delivering to him her opinion of it to him that night at his home.\n\nThat night, at Gould's apartment, Karen delivers a glowing report on the book, saying she wants to work on the film adaptation. Gould says that even if the book is good, it won't make a successful Hollywood movie. Karen admonishes him for perpetuating the standard Hollywood formula instead of taking a creative risk. Karen says that she knows Gould invited her to his place in order to sleep with her and starts to seduce him into taking her to bed, and into pitching the book instead of the Doug Brown film.\n\nThe next morning Fox is back in Gould's office, excited about their upcoming meeting with Ross. Gould surprises Fox with news that instead he is going to be pitching the book, without him. Gould says that he feels the call to \"do something which is right\". Karen enters and eventually admits to being intimate with Gould the night before. Gould and Karen continue to stand together as a team until Fox gets her to admit that she would not have slept with Gould had he not agreed to green light a movie based on the book. With this, Karen's ambitious motives are revealed and Gould wins the bet. Fox throws her off the studio lot and prepares to pitch the Doug Brown film."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-play-00"
+    award: "tony"
+    year: 1988
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Ron Silver"
+    recipient_type: "person"
+    person_id: "95690"
+    productions:
+      - "Speed the Plow"
+    production_ids:
+      - "bway-323922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-play-01"
+    award: "tony"
+    year: 1988
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Gregory Mosher"
+    recipient_type: "person"
+    person_id: "41996"
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-323922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-play-03"
+    award: "tony"
+    year: 1988
+    category: "Play"
+    result: "nominated"
+    recipient: "Speed-the-Plow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-323922"
+    note: "by David Mamet. Produced by Lincoln Center Theater, Gregory Mosher, and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -351,7 +396,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -368,6 +413,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Speed-the-Plow
@@ -485,7 +533,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Play) | Ron Silver | won |
+| 1988 | Director (Play) | Gregory Mosher | nominated |
+| 1988 | Play | Speed-the-Plow | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -507,7 +563,7 @@ The next morning Fox is back in Gould's office, excited about their upcoming mee
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -516,3 +572,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Speed-the-Plow](https://en.wikipedia.org/wiki/Speed-the-Plow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

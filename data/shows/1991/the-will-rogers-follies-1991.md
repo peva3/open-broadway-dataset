@@ -1127,7 +1127,172 @@ wikipedia:
   summary: "The Will Rogers Follies is a musical with a book by Peter Stone, lyrics by Betty Comden and Adolph Green, and music by Cy Coleman.\nIt focuses on the life and career of humorist and performer Will Rogers, using as a backdrop the Ziegfeld Follies, which he often headlined, and describes episodes in his life in the form of production numbers.  The Rogers character also performs rope tricks in between scenes. The revue contains snippets of Rogers' \"homespun\" style of wisdom."
   plot: "Act I\nRogers frequently speaks directly to the audience and to Florenz Ziegfeld himself, who often interjects to question the progress of the show and to give some directorial advice.  After introducing the audience to his friends and family, Rogers discusses leaving home at 19 to become a cowboy in Argentina.  Ziegfeld tells Rogers that he must \"meet the girl\".  Although Rogers met Betty Blake at a train station, Ziegfeld creates a more \"theatrical\" meeting by having her lowered romantically from the Moon.\nBecause Betty is eager to marry Rogers, the show moves forward several years to a time when Rogers is playing in a small Wild West revue.  The couple is about to be married, but Ziegfeld interrupts, saying that the wedding has to be delayed, because it must occur in the first act finale.  So, as Rogers' success continues to grow, he and Betty travel around the country performing and produce four children.  Rogers gets his big break when he is invited to join the Ziegfeld Follies and, by the early 1910s, he is a big vaudeville and radio star.  He is about to leave for Hollywood to start a career in film, when it is at last time for the finale and the wedding.\n\nAct II\nRogers is at the zenith of his popularity, the country's biggest and highest paid star of every medium of his time– stage, screen, radio, newspapers, and public appearances– and is even asked to run for president.  This doesn't leave him much time for Betty, and she begins to feel neglected and starts singing the blues.  Rogers comes home with \"a treasury of precious jewels,\" and all is forgiven.  The good mood doesn't last long, however, as bill collectors and creditors come knocking at the door.  Ziegfeld has lost his fortune, and the Great Depression is in full swing.  Herbert Hoover asks Rogers to give a speech to the nation.  Rogers also reconciles with his estranged father.  The show ends with the fatal plane ride in Alaska that Rogers shares with Wiley Post, a character whose cheerful invitation, \"Let's go flyin' Will!\" is heard throughout the show."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actor-musical-01"
+    award: "tony"
+    year: 1991
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Keith Carradine"
+    recipient_type: "person"
+    person_id: "62967"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-musical-02"
+    award: "tony"
+    year: 1991
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Dee Hoty"
+    recipient_type: "person"
+    person_id: "22768"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Cady Huffman"
+    recipient_type: "person"
+    person_id: "13959"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-book-musical-03"
+    award: "tony"
+    year: 1991
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Will Rogers Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: "by Peter Stone"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-choreographer-00"
+    award: "tony"
+    year: 1991
+    category: "Choreographer"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-costume-designer-00"
+    award: "tony"
+    year: 1991
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-lighting-designer-00"
+    award: "tony"
+    year: 1991
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Musical"
+    result: "won"
+    recipient: "The Will Rogers Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: "Produced by Pierre Cossette, Martin Richards, Sam Crothers, James M. Nederlander, Stewart F. Lane, Max Weitzenhoffer, and Japan Satellite Broadcasting, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-original-musical-score-00"
+    award: "tony"
+    year: 1991
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Will Rogers Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: "Music by Cy Coleman, lyrics by Betty Comden and Adolph Green"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-scenic-designer-03"
+    award: "tony"
+    year: 1991
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "The Will Rogers Follies"
+    production_ids:
+      - "bway-7871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1139,7 +1304,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1156,6 +1321,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Will Rogers Follies
@@ -1341,7 +1509,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Musical) | Keith Carradine | nominated |
+| 1991 | Actress (Musical) | Dee Hoty | nominated |
+| 1991 | Actress (Featured Role – Musical) | Cady Huffman | nominated |
+| 1991 | Book (Musical) | The Will Rogers Follies | nominated |
+| 1991 | Choreographer | Tommy Tune | won |
+| 1991 | Costume Designer | Willa Kim | won |
+| 1991 | Director (Musical) | Tommy Tune | won |
+| 1991 | Lighting Designer | Jules Fisher | won |
+| 1991 | Musical | The Will Rogers Follies | won |
+| 1991 | Original Musical Score | The Will Rogers Follies | won |
+| 1991 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1361,7 +1545,7 @@ Rogers is at the zenith of his popularity, the country's biggest and highest pai
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1370,3 +1554,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Will Rogers Follies](https://en.wikipedia.org/wiki/The_Will_Rogers_Follies) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

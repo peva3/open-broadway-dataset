@@ -263,7 +263,22 @@ wikipedia:
   summary: "The Suicide is a 1928 play by the Russian playwright Nikolai Erdman. Its performance was proscribed during the Stalinist era and it was only produced in Russia several years after the death of its writer. Today it is regarded as one of the finest plays to have come out of Communist Russia."
   plot: "A young, unemployed man, Semyon, believes the answer to his problems is to learn to play the tuba. However, his plan fails and he contemplates suicide. Because he is committing suicide he is able to write anything in his suicide letter without fear of reprisal from the government. His neighbour: Alexander Petrovich, decides to make money from Semyon's misery by selling space in his intended suicide note to several bidders. These bidders plan to use Semyon's suicide note to further and advertise their own individual causes. The Intelligentsia, represented by Aristarkh, is the first to approach him and is followed by others representing the Proletariat, the business world, the arts, etc."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-scenic-designer-02"
+    award: "tony"
+    year: 1981
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Suicide"
+    production_ids:
+      - "bway-311578"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -278,7 +293,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -292,6 +307,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Suicide
@@ -417,7 +435,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Scenic Designer | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -434,7 +458,7 @@ A young, unemployed man, Semyon, believes the answer to his problems is to learn
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -442,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Suicide (play)](https://en.wikipedia.org/wiki/The_Suicide_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

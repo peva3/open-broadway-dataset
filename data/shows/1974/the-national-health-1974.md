@@ -254,7 +254,52 @@ wikipedia:
   summary: "The National Health may refer to:\n\nThe National Health (play), a 1969 British play written by Peter Nichols\nThe National Health (film), the 1973 movie adaptation of the play\nThe National Health (album), a 2012 album by English band Maxïmo Park\nNational Health, an English progressive rock band associated with the Canterbury scene\nNational Health (album), their debut album, 1978\n\"National Health\", a song by the Kinks from their 1979 album Low Budget"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1975-actor-featured-role-play-02"
+    award: "tony"
+    year: 1975
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Leonard Frey"
+    recipient_type: "person"
+    person_id: "66374"
+    productions:
+      - "The National Health"
+    production_ids:
+      - "bway-323612"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-director-play-01"
+    award: "tony"
+    year: 1975
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Arvin Brown"
+    recipient_type: "person"
+    person_id: "7444"
+    productions:
+      - "The National Health"
+    production_ids:
+      - "bway-323612"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-play-05"
+    award: "tony"
+    year: 1975
+    category: "Play"
+    result: "nominated"
+    recipient: "The National Health"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The National Health"
+    production_ids:
+      - "bway-323612"
+    note: "by Peter Nichols. Produced by Circle in the Square, Ltd"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -270,7 +315,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -284,6 +329,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The National Health
@@ -407,7 +455,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actor (Featured Role – Play) | Leonard Frey | nominated |
+| 1975 | Director (Play) | Arvin Brown | nominated |
+| 1975 | Play | The National Health | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -425,7 +481,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -433,3 +489,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The National Health](https://en.wikipedia.org/wiki/The_National_Health) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

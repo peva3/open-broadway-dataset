@@ -264,7 +264,67 @@ wikipedia:
   summary: "A Day in the Death of Joe Egg is a 1967 play by the English playwright Peter Nichols, first staged at the Citizens Theatre in Glasgow, Scotland, before transferring to the Comedy Theatre in London's West End."
   plot: "The play centres on a British couple, Bri and Sheila, who are struggling to save their marriage whilst trying to raise their only child, a small girl named Josephine, who has  cerebral palsy. She uses a wheelchair and is nonverbal, which her parents see as unable to communicate. Caring for her has occupied nearly every moment of her parents' lives since her birth, taking a heavy toll on their marriage. Sheila gives Josephine as much of a life as she can, while Bri wants the child institutionalised and has begun to entertain chilling fantasies of killing himself and Josephine."
   awards_text: "Awards\n1985 Drama Desk Award for Outstanding Revival\n1985 Outer Critics Circle Award for Best Revival\n1985 Tony Award for Best Revival of a Play\nNominations\n1968 Tony Award for Best Play\n2003 Tony Award for Best Revival of a Play\n2003 Drama Desk Award for Outstanding Revival of a Play"
-awards: []
+awards:
+  - id: "tony-2003-actor-play-02"
+    award: "tony"
+    year: 2003
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Eddie Izzard"
+    recipient_type: "person"
+    person_id: "26757"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actress-play-02"
+    award: "tony"
+    year: 2003
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Victoria Hamilton"
+    recipient_type: "person"
+    person_id: "107286"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-director-play-01"
+    award: "tony"
+    year: 2003
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Laurence Boswell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-revival-play-01"
+    award: "tony"
+    year: 2003
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "A Day in the Death of Joe Egg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy, Sonia Friedman Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -277,7 +337,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -294,6 +354,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Day in the Death of Joe Egg
@@ -421,7 +484,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actor (Play) | Eddie Izzard | nominated |
+| 2003 | Actress (Play) | Victoria Hamilton | nominated |
+| 2003 | Director (Play) | Laurence Boswell | nominated |
+| 2003 | Revival (Play) | A Day in the Death of Joe Egg | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -437,7 +509,7 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -446,3 +518,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -505,7 +505,127 @@ wikipedia:
   summary: "Doubt, A Parable is a dramatic stage play written by American playwright John Patrick Shanley. Originally staged off-Broadway at the Manhattan Theatre Club on November 23, 2004, the production transferred to the Walter Kerr Theatre on Broadway in March 2005 and closed on July 2, 2006, after 525 performances and 25 previews. The play won the 2005 Pulitzer Prize for Drama and 2005 Tony Award for Best Play.\nIn 2008, the play was adapted as a feature film titled Doubt."
   plot: "The play is set in the fictional St. Nicholas Church School, in the Bronx, during the fall of 1964. It opens with a sermon by Father Flynn, a beloved and progressive parish priest, addressing the importance of uncertainty: \"Doubt can be a bond as powerful and sustaining as certainty.\" The school's principal, Sister Aloysius, a rigidly conservative nun who is vowed to her order, the Sisters of Charity, insists upon constant vigilance. During a meeting with a younger nun, Sister James, Aloysius reveals a deep mistrust toward her students, her fellow teachers, and society in general. Naïve and impressionable, James is easily upset by Aloysius's severe manner and harsh criticism.\nAloysius and Flynn are put into direct conflict when she learns from James that the priest had a one-to-one meeting with Donald Muller, St. Nicholas's first African-American student. Mysterious circumstances lead her to believe that sexual misconduct occurred. In a private meeting, purportedly regarding the Christmas pageant, Aloysius, in the presence of  James, openly confronts Flynn with her suspicions. He angrily denies wrongdoing by insisting that he was disciplining Donald for drinking altar wine and claims to have been protecting the boy from harsher punishment. James is relieved by the explanation. Flynn's next sermon is on the evils of gossip.\nAloysius, dissatisfied with Flynn's story, meets with Donald's mother, Mrs. Muller. Despite Aloysius's attempts to shock her, Mrs. Muller says she supports her son's relationship with Flynn. She ignores Aloysius's accusations. Before departing, she hints that Donald may be \"that way\", which may cause her husband to be beating him.\nFlynn eventually threatens to remove Aloysius from her position if she does not back down. Aloysius informs him that she phoned the last parish to which he was assigned and that she discovered a history of past infringements. After declaring his innocence, the priest begins to plead with her, but she blackmails him and demands that he resign immediately, or she will publicly disgrace him with his history. Disgusted, she leaves the office. Flynn calls the bishop to apply for a transfer, and is subsequently promoted to pastor of a nearby parochial school.\nAfter hearing the news, Aloysius reveals to Sister James that the decisive phone call to Flynn's previous parish was a fabrication and that she has no evidence of past wrongdoing. As a result, Aloysius is left with ambiguous doubt, and the audience is left to wonder if the doubt is in either herself or the Church. With no proof of Father Flynn's guilt or innocence, the audience is left with its own doubt."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actor-play-04"
+    award: "tony"
+    year: 2005
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Brí­an F. O'Byrne"
+    recipient_type: "person"
+    person_id: "12850"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-play-00"
+    award: "tony"
+    year: 2005
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Cherry Jones"
+    recipient_type: "person"
+    person_id: "17485"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-featured-role-play-00"
+    award: "tony"
+    year: 2005
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Adriane Lenox"
+    recipient_type: "person"
+    person_id: "1188"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-featured-role-play-02"
+    award: "tony"
+    year: 2005
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Heather Goldenhersh"
+    recipient_type: "person"
+    person_id: "44857"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-director-play-00"
+    award: "tony"
+    year: 2005
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Doug Hughes"
+    recipient_type: "person"
+    person_id: "25587"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-lighting-design-play-01"
+    award: "tony"
+    year: 2005
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Pat Collins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-play-00"
+    award: "tony"
+    year: 2005
+    category: "Play"
+    result: "won"
+    recipient: "Doubt"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: "Author: John Patrick Shanley; Producers: Carole Shorenstein Hays, MTC Productions, Inc., Lynne Meadow, Barry Grove, Roger Berlind, Scott Rudin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-play-01"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -518,7 +638,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -535,6 +655,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Doubt
@@ -661,7 +784,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actor (Play) | Brí­an F. O'Byrne | nominated |
+| 2005 | Actress (Play) | Cherry Jones | won |
+| 2005 | Actress (Featured Role – Play) | Adriane Lenox | won |
+| 2005 | Actress (Featured Role – Play) | Heather Goldenhersh | nominated |
+| 2005 | Director (Play) | Doug Hughes | won |
+| 2005 | Lighting Design (Play) | Pat Collins | nominated |
+| 2005 | Play | Doubt | won |
+| 2005 | Scenic Design (Play) | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -681,7 +817,7 @@ After hearing the news, Aloysius reveals to Sister James that the decisive phone
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -690,3 +826,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doubt: A Parable](https://en.wikipedia.org/wiki/Doubt%3A_A_Parable) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

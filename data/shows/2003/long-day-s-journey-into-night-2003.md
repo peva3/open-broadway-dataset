@@ -269,7 +269,112 @@ wikipedia:
   summary: "Long Day's Journey into Night is a play in four acts written by American playwright Eugene O'Neill in 1939–1941 and first published posthumously in 1956. It is widely regarded as his magnum opus and one of the great American plays of the 20th century. It premiered in Sweden in February 1956 and then opened on Broadway in November 1956, winning the Tony Award for Best Play. O'Neill received the 1957 Pulitzer Prize for Drama posthumously for Long Day's Journey into Night. The work is openly autobiographical in nature. The \"long day\" in the title refers to the setting of the play, which takes place during one day.\nIt has been called the finest work of American theater, by critic Pauline Kael. \nA Moon for the Misbegotten is a sequel to the play."
   plot: "Living-room of the Tyrones' summer home, 8:30 am on a day in August, 1912\nJames Tyrone is a 65-year-old actor who has long relied on a single successful role for his financial stability. He is financially comfortable but has been limited in his career opportunities due to being strongly identified with this one character. He is careful with money, as his assets are tied up in property despite facing financial difficulties. His appearance shows signs of his current circumstances, though he maintains the attire of a classical actor.a 65-year-old actor who had long ago bought a \"vehicle\" play for himself and had established his reputation based on this one role in which he had toured for years. Although that \"vehicle\" had served him well financially, he is now resentful that his having become so identified with this character has limited his scope and opportunities as a classical actor. He is a wealthy but somewhat miserly man. His money is all tied up in property, which he hangs onto despite impending financial hardship. His dress and appearance are showing signs of his strained financial circumstances, but he retains many of the mixed affectations of a classical actor in spite of his classic attire.\nHis wife Mary recently returned from treatment for morphine addiction and has put on some much-needed weight as a result. (Mary's troubles are alluded to, but not made clear until much later in the play.) She is looking much healthier than the family has been accustomed to, and they remark frequently on her improved appearance. However, she still retains the haggard facial features of a long-time addict. As a recovering addict, she is restless and anxious. She also suffers from insomnia. When Edmund, her younger son, hears her moving around at night and entering the spare bedroom, he becomes alarmed, thinking she is succumbing to her addiction. He questions her about it indirectly, but she reassures him that she just wanted to get away from her husband's snoring.\nIn addition to Mary's problems, the family is burdened by Edmund's coughing; they fear that he might have consumption (tuberculosis), and are anxiously awaiting a doctor's diagnosis. Edmund is more concerned about the effect a positive diagnosis might have on his mother than on himself. The constant possibility that she might relapse worries him still further.\n\nThe same, around 12:45 pm; and about a half-hour later\nJamie and Edmund taunt each other about stealing their father's alcohol and watering it down so he won't notice. They speak about Mary's conduct. Jamie berates Edmund for leaving their mother unsupervised. Edmund berates Jamie for being suspicious. Both, however, are deeply worried that their mother's addiction may have resurfaced. Jamie points out to Edmund that they had concealed their mother's addiction from him for ten years, explaining that his naiveté about the nature of the disease was understandable but deluded. They discuss the upcoming results of Edmund's tests for tuberculosis, and Jamie tells him to prepare for the worst.\nMary appears. She is distraught about Edmund's coughing, which he tries to suppress so as not to alarm her, fearing anything that might trigger her addiction again. When Edmund accepts his mother's excuse that she had been upstairs so long because she had been \"lying down\", Jamie looks at them both contemptuously. Mary notices and starts becoming defensive and belligerent, berating Jamie for his cynicism and disrespect for his parents. Jamie is quick to point out that the only reason he has survived as an actor is through his father's influence in the business.\nMary speaks of her frustration with their summer home, its impermanence and shabbiness, and her husband's indifference to his surroundings. With irony, she alludes to her belief that this air of detachment might be the very reason he has tolerated her addiction for so long. Finally, unable to tolerate the way Jamie is looking at her, Mary asks him angrily why he is doing it. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-actor-play-00"
+    award: "tony"
+    year: 2003
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Brian Dennehy"
+    recipient_type: "person"
+    person_id: "12837"
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actress-play-00"
+    award: "tony"
+    year: 2003
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Vanessa Redgrave"
+    recipient_type: "person"
+    person_id: "106714"
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actor-featured-role-play-02"
+    award: "tony"
+    year: 2003
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Philip Seymour Hoffman"
+    recipient_type: "person"
+    person_id: "89845"
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actor-featured-role-play-03"
+    award: "tony"
+    year: 2003
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Robert Sean Leonard"
+    recipient_type: "person"
+    person_id: "94791"
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-director-play-02"
+    award: "tony"
+    year: 2003
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Robert Falls"
+    recipient_type: "person"
+    person_id: "94085"
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-revival-play-00"
+    award: "tony"
+    year: 2003
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Long Day's Journey into Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: "Producers: David Richenthal, Max Cooper, Eric Falkenstein, Anthony and Charlene Marshall, Darren Bagert, Kara Medoff, Lisa Vioni, Gene Korf"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-scenic-designer-02"
+    award: "tony"
+    year: 2003
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Long Day's Journey into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -282,7 +387,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -299,6 +404,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Long Day's Journey Into Night
@@ -423,7 +531,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actor (Play) | Brian Dennehy | won |
+| 2003 | Actress (Play) | Vanessa Redgrave | won |
+| 2003 | Actor (Featured Role – Play) | Philip Seymour Hoffman | nominated |
+| 2003 | Actor (Featured Role – Play) | Robert Sean Leonard | nominated |
+| 2003 | Director (Play) | Robert Falls | nominated |
+| 2003 | Revival (Play) | Long Day's Journey into Night | won |
+| 2003 | Scenic Designer | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -447,7 +567,7 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -456,3 +576,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

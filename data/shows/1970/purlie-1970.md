@@ -371,7 +371,82 @@ wikipedia:
   summary: "Purlie is a musical with a book by Ossie Davis, Philip Rose, and Peter Udell, lyrics by Udell and music by Gary Geld. It is based on Davis's 1961 play Purlie Victorious."
   plot: "Purlie is set in an era when Jim Crow laws still were in effect in the American South. Its focus is on the dynamic traveling preacher Purlie Victorious Judson, who returns to his small Georgia town hoping to save Big Bethel, the community's church, and emancipate the cotton pickers who work on oppressive Ol' Cap'n Cotchipee's plantation. With the assistance of Lutiebelle Gussie Mae Jenkins, Purlie hopes to pry loose from Cotchipee an inheritance due his long-lost cousin and use the money to achieve his goals. Also playing a part in Purlie's plans is Cotchipee's son Charlie, who ultimately proves to be far more fair-minded than his Simon Legree–like father and who saves the church from destruction with an act of defiance that has dire consequences for the tyrannical Cap'n."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1970-actor-musical-00"
+    award: "tony"
+    year: 1970
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Cleavon Little"
+    recipient_type: "person"
+    person_id: "18945"
+    productions:
+      - "Purlie"
+    production_ids:
+      - "bway-6793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1970
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Melba Moore"
+    recipient_type: "person"
+    person_id: "78060"
+    productions:
+      - "Purlie"
+    production_ids:
+      - "bway-6793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-choreographer-03"
+    award: "tony"
+    year: 1970
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Louis Johnson"
+    recipient_type: "person"
+    person_id: "69140"
+    productions:
+      - "Purlie"
+    production_ids:
+      - "bway-6793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-director-musical-02"
+    award: "tony"
+    year: 1970
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Philip Rose"
+    recipient_type: "person"
+    person_id: "89832"
+    productions:
+      - "Purlie"
+    production_ids:
+      - "bway-6793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-musical-02"
+    award: "tony"
+    year: 1970
+    category: "Musical"
+    result: "nominated"
+    recipient: "Purlie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Purlie"
+    production_ids:
+      - "bway-6793"
+    note: "Book by Ossie Davis, Philip Rose, and Peter Udell, music by Gary Geld, lyrics by Peter Udell. Produced by Philip Rose"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -386,7 +461,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -400,6 +475,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Purlie
@@ -540,7 +618,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Actor (Musical) | Cleavon Little | won |
+| 1970 | Actress (Featured Role – Musical) | Melba Moore | won |
+| 1970 | Choreographer | Louis Johnson | nominated |
+| 1970 | Director (Musical) | Philip Rose | nominated |
+| 1970 | Musical | Purlie | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -557,7 +645,7 @@ Purlie is set in an era when Jim Crow laws still were in effect in the American 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -565,3 +653,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Purlie](https://en.wikipedia.org/wiki/Purlie) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

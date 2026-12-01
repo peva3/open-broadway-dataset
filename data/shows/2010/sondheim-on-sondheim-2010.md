@@ -333,7 +333,37 @@ wikipedia:
   summary: "Sondheim on Sondheim is a musical revue consisting of music and lyrics written by Stephen Sondheim for his many shows.  It is conceived and directed by James Lapine.  The revue had a limited run on Broadway in 2010."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2010
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Barbara Cook"
+    recipient_type: "person"
+    person_id: "8186"
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-sound-design-musical-03"
+    award: "tony"
+    year: 2010
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -346,7 +376,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -363,6 +393,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sondheim on Sondheim
@@ -511,7 +544,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Featured Role – Musical) | Barbara Cook | nominated |
+| 2010 | Sound Design (Musical) | Dan Moses Schreier | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -527,7 +567,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -536,3 +576,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sondheim on Sondheim](https://en.wikipedia.org/wiki/Sondheim_on_Sondheim) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

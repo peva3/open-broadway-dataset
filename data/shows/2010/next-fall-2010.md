@@ -289,7 +289,37 @@ wikipedia:
   summary: "Next Fall is a play written by Geoffrey Nauffts. The play is about two gay men in a committed relationship with a twist, with one, Luke, being devoutly religious and the other, Adam, an atheist. The play revolves around their five-year relationship and how they make it work despite their differences. However, when an accident changes everything, Adam must turn to Luke's family for support and answers. The play, directed by Sheryl Kaller with associate director Joe Langworth, opened off-Broadway in 2009 before transferring to the Helen Hayes Theater in February, 2010."
   plot: "Luke believes in God. Adam believes in everything else. \"Next Fall\" portrays the ups and downs of this unlikely couple’s five-year relationship with sharp humor and unflinching honesty. And when an accident changes everything, Adam must turn to Luke’s family and friends for support... and answers. \"Next Fall\" offers a picture of modern romance, asking questions about commitment, love, and faith."
   awards_text: "2010 Drama Desk Awards\nOutstanding Play (nominated)\nOutstanding Featured Actor in a Play – Sean Dugan (nominated)\n2010 Tony Awards\nBest Play (nominated)\nBest Direction of a Play – Sheryl Kaller (nominated)\n2010 Outer Critics Circle Awards\nOutstanding New Broadway Play (nominated)\nJohn Gassner Award – Geoffrey Nauffts (winner)"
-awards: []
+awards:
+  - id: "tony-2010-director-play-01"
+    award: "tony"
+    year: 2010
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Sheryl Kaller"
+    recipient_type: "person"
+    person_id: "99846"
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-play-02"
+    award: "tony"
+    year: 2010
+    category: "Play"
+    result: "nominated"
+    recipient: "Next Fall"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: "Author: Geoffrey Nauffts; Producers: Elton John and David Furnish, Barbara Manocherian, Richard Willis, Tom Smedes, Carole L. Haber/Chase Mishkin, Ostar, Anthony Barrile, Michael Palitz, Bob Boyett, James Spry/Catherine Schreiber, Probo Productions, Roy Furman, Naked Angels"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -302,7 +332,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -319,6 +349,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Next Fall
@@ -446,7 +479,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Director (Play) | Sheryl Kaller | nominated |
+| 2010 | Play | Next Fall | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -462,7 +502,7 @@ Luke believes in God. Adam believes in everything else. "Next Fall" portrays the
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -471,3 +511,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Next Fall](https://en.wikipedia.org/wiki/Next_Fall) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

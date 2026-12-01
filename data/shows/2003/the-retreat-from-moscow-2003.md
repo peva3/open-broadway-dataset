@@ -263,7 +263,52 @@ wikipedia:
   summary: "The Retreat from Moscow is a play written by William Nicholson.\nThe play is about the end of a three-decade marriage and the subsequent emotional fallout.  The title is taken from Napoleon's costly invasion of Moscow and the subsequent retreat.  It was first performed at the Chichester Festival Theatre in October, 1999.  It was eventually produced in New York on Broadway at the Booth Theatre, on October 23, 2003 with John Lithgow, Eileen Atkins and Ben Chaplin, under the direction of Daniel Sullivan.\nIn 2019 the play was adapted by Nicholson into the feature film Hope Gap with Annette Bening, Bill Nighy and Josh O'Connor."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actress-play-01"
+    award: "tony"
+    year: 2004
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Eileen Atkins"
+    recipient_type: "person"
+    person_id: "28717"
+    productions:
+      - "The Retreat from Moscow"
+    production_ids:
+      - "bway-11473"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actor-featured-role-play-02"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Ben Chaplin"
+    recipient_type: "person"
+    person_id: "9156"
+    productions:
+      - "The Retreat from Moscow"
+    production_ids:
+      - "bway-11473"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-play-04"
+    award: "tony"
+    year: 2004
+    category: "Play"
+    result: "nominated"
+    recipient: "The Retreat from Moscow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Retreat from Moscow"
+    production_ids:
+      - "bway-11473"
+    note: "Author: William Nicholson; Producers: Susan Quint Gallin, Stuart Thompson, Ron Kastner, True Love Productions, Mary Lu Roffe, Jam Theatricals"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -277,7 +322,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -294,6 +339,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Retreat From Moscow
@@ -417,7 +465,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actress (Play) | Eileen Atkins | nominated |
+| 2004 | Actor (Featured Role – Play) | Ben Chaplin | nominated |
+| 2004 | Play | The Retreat from Moscow | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -434,7 +490,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -443,3 +499,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Retreat from Moscow](https://en.wikipedia.org/wiki/The_Retreat_from_Moscow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

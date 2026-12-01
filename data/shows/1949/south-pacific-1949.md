@@ -411,7 +411,165 @@ wikipedia:
   summary: "South Pacific is a musical composed by Richard Rodgers, with lyrics by Oscar Hammerstein II and book by Hammerstein and Joshua Logan. The work premiered in 1949 on Broadway and was an immediate hit, running for 1,925 performances. The plot is based on James A. Michener's Pulitzer Prize–winning 1947 book Tales of the South Pacific and combines elements of several of those stories. Rodgers and Hammerstein believed they could write a musical based on Michener's work that would be financially successful and, at the same time, send a strong progressive message on racism.\nThe plot centers on an American nurse stationed on a South Pacific island during World War II, who falls in love with a middle-aged expatriate French plantation owner but struggles to accept his mixed-race children. A secondary romance, between a U.S. Marine lieutenant and a young Tonkinese woman, explores his fears of the social consequences should he marry his Asian sweetheart. The issue of racial prejudice is candidly explored throughout the musical, most controversially in the lieutenant's song, \"You've Got to Be Carefully Taught\".  Supporting characters, including a comic petty officer and the Tonkinese girl's …"
   plot: "On a South Pacific island during World War II, two half-Polynesian children, Ngana and Jerome, happily sing as they play together (\"Dites-Moi\"). Ensign Nellie Forbush, a naïve U.S. Navy nurse from Little Rock, Arkansas, has fallen in love with Emile de Becque, a middle-aged French plantation owner, though she has known him only briefly. Even though everyone else is worried about the outcome of the war, Nellie tells Emile that she is sure everything will turn out all right (\"A Cockeyed Optimist\"). Emile also loves Nellie, and each wonders if the other reciprocates those feelings (\"Twin Soliloquies\"). Emile expresses his love for Nellie, recalling how they met at the officers' club dance and instantly were attracted to each other (\"Some Enchanted Evening\").  Nellie, promising to think about their relationship, returns to the hospital. Emile calls Ngana and Jerome to him, revealing to the audience that they are his children, unbeknownst to Nellie.\nMeanwhile, the restless American Seabees, led by crafty Luther Billis, lament the absence of available women – Navy nurses are commissioned officers and off-limits to enlisted men. There is one civilian woman on the island, nicknamed \"Bloody Mary\", a sassy middle-aged Tonkinese vendor of grass skirts, who engages the sailors in sarcastic, flirtatious banter as she tries to sell them her wares (\"Bloody Mary\"). Billis yearns to visit the nearby island of Bali Ha'i – which is off-limits to all but officers – supposedly to witness a Boar's Tooth Ceremony (at which he can get an unusual native artifact); the other sailors josh him, saying that his real motivation is to see the young French women there. Billis and the sailors further lament their lack of female companionship (\"There Is Nothing Like a Dame\").\n\nU.S. Marine Lieutenant Cable arrives on the island from Guadalcanal, having been sent to take part in a dangerous spy mission whose success could turn the tide of the war against Japan.  Bloody Mary tries to persuade Cable to visit \"Bali Ha'i\", mysteriously telling him that it is his special island. Billis, seeing an opportunity, urges Cable to go.  Cable meets with his commanding officers, Captain George Brackett and Commander William Harbison, who plan to ask Emile to help with the mission because he used to live on the island where the mission will take place. They ask Nellie to help them find out more about Emile's background, for example, his politics and why he left France. They have heard, for instance, that Emile committed a murder, and this might make him less than desirable for such a mission.\nAfter thinking a bit more about Emile and deciding she has become attracted on the basis of little knowledge of him, Nellie tells the other nurses that she intends to end her relationship with him (\"I'm Gonna Wash That Man Right Outa My Hair\"). But when he arrives unexpectedly and invites Nellie to a party where he will introduce her to his friends, she accepts. Emile declares his love for Nellie and asks her to marry him. When she mentions politics, he speaks of universal freedom, and describes fleeing France after standing up against a bully, who died accidentally as the two fought. After hearing this, Nellie agrees to marry Emile. After he exits, Nellie joyously gives voice to her feelings (\"I'm in Love with a Wonderful Guy\").\n\nCable's mission is to land on a Japanese-held island and report on Japanese ship movements. The Navy officers ask Emile to be Cable's guide, but he refuses their request because of his hopes for a new life with Nellie. Commander Harbison, the executive officer, tells Cable to go on leave until the mission can take place, and Billis obtains a boat and takes Cable to Bali Ha'i. There, Billis participates in the native ceremony, while Bloody Mary introduces Cable to her beautiful daughter, Liat, with whom he must communicate haltingly in French.  Believing that Liat's only chance at a better life is to marry an American officer, Mary leaves Liat alone with Cable. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1949-scenic-designer-00"
+    award: "tony"
+    year: 1949
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Sleepy Hollow"
+      - "Summer and Smoke"
+      - "Anne of the Thousand Days"
+      - "Death of a Salesman"
+      - "South Pacific"
+    production_ids:
+      - "bway-321041"
+      - "bway-322740"
+      - "bway-311718"
+      - "bway-322755"
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
+  - id: "tony-1950-actor-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Ezio Pinza"
+    recipient_type: "person"
+    person_id: "33115"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-actress-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Mary Martin"
+    recipient_type: "person"
+    person_id: "76066"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Myron McCormick"
+    recipient_type: "person"
+    person_id: "83160"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Juanita Hall"
+    recipient_type: "person"
+    person_id: "60620"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-book-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Oscar Hammerstein II and Joshua Logan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-director-play-or-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Director [Play or Musical]"
+    result: "won"
+    recipient: "Joshua Logan"
+    recipient_type: "person"
+    person_id: "60363"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Musical"
+    result: "won"
+    recipient: "South Pacific"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: "Music by Richard Rodgers, lyrics by Oscar Hammerstein II, book by Oscar Hammerstein II and Joshua Logan. Produced by Leland Hayward, Oscar Hammerstein II, Joshua Logan and Richard Rodgers"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-original-musical-score-00"
+    award: "tony"
+    year: 1950
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Richard Rodgers"
+    recipient_type: "person"
+    person_id: "93093"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-producer-musical-00"
+    award: "tony"
+    year: 1950
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "South Pacific"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: "Produced by Leland Hayward, Oscar Hammerstein II, Joshua Logan and Richard Rodgers"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -426,7 +584,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -440,6 +598,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # South Pacific
@@ -586,7 +747,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 10 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Scenic Designer | Jo Mielziner | won |
+| 1950 | Actor (Musical) | Ezio Pinza | won |
+| 1950 | Actress (Musical) | Mary Martin | won |
+| 1950 | Actor (Featured Role – Musical) | Myron McCormick | won |
+| 1950 | Actress (Featured Role – Musical) | Juanita Hall | won |
+| 1950 | Book (Musical) | Oscar Hammerstein II and Joshua Logan | won |
+| 1950 | Director [Play or Musical] | Joshua Logan | won |
+| 1950 | Musical | South Pacific | won |
+| 1950 | Original Musical Score | Richard Rodgers | won |
+| 1950 | Producer (Musical) | South Pacific | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -609,7 +785,7 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -617,3 +793,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

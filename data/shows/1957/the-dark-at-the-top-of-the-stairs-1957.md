@@ -175,7 +175,82 @@ wikipedia:
   summary: "The Dark at the Top of the Stairs is a 1957 play by William Inge about family conflicts during the early 1920s in a small Oklahoma town. It was nominated for the Tony Award for Best Play in 1958 and was made into a film of the same name in 1960.  It is the most autobiographical of all Inge plays."
   plot: "The drama centers on Cora Flood, the wife of traveling salesman Rubin Flood. After she learns that her husband might be having a romantic relationship with another woman, she plans to leave the marriage and move in with her sister. Meanwhile, their shy daughter prepares for her first dance and their pre-teen son takes refuge from bullies in a scrapbook of movie stars. Rubin, who has lost his job, returns, and Cora must decide whether to stand by her man."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actor-featured-role-play-03"
+    award: "tony"
+    year: 1958
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Pat Hingle"
+    recipient_type: "person"
+    person_id: "86807"
+    productions:
+      - "The Dark at the Top of the Stairs"
+    production_ids:
+      - "bway-322953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-featured-role-play-04"
+    award: "tony"
+    year: 1958
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Eileen Heckart"
+    recipient_type: "person"
+    person_id: "28759"
+    productions:
+      - "The Dark at the Top of the Stairs"
+    production_ids:
+      - "bway-322953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-director-play-or-musical-04"
+    award: "tony"
+    year: 1958
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Elia Kazan"
+    recipient_type: "person"
+    person_id: "29305"
+    productions:
+      - "The Dark at the Top of the Stairs"
+    production_ids:
+      - "bway-322953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-play-04"
+    award: "tony"
+    year: 1958
+    category: "Play"
+    result: "nominated"
+    recipient: "The Dark at the Top of the Stairs"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Dark at the Top of the Stairs"
+    production_ids:
+      - "bway-322953"
+    note: "by William Inge. Produced by Saint-Subber and Elia Kazan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-scenic-designer-02"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: "9169"
+    productions:
+      - "The Dark at the Top of the Stairs"
+    production_ids:
+      - "bway-322953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -190,7 +265,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -204,6 +279,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Dark at the Top of the Stairs
@@ -307,7 +385,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actor (Featured Role – Play) | Pat Hingle | nominated |
+| 1958 | Actress (Featured Role – Play) | Eileen Heckart | nominated |
+| 1958 | Director [Play or Musical] | Elia Kazan | nominated |
+| 1958 | Play | The Dark at the Top of the Stairs | nominated |
+| 1958 | Scenic Designer | Ben Edwards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -324,7 +412,7 @@ The drama centers on Cora Flood, the wife of traveling salesman Rubin Flood. Aft
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -332,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dark at the Top of the Stairs](https://en.wikipedia.org/wiki/The_Dark_at_the_Top_of_the_Stairs) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

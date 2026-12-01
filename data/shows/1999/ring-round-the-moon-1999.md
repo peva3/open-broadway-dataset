@@ -314,7 +314,37 @@ wikipedia:
   summary: "Ring Round the Moon is a 1950 adaptation by the English dramatist Christopher Fry of Jean Anouilh's Invitation to the Castle (1947). Peter Brook commissioned Fry to adapt the play and the first production of Ring Round the Moon was given at the Globe Theatre. The production starred Paul Scofield, Claire Bloom and Margaret Rutherford."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actress-play-02"
+    award: "tony"
+    year: 1999
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Marian Seldes"
+    recipient_type: "person"
+    person_id: "73238"
+    productions:
+      - "Ring Round the Moon"
+    production_ids:
+      - "bway-311870"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-costume-designer-02"
+    award: "tony"
+    year: 1999
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "John David Ridge"
+    recipient_type: "person"
+    person_id: "57233"
+    productions:
+      - "Ring Round the Moon"
+    production_ids:
+      - "bway-311870"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -328,7 +358,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -345,6 +375,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ring Round the Moon
@@ -477,7 +510,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actress (Play) | Marian Seldes | nominated |
+| 1999 | Costume Designer | John David Ridge | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -494,7 +534,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -503,3 +543,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ring Round the Moon](https://en.wikipedia.org/wiki/Ring_Round_the_Moon) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

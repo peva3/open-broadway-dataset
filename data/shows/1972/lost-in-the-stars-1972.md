@@ -447,7 +447,37 @@ wikipedia:
   summary: "Lost in the Stars is a 1949-premiered musical with book and lyrics by Maxwell Anderson and music by Kurt Weill, based on the novel Cry, the Beloved Country (1948) by Alan Paton. The musical premiered on Broadway in 1949; it was the composer's last work for the stage before he died the following year."
   plot: "In August 1949, in the South African village of Ndotsheni (The song \"The Hills of Ixopo\" is sung at this point.), the black Anglican priest of St. Mark's Church, the Rev. Stephen Kumalo, learns from a letter from his brother (John Kumalo, who lives in Johannesburg) that their sister is in trouble. Stephen decides to travel to Johannesburg to help his sister; he will also seek his son, Absalom, who works in the mines (\"Thousands of Miles\"). In Johannesburg, Stephen learns that his sister will not leave but she asks him to take care of her young son, Alex.\nHe finally locates his son Absalom, who had been in jail. Absalom now plans with his friends to steal, so they can get enough money to avoid a life in the gold mines. Absalom's pregnant girlfriend Irina tries to convince him not to take part, but he goes ahead with his plan (\"Trouble Man\"). During the robbery, Absalom kills Arthur Jarvis, a white friend of his father, Stephen. As Absalom is jailed, Stephen wonders how to tell his wife, Grace, and he realizes he is facing a crisis of faith (\"Lost in the Stars\").\nStephen knows that his son could either tell a lie and live or tell the truth and die. He prays for guidance (\"O Tixo, Tixo, Help Me\"). At the trial, Absalom's two friends lie to the court and are freed, but Absalom, truly repentant, tells the truth and is sentenced to hang (\"Cry, the Beloved Country\"). Stephen performs a wedding between Absalom and Irina in prison and then returns home to Ndotsheni with Irina and Alex. Alex and the child of Arthur Jarvis meet and start to become friends (\"Big Mole\"). Stephen tells his flock he can no longer be their minister, and their faith is now also shaken (\"A Bird of Passage\").\nOn the still-dark morning of the execution, Stephen waits alone for the clock to strike (\"Four O'Clock\"). Unexpectedly, the father of the murdered man pays him a visit. He tells Stephen that he has realized that they have both lost sons. Out of recognition of their mutual sorrow, and despite their different races, he offers his friendship, and Stephen accepts."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actor-musical-03"
+    award: "tony"
+    year: 1973
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Brock Peters"
+    recipient_type: "person"
+    person_id: "13046"
+    productions:
+      - "Lost in the Stars"
+    production_ids:
+      - "bway-5719"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1973
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gilbert Price"
+    recipient_type: "person"
+    person_id: "40496"
+    productions:
+      - "Lost in the Stars"
+    production_ids:
+      - "bway-5719"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -462,7 +492,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -476,6 +506,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lost in the Stars
@@ -616,7 +649,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Musical) | Brock Peters | nominated |
+| 1973 | Actor (Featured Role – Musical) | Gilbert Price | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -636,7 +676,7 @@ On the still-dark morning of the execution, Stephen waits alone for the clock to
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -644,3 +684,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in the Stars (1949 musical)](https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

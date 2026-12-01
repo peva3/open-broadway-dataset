@@ -361,7 +361,82 @@ wikipedia:
   summary: "The Mystery of Edwin Drood is a mystery musical comedy written by Rupert Holmes based on the unfinished Charles Dickens novel of the same name. The show was the first Broadway musical with multiple endings (determined by audience vote). The show won five Tony Awards, including Best Musical, with Holmes awarded for Best Book of a Musical and Best Original Score.\nThe musical debuted at the New York Shakespeare Festival in August 1985 before transferring to Broadway, where it ran until May 1987, sometimes billed as Drood: The Music Hall Musical, followed by two national tours and a West End production. The Roundabout Theatre Company revived the musical in 2012."
   plot: "The following synopsis represents one particular version of the plot, though licensed variants of the show allow for  fewer or more songs and lines, songs in a different order, and fewer or more plot points."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actress-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: "101142"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Will Chase"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-director-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-revival-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-scenic-design-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Anna Louizos"
+    recipient_type: "person"
+    person_id: "5609"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -374,7 +449,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -391,6 +466,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Mystery of Edwin Drood
@@ -518,7 +596,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actress (Musical) | Stephanie J. Block | nominated |
+| 2013 | Actor (Featured Role – Musical) | Will Chase | nominated |
+| 2013 | Director (Musical) | Scott Ellis | nominated |
+| 2013 | Revival (Musical) | The Mystery of Edwin Drood | nominated |
+| 2013 | Scenic Design (Musical) | Anna Louizos | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -534,7 +622,7 @@ The following synopsis represents one particular version of the plot, though lic
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -543,3 +631,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

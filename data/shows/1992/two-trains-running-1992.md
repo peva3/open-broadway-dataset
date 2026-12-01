@@ -259,7 +259,67 @@ wikipedia:
   summary: "Two Trains Running is a 1990 play by American playwright August Wilson, the seventh in his ten-part series The Pittsburgh Cycle. The play takes place in 1969 in the Hill District, an African-American neighborhood in Pittsburgh, Pennsylvania. It explores the social and psychological manifestations of changing attitudes toward race from the perspective of its urban Black characters. The play reached Broadway in 1992, won several awards, and was a finalist for the Pulitzer Prize for Drama."
   plot: "In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be demolished by the city. While he fights to be paid a fair price for his property, his employees and regulars search for work, love, and justice as their neighborhood changes around them."
   awards_text: "Awards\n1991 American Theatre Critics Association New Play Award, for the best new play not yet produced in New York\n1992 Tony Award for Best Featured Actor in a Play (Laurence Fishburne)\n1992 Drama Desk Award for Outstanding Featured Actor in a Play (Laurence Fishburne)\n1992 New York Drama Critics' Circle Award for Best American Play\n2007 Lucille Lortel Award for Outstanding Revival\nNominations\n1992 Pulitzer Prize for Drama\n1992 Tony Award for Best Play \n1992 Tony Award for Best Featured Actor in a Play (Roscoe Lee Browne)\n1992 Tony Award for Best Featured Actress in a Play (Cynthia Martells)\n2007 Audelco Award for Dramatic Production of the Year"
-awards: []
+awards:
+  - id: "tony-1992-actor-featured-role-play-00"
+    award: "tony"
+    year: 1992
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Larry Fishburne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actor-featured-role-play-01"
+    award: "tony"
+    year: 1992
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Roscoe Lee Browne"
+    recipient_type: "person"
+    person_id: "96034"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actress-featured-role-play-02"
+    award: "tony"
+    year: 1992
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Cynthia Martells"
+    recipient_type: "person"
+    person_id: "20219"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-play-03"
+    award: "tony"
+    year: 1992
+    category: "Play"
+    result: "nominated"
+    recipient: "Two Trains Running"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: "by August Wilson. Produced by Yale Repertory Theatre, Stan Wojewodski, Jr., Center Theatre Group/Ahmanson Theatre, Gordon Davidson, Jujamcyn Theaters, Benjamin Mordecai, Huntington Theatre Company, Seattle Repertory Theatre, and Old Globe Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -272,7 +332,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +349,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Two Trains Running
@@ -406,7 +469,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actor (Featured Role – Play) | Larry Fishburne | won |
+| 1992 | Actor (Featured Role – Play) | Roscoe Lee Browne | nominated |
+| 1992 | Actress (Featured Role – Play) | Cynthia Martells | nominated |
+| 1992 | Play | Two Trains Running | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -422,7 +494,7 @@ In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -431,3 +503,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Trains Running](https://en.wikipedia.org/wiki/Two_Trains_Running) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -265,7 +265,22 @@ wikipedia:
   summary: "Death and the Maiden (Spanish: La muerte y la doncella) is a 1990 play by Chilean playwright Ariel Dorfman. Set in an unspecified country that has recently transitioned from a dictatorship to a democratic government, it depicts the conflict between a former political prisoner, a doctor who may have tortured her, and her husband who is a lawyer and a member of the investigation commission of the new government. The play was translated into English by the author. \nThe world premiere was performed at the Royal Court Theatre in London on 9 July 1991, directed by Lindsay Posner. In 1994, the play was adapted into a film of the same name, directed by Roman Polanski and starring Sigourney Weaver and Ben Kingsley."
   plot: "Paulina Salas is a former political prisoner from an unnamed Latin American country who was raped by her captors, including a sadistic doctor whose face she never saw. During her torture, the doctor played Schubert's String Quartet No. 14, subtitled Death and the Maiden.\nYears later, after the repressive regime has fallen, Paulina lives in an isolated country house with her husband, Gerardo Escobar. When Gerardo returns home from a visit to the president, he gets a flat tire and is helped by a stranger named Dr. Miranda. Later that night, Dr. Miranda returns and Paulina recognizes his voice and mannerisms as that of her rapist. She takes him captive in order to put him on trial and extract a confession from him.\nGerardo acts as Dr. Miranda's lawyer and attempts to save his life, but after hearing the full story of Paulina's captivity, he formulates a confession with Dr. Miranda based on the specific details Paulina shared with him. Paulina records the entire confession and has Dr. Miranda sign it. She then sends Gerardo to get Dr. Miranda's car so he can go home. While they are alone for the last time, Paulina accuses Dr. Miranda of being unrepentant and guilty beyond a reasonable doubt. She shares that she purposely altered small details of her story when sharing it with Gerardo, and Dr. Miranda corrected those details in his own confession. Although Dr. Miranda denies this, Paulina is completely convinced of his guilt and prepares to execute him.\nThe play then skips forward in time, and the audience sees Paulina and Gerardo attending a concert. It is never revealed whether Paulina ultimately killed Dr. Miranda. As the concert orchestra begins to play Schubert's Death and the Maiden, Paulina sees Dr. Miranda across the room cast in a \"phantasmagoric\" light, and the audience is left to wonder whether he is truly there or only in Paulina's mind."
   awards_text: "1992 Laurence Olivier Award for Best New Play"
-awards: []
+awards:
+  - id: "tony-1992-actress-play-00"
+    award: "tony"
+    year: 1992
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Death and the Maiden"
+    production_ids:
+      - "bway-323992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -278,7 +293,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -295,6 +310,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Death and the Maiden
@@ -410,7 +428,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actress (Play) | Glenn Close | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -429,7 +453,7 @@ The play then skips forward in time, and the audience sees Paulina and Gerardo a
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -438,3 +462,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death and the Maiden (play)](https://en.wikipedia.org/wiki/Death_and_the_Maiden_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

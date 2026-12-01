@@ -455,7 +455,97 @@ wikipedia:
   summary: "God of Carnage (originally in French Le Dieu du carnage) is a play by Yasmina Reza that was first published in 2008. It is about two sets of parents; the son of one couple has hurt the son of the other couple at a public park. The parents meet to discuss the matter in a civilized manner. However, as the evening goes on, the parents become increasingly childish and the meeting devolves into chaos. Originally written in French, the play was translated into English by translator Christopher Hampton, and has enjoyed acclaim in productions in the West End and on Broadway."
   plot: "Before the play begins, two 11-year-old children, Ferdinand Reille and Bruno Vallon (Benjamin and Henry in the Broadway production), get involved in an argument because Bruno refuses to let Ferdinand join his 'gang'. Ferdinand knocks out two of Bruno's teeth with a stick. That night, the parents of both children meet to discuss the matter. Ferdinand's father, Alain (Alan in the Broadway production), is a lawyer who is never off his mobile phone. Ferdinand's mother, Annette is in \"wealth management\" (her husband's wealth, to be precise), and consistently wears good shoes. Bruno's father, Michel (Michael in the Broadway production), is a self-made wholesaler with an unwell mother. Michel's wife, Véronique (Veronica in the Broadway production), is writing a book about Darfur. As the evening goes on, the meeting degenerates into the four getting into irrational arguments, and their discussion falls into the loaded topics of sexism, racial prejudice and homophobia. One of the central dramatic moments of the play occurs when Annette vomits on stage, all over the coffee table and books."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-play-01"
+    award: "tony"
+    year: 2009
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jeff Daniels"
+    recipient_type: "person"
+    person_id: "54162"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actor-play-03"
+    award: "tony"
+    year: 2009
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "James Gandolfini"
+    recipient_type: "person"
+    person_id: "51546"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-play-00"
+    award: "tony"
+    year: 2009
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-play-01"
+    award: "tony"
+    year: 2009
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Hope Davis"
+    recipient_type: "person"
+    person_id: "47233"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-director-play-00"
+    award: "tony"
+    year: 2009
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-play-00"
+    award: "tony"
+    year: 2009
+    category: "Play"
+    result: "won"
+    recipient: "God of Carnage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: "Author: Yasmina Reza; Producers: Robert Fox, David Pugh & Dafydd Rogers, Stuart Thompson, Scott Rudin, Jon B. Platt, The Weinstein Company, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -468,7 +558,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -485,6 +575,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # God of Carnage
@@ -603,7 +696,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Play) | Jeff Daniels | nominated |
+| 2009 | Actor (Play) | James Gandolfini | nominated |
+| 2009 | Actress (Play) | Marcia Gay Harden | won |
+| 2009 | Actress (Play) | Hope Davis | nominated |
+| 2009 | Director (Play) | Matthew Warchus | won |
+| 2009 | Play | God of Carnage | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -619,7 +723,7 @@ Before the play begins, two 11-year-old children, Ferdinand Reille and Bruno Val
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -628,3 +732,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [God of Carnage](https://en.wikipedia.org/wiki/God_of_Carnage) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

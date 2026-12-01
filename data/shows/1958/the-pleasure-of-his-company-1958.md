@@ -161,7 +161,67 @@ wikipedia:
   summary: "The Pleasure of His Company is a 1961 American comedy film starring Fred Astaire, Debbie Reynolds, Lilli Palmer  and  Tab Hunter directed by George Seaton and released by Paramount Pictures.  It is based on the 1958 play of the same name by Samuel A. Taylor and Cornelia Otis Skinner.\nAstaire was nominated for a Golden Globe award for his performance."
   plot: "San Francisco debutante Jessica Poole hasn't seen her father, \"Pogo\" Poole, since the divorce between him and her mother, Katharine, many years before. Pogo went off to travel the world and enjoy himself, while Katharine remarried to stodgy banker Jim Dougherty.\nNow Jessica is about to marry Roger Henderson, a cattle rancher from the Valley of the Moon in Sonoma County, and Pogo has been invited to the wedding.\nPogo arrives, as charming as he ever was. He is delighted by Jessica, and captivates her in return. He makes peace with Katharine, and even wins over Toy, the Doughertys' prized cook, though not Jim and Roger.\nBut Pogo is still as irresponsible as before. He invites Jessica to come away with him and \"see the world.\" He even tries to break up her engagement, to Katharine's dismay. He also seems to be coming between Jim and Katharine, who has never quite got over her love for him.\nDespite Pogo's maneuvers, the wedding goes through. But Pogo has reserved two airline tickets: who's going with him? Jim, fearing that Pogo has won over Katharine again, escorts Pogo to the airport with Katharine and her father. Jim, stopping Katharine from buying cigarettes in the airport, fears she is leaving him to meet Pogo at the plane. Jim, Katharine, and her father standing in the waiting room to see Pogo off. Katharine is angered to see that Pogo has taken Jessica's portrait, to which Jim calms her down saying, \"Let him have it. After all, the poor guy is alone.\" Katharine's father then points to someone with Pogo, only for it to be revealed as Toy, much to Jim's dismay. Pogo and Katharine share a heartfelt smile and gaze into each other's eyes. Pogo boards a plane – with Toy."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1959-actor-play-04"
+    award: "tony"
+    year: 1959
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Cyril Ritchard"
+    recipient_type: "person"
+    person_id: "20275"
+    productions:
+      - "The Pleasure of His Company"
+    production_ids:
+      - "bway-322968"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actor-featured-role-play-00"
+    award: "tony"
+    year: 1959
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Charlie Ruggles"
+    recipient_type: "person"
+    person_id: "17234"
+    productions:
+      - "The Pleasure of His Company"
+    production_ids:
+      - "bway-322968"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actress-featured-role-play-02"
+    award: "tony"
+    year: 1959
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dolores Hart"
+    recipient_type: "person"
+    person_id: "23811"
+    productions:
+      - "The Pleasure of His Company"
+    production_ids:
+      - "bway-322968"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-director-play-or-musical-05"
+    award: "tony"
+    year: 1959
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Cyril Richard"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Pleasure of His Company"
+    production_ids:
+      - "bway-322968"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -176,7 +236,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -190,6 +250,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Pleasure of His Company
@@ -294,7 +357,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Actor (Play) | Cyril Ritchard | nominated |
+| 1959 | Actor (Featured Role – Play) | Charlie Ruggles | won |
+| 1959 | Actress (Featured Role – Play) | Dolores Hart | nominated |
+| 1959 | Director [Play or Musical] | Cyril Richard | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -315,7 +387,7 @@ Despite Pogo's maneuvers, the wedding goes through. But Pogo has reserved two ai
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -323,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pleasure of His Company](https://en.wikipedia.org/wiki/The_Pleasure_of_His_Company) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

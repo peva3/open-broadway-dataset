@@ -273,7 +273,24 @@ wikipedia:
   summary: "No Time for Sergeants is a 1954 novel by the American writer Mac Hyman, which was adapted into a teleplay on The United States Steel Hour, a popular Broadway play and 1958 motion picture, as well as a 1964 television series. The book chronicles the misadventures of a country bumpkin named Will Stockdale who is drafted into the U.S. Army during World War II and assigned to the U.S. Army Air Forces. Hyman was in the Army Air Forces during World War II."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-scenic-designer-00"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: "89287"
+    productions:
+      - "Inherit the Wind"
+      - "No Time for Sergeants"
+    production_ids:
+      - "bway-322904"
+      - "bway-322913"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -289,7 +306,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -303,6 +320,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # No Time for Sergeants
@@ -419,7 +439,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Scenic Designer | Peter Larkin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -437,7 +463,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -445,3 +471,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Time for Sergeants](https://en.wikipedia.org/wiki/No_Time_for_Sergeants) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

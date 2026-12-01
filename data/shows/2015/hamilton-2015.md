@@ -2860,7 +2860,247 @@ wikipedia:
   summary: "Hamilton: An American Musical, known simply as Hamilton, is a sung-and-rapped-through biographical musical with music, lyrics, and a book by Lin-Manuel Miranda. Based on the 2004 biography Alexander Hamilton by Ron Chernow, the musical covers the life of  American Founding Father Alexander Hamilton and his involvement in the American Revolution and the political history of the early United States. Composed from 2008 to 2015, the music draws heavily from hip hop, as well as R&B, pop, soul, and traditional-style show tunes. It casts non-white actors as the Founding Fathers of the United States and other historical figures. Miranda described Hamilton as about \"America then, as told by America now\".\nFrom its opening, Hamilton received near-universal acclaim. It premiered off-Broadway on February 17, 2015, at the Public Theater in Lower Manhattan, with Miranda playing the role of Alexander Hamilton, where its several-month engagement was sold out. The musical won eight Drama Desk Awards, including Outstanding Musical. It then transferred to the Richard Rodgers Theatre on Broadway, opening on August 6, 2015, where it received uniformly positive reviews and high box office sales. At the …"
   plot: "Hamilton narrates Alexander Hamilton's life in two acts, and details among other things his involvement in the American Revolutionary War as an aide-de-camp to George Washington, his marriage to Eliza Schuyler, his career as a lawyer and Secretary of the Treasury, and his interactions with Aaron Burr (the main narrator for most of the musical), which culminates in their duel that ends Hamilton's life."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actor-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Leslie Odom, Jr."
+    recipient_type: "person"
+    person_id: "66740"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actor-musical-04"
+    award: "tony"
+    year: 2016
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Lin-Manuel Miranda"
+    recipient_type: "person"
+    person_id: "67693"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-musical-04"
+    award: "tony"
+    year: 2016
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Phillipa Soo"
+    recipient_type: "person"
+    person_id: "89944"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Daveed Diggs"
+    recipient_type: "person"
+    person_id: "21461"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2016
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jonathan Groff"
+    recipient_type: "person"
+    person_id: "59143"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2016
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christopher Jackson"
+    recipient_type: "person"
+    person_id: "18098"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Renée Elise Goldsberry"
+    recipient_type: "person"
+    person_id: "92189"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-book-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Lin-Manuel Miranda"
+    recipient_type: "person"
+    person_id: "67693"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-choreographer-00"
+    award: "tony"
+    year: 2016
+    category: "Choreographer"
+    result: "won"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-costume-design-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-director-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Thomas Kail"
+    recipient_type: "person"
+    person_id: "104579"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-lighting-design-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Musical"
+    result: "won"
+    recipient: "Hamilton"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: "Producers: Jeffrey Seller, Sander Jacobs, Jill Furman, The Public Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-orchestrations-00"
+    award: "tony"
+    year: 2016
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Alex Lacamoire"
+    recipient_type: "person"
+    person_id: "2509"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-original-musical-score-00"
+    award: "tony"
+    year: 2016
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Hamilton"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: "Music & Lyrics: Lin-Manuel Miranda"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-scenic-design-musical-02"
+    award: "tony"
+    year: 2016
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: "21926"
+    productions:
+      - "Hamilton"
+    production_ids:
+      - "bway-331238"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -2874,7 +3114,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2891,6 +3131,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hamilton
@@ -3022,7 +3265,28 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 11 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actor (Musical) | Leslie Odom, Jr. | won |
+| 2016 | Actor (Musical) | Lin-Manuel Miranda | nominated |
+| 2016 | Actress (Musical) | Phillipa Soo | nominated |
+| 2016 | Actor (Featured Role – Musical) | Daveed Diggs | won |
+| 2016 | Actor (Featured Role – Musical) | Jonathan Groff | nominated |
+| 2016 | Actor (Featured Role – Musical) | Christopher Jackson | nominated |
+| 2016 | Actress (Featured Role – Musical) | Renée Elise Goldsberry | won |
+| 2016 | Book (Musical) | Lin-Manuel Miranda | won |
+| 2016 | Choreographer | Andy Blankenbuehler | won |
+| 2016 | Costume Design (Musical) | Paul Tazewell | won |
+| 2016 | Director (Musical) | Thomas Kail | won |
+| 2016 | Lighting Design (Musical) | Howell Binkley | won |
+| 2016 | Musical | Hamilton | won |
+| 2016 | Orchestrations | Alex Lacamoire | won |
+| 2016 | Original Musical Score | Hamilton | won |
+| 2016 | Scenic Design (Musical) | David Korins | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -3039,7 +3303,7 @@ Hamilton narrates Alexander Hamilton's life in two acts, and details among other
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -3048,3 +3312,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamilton (musical)](https://en.wikipedia.org/wiki/Hamilton_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

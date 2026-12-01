@@ -241,7 +241,82 @@ wikipedia:
   summary: "Rabbit Hole is a play written by David Lindsay-Abaire. It was the recipient of the 2007 Pulitzer Prize for Drama.  The play premiered on Broadway in 2006, and it has also been produced by regional theatres in cities such as Los Angeles, Philadelphia and Pittsburgh. The play had its Spanish language premiere in San Juan, Puerto Rico in the autumn of 2010.\nThe play deals with how family members survive a major loss and includes comedy as well as tragedy. Cynthia Nixon won the 2006 Tony Award for Best Performance by a Leading Actress in a Play for her performance as Becca in the New York production, and the play was nominated for several other Tony awards."
   plot: null
   awards_text: "Awards\nPulitzer Prize for Drama\nTony Award for Best Actress in a Play – Cynthia Nixon\nNominations\nTony Award for Best Play\nTony Award for Best Featured Actress in a Play – Tyne Daly\nTony Award for Best Direction of a Play – Daniel Sullivan\nTony Award for Best Scenic Design of a Play – John Lee Beatty"
-awards: []
+awards:
+  - id: "tony-2006-actress-play-00"
+    award: "tony"
+    year: 2006
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Cynthia Nixon"
+    recipient_type: "person"
+    person_id: "20224"
+    productions:
+      - "Rabbit Hole"
+    production_ids:
+      - "bway-11431"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-play-01"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Rabbit Hole"
+    production_ids:
+      - "bway-11431"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-director-play-03"
+    award: "tony"
+    year: 2006
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Rabbit Hole"
+    production_ids:
+      - "bway-11431"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-play-02"
+    award: "tony"
+    year: 2006
+    category: "Play"
+    result: "nominated"
+    recipient: "Rabbit Hole"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rabbit Hole"
+    production_ids:
+      - "bway-11431"
+    note: "Author: David Lindsay-Abaire; Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-play-01"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Rabbit Hole"
+    production_ids:
+      - "bway-11431"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -255,7 +330,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -272,6 +347,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rabbit Hole
@@ -398,7 +476,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actress (Play) | Cynthia Nixon | won |
+| 2006 | Actress (Featured Role – Play) | Tyne Daly | nominated |
+| 2006 | Director (Play) | Daniel Sullivan | nominated |
+| 2006 | Play | Rabbit Hole | nominated |
+| 2006 | Scenic Design (Play) | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -415,7 +503,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -424,3 +512,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rabbit Hole (play)](https://en.wikipedia.org/wiki/Rabbit_Hole_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

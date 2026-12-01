@@ -448,7 +448,97 @@ wikipedia:
   summary: "No, No, Nanette is a musical with a book by Otto Harbach and Frank Mandel based on Mandel's 1919 Broadway play My Lady Friends; lyrics by Irving Caesar and Harbach; and music by Vincent Youmans. The farcical story centers on three couples who find themselves together at a cottage in Atlantic City, New Jersey, in the midst of a blackmail scheme focusing on a fun-loving Manhattan heiress who has run off, leaving an unhappy fiancé. Its songs include the well-known \"Tea for Two\" and \"I Want to Be Happy\". \nAfter a pre-Broadway tour in 1924, the musical was revised for a production later 1924 in Chicago, where it became a hit and ran for more than a year. In 1925 No, No, Nanette opened both on Broadway and in London's West End, running for 321 and 665 performances, respectively. Film versions (1930 and 1940) and revivals followed. A Broadway revival in 1971, with the book adapted by Burt Shevelove, was a success, running for 861 performances.\nA popular myth holds that the show was financed by selling baseball's Boston Red Sox superstar Babe Ruth to the New York Yankees, resulting in the \"Curse of the Bambino\". However, it was Mandel's original play, My Lady Friends, rather than No, No, …"
   plot: "Based on 1971 Revised Production\n\nAct I\n1925. The home of James Smith, New York City.\nJimmy Smith, a millionaire Bible publisher, is married to the overly frugal Sue. Jimmy thus has plenty of disposable income, and, because he likes to use his money to make people happy, he has secretly become the (platonic) benefactor of three beautiful women: Betty from Boston, Winnie from Washington, D.C., and Flora from San Francisco. Sue's best friend, Lucille, is married to Jimmy's lawyer and friend, Billy Early. Lucille is a spendthrift and delights in spending all the money Billy makes. Jimmy and Sue have a young ward, Nanette, who they hope will become a respectable young lady. At Jimmy and Sue's home in New York, many young men come to call on Nanette. Lucille advises the young people that having one steady boyfriend is better than many flirtations (\"Too Many Rings Around Rosie\"). Tom Trainor, Billy's nephew and assistant, works up the courage to tell Nanette that he loves her, and she returns his sentiments (\"I've Confessed to the Breeze\"). Tom wants to settle down and get married as soon as possible, but Nanette has an untapped wild side and wants to have some fun first.\nJimmy's lady friends are attempting to blackmail him, and he, afraid that Sue will find out about them, enlists Billy's legal help to discreetly ease the girls out of his life. Billy suggests that Jimmy take refuge in Philadelphia. Unknown to Jimmy, Billy decides to take Tom and meet the three ladies at the Smiths' seaside home, Chickadee Cottage, in Atlantic City, New Jersey (\"Call of the Sea\"). Sue and Lucille, hearing that both their husbands will be away on business, also decide to take a vacation to the cottage.\nNanette wants to go to Atlantic City with her friends, but Sue forbids her to go. Jimmy, wanting to make Nanette happy, gives her $200 and agrees to secretly take her to Chickadee Cottage, with the grumpy cook, Pauline, acting as Nanette's chaperone (\"I Want to Be Happy\"). Nanette is tired of everyone (especially Tom) trying to control her behavior and dreams of the extravagant fun she will have (\"No No Nanette\"). To tease Tom, she shows him the $200 and refuses to tell him how she got it. Tom angrily breaks off his relationship with Nanette, and, under the pretense that she is going to visit her grandmother in Trenton, New Jersey, Nanette leaves for Atlantic City (Finaletto Act I).\n\nAct II\nThe garden and living room of Chickadee Cottage, Atlantic City.\nNanette arrives in Atlantic City and quickly becomes the most popular girl on the beach (\"Peach on the Beach\"). Meanwhile, Jimmy crosses paths with his three girlfriends, who confront him with the promises he made to them (\"The Three Happies\"). Tom meets up with Nanette, and they resolve their quarrel, fantasizing about being happily married one day (\"Tea for Two\"). Lucille runs into Billy, and though she is surprised to meet him in Atlantic City, she assures him that she does not mind whether he spends time with other women as long as she's there to watch – and he comes home with her at the end of the evening (\"You Can Dance with Any Girl At All\").\nSue is shocked to find Nanette in Atlantic City. Nanette at first lies and said she was only visiting her grandmother in Trenton, but Sue knows that cannot be true: Nanette's only living grandmother lives in Omaha, Nebraska. Nanette admits that she actually spent the night in Atlantic City. Against her protests, Sue arranges for her to go back to New York with Pauline. Sue overhears Billy speaking to the women and, assuming that he is having an affair with them, tells Lucille. Billy, to keep Jimmy's secret, does not deny it, and Lucille says she is leaving him. Meanwhile, Tom, shocked by Nanette's behavior, breaks off their relationship. Jimmy is oblivious to the confusion he's created (Finaletto Act II).\n\nAct III\nBilly tries to call Lucille on the telephone, but she refuses to answer. Flora, Winnie, and Betty tempt him to spend time with them instead …"
   awards_text: "Tony Award for Best Actor in a Musical – Bobby Van\nTony Award for Best Actress in a Musical – Helen Gallagher (Winner)\nTony Award for Best Featured Actress in a Musical – Patsy Kelly (Winner)\nTony Award for Best Costume Design – Production Design by Raoul Pène Du Bois (Winner)\nTony Award for Best Choreography – Donald Saddler (Winner)\nTony Award for Best Direction of a Musical – Burt Shevelove\n\nTheatre World Award – Roger Rathburn (Winner)\n\nDrama Desk Award for Outstanding Book – Book adapted by Burt Shevelove (for the adaptation) (Winner)\nDrama Desk Award for Outstanding Choreography – Donald Saddler (Winner)\nDrama Desk Award for Outstanding Costume Design – Production Design by Raoul Pène Du Bois (Winner)\nDrama Desk Award for Outstanding Performance – Helen Gallagher (Winner)"
-awards: []
+awards:
+  - id: "tony-1971-actor-musical-03"
+    award: "tony"
+    year: 1971
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Bobby Van"
+    recipient_type: "person"
+    person_id: "12348"
+    productions:
+      - "No, No Nanette - Revival"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-musical-00"
+    award: "tony"
+    year: 1971
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Helen Gallagher"
+    recipient_type: "person"
+    person_id: "45199"
+    productions:
+      - "No, No Nanette - Revival"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1971
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Patsy Kelly"
+    recipient_type: "person"
+    person_id: "87307"
+    productions:
+      - "No, No Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-choreographer-00"
+    award: "tony"
+    year: 1971
+    category: "Choreographer"
+    result: "won"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-costume-designer-00"
+    award: "tony"
+    year: 1971
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Raoul Pène Du Bois"
+    recipient_type: "person"
+    person_id: "91409"
+    productions:
+      - "No, No Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-director-musical-03"
+    award: "tony"
+    year: 1971
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Burt Shevelove"
+    recipient_type: "person"
+    person_id: "13562"
+    productions:
+      - "No, No Nanette - Revival"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -463,7 +553,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -477,6 +567,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # No, No, Nanette
@@ -634,7 +727,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actor (Musical) | Bobby Van | nominated |
+| 1971 | Actress (Musical) | Helen Gallagher | won |
+| 1971 | Actress (Featured Role – Musical) | Patsy Kelly | won |
+| 1971 | Choreographer | Donald Saddler | won |
+| 1971 | Costume Designer | Raoul Pène Du Bois | won |
+| 1971 | Director (Musical) | Burt Shevelove | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -665,7 +769,7 @@ Billy tries to call Lucille on the telephone, but she refuses to answer. Flora, 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -673,3 +777,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No, No, Nanette](https://en.wikipedia.org/wiki/No%2C_No%2C_Nanette) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -198,7 +198,52 @@ wikipedia:
   summary: "Lobby Hero is a play by Kenneth Lonergan. It premiered off-Broadway in 2001."
   plot: "The show follows a security guard in his late 20s, his strict supervisor, and an overbearing cop and his rookie female partner. The show is set in a foyer of a middle-income Manhattan apartment building in the middle of the night."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2018-actor-featured-role-play-02"
+    award: "tony"
+    year: 2018
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Michael Cera"
+    recipient_type: "person"
+    person_id: "78529"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actor-featured-role-play-03"
+    award: "tony"
+    year: 2018
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brian Tyree Henry"
+    recipient_type: "person"
+    person_id: "12966"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-revival-play-03"
+    award: "tony"
+    year: 2018
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Lobby Hero"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: "Producers: 2ndStage, Carole Rothman, Casey Reitz, Christopher Burney"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -211,7 +256,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -228,6 +273,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lobby Hero
@@ -334,7 +382,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actor (Featured Role – Play) | Michael Cera | nominated |
+| 2018 | Actor (Featured Role – Play) | Brian Tyree Henry | nominated |
+| 2018 | Revival (Play) | Lobby Hero | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -350,7 +406,7 @@ The show follows a security guard in his late 20s, his strict supervisor, and an
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -359,3 +415,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lobby Hero](https://en.wikipedia.org/wiki/Lobby_Hero) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

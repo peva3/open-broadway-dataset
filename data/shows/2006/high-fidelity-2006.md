@@ -346,7 +346,22 @@ wikipedia:
   summary: "High Fidelity is a musical with music by Tom Kitt, lyrics by Amanda Green, and a book by David Lindsay-Abaire.\nBased primarily on the 1995 Nick Hornby novel of the same name, the plot focuses on Rob Gordon, a Brooklyn record shop owner in his thirties obsessed with making top five lists for everything, always observing rather than participating in life. When his girlfriend Laura leaves him, he goes through a painful re-evaluation of his life and lost loves (with a little help from his music) and he slowly learns that he has to grow up and let go of his self-centered view of the world before he can find real happiness.\nPremiering in Boston in 2006, the musical eventually moved to Broadway, opening on December 7, 2006, at the Imperial Theatre. The show received mixed reviews, and closed on December 17, 2006, after 18 previews and 13 performances.\nUpon closing, Broadway Licensing acquired the rights for stock and amateur performance rights."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-scenic-design-musical-02"
+    award: "tony"
+    year: 2007
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Anna Louizos"
+    recipient_type: "person"
+    person_id: "5609"
+    productions:
+      - "High Fidelity"
+    production_ids:
+      - "bway-10764"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -361,7 +376,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -379,6 +394,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # High Fidelity
@@ -547,7 +565,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Scenic Design (Musical) | Anna Louizos | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -564,7 +588,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -574,3 +598,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Fidelity (musical)](https://en.wikipedia.org/wiki/High_Fidelity_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

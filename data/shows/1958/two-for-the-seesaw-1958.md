@@ -95,7 +95,52 @@ wikipedia:
   summary: "Two for the Seesaw is a three-act, two-person play written by William Gibson. The play opened on Broadway on January 16, 1958, at the Booth Theatre in New York and ran for 750 performances, closing on October 31, 1959. With the opening cast of Henry Fonda (Jerry Ryan) and Anne Bancroft (Gittel Mosca), the play was directed by Arthur Penn and produced by Fred Coe. A surprise hit, Two for the Seesaw earned Anne Bancroft, making her Broadway debut, her first Tony Award for Best Featured Actress in a Play. The play was adapted into a film of the same name in 1962, directed by Robert Wise and starring Robert Mitchum and Shirley MacLaine, and was later adapted into the musical Seesaw in 1973. The play marked the Broadway debut of writer William Gibson, who would later collaborate with Penn and Coe on the play and film adaptations of The Miracle Worker, which also featured Bancroft in the lead role.\nPublished in 1959, a year after Two for the Seesaw opened on Broadway, The Seesaw Log, Gibson's production notes on the development of Two for the Seesaw from his point of view as its author, provides a detailed history of the play from its formation to its opening night and subsequent …"
   plot: "Jerry Ryan, a recently divorced middle-aged attorney, moves from Omaha, Nebraska, to New York in order to separate himself from his ex-wife, Tess. Gittel Mosca, eccentric Bronx native, is a freewheeling dancer who struggles with ailments to her stomach. The play opens in September, with Ryan calling Mosca after an off-screen chance meeting. The two arrange a date, and the first act ends with Ryan and Mosca becoming romantically involved.\n\nTime has passed. It is now October, and the differences between Ryan and Mosca are becoming more pronounced as the two spend more time together. Mosca, who is characterized as someone who eternally gives and never receives, serves as a direct contrast to Ryan, who eternally leans on others. As Ryan tries to find work as an attorney, Mosca falls victim to a bleeding ulcer. The second act ends in February, with Ryan ushering Mosca off to a hospital.\n\nThe third act opens in March, with Mosca healing from her bleeding ulcer and Ryan taking care of her. During this act, Ryan's out-of-town calls with his ex-wife Tess become more frequent, leading him to reveal to Mosca that he is still in love with her. Ryan moves back to Nebraska to heal his relationship with Tess, while Mosca remains in New York. The play ends in May, with a final phone call between Ryan and Mosca, thanking each other for a brief, but meaningful, relationship."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actress-featured-role-play-00"
+    award: "tony"
+    year: 1958
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Anne Bancroft"
+    recipient_type: "person"
+    person_id: "5773"
+    productions:
+      - "Two For The Seesaw"
+    production_ids:
+      - "bway-322955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-director-play-or-musical-05"
+    award: "tony"
+    year: 1958
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Arthur Penn"
+    recipient_type: "person"
+    person_id: "7233"
+    productions:
+      - "Two For The Seesaw"
+    production_ids:
+      - "bway-322955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-play-02"
+    award: "tony"
+    year: 1958
+    category: "Play"
+    result: "nominated"
+    recipient: "Two For The Seesaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two For The Seesaw"
+    production_ids:
+      - "bway-322955"
+    note: "by William Gibson. Produced by Fred Coe"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -110,7 +155,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -124,6 +169,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Two for the Seesaw
@@ -215,7 +263,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actress (Featured Role – Play) | Anne Bancroft | won |
+| 1958 | Director [Play or Musical] | Arthur Penn | nominated |
+| 1958 | Play | Two For The Seesaw | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -236,7 +292,7 @@ The third act opens in March, with Mosca healing from her bleeding ulcer and Rya
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -244,3 +300,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two for the Seesaw (play)](https://en.wikipedia.org/wiki/Two_for_the_Seesaw_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

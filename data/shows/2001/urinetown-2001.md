@@ -932,7 +932,157 @@ wikipedia:
   summary: "Urinetown: The Musical is a satirical comedy musical that premiered in 2001, with music by Mark Hollmann, lyrics by Hollmann and Greg Kotis, and book by Kotis. It satirizes the legal system, capitalism, social irresponsibility, populism, bureaucracy, corporate mismanagement, and municipal politics. The show also parodies musicals such as The Threepenny Opera, Fiddler on the Roof, The Cradle Will Rock and Les Misérables, and the Broadway musical itself as a form."
   plot: "Officer Lockstock, a policeman, grimly welcomes the audience, assisted by the street urchin Little Sally. According to the pair, a twenty-year drought has caused a terrible water shortage, making private toilets unthinkable. All restroom activities are done in public toilets (Public Amenities) controlled by a megacorporation called \"Urine Good Company\" (referred to as the UGC). To control water consumption, citizens have to pay to use the Amenities (\"Too Much Exposition\"). There are harsh laws ensuring that people pay to urinate, and if the laws are broken, the offender is sent to a place called \"Urinetown\", never to return.\nThe oppressed masses huddle in line at the poorest, filthiest urinal in town, Public Amenity #9, which is run by the rigid, harshly authoritarian Penelope Pennywise and her assistant, dashing young everyman Bobby Strong. Trouble ensues when Bobby's father Joseph \"Old Man\" Strong, unable to afford his daily urinal admission, asks Pennywise to let him go for free \"just this once.\" After Old Man Strong's plea is dismissed (\"It's a Privilege to Pee\"), he urinates on the street, and Officers Lockstock and Barrel soon arrest him and escort him off to Urinetown (\"It's a Privilege to Pee (Reprise)\").\nLater that day, in the corporate offices of Urine Good Company, CEO Caldwell B. Cladwell is discussing the new fee hikes with Senator Fipp, a politician firmly in Cladwell's pocket, when Cladwell's beautiful daughter, Hope Cladwell, arrives as the UGC's new fax/copy girl. As an introduction, the UGC staff sing a song praising their leader (\"Mr. Cladwell\").\nOfficers Lockstock and Barrel discuss the journey to Urinetown and how it reduces everyone, even the toughest, to screams (\"The Cop Song\"). Hope enters and encounters Bobby, who is distraught over his father's arrest and wonders if he could have done something to prevent it. Hope advises Bobby to follow his heart, and the two realize that they both want a happier world where people can pee for free. United by their belief, they fall in love (\"Follow Your Heart\"). Little Sally asks Officer Lockstock what Urinetown is like, but Lockstock replies that its power lies in its mystery and he cannot flippantly reveal that \"there is no Urinetown, we just kill people\", and that the reveal will not come until Act II, \"with everybody singing and things like that.\"\nThe next day, Cladwell's assistant, Mr. McQueen, announces the new fee hikes set upon the urinals. Bobby concludes that the laws are wrong. Opening the doors of the urinal, despite Ms. Pennywise's protests, he begins a pee-for-free rebellion (\"Look at the Sky\").\nPennywise rushes to the offices of UGC, where she informs Cladwell of the revolution. The two share a moment, but are interrupted by the situation at hand. Cladwell vows to crush the rebellion, frightening Hope, then uses a series of increasingly convoluted metaphors involving killing a bunny to tell Hope that their privilege and responsibility is to oppress the poor (\"Don't Be the Bunny\").\nCladwell, McQueen, Fipp, Pennywise, Lockstock and Barrel arrive at Amenity #9 to snuff out the uprising. Learning that Hope is Cladwell's daughter, Bobby realizes that the only way out of the trap is to kidnap Hope to use as leverage against Cladwell. The rebels make a poor escape with Hope as their hostage. The police give chase, but the slow-motion choreography makes it impossible for the police to catch them. Lockstock vows to catch the poor as he tells the audience to enjoy intermission (\"Act I Finale\").\n\nLockstock welcomes everyone back and tells the audience that the rebels, with their hostage Hope, are in hiding. The rebels wonder what Urinetown is, and two of them, Little Becky Two-Shoes and Hot Blades Harry, explain their theories. Cladwell orders Lockstock to search harder for the rebels, threatening to send everyone to Urinetown if Hope is not found. Bobby and his mother Josephine hand out memos to the other Assistant Custodians, hoping that they will join them. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actor-musical-04"
+    award: "tony"
+    year: 2002
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "John Cullum"
+    recipient_type: "person"
+    person_id: "57195"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-musical-03"
+    award: "tony"
+    year: 2002
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Nancy Opel"
+    recipient_type: "person"
+    person_id: "83558"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-musical-04"
+    award: "tony"
+    year: 2002
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Jennifer Laura Thompson"
+    recipient_type: "person"
+    person_id: "54559"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2002
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Spencer Kayden"
+    recipient_type: "person"
+    person_id: "100682"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-book-musical-00"
+    award: "tony"
+    year: 2002
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Greg Kotis"
+    recipient_type: "person"
+    person_id: "41890"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-choreographer-02"
+    award: "tony"
+    year: 2002
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "John Carrafa"
+    recipient_type: "person"
+    person_id: "57088"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-director-musical-00"
+    award: "tony"
+    year: 2002
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "John Rando"
+    recipient_type: "person"
+    person_id: "58401"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-musical-03"
+    award: "tony"
+    year: 2002
+    category: "Musical"
+    result: "nominated"
+    recipient: "Urinetown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: "Producers: The Araca Group and Dodger Theatricals, TheaterDreams, Inc., Lauren Mitchell"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-orchestrations-03"
+    award: "tony"
+    year: 2002
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-original-musical-score-00"
+    award: "tony"
+    year: 2002
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Urinetown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: "Music: Mark Hollmann Lyrics: Mark Hollmann & Greg Kotis"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -944,7 +1094,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -961,6 +1111,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Urinetown
@@ -1114,7 +1267,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Musical) | John Cullum | nominated |
+| 2002 | Actress (Musical) | Nancy Opel | nominated |
+| 2002 | Actress (Musical) | Jennifer Laura Thompson | nominated |
+| 2002 | Actress (Featured Role – Musical) | Spencer Kayden | nominated |
+| 2002 | Book (Musical) | Greg Kotis | won |
+| 2002 | Choreographer | John Carrafa | nominated |
+| 2002 | Director (Musical) | John Rando | won |
+| 2002 | Musical | Urinetown The Musical | nominated |
+| 2002 | Orchestrations | Bruce Coughlin | nominated |
+| 2002 | Original Musical Score | Urinetown The Musical | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1137,7 +1305,7 @@ Lockstock welcomes everyone back and tells the audience that the rebels, with th
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1146,3 +1314,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Urinetown](https://en.wikipedia.org/wiki/Urinetown) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

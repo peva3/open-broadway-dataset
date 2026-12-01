@@ -468,7 +468,67 @@ wikipedia:
   summary: "Destry Rides Again is a 1959 musical comedy with music and lyrics by Harold Rome and a book by Leonard Gershe.  The play is based on the 1939 film of the same name."
   plot: "The opening song (\"Bottleneck\") shows the roughness and violence of the town Bottleneck. Then, at the Last Chance Saloon, Frenchy and her girls perform for the male patrons of The Last Chance (\"Ladies\"). After the song, Clagget stomps into the bar with Sheriff Keogh. Clagget accuses Frenchy and Kent of stealing his ranch in a crooked poker game last night. Kent strides out calmly, greeting the sheriff. Kent states that he won and Clagget lost. Sheriff Keogh asks them to step into his office. Kent, Gyp and Bugs Watson, and the sheriff go into Kent's office. Clagget angrily storms out of the saloon while Rockwell and Frenchy reveal that she did steal one of Clagget's aces. But in the middle of their laughter, a gunshot is heard and the laughing grinds to a halt. Kent and his gang come out, explaining that Gyp Watson's pistol accidentally went off. Slade tells Kent that shooting Keogh was a mistake and they were moving too fast. One of Kent's gang hands Slade the sheriff badge and Kent tells Slade that it's up to him to appoint a new sheriff. Slade makes an announcement to the patrons of the saloon that Sheriff Keogh has left town on urgent business and that Washington Dimsdale will be taking his place. Wash tells the town that he'll bring law and order to the town with the help of Tom Destry (\"Hoop De Dingle\").\nTom Destry arrives in Bottleneck with a parasol and a canary cage. The townsmen don't think very highly of him and tease him, especially Kent's gang. Destry mistakes their jeering for hospitality, and tells the townspeople how surprised he is by their welcome (\"Tomorrow Morning\"). When Kent asks Destry for his gun, Destry reveals he doesn't own a gun, to Wash's surprise.  Destry meets Frenchy and quickly angers her, and a fight ensues in which Destry and Frenchy are pulled apart by Wash and Kent.\n\nWash and Destry run out to the street, where Wash confronts him about not owning a gun. Wash explains that the town has planned a big welcome party for him, but he doesn't think Destry can face anyone now. Destry tells Wash that they won't need guns to bring law and order to Bottleneck: he tells Wash that guns bring only death (\"Ballad of the Gun\"). Wash then swears Destry in as deputy, and they head for the party. Meanwhile, Kent's gang are seen harassing two girls. They steal a banner the girls were carrying and see that there's to be a social in honor of Destry's arrival and they weren't invited. The gang then hurries off to tell Kent and Frenchy.\nIn a corral, the party has already started (\"The Social\") and the townsfolk are seen dancing.  Kent and his gang crash the party and threaten the people with whips, until Destry shows up and takes down Kent's gang. The townspeople resume their celebration, and at the end of the social Destry thanks everyone for the party, until he is interrupted by Clagget, who is armed with a rifle. He is followed by his wife, who pleads that he put the gun down. Clagget proclaims that he won't put the gun down until he's killed Kent and his gang. Destry interferes, taking Clagget's rifle while they shake hands. Clagget explains that Kent put him and his wife off their ranch this morning. He relates the story of how he was cheated in the poker game, also mentioning the suspicious \"disappearance\" of the former sheriff. A few of the other townsmen tell Destry that Kent also took their ranches through similar means. Destry reluctantly tells Clagget that there's nothing that he can do without further evidence. Clagget's wife snaps at Destry and the two leave. A gleeful Kent thanks Destry and leaves with his gang. The townspeople, who now despise Destry, turn away from him.\nAt Frenchy's house, Destry pays a visit to Frenchy, who tries to seduce him (\"I Know Your Kind\"). Destry politely tells Frenchy that he's there on official business, but Frenchy becomes angry. Destry gets Frenchy to admit that she had something to do with the disappearance of Sheriff Keogh. She then threatens to throw a perfume …"
   awards_text: "Tony Award Best Actor in a Musical - Andy Griffith (nominee)\nTony Award Best Actress in a Musical - Dolores Gray (nominee)\nTony Award Best Choreography - Michael Kidd (winner)\nTony Award Best Direction of a Musical - Michael Kidd (nominee)"
-awards: []
+awards:
+  - id: "tony-1960-actor-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Andy Griffith"
+    recipient_type: "person"
+    person_id: "4869"
+    productions:
+      - "Destry Rides Again"
+    production_ids:
+      - "bway-4234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-musical-02"
+    award: "tony"
+    year: 1960
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Dolores Gray"
+    recipient_type: "person"
+    person_id: "23809"
+    productions:
+      - "Destry Rides Again"
+    production_ids:
+      - "bway-4234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-choreographer-00"
+    award: "tony"
+    year: 1960
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Kidd"
+    recipient_type: "person"
+    person_id: "78848"
+    productions:
+      - "Destry Rides Again"
+    production_ids:
+      - "bway-4234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-director-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Kidd"
+    recipient_type: "person"
+    person_id: "78848"
+    productions:
+      - "Destry Rides Again"
+    production_ids:
+      - "bway-4234"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -483,7 +543,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -497,6 +557,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Destry Rides Again
@@ -653,7 +716,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actor (Musical) | Andy Griffith | nominated |
+| 1960 | Actress (Musical) | Dolores Gray | nominated |
+| 1960 | Choreographer | Michael Kidd | won |
+| 1960 | Director (Musical) | Michael Kidd | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -675,7 +747,7 @@ At Frenchy's house, Destry pays a visit to Frenchy, who tries to seduce him ("I 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -683,3 +755,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Destry Rides Again (musical)](https://en.wikipedia.org/wiki/Destry_Rides_Again_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

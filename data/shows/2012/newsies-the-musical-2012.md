@@ -452,7 +452,127 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jeremy Jordan"
+    recipient_type: "person"
+    person_id: "54737"
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-book-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-choreographer-00"
+    award: "tony"
+    year: 2012
+    category: "Choreographer"
+    result: "won"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jeff Calhoun"
+    recipient_type: "person"
+    person_id: "54150"
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Musical"
+    result: "nominated"
+    recipient: "Newsies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: "Producers: Disney Theatrical Productions, Thomas Schumacher"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-orchestrations-03"
+    award: "tony"
+    year: 2012
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Danny Troob"
+    recipient_type: "person"
+    person_id: "21214"
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-original-musical-score-00"
+    award: "tony"
+    year: 2012
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Newsies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: "Music: Alan Menken Lyrics: Jack Feldman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-scenic-design-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Tobin Ost and Sven Ortel"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Newsies"
+    production_ids:
+      - "bway-330148"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -468,7 +588,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -477,6 +597,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Newsies The Musical
@@ -645,7 +768,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Musical) | Jeremy Jordan | nominated |
+| 2012 | Book (Musical) | Harvey Fierstein | nominated |
+| 2012 | Choreographer | Christopher Gattelli | won |
+| 2012 | Director (Musical) | Jeff Calhoun | nominated |
+| 2012 | Musical | Newsies | nominated |
+| 2012 | Orchestrations | Danny Troob | nominated |
+| 2012 | Original Musical Score | Newsies | won |
+| 2012 | Scenic Design (Musical) | Tobin Ost and Sven Ortel | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -662,10 +798,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

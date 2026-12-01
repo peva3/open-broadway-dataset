@@ -357,7 +357,172 @@ wikipedia:
   summary: "Cabaret is an American musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff. It is based on the play I Am a Camera by John Van Druten, which premiered in 1951, and which in turn was based on the 1939 novel Goodbye to Berlin by Christopher Isherwood.\nSet in 1929–1930 Berlin during the twilight of the Jazz Age as the Nazis rise to power, the musical focuses on the hedonistic nightlife at the seedy Kit Kat Klub and revolves around American writer Clifford Bradshaw's relations with English cabaret performer Sally Bowles. A subplot involves the doomed romance between German boarding house owner Fräulein Schneider and her elderly suitor Herr Schultz, a Jewish fruit vendor. Overseeing the action is the master of ceremonies at the Kit Kat Klub, and the club itself serves as a metaphor for ominous political developments in late Weimar Germany.\nThe original Broadway production opened on November 20, 1966, at the Broadhurst Theatre in New York City and became a box office hit that ran for 1,166 performances. The production won eight Tony Awards and inspired numerous subsequent productions around the world, including the 1968 West End debut, as well as the 1972 …"
   plot: "At the twilight of the Jazz Age in Berlin, the incipient Nazi Party is growing stronger. The Kit Kat Klub is a seedy cabaret – a place of decadent celebration. The club's Master of Ceremonies (Emcee), together with the cabaret girls and waiters, warms up the audience (\"Willkommen\"). Meanwhile, a young American writer named Clifford Bradshaw arrives via a railway train in Berlin. He has journeyed to the city to work on a new novel. Cliff encounters Ernst Ludwig, a German smuggler who offers him black market work and recommends a boarding house. At the boarding house, the proprietress Fräulein Schneider offers Cliff a room for one hundred reichsmarks, but he can only pay fifty. After a brief debate, she relents and allows Cliff to live there for fifty marks. Fräulein Schneider observes that she has learned to take whatever life offers (\"So What?\").\nWhen Cliff visits the Kit Kat Klub, the Emcee introduces an English chanteuse, Sally Bowles, who performs a flirtatious number (\"Don't Tell Mama\"). Afterward, she asks Cliff to recite poetry for her, and he recites Ernest Thayer's mock-heroic poem \"Casey at the Bat\". Cliff offers to escort Sally home, but she says that her boyfriend Max, the club's owner, is too jealous. Sally performs her final number at the Kit Kat Klub aided by a female ensemble of jazz babies (\"Mein Herr\"). The cabaret ensemble performs a song and dance, calling each other on inter-table phones and inviting each other for dances and drinks (\"The Telephone Song\").\nThe next day at the boarding house, Cliff has just finished giving an English lesson to Ernst when Sally arrives. Max has fired her and thrown her out, and now she has no place to live. Sally asks Cliff if she can live in his room. At first he resists, but she persuades him to take her in (\"Perfectly Marvelous\"). The Emcee and two female companions sing a song (\"Two Ladies\") that comments on Cliff and Sally's new living arrangement. Herr Schultz, an elderly Jewish fruit-shop owner who lives in the boarding house, gives a pineapple to Fräulein Schneider as a romantic gesture (\"It Couldn't Please Me More\"). In the Kit Kat Klub, a young waiter starts to sing a song – a patriotic anthem to the Fatherland that slowly descends into a darker, Nazi-inspired marching song (\"Tomorrow Belongs to Me\"). He initially sings a cappella, before the customers and the band join in.\nMonths later, Cliff and Sally are still living together and have grown intimate. Cliff knows that he is in a \"dream\", but he enjoys living with Sally too much to come to his senses (\"Why Should I Wake Up?\"). Sally reveals that she is pregnant, but she does not know who the father is and decides to have an abortion. Cliff reminds her that it could be his child and tries to persuade her to have the baby (\"Maybe This Time\"). Ernst enters and offers Cliff a chance to earn easy money – picking up a suitcase in Paris and delivering it to a client in Berlin. The Emcee comments on this with the song \"Sitting Pretty\" (or, in later versions, \"Money\").\nMeanwhile, Fräulein Schneider has caught one of her boarders, the prostitute Fräulein Kost, bringing sailors into her room. Fräulein Schneider forbids her from doing so again, but Kost threatens to leave. Kost reveals that she has seen Fräulein Schneider with Herr Schultz in her room. Herr Schultz saves Fräulein Schneider's reputation by telling Fräulein Kost that he and Fräulein Schneider are to be married in three weeks. After Fräulein Kost departs, Fräulein Schneider thanks Herr Schultz for lying to Fräulein Kost. Herr Schultz says that he still wishes to marry Fräulein Schneider (\"Married\").\nAt Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and delivers the suitcase of contraband to Ernst. Sally and Cliff gift the couple a crystal fruit bowl. A tipsy Schultz sings \"Meeskite\" (meeskite, he explains, is Yiddish for ugly or funny-looking), a song with a moral (\"Anyone responsible for loveliness, large or small / Is not a meeskite at …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1967-actor-musical-02"
+    award: "tony"
+    year: 1967
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jack Gilford"
+    recipient_type: "person"
+    person_id: "50271"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-musical-01"
+    award: "tony"
+    year: 1967
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Lotte Lenya"
+    recipient_type: "person"
+    person_id: "68807"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1967
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1967
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Edward Winter"
+    recipient_type: "person"
+    person_id: "28393"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1967
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Peg Murray"
+    recipient_type: "person"
+    person_id: "88454"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-choreographer-00"
+    award: "tony"
+    year: 1967
+    category: "Choreographer"
+    result: "won"
+    recipient: "Ron Field"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-costume-designer-00"
+    award: "tony"
+    year: 1967
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Patricia Zipprodt"
+    recipient_type: "person"
+    person_id: "87134"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-director-musical-00"
+    award: "tony"
+    year: 1967
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-musical-00"
+    award: "tony"
+    year: 1967
+    category: "Musical"
+    result: "won"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: "Book by Joe Masteroff, music by John Kander, lyrics by Fred Ebb. Produced by Harold Prince in association with Ruth Mitchell"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-original-musical-score-00"
+    award: "tony"
+    year: 1967
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "John Kander and Fred Ebb"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-scenic-designer-00"
+    award: "tony"
+    year: 1967
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3763"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -372,7 +537,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -386,6 +551,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cabaret
@@ -527,7 +695,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 8 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Actor (Musical) | Jack Gilford | nominated |
+| 1967 | Actress (Musical) | Lotte Lenya | nominated |
+| 1967 | Actor (Featured Role – Musical) | Joel Grey | won |
+| 1967 | Actor (Featured Role – Musical) | Edward Winter | nominated |
+| 1967 | Actress (Featured Role – Musical) | Peg Murray | won |
+| 1967 | Choreographer | Ron Field | won |
+| 1967 | Costume Designer | Patricia Zipprodt | won |
+| 1967 | Director (Musical) | Harold Prince | won |
+| 1967 | Musical | Cabaret | won |
+| 1967 | Original Musical Score | John Kander and Fred Ebb | won |
+| 1967 | Scenic Designer | Boris Aronson | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -549,7 +733,7 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -557,3 +741,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

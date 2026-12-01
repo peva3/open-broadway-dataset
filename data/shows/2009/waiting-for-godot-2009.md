@@ -263,7 +263,52 @@ wikipedia:
   summary: "Waiting for Godot is a play by Irish playwright and author Samuel Beckett. It was written (1948–1949), first published (1952), and first performed (1953) in French as En attendant Godot. The play is Beckett's own English-language adaptation of the original. Subtitled as a \"tragicomedy in two acts\", it is his best-known literary work and regarded by critics as \"one of the most enigmatic plays of modern literature\". In a 1998 public poll conducted by London's Royal National Theatre, Waiting for Godot was voted as \"the most significant English-language play of the 20th century\". \nIn Waiting for Godot, the two main characters, Vladimir (Didi) and Estragon (Gogo), spend their days waiting for someone named Godot, who they believe will provide them with salvation. They pass the time with conversations, physical routines, and philosophical musings, but Godot never arrives. They encounter three other characters: Pozzo; his servant, Lucky; and a young boy. As the play unfolds, the repetition of actions and dialogue suggests the cyclical nature of their lives, and though Godot is promised for \"tomorrow\", he never appears in the play, leaving the characters in a state of existential …"
   plot: "The play opens with two bedraggled acquaintances, Vladimir and Estragon, meeting by a leafless tree. Estragon notifies Vladimir of his most recent troubles: he spent the previous night lying in a ditch and received a beating from a number of anonymous assailants. The duo discuss various matters at length, none of any apparent significance, and it is eventually revealed that they are awaiting a man named Godot. They are not certain if they have ever met Godot, nor if he will even arrive.\nSubsequently, an imperious traveller named Pozzo, along with his silent slave Lucky, arrives and pauses to converse with Vladimir and Estragon. Lucky is bound by a rope held by Pozzo, who forces Lucky to carry his heavy bags and physically punishes him if he deems Lucky's movements too lethargic. Pozzo says he is on the way to the market, at which he intends to sell Lucky for profit. Following Pozzo's command \"Think!\", the otherwise mute Lucky performs a sudden dance and monologue: a torrent of academic-sounding nonsensical phrases, albeit carefully constructed to deliver \"poetic rationality\". Lucky's speech seems to cryptically reference the play's absurdist themes. Pozzo and Lucky depart, leaving the bewildered Estragon and Vladimir to continue their wait for the absent Godot.\nEventually, a boy arrives and tells Vladimir and Estragon that he is a messenger from Godot, and that Godot will not be arriving tonight, but surely tomorrow. Vladimir asks for descriptions of Godot, receiving only extremely brief or vague answers from the boy, who soon exits. Vladimir and Estragon then announce that they will also leave, but they remain onstage without moving.\n\nVladimir and Estragon are again waiting near the tree, which has grown several leaves since Act 1. They are still awaiting Godot. Lucky and Pozzo eventually reappear, but not as they were previously. Pozzo has become blind and Lucky is now fully mute. Pozzo cannot recall having met Vladimir and Estragon, who themselves cannot agree on when they last saw the travellers. Lucky and Pozzo exit shortly after their spirited encounter, leaving Vladimir and Estragon to go on waiting.\nSoon after, the boy reappears to again report that Godot will not be coming tonight, but surely tomorrow. The boy says he has not met Vladimir and Estragon before and is not the same boy who spoke to Vladimir yesterday, which causes Vladimir to burst into a rage at the child, demanding that the boy remember him the next day so as to avoid repeating this encounter once more. After the boy exits, Vladimir and Estragon consider suicide, but they do not have a rope with which to hang themselves. They decide to leave and return the day after with a rope, but again they merely remain motionless as the scene fades to black."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-featured-role-play-01"
+    award: "tony"
+    year: 2009
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "John Glover"
+    recipient_type: "person"
+    person_id: "57566"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-costume-design-play-02"
+    award: "tony"
+    year: 2009
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-revival-play-03"
+    award: "tony"
+    year: 2009
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Waiting for Godot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Elizabeth Ireland McCann"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -275,7 +320,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -292,6 +337,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Waiting for Godot
@@ -418,7 +466,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Featured Role – Play) | John Glover | nominated |
+| 2009 | Costume Design (Play) | Jane Greenwood | nominated |
+| 2009 | Revival (Play) | Waiting for Godot | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -438,7 +494,7 @@ Soon after, the boy reappears to again report that Godot will not be coming toni
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -447,3 +503,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

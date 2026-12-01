@@ -130,7 +130,22 @@ wikipedia:
   summary: "Mary, Mary is a play by Jean Kerr.   After two previews, the Broadway production opened on March 8, 1961, at the original Helen Hayes Theatre, where it ran for nearly three years and nine months before transferring to the Morosco, where it closed on December 12, 1964, after 1572 performances, making it the longest-running non-musical Broadway play of the 1960s."
   plot: "The plot focuses on wisecracking cynic Mary and infuriatingly-sensible Bob, who have recently divorced and have not seen each other in nine months. They meet at his apartment in hopes that they can avert an audit by the Internal Revenue Service, and a snowstorm forces Mary to spend the night. The next morning, mutual friend and lawyer Oscar, Hollywood-heartthrob neighbor Dirk Winston, and Bob's considerably-younger fiancée Tiffany arrive on the scene. The comedy's humor is derived from discussions about income taxes, marriage, alimony, divorce, remarriage, extramarital affairs, weight-loss programs, exercise, and sex."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-actress-play-03"
+    award: "tony"
+    year: 1961
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Barbara Bel Geddes"
+    recipient_type: "person"
+    person_id: "8133"
+    productions:
+      - "Mary, Mary"
+    production_ids:
+      - "bway-323039"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -145,7 +160,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -159,6 +174,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mary, Mary
@@ -258,7 +276,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actress (Play) | Barbara Bel Geddes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -275,7 +299,7 @@ The plot focuses on wisecracking cynic Mary and infuriatingly-sensible Bob, who 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -283,3 +307,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mary, Mary (play)](https://en.wikipedia.org/wiki/Mary%2C_Mary_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

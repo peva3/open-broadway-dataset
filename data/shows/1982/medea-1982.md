@@ -211,7 +211,97 @@ wikipedia:
   summary: "Medea (Ancient Greek: Μήδεια, Mēdeia) is a tragedy based on a myth, written by the ancient Greek playwright Euripides. It was first performed in 431 BC as part of a trilogy, the other plays of which have not survived. Its plot centers on the actions of Medea, a former princess of the kingdom of Colchis and the wife of Jason. She finds her position in the world threatened as Jason leaves her for a princess of Corinth and takes vengeance on him by murdering his new wife, his new father-in-law, and her own two sons. She then escapes to Athens to start a new life. \nEuripides's play has been retold and reinterpreted for centuries. Playwrights across the world have explored it in a variety of ways, offering political, psychoanalytical, feminist, and many other original readings of Medea, Jason, and the core themes of the play.\nMedea, along with three other plays, earned Euripides third prize in the City Dionysia. Some believe that this indicates a poor reception, but \"the competition that year was extraordinarily keen\"; Sophocles, often winning first prize, came second. The play was initially rediscovered with Rome's Augustan drama, and then again in the 16th century. It has remained …"
   plot: "Medea is centered on Medea's calculated desire for revenge against her unfaithful husband. Medea is of divine descent and has the gift of prophecy. She married Jason and used her magic powers and advice to help him find and retrieve the golden fleece. The play is set in Corinth some time after Jason's quest for the Golden Fleece, where he met Medea. The play begins with Medea in a blind rage towards Jason for arranging to marry Glauce, the daughter of king Creon. The nurse, overhearing Medea's grief, fears what she might do to herself or her children.\nCreon, in anticipation of Medea's wrath, arrives and reveals his plans to send her into exile. Crouching at Creon's feet, Medea begs him in the name of her children to allow her one day's delay. At this Creon is moved and grants to her one more day in Corinth. Medea's unexpected power of persuasion or even of fascination lies in her change of attitude: instead of preaching to Creon about the unpopularity of the sophoi she plays the role of a desperate mother, needing one day to prepare for exile. Medea is aware of the humiliating quality of this tactic, but she justifies it on the grounds of a gain and of her need to remain in Corinth: \"Do you think that I would ever have flattered that man unless I had some gain to make or some device to execute? I wouldn't have even spoken or touched him with my hands\". In the next scene Jason arrives to explain his rationale for his apparent betrayal. He explains that he could not pass up the opportunity to marry a royal princess, as Medea is only a barbarian woman, but hopes to someday join the two families and keep Medea as his mistress. Medea, and the chorus of Corinthian women, do not believe him. She reminds him that she left her own people for him (\"I rescued you [...] I betrayed both my father and my house [...] now where should I go?\"), and that she saved him and slew the dragon. Jason promises to support her after his new marriage (\"If you wish me to give you or the children extra money for your trip into exile, tell me; I'm ready to give it with a lavish hand\"), but Medea spurns him: \"Go on, play the bridegroom! Perhaps [...] you've made a match you'll one day have cause to lament.\"\nIn the following scene Medea encounters Aegeus, king of Athens. He reveals to her that despite his marriage he is still without children. He visited the oracle who merely told him that he was instructed \"not to unstop the wineskin's neck\". Medea relays her current situation to him and begs for Aegeus to let her stay in Athens  if she gives him drugs to end his infertility. Aegeus, unaware of Medea's plans for revenge, agrees. \nMedea then returns to plotting the murders of Glauce and Creon. She decides to poison some golden robes (a family heirloom and gift from the sun god Helios, her grandfather) and a coronet, in hopes that the bride will not be able to resist wearing them, and consequently be poisoned. Medea resolves to kill her own children as well, not because the children have done anything wrong, but because she feels it is the best way to hurt Jason. She calls for Jason once more and, in an elaborate ruse, apologizes to him for overreacting to his decision to marry Glauce. When Jason appears fully convinced that she regrets her actions, Medea begins to cry in mourning of the exile. She convinces Jason to allow their two sons to give gifts to Glauce in hopes that Creon will lift the exile against the children. Eventually Jason agrees.\n\nForgive what I said in anger! I will yield to the decree, and only beg one favor, that my children may stay. They shall take to the princess a costly robe and a golden crown, and pray for her protection.\n\nIn the next scene a messenger recounts Glauce and Creon's deaths. When the children arrived with the robes and coronet, Glauce gleefully put them on and went to find her father. The poison overtook her and she fell to the floor, dying horribly and painfully. Creon clutched her tightly as he tried to save her and, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-actress-play-00"
+    award: "tony"
+    year: 1982
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Zoe Caldwell"
+    recipient_type: "person"
+    person_id: "112614"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actress-featured-role-play-01"
+    award: "tony"
+    year: 1982
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Judith Anderson"
+    recipient_type: "person"
+    person_id: "60668"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-costume-designer-02"
+    award: "tony"
+    year: 1982
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-lighting-designer-01"
+    award: "tony"
+    year: 1982
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Martin Aronstein"
+    recipient_type: "person"
+    person_id: "75210"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-revival-02"
+    award: "tony"
+    year: 1982
+    category: "Revival"
+    result: "nominated"
+    recipient: "Medea"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: "Produced by Barry and Fran Weissler, The Kennedy Center and Bunny and Warren Austin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-scenic-designer-01"
+    award: "tony"
+    year: 1982
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: "9169"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -226,7 +316,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -240,6 +330,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Medea
@@ -353,7 +446,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actress (Play) | Zoe Caldwell | won |
+| 1982 | Actress (Featured Role – Play) | Judith Anderson | nominated |
+| 1982 | Costume Designer | Jane Greenwood | nominated |
+| 1982 | Lighting Designer | Martin Aronstein | nominated |
+| 1982 | Revival | Medea | nominated |
+| 1982 | Scenic Designer | Ben Edwards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -377,7 +481,7 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -385,3 +489,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

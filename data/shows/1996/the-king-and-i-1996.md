@@ -1084,7 +1084,127 @@ wikipedia:
   summary: "The King and I is the fifth musical by the team of Rodgers and Hammerstein. It is based on Margaret Landon's novel Anna and the King of Siam (1944), which is in turn derived from the memoirs of Anna Leonowens, governess to the children of King Mongkut of Siam in the early 1860s. The musical's plot relates the experiences of Anna, a British schoolteacher who is hired as part of the King's drive to modernize his country.  The relationship between the King and Anna is marked by conflict through much of the piece, as well as by a love to which neither can admit. The musical premiered on March 29, 1951, at Broadway's St. James Theatre. It ran for nearly three years, making it the fourth-longest-running Broadway musical in history at the time, and has had many tours and revivals.\nIn 1950, theatrical attorney Fanny Holtzmann was looking for a part for her client, veteran leading lady Gertrude Lawrence.  Holtzmann realized that Landon's book would provide an ideal vehicle and contacted Rodgers and Hammerstein, who were initially reluctant but agreed to write the musical.  The pair initially sought Rex Harrison to play the supporting part of the King, a role he had played in the 1946 film …"
   plot: "In 1862, a strong-willed, widowed schoolteacher, Anna Leonowens, arrives in Bangkok, Siam (later known as Thailand) at the request of the King of Siam to tutor his many children.  Anna's young son, Louis, fears the severe countenance of the King's prime minister, the Kralahome, but Anna refuses to be intimidated (\"I Whistle a Happy Tune\"). The Kralahome has come to escort them to the palace, where they are expected to live – a violation of Anna's contract, which calls for them to live in a separate house.  She considers returning to Singapore aboard the vessel that brought them, but goes with her son and the Kralahome.\n\nSeveral weeks pass, during which Anna and Louis are confined to their palace rooms.  The King receives a gift from the king of Burma, a lovely slave girl named Tuptim, to be one of his many wives.  She is escorted by Lun Tha, a scholar who has come to copy a design for a temple, and the two are secretly in love.  Tuptim, left alone, declares that the King may own her, but not her heart (\"My Lord and Master\").  The King gives Anna her first audience. The schoolteacher is a part of his plan for the modernization of Siam; he is impressed when she already knows this.  She raises the issue of her house with him, he dismisses her protests and orders her to talk with his wives.  They are interested in her, and she tells them of her late husband, Tom (\"Hello, Young Lovers\").  The King presents her new pupils; Anna is to teach those of his children whose mothers are in favor with him – several dozen – and is to teach their mothers as well.  The princes and princesses enter in procession (\"March of the Royal Siamese Children\").  Anna is charmed by the children, and formality breaks down after the ceremony as they crowd around her.\nAnna has not given up on the house, and teaches the children proverbs and songs extolling the virtues of home life, to the King's irritation.  The King has enough worries without battling the schoolteacher, and wonders why the world has become so complicated (\"A Puzzlement\").  The children and wives are hard at work learning English (\"The Royal Bangkok Academy\").  The children are surprised by a map showing how small Siam is compared with the rest of the world (\"Getting to Know You\").  As the crown prince, Chulalongkorn, disputes the map, the King enters a chaotic schoolroom.  He orders the pupils to believe the teacher but complains to Anna about her lessons about \"home\".  Anna stands her ground and insists on the letter of her contract, threatening to leave Siam, much to the dismay of wives and children.  The King orders her to obey as \"my servant\"; she repudiates the term and hurries away.  The King dismisses school, then leaves, uncertain of his next action. Meanwhile, Lun Tha comes upon Tuptim, and they muse about having to hide their relationship (\"We Kiss in a Shadow\").\n\nIn her room, Anna replays the confrontation in her mind, her anger building (\"Shall I Tell You What I Think of You?\").  Lady Thiang, the King's head wife, tells Anna that the King is troubled by his portrayal in the West as a barbarian, as the British are being urged to take over Siam as a protectorate.  Anna is shocked by the accusations – the King is a polygamist, but he is no barbarian – but she is reluctant to see him after their argument.  Lady Thiang convinces her that the King is deserving of support (\"Something Wonderful\").  Anna goes to him and finds him anxious for reconciliation.  The King tells her that the British are sending an envoy to Bangkok to evaluate the situation.  Anna \"guesses\" – the only guise in which the King will accept advice – that the King will receive the envoy in European style, and that the wives will be dressed in Western fashion.  Tuptim has been writing a play based on a book that Anna has lent her, Uncle Tom's Cabin, that can be presented to the guests.  News is brought to the King that the British are arriving much earlier than thought, and so Anna and the wives are to stay up all …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-musical-03"
+    award: "tony"
+    year: 1996
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Lou Diamond Phillips"
+    recipient_type: "person"
+    person_id: "68878"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-musical-00"
+    award: "tony"
+    year: 1996
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1996
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Joohee Choi"
+    recipient_type: "person"
+    person_id: "59238"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-costume-designer-00"
+    award: "tony"
+    year: 1996
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Roger Kirk"
+    recipient_type: "person"
+    person_id: "95406"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-director-musical-02"
+    award: "tony"
+    year: 1996
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Christopher Renshaw"
+    recipient_type: "person"
+    person_id: "18141"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-lighting-designer-03"
+    award: "tony"
+    year: 1996
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Nigel Levings"
+    recipient_type: "person"
+    person_id: "84818"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-revival-musical-00"
+    award: "tony"
+    year: 1996
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: "Produced by Dodger Productions, The John F. Kennedy Center for the Performing Arts, James M. Nederlander, Perseus Productions, John Frost, The Adelaide Festival Centre, The Rodgers and Hammerstein Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-scenic-designer-00"
+    award: "tony"
+    year: 1996
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Brian Thomson"
+    recipient_type: "person"
+    person_id: "12963"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1096,7 +1216,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1113,6 +1233,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The King and I
@@ -1319,7 +1442,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Musical) | Lou Diamond Phillips | nominated |
+| 1996 | Actress (Musical) | Donna Murphy | won |
+| 1996 | Actress (Featured Role – Musical) | Joohee Choi | nominated |
+| 1996 | Costume Designer | Roger Kirk | won |
+| 1996 | Director (Musical) | Christopher Renshaw | nominated |
+| 1996 | Lighting Designer | Nigel Levings | nominated |
+| 1996 | Revival (Musical) | The King and I | won |
+| 1996 | Scenic Designer | Brian Thomson | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1339,7 +1475,7 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1348,3 +1484,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

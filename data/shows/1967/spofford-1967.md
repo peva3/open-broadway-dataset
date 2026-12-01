@@ -221,7 +221,22 @@ wikipedia:
   summary: "Spofford is a 1967 play based on episodes from the novel Reuben, Reuben by Peter DeVries. Melvyn Douglas appeared in the original Broadway run. The play was written and directed by Herman Shumlin. It was the one play written by Shumlin, who was known for his work as a producer and director.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway. The show ran for 202 performances, which Goldman put down to Douglas and some decent reviews. According to Goldman, \"Someone who had been with the production all the way\" felt the play was \"too literary... but the critics loved Douglas and forgave us. The play’s too damn dull for raves. We got the best notices we could, and even though they were good, a certain seepage of dullness crept out. Face it; we were lucky.” \nGoldman added the production \"is a perfect example of what makes Broadway such a crap game. It was a bore, but it had a nice job by Douglas, so there were at least two possible reactions. You could have said, “A nice job by Douglas can’t save Spofford from being a bore”; or you could have said, as the critics tended to, “Douglas makes Spofford a gentle, pleasant evening in the theatre.” These …"
   plot: "A Connecticut chicken farmer decides to find out about the rich."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actress-featured-role-play-01"
+    award: "tony"
+    year: 1968
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Pert Kelton"
+    recipient_type: "person"
+    person_id: "88957"
+    productions:
+      - "Spofford"
+    production_ids:
+      - "bway-323178"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -236,7 +251,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -250,6 +265,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Spofford
@@ -363,7 +381,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actress (Featured Role – Play) | Pert Kelton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -380,7 +404,7 @@ A Connecticut chicken farmer decides to find out about the rich.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -388,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spofford (play)](https://en.wikipedia.org/wiki/Spofford_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

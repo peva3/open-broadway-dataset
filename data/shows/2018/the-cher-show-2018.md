@@ -518,7 +518,52 @@ wikipedia:
   summary: "The Cher Show is a jukebox musical with a book by Rick Elice that tells the story of the life and career of Cher, using songs that she performed throughout her career. The part of Cher is played by three actresses: one portraying her in the 1950s and 60s (nicknamed \"Babe\"), one for the 1970s (nicknamed \"Lady\"), and one for the 1980s and 90s (nicknamed \"Star\"). The three interact with each other at various points.\nThe musical had a workshop in the fall of 2017 in New York City, followed by its world premiere at the Oriental Theatre in Chicago, on June 12, 2018. The production opened on Broadway in December 2018. The original cast album was released on digital platforms on April 12, 2019, and on compact disc on May 10, 2019. The Cher Show played its final Broadway performance on August 18, 2019. A revised production launched at the Leicester Curve in April 2022, before embarking on a UK tour."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "won"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: "101142"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-costume-design-of-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Costume Design of a Musical"
+    result: "won"
+    recipient: "Bob Mackie"
+    recipient_type: "person"
+    person_id: "12077"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-musical-01"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -532,7 +577,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -549,6 +594,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Cher Show
@@ -687,7 +735,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Performance by an Actress in a Leading Role in a Musical | Stephanie J. Block | won |
+| 2019 | Best Costume Design of a Musical | Bob Mackie | won |
+| 2019 | Best Lighting Design of a Musical | Kevin Adams | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -704,7 +760,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -713,3 +769,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cher Show (musical)](https://en.wikipedia.org/wiki/The_Cher_Show_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

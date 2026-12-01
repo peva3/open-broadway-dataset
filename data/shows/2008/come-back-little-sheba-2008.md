@@ -282,7 +282,22 @@ wikipedia:
   summary: "Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis."
   plot: "Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.\nMiddle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.\nDoc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.\nA recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.\nThe title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling \"Come back, little Sheba\" daily from the front door, but eventually faces reality and gives up on Sheba's return."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actress-play-04"
+    award: "tony"
+    year: 2008
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "S. Epatha Merkerson"
+    recipient_type: "person"
+    person_id: "97603"
+    productions:
+      - "Come Back, Little Sheba"
+    production_ids:
+      - "bway-11388"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -295,7 +310,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -312,6 +327,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Come Back, Little Sheba
@@ -443,7 +461,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actress (Play) | S. Epatha Merkerson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -463,7 +487,7 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -472,3 +496,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

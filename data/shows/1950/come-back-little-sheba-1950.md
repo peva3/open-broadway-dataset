@@ -182,7 +182,37 @@ wikipedia:
   summary: "Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis."
   plot: "Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.\nMiddle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.\nDoc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.\nA recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.\nThe title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling \"Come back, little Sheba\" daily from the front door, but eventually faces reality and gives up on Sheba's return."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1950-actor-play-00"
+    award: "tony"
+    year: 1950
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Sidney Blackmer"
+    recipient_type: "person"
+    person_id: "100065"
+    productions:
+      - "Come Back, Little Sheba"
+    production_ids:
+      - "bway-322774"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "tony-1950-actress-play-00"
+    award: "tony"
+    year: 1950
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Shirley Booth"
+    recipient_type: "person"
+    person_id: "99891"
+    productions:
+      - "Come Back, Little Sheba"
+    production_ids:
+      - "bway-322774"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -197,7 +227,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +241,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Come Back, Little Sheba
@@ -312,7 +345,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1950 | Actor (Play) | Sidney Blackmer | won |
+| 1950 | Actress (Play) | Shirley Booth | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -333,7 +373,7 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -341,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

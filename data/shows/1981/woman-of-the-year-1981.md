@@ -348,7 +348,97 @@ wikipedia:
   summary: "Woman of the Year is a musical with a book by Peter Stone and score by John Kander and Fred Ebb.\nBased on the Ring Lardner Jr.-Michael Kanin written, Katharine Hepburn and Spencer Tracy starring 1942 film, the musical changes the newspaper reporters of the original to television personality Tess Harding and cartoonist Sam Craig, who experience difficulty merging their careers with their marriage. The musical premiered on Broadway in 1981 and starred Lauren Bacall."
   plot: "Just before Tess Harding, a nationally known television news personality, comes on stage to receive an award as \"Woman of the Year\", she reminisces about an on-air editorial that she gave denigrating newspaper comic strips.  The article offended the cartoonists who frequent the Ink Pot saloon and inspired syndicated cartoonist Sam Craig to publish a caricature depicting her as a snob in his strip Katz. Tess is annoyed, but when the handsome and charming Sam shows up at her office, she apologizes and invites him to dinner.  At the Ink Pot, she charms Sam and his colleagues by revealing her knowledge about comic art.\nTess and Sam begin a romance, move in together, and finally marry, but their busy careers leave little time for them to spend together, and their big egos pose problems in their marriage.  In one of his comics, Katz quips that marriage is a breeze - it's the living together that's so damned hard. Tess is offended, an argument ensues, and Sam announces he no longer can deal with the couple's fraying love life. The time moves forward to the present, and it's time for Tess to accept her award, just as she has lost the man she loves.\nSeveral weeks later, Tess is conflicted about her role as a powerful newswoman versus her role as a wife. She seeks advice from Russian ballet dancer Alexi Petrikov, whom she helped to defect. He tells her that he is returning to Russia, because the wife he left behind is more important than his career. Tess travels to visit first husband Larry Donovan and his wife Jan to discover why their marriage is a success. She decides to concentrate on her marriage and announces that she is resigning from her show.  But Sam tells her that he wants her to keep her career; he just wants to be involved in the decisions in their relationship.  They decide to work things out."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-actress-musical-00"
+    award: "tony"
+    year: 1981
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Lauren Bacall"
+    recipient_type: "person"
+    person_id: "65059"
+    productions:
+      - "Woman of the Year"
+    production_ids:
+      - "bway-7905"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1981
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Marilyn Cooper"
+    recipient_type: "person"
+    person_id: "73822"
+    productions:
+      - "Woman of the Year"
+    production_ids:
+      - "bway-7905"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-book-musical-00"
+    award: "tony"
+    year: 1981
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Woman of the Year"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Woman of the Year"
+    production_ids:
+      - "bway-7905"
+    note: "by Peter Stone"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-director-musical-02"
+    award: "tony"
+    year: 1981
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Robert Moore"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Woman of the Year"
+    production_ids:
+      - "bway-7905"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-musical-03"
+    award: "tony"
+    year: 1981
+    category: "Musical"
+    result: "nominated"
+    recipient: "Woman of the Year"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Woman of the Year"
+    production_ids:
+      - "bway-7905"
+    note: "Produced by Lawrence Kasha, David S. Landay, James M. Nederlander, Warner Theater Productions, Claire Nichtern, Carole J. Shorenstein, and Stewart F. Lane"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-original-musical-score-00"
+    award: "tony"
+    year: 1981
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Woman of the Year"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Woman of the Year"
+    production_ids:
+      - "bway-7905"
+    note: "Music by John Kander, lyrics by Fred Ebb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -365,7 +455,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -380,6 +470,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Woman of the Year
@@ -524,7 +617,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actress (Musical) | Lauren Bacall | won |
+| 1981 | Actress (Featured Role – Musical) | Marilyn Cooper | won |
+| 1981 | Book (Musical) | Woman of the Year | won |
+| 1981 | Director (Musical) | Robert Moore | nominated |
+| 1981 | Musical | Woman of the Year | nominated |
+| 1981 | Original Musical Score | Woman of the Year | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -544,7 +648,7 @@ Several weeks later, Tess is conflicted about her role as a powerful newswoman v
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -553,3 +657,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Woman of the Year (musical)](https://en.wikipedia.org/wiki/Woman_of_the_Year_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

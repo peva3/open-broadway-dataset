@@ -228,7 +228,97 @@ wikipedia:
   summary: "The Me Nobody Knows is a musical with music by Gary William Friedman and lyrics by Will Holt. It debuted off-Broadway in 1970 and then transferred to Broadway, making it one of the earliest rock musicals to play on Broadway, and the first Broadway hit to give voice to the sentiments of inner-city American youth. It received the Obie Award and the Drama Desk Award for best New Musical, and Five Tony Award nominations, including Best Musical."
   plot: "There is no plot, but the theme is children in low-income neighborhoods of New York City, who are \"complex, introspective characters. Each 'I' is an authentic voice saying attention must be paid.\" The children are self-assertive in the face of difficult lives. Various stories are told through song by the cast of 8 black and 4 white children. One story is about a 13-year-old boy taking heroin for the first time. Another involves a child shocked to hear a white boy order \"milk and a nigger\". Another boy watches as a drunk black man is taken away in an ambulance after an accident. In the musical number \"If I Had a Million Dollars\", the ghetto children ponder what they would do with the money and express \"tightwad selfishness to outrageous spending sprees.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1971-book-musical-01"
+    award: "tony"
+    year: 1971
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Robert H. Livingston and Herb Schapiro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-director-musical-02"
+    award: "tony"
+    year: 1971
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Robert H. Livingston"
+    recipient_type: "person"
+    person_id: "94190"
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-musical-01"
+    award: "tony"
+    year: 1971
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Me Nobody Knows"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: "Produced by Jeff Britton"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-original-musical-score-02"
+    award: "tony"
+    year: 1971
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Will Holt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-original-musical-score-05"
+    award: "tony"
+    year: 1971
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Gary William Friedman"
+    recipient_type: "person"
+    person_id: "37785"
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-producer-musical-01"
+    award: "tony"
+    year: 1971
+    category: "Producer (Musical)"
+    result: "nominated"
+    recipient: "Jeff Britton"
+    recipient_type: "person"
+    person_id: "54147"
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -243,7 +333,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -257,6 +347,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Me Nobody Knows
@@ -378,7 +471,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Book (Musical) | Robert H. Livingston and Herb Schapiro | nominated |
+| 1971 | Director (Musical) | Robert H. Livingston | nominated |
+| 1971 | Musical | The Me Nobody Knows | nominated |
+| 1971 | Original Musical Score | Will Holt | nominated |
+| 1971 | Original Musical Score | Gary William Friedman | nominated |
+| 1971 | Producer (Musical) | Jeff Britton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -395,7 +499,7 @@ There is no plot, but the theme is children in low-income neighborhoods of New Y
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -403,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Me Nobody Knows](https://en.wikipedia.org/wiki/The_Me_Nobody_Knows) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

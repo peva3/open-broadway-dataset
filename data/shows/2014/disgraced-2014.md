@@ -258,7 +258,22 @@ wikipedia:
   summary: "Disgraced (2012) is the first stage play by playwright, novelist, and screenwriter Ayad Akhtar. It premiered in Chicago and has had Off-Broadway and Off West End engagements. The play, which won the 2013 Pulitzer Prize for Drama, opened on Broadway at the Lyceum Theater on October 23, 2014. Disgraced has also been recognized with a 2012 Joseph Jefferson Award for New Work – Play or Musical and a 2013 Obie Award for Playwriting. The 2014 Broadway transfer earned a nomination for the Tony Award for Best Play in 2015.\nThe 90-minute play, in one act, is centered on sociopolitical themes such as Islamophobia and the self-identity of Muslim-American citizens. It explores a dinner party among four people with very different backgrounds. As discussion turns to politics and religion, the mood quickly becomes heated. Described as a \"combustible powder keg of identity politics,\" the play depicts racial and ethnic prejudices that \"secretly persist in even the most progressive cultural circles.\" It also depicts the challenge for upwardly mobile Muslim Americans in post-9/11 America. Productions have included performances by Aasif Mandvi and Erik Jensen."
   plot: "Lawyer Amir Kapoor and his wife Emily host a dinner in their Upper East Side apartment in New York. Amir is an American-born, Muslim-raised lawyer, who works on Manhattan mergers and acquisitions. Emily is an up-and-coming artist who focuses on Islamic themes in her art. Amir has cast aside much of his Muslim heritage for the sake of his career and serves as Emily's muse. She has an affinity for Islamic artistic traditions. \nPrior to the dinner, Amir, who is on the partner track, has become involved in a controversial case. Amir's assimilated nephew, Abe (born Hussein Malik), has concerns regarding the propriety of the arrest of a local imam who is imprisoned on charges that may be trumped-up of financing terrorist-supporting groups. Amir questions whether it is religious persecution. Emily encourages the reluctant Amir to appear in court in support of the imam; although he is in an unofficial capacity, his name is mentioned in The New York Times. \nThe case becomes dinner conversation when Amir hosts Jory, a colleague from work, and her Jewish husband, Isaac, who is Emily's art dealer. In all, the dinner table assembly includes an ex-Muslim, an African American, a Jew and a WASP discussing the topic of religious faith. The conversation touches upon \"Islamic and Judaic tradition, the Quran and the Talmud, racial profiling and September 11 and the Taliban and Mahmoud Ahmadinejad and Benjamin Netanyahu\" as tensions mount. \nWhen Amir admits he felt a \"blush of pride\" on September 11, and holds secret animosity toward Israel, his friends are disgusted. Jory and Amir leave the apartment to get a bottle of champagne. It is revealed that Isaac and Emily have had an affair in the past, and that he is secretly in love with her. Jory and Amir return just as Isaac is about to kiss Emily. \nIt is revealed that Jory has been selected as partner in the law firm over Amir, in part because he attended the imam's trial. Enraged, Amir discredits Jory using an ethnic slur. Jory and Isaac depart, with the status of their relationship uncertain following the revelation of Isaac's infidelity. When Emily confesses her affair with Isaac, Amir beats her. Abe stumbles into the apartment and finds his uncle standing over her. \nThe play jumps ahead a period of time. Amir is packing his belongings and preparing to leave the apartment. Emily brings Abe over for legal advice. He was questioned by the FBI after his friend expressed a jihadist sentiment at a Starbucks cafe. Amir warns Abe to be more cautious, but Abe blows up, saying that the West has \"disgraced\" Islam, but that they will take it all back one day. He storms out. Amir tries to reconcile with Emily, but she leaves."
   awards_text: "The Chicago production received four Joseph Jefferson Awards nominations for the August 1, 2011, and July 31, 2012, theatrical productions season on August 21. Disgraced was recognized as the Best New Work – Play or Musical on October 15, 2012.\nIn its description of the play, the 2013 Pulitzer Prize for Drama committee described it as \"a moving play that depicts a successful corporate lawyer painfully forced to consider why he has for so long camouflaged his Pakistani Muslim heritage.\" The Pulitzer jury was headed by The Washington Post's theater critic Peter Marks. Playwright Donald Margulies, Princeton University professor Jill Dolan, critic John Fleming and critic Alexis Soloski were also on the jury.\nOn April 3, Aasif Mandvi earned a 2013 Lucille Lortel Award nomination for Outstanding Lead Actor.  On April 22 Ayad Akhtar received an Outer Critics Circle Award nomination for the John Gassner Award. Akhtar won a 2013 Obie Award for Playwriting on May 20. On May 8, the production was nominated for a 2013 Off-Broadway Alliance Award for Best New Play. It lost to Vanya and Sonia and Masha and Spike on May 21.\nOn April 28, 2015, the Broadway production was nominated for the Tony Award for Best Play at the 69th Tony Awards."
-awards: []
+awards:
+  - id: "tony-2015-play-01"
+    award: "tony"
+    year: 2015
+    category: "Play"
+    result: "nominated"
+    recipient: "Disgraced"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Disgraced"
+    production_ids:
+      - "bway-331034"
+    note: "Author: Ayad Akhtar Producers: The Araca Group, Lincoln Center Theater, Jenifer Evans, Amanda Watkins, Richard Winkler, Rodger Hess, Stephanie P. McClelland, Tulchin/Bartner Productions, Jessica Genick, Jonathan Reinis, Carl Levin/Ashley De Simone/TNTDynaMite Productions, Alden Bergson/Rachel Weinstein, Greenleaf Productions, Darren DeVerna/Jere Harris, The Shubert Organization, The David Merrick…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -270,7 +285,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -287,6 +302,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Disgraced
@@ -399,7 +417,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Play | Disgraced | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -419,7 +443,7 @@ The play jumps ahead a period of time. Amir is packing his belongings and prepar
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -428,3 +452,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Disgraced](https://en.wikipedia.org/wiki/Disgraced) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

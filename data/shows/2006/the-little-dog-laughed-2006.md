@@ -231,7 +231,37 @@ wikipedia:
   summary: "The Little Dog Laughed is a 2006 American comedy play by Douglas Carter Beane. The play initially ran at Second Stage Theater having its Broadway debut at the Cort Theatre on November 13, 2006.\nThe original Off-Broadway and Broadway productions received positive reviews by theatre critics, praising the cast, which featured Neal Huff, Julie White, Johnny Galecki and Zoe Lister-Jones. The Broadway production received two nominations at the 61st Tony Awards, including for Best Play and  Best Performance by a Leading Actress in a Play for White, winning for the latter. For his stage debut performance Galecki was honored with the Theatre World Award."
   plot: "The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler named Alex; and Alex's girlfriend Ellen. When Mitchell and Alex become involved in a physical relationship, Diane is concerned that what she describes as Mitchell's \"slight recurring case of homosexuality\" will derail his career before it gets started."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actress-play-00"
+    award: "tony"
+    year: 2007
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Julie White"
+    recipient_type: "person"
+    person_id: "61253"
+    productions:
+      - "The Little Dog Laughed"
+    production_ids:
+      - "bway-11370"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-play-02"
+    award: "tony"
+    year: 2007
+    category: "Play"
+    result: "nominated"
+    recipient: "The Little Dog Laughed"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Little Dog Laughed"
+    production_ids:
+      - "bway-11370"
+    note: "Author: Douglas Carter Beane; Producers: Roy Gabay, Susan Dietz, Morris Berchard, Steve Bozeman, Ted Snowdon, Jerry Frankel/Doug Nevin, Jennifer Manocherian/Ina Meibach, Second Stage Theatre, Carole Rothman, Ellen Richard"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -244,7 +274,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -261,6 +291,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Little Dog Laughed
@@ -378,7 +411,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actress (Play) | Julie White | won |
+| 2007 | Play | The Little Dog Laughed | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -394,7 +434,7 @@ The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler n
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -403,3 +443,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Dog Laughed](https://en.wikipedia.org/wiki/The_Little_Dog_Laughed) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

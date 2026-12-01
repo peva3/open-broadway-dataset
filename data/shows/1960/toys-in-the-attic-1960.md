@@ -186,7 +186,97 @@ wikipedia:
   summary: "Toys in the Attic is a euphemism for insanity; it may also refer to:\n\nToys in the Attic (play), a play by Lillian Hellman\nToys in the Attic (1963 film), the film adaptation of the Hellman play\nToys in the Attic (2009 film), a stop-motion family film\nToys in the Attic (album), a 1975 album by American band Aerosmith\n\"Toys in the Attic\" (song), the title track from the album\n\"Toys in the attic\", a famous line from Pink Floyd song \"The Trial\"\n\"Toys in the Attic\", a song by the Dutch band Omnia\n\"Toys in the Attic\", an episode of Rugrats\n\"Toys in the Attic\", an episode of the anime series Cowboy Bebop\nThe Mask: Toys in the Attic, a 1998 comic book limited series published by Dark Horse Comics"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actor-play-02"
+    award: "tony"
+    year: 1960
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jason Robards, Jr."
+    recipient_type: "person"
+    person_id: "53179"
+    productions:
+      - "Toys in the Attic"
+    production_ids:
+      - "bway-323012"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-play-04"
+    award: "tony"
+    year: 1960
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Maureen Stapleton"
+    recipient_type: "person"
+    person_id: "77092"
+    productions:
+      - "Toys in the Attic"
+    production_ids:
+      - "bway-323012"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-play-05"
+    award: "tony"
+    year: 1960
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "Toys in the Attic"
+    production_ids:
+      - "bway-323012"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-featured-role-play-00"
+    award: "tony"
+    year: 1960
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Anne Revere"
+    recipient_type: "person"
+    person_id: "5901"
+    productions:
+      - "Toys in the Attic"
+    production_ids:
+      - "bway-323012"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-play-04"
+    award: "tony"
+    year: 1960
+    category: "Play"
+    result: "nominated"
+    recipient: "Toys in the Attic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Toys in the Attic"
+    production_ids:
+      - "bway-323012"
+    note: "by Lillian Hellman. Produced by Kermit Bloomgarden"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-scenic-design-play-00"
+    award: "tony"
+    year: 1960
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Howard Bay"
+    recipient_type: "person"
+    person_id: "47356"
+    productions:
+      - "Toys in the Attic"
+    production_ids:
+      - "bway-323012"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -202,7 +292,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -216,6 +306,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Toys in the Attic
@@ -334,7 +427,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actor (Play) | Jason Robards, Jr. | nominated |
+| 1960 | Actress (Play) | Maureen Stapleton | nominated |
+| 1960 | Actress (Play) | Irene Worth | nominated |
+| 1960 | Actress (Featured Role – Play) | Anne Revere | won |
+| 1960 | Play | Toys in the Attic | nominated |
+| 1960 | Scenic Design (Play) | Howard Bay | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -352,7 +456,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -360,3 +464,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Toys in the Attic](https://en.wikipedia.org/wiki/Toys_in_the_Attic) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

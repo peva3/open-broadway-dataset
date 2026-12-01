@@ -647,7 +647,187 @@ wikipedia:
   summary: "Tina: The Tina Turner Musical is a jukebox musical featuring the music of Tina Turner and depicting her life from her humble beginnings in Nutbush, Tennessee, to her transformation into a rock 'n roll superstar. Directed by Phyllida Lloyd with a book by Katori Hall, Frank Ketelaar, and Kees Prins, the musical had its world premiere on 17 April 2018 at the Aldwych Theatre in London. The Broadway production opened on 7 November 2019."
   plot: "The musical opens with Tina preparing to go on stage, as she recites a Buddhist chant, nam myoho renge kyo.\nIt’s 1949 in Nutbush Tennessee, a young 9-year-old Anna Mae Bullock sings exuberantly at a community church gathering (\"Nutbush City Limits\"). Her mother Zelma is embarrassed at her loudness and reprimands her. Anna Mae's parents have a difficult relationship, and after being physically assaulted, Zelma walks out with her eldest daughter Alline. Anna Mae is left alone to be brought up by her grandmother, Gran Georgeanna.\nSome years later, Gran Georgeanna encourages Anna Mae to go to Memphis and record an album, and Anna Mae leaves to go join her mother and sister, Alline, in St. Louis (\"Don't Turn Around\"). In St. Louis, Alline gives Anna Mae a makeover and introduces her to the nightlife (\"Shake a Tail Feather\"). At a nightclub, Anna Mae sees Ike Turner and his band, the Kings of Rhythm (\"The Hunter\"). Anna Mae is encouraged to sing on stage with Ike (\"Matchbox\" (2018–2021)/\"Blood Run Cold\" (2021–present)). Realizing her potential, Ike persuades Zelma to let Anna Mae join his band (\"It's Gonna Work Out Fine\").\nIke changes the name of the band to the \"Ike and Tina Turner Revue\", and gives her the stage name \"Tina Turner\". An attraction is sparked between Tina and Raymond Hill, the band's saxophonist. Although Tina enjoys performing with Ike and The Ikettes, she becomes increasingly aware of his vicious temper and possessiveness (\"A Fool in Love\"). Ike is physically violent towards her, and leaves with a female stranger. While he is gone, Raymond confesses his love for Tina, despite her attempts to end the love affair (\"Let's Stay Together\").\nThe band is refused accommodation at a motel because of their race, with Ike telling the band that the new civil rights haven't changed people's attitudes. As the band sleeps in the bus, Ike tells Tina about his father who was brutally assaulted for having a relationship with a white woman. In addition, Ike is resentful that his first hit in '58, \"Rocket 88\", was credited to someone else. He has Tina make a promise that she will never leave him, and asks Tina to marry him. Tina agrees, despite being pregnant with Raymond's child. As they are about to leave, two white police officers intimidate them and Ike is forced to pay them to avoid harm.\nRaymond finds out about the engagement, and after warning Tina about Ike, he leaves. Rhonda Graam is introduced as the band's new manager, and Tina reveals she is pregnant with Raymond's child (\"Better Be Good to Me\"). As they continue touring, Tina becomes increasingly isolated from Ike as he begins taking drugs and sleeping with other women. She continues performing with Ike and his band, even while pregnant and eventually giving birth to two children, Craig and Ronnie, and still keeps performing despite Ike's infidelities, increasing violence, and demands of Tina's health (\"I Want to Take You Higher\"). The Ikettes leave the band because of Ike's behavior, and unsuccessfully try to convince Tina to leave as well. They introduce her to a Buddhist chant nam myoho renge kyo, to help give her strength. Rhonda admits to Tina she is only staying to help protect Tina and begs Tina to leave Ike, but she refuses because of her children.\nIke and Tina meet with Phil Spector, who offers them a recording deal. Ike is angered when Phil wants to record Tina as a solo artist. Phil guides Tina through a song he wrote for her, and Tina begins to find her \"voice\" (\"River Deep Mountain High\"). Despite the success of her new single, Ike is dismissive of Tina's ability as a solo artist. During an argument, Ike assaults her son, Craig. Tina threatens to leave Ike, but he apologizes and begs for her forgiveness (\"Be Tender with Me Baby\"). Tina overdoses and is sent to a hospital, but is forced to check out for a performance (\"Proud Mary\"). Zelma tells Tina that she must teach Ike a lesson.\nTina and Ike get into another violent fight, causing Tina to run away. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Tina - The Tina Turner Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-book-of-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Tina - The Tina Turner Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-leading-role-in-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "won"
+    recipient: "Adrienne Warren"
+    recipient_type: "person"
+    person_id: "1242"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-musical-04"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Daniel J. Watts"
+    recipient_type: "person"
+    person_id: "20953"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-musical-04"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Myra Lucretia Taylor"
+    recipient_type: "person"
+    person_id: "83135"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Mark Thompson and Jeff Sugg"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-costume-design-of-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Bruno Poet"
+    recipient_type: "person"
+    person_id: "13281"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Nevin Steinberg"
+    recipient_type: "person"
+    person_id: "84483"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Phyllida Lloyd"
+    recipient_type: "person"
+    person_id: "89994"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-choreography-02"
+    award: "tony"
+    year: 2020
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Anthony Van Laast"
+    recipient_type: "person"
+    person_id: "6275"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-orchestrations-02"
+    award: "tony"
+    year: 2020
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Ethan Popp"
+    recipient_type: "person"
+    person_id: "31920"
+    productions:
+      - "Tina - The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -661,7 +841,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -678,6 +858,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Tina: The Tina Turner Musical
@@ -805,7 +988,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 11 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Musical | Tina - The Tina Turner Musical | nominated |
+| 2020 | Best Book of a Musical | Tina - The Tina Turner Musical | nominated |
+| 2020 | Best Performance by an Actress in a Leading Role in a Musical | Adrienne Warren | won |
+| 2020 | Best Performance by an Actor in a Featured Role in a Musical | Daniel J. Watts | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Musical | Myra Lucretia Taylor | nominated |
+| 2020 | Best Scenic Design of a Musical | Mark Thompson and Jeff Sugg | nominated |
+| 2020 | Best Costume Design of a Musical | Mark Thompson | nominated |
+| 2020 | Best Lighting Design of a Musical | Bruno Poet | nominated |
+| 2020 | Best Sound Design of a Musical | Nevin Steinberg | nominated |
+| 2020 | Best Direction of a Musical | Phyllida Lloyd | nominated |
+| 2020 | Best Choreography | Anthony Van Laast | nominated |
+| 2020 | Best Orchestrations | Ethan Popp | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -829,7 +1029,7 @@ Tina and Ike get into another violent fight, causing Tina to run away. …
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -838,3 +1038,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tina (musical)](https://en.wikipedia.org/wiki/Tina_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

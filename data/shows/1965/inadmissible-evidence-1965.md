@@ -168,7 +168,37 @@ wikipedia:
   summary: "Inadmissible Evidence is a play written by John Osborne in 1964. It was film adapted in 1968."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actor-play-03"
+    award: "tony"
+    year: 1966
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Nicol Williamson"
+    recipient_type: "person"
+    person_id: "84746"
+    productions:
+      - "Inadmissible Evidence"
+    production_ids:
+      - "bway-321535"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-play-01"
+    award: "tony"
+    year: 1966
+    category: "Play"
+    result: "nominated"
+    recipient: "Inadmissible Evidence"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Inadmissible Evidence"
+    production_ids:
+      - "bway-321535"
+    note: "by John Osborne. Produced by the David Merrick Arts Foundation"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -184,7 +214,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -198,6 +228,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Inadmissible Evidence
@@ -296,7 +329,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actor (Play) | Nicol Williamson | nominated |
+| 1966 | Play | Inadmissible Evidence | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -314,7 +354,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -322,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inadmissible Evidence](https://en.wikipedia.org/wiki/Inadmissible_Evidence) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

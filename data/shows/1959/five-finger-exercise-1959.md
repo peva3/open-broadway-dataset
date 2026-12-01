@@ -122,7 +122,22 @@ wikipedia:
   summary: "Five Finger Exercise, produced in 1958, is the first play written by Peter Shaffer. It depicts a dysfunctional English family in which the father's philistinism is in conflict with the aesthetic sensibilities of the son and the aspirations of the snobbish mother. The position is complicated by the feelings of the mother and the son towards the daughter's young German tutor. The play was later adapted for the cinema under the same title and has been adapted for radio."
   plot: "The play is set in the Harrington family's weekend cottage in Suffolk. Stanley Harrington is a self-made and extremely prosperous manufacturer of furniture. He is wary of culture and cannot understand his son, who has just become an undergraduate at Cambridge. Both the father and son feel isolated and are unhappy. Clive recoils equally from the boorish attitude of his father and the suffocating excess of maternal love from his mother. Louise Harrington is a social and intellectual snob who dabbles in culture. Pamela is a fairly cheerful and relatively normal schoolgirl.\nWalter, Pamela's tutor, is the catalyst bringing the family's suppressed resentments to the surface, leading to frank exchanges and potential reconciliation. Louise blames Stanley for suppressing her creative aspirations;  Stanley pooh-poohs Clive's pursuit of a meaningful life beyond the family business; Pamela believes Clive is over-indulged; Clive feels unappreciated and misunderstood. Walter, who has fled from Nazi-sympathising parents, is grateful for the security and acceptance he has found with the Harringtons. By engaging with each family member, Walter helps them gain a perspective on the issues facing each of them, guiding them towards resolution. He exemplifies the qualities to which Clive aspires: independence, education, self-sufficiency, and artistic inclination, balanced by self-acceptance.\nTensions increase when Clive, envious of his mother's fondness for Walter (to whom he feels a half-suppressed gay attraction) mendaciously tells Stanley that Louise and Walter are having an affair. In fact Walter is seeking a mother-substitute rather than a lover, although Louise has other ideas. She turns against Walter and insists on his dismissal. His pleas to remain with the family are rebuffed.\nLouise discovers Clive's deceit and spurns his apology in a heated argument. In a dramatic climax Walter attempts suicide by gas inhalation in his bedroom. The family members rally to save him, recognising the profound impact he has had on their lives. They successfully revive him and the play concludes with Clive praying for courage for all of them."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actress-featured-role-play-04"
+    award: "tony"
+    year: 1960
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Juliet Mills"
+    recipient_type: "person"
+    person_id: "61279"
+    productions:
+      - "Five Finger Exercise"
+    production_ids:
+      - "bway-323002"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -137,7 +152,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -151,6 +166,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Five Finger Exercise
@@ -248,7 +266,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actress (Featured Role – Play) | Juliet Mills | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -268,7 +292,7 @@ Louise discovers Clive's deceit and spurns his apology in a heated argument. In 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -276,3 +300,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Five Finger Exercise (play)](https://en.wikipedia.org/wiki/Five_Finger_Exercise_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

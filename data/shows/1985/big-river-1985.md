@@ -931,7 +931,157 @@ wikipedia:
   summary: "Big River: The Adventures of Huckleberry Finn is a musical with music and lyrics by Roger Miller, and a book by William Hauptman.\nBased on Mark Twain's classic 1884 novel, Adventures of Huckleberry Finn, it features music in the bluegrass and country styles in keeping with the setting of the novel. The 1985 Broadway production ran for more than 1,000 performances and remained one of the few very successful American musicals in the mid-1980s among the emerging successes coming from Great Britain. Big River won seven Tony Awards, including Best Musical."
   plot: "In pre-Civil War Missouri, near St. Petersburg, the vagabond child Huckleberry Finn describes the events by which Tom Sawyer and he had discovered a fortune. Huck has been adopted by the Widow Douglas and her unmarried sister Miss Watson, and his guardians, Judge Thatcher, Huck's best friend Tom Sawyer, and practically the entire town informs Huck that he needs to learn to read and write and read the Bible if he ever hopes to go to Heaven (\"Do Ya Wanna Go To Heaven?\"). The only one who does not attempt to pass judgment on Huck is Miss Watson's slave, Jim, who predicts that he will lead a life of \"considerable trouble and considerable joy\". Exasperated with the constraints on his daily life, Huck escapes his bedtime and steals away to Tom Sawyer's \"hideout\", an old cave. In the cave, Tom, Huck, and a group of their friends plan to form a band of robbers who will rampage around the countryside (\"The Boys\").\nHuck, on his way home, thinks about the confines of his life and his wish that he will find meaning in his life (\"Waitin' For the Light To Shine\"). Huck returns home in the darkness to find his Pap, a violent drunk waiting for him, who drags him off to his cabin in the woods. In his drunkenness, Pap swings from tomfoolery to extreme violence as he rails against a government that would take his son (and his son's money) away from him (\"Guv'ment\"). Pap attempts to kill Huck, hallucinating that he is the Angel of Death, but passes out in an inebriated mess.  The next day, Pap goes off to trade and Huck takes the opportunity to escape. He kills a pig and scatters the blood and gore around the cabin to make it appear as if he hss been murdered. Huck reflects that this is just the sort of thing Tom Sawyer would do, and Tom appears to sing a vaudeville-style turn about the usefulness of hogs (\"Hand for the Hog\").\nHuck flees to the nearby Jackson's Island, where he, alone, asserts his self-assurance (\"I, Huckleberry, Me\"), but Huck is not alone; Miss Watson's slave, Jim, is there, as well. He has run away to avoid being sold down the river to New Orleans. Despite his unease with the concept of abolitionism, Huck offers to help Jim reach freedom in the North. A posse is after Jim; with only moments to spare, they find a raft and get it afloat in the mighty Mississippi River (\"Muddy Water\").\nJim and Huck travel only at night and do not get far from Jackson's Island before they are reminded of the seriousness of their actions; a boat carrying runaway slaves back to their masters passes them in the night (\"The Crossing\"). The days are long as the two forge their way up the river.  They pass a flooded house, and a dead man floating in the water that Jim will not let Huck look at. As they sing of the beauty of the river (\"River in the Rain\") in a fog, they sail past the mouth of the Ohio — their path to freedom. Soon after, they pick up two drifters who commandeer the small raft as they escape the latest mob on their tail. The con men claim to be a Duke and a King, the long-lost heirs to the Duchy of Bridgewater and the French throne. Huck is intrigued by the delinquent \"royals\". The King and the Duke commandeer the raft and plot to sell Jim back into slavery for their own profit, unbeknownst to Huck (\"When the Sun Goes Down in the South\").\n\nHuck, Jim, the Duke, and the King wash ashore in Bricktown, Arkansas, and attempt to fleece the rubes they find. The Duke and King come up with a scheme to make money (\"The Royal Nonesuch\"), tricking the townspeople. By the end of the evening, Huck can appreciate a new way of life — the three are now several hundred dollars richer. When he returns to the raft, Huck plays a horrible trick on Jim by assuming the guise of a slave hunter. Unamused, Jim rebukes Huck for the first time. After some thought, Huck realizes that Jim, though a slave, is still a human being and deserves an apology (\"Worlds Apart\").\nThe King and Duke reappear to dragoon Huck into their next escapade. While Jim is, again, left …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Ron Richardson"
+    recipient_type: "person"
+    person_id: "95680"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Daniel H. Jenkins"
+    recipient_type: "person"
+    person_id: "20937"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-book-musical-00"
+    award: "tony"
+    year: 1985
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Big River"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: "by William Hauptman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-costume-designer-01"
+    award: "tony"
+    year: 1985
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Patricia McGourty"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-director-musical-00"
+    award: "tony"
+    year: 1985
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-lighting-designer-00"
+    award: "tony"
+    year: 1985
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Richard Riddell"
+    recipient_type: "person"
+    person_id: "93084"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-musical-00"
+    award: "tony"
+    year: 1985
+    category: "Musical"
+    result: "won"
+    recipient: "Big River"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: "Produced by Rocco Landesman, Heidi Landesman, Rick Steiner, M. Anthony Fisher, and Dodger Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-original-musical-score-00"
+    award: "tony"
+    year: 1985
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Big River"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: "Music and lyrics by Roger Miller"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-scenic-designer-00"
+    award: "tony"
+    year: 1985
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Heidi Landesman"
+    recipient_type: "person"
+    person_id: "44929"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -944,7 +1094,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -961,6 +1111,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Big River
@@ -1125,7 +1278,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actor (Featured Role – Musical) | Ron Richardson | won |
+| 1985 | Actor (Featured Role – Musical) | René Auberjonois | nominated |
+| 1985 | Actor (Featured Role – Musical) | Daniel H. Jenkins | nominated |
+| 1985 | Book (Musical) | Big River | won |
+| 1985 | Costume Designer | Patricia McGourty | nominated |
+| 1985 | Director (Musical) | Des McAnuff | won |
+| 1985 | Lighting Designer | Richard Riddell | won |
+| 1985 | Musical | Big River | won |
+| 1985 | Original Musical Score | Big River | won |
+| 1985 | Scenic Designer | Heidi Landesman | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1147,7 +1315,7 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1156,3 +1324,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

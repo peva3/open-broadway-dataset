@@ -313,7 +313,157 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jefferson Mays"
+    recipient_type: "person"
+    person_id: "54255"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actor-musical-04"
+    award: "tony"
+    year: 2014
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Bryce Pinkham"
+    recipient_type: "person"
+    person_id: "13335"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lauren Worsham"
+    recipient_type: "person"
+    person_id: "65106"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-book-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Robert L. Freedman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-costume-design-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Linda Cho"
+    recipient_type: "person"
+    person_id: "67727"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-director-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Darko Tresnjak"
+    recipient_type: "person"
+    person_id: "21283"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Musical"
+    result: "won"
+    recipient: "A Gentleman's Guide to Love & Murder"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: "Producers: Joey Parnes, S.D. Wagner, John Johnson, 50 Church Street Productions, Joan Raffe & Jhett Tolentino, Jay Alix & Una Jackman, Catherine & Fred Adler, Rhoda Herrick, Kathleen K. Johnson, Megan Savage, ShadowCatcher Entertainment, Ron Simons, True Love Productions, Jamie deRoy, Four Ladies & One Gent, John Arthur Pinckard, Greg Nobile, Stewart Lane & Bonnie Comley, Exeter Capital/Ted Snowd…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-orchestrations-03"
+    award: "tony"
+    year: 2014
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-original-musical-score-02"
+    award: "tony"
+    year: 2014
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "A Gentleman's Guide to Love & Murder"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: "Music: Steven Lutvak Lyrics: Robert L. Freedman & Steven Lutvak"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Alexander Dodge"
+    recipient_type: "person"
+    person_id: "2608"
+    productions:
+      - "A Gentleman's Guide to Love & Murder"
+    production_ids:
+      - "bway-330765"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -329,7 +479,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -338,6 +488,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Gentleman's Guide to Love & Murder
@@ -482,7 +635,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Musical) | Jefferson Mays | nominated |
+| 2014 | Actor (Musical) | Bryce Pinkham | nominated |
+| 2014 | Actress (Featured Role – Musical) | Lauren Worsham | nominated |
+| 2014 | Book (Musical) | Robert L. Freedman | won |
+| 2014 | Costume Design (Musical) | Linda Cho | won |
+| 2014 | Director (Musical) | Darko Tresnjak | won |
+| 2014 | Musical | A Gentleman's Guide to Love & Murder | won |
+| 2014 | Orchestrations | Jonathan Tunick | nominated |
+| 2014 | Original Musical Score | A Gentleman's Guide to Love & Murder | nominated |
+| 2014 | Scenic Design (Musical) | Alexander Dodge | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -499,10 +667,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

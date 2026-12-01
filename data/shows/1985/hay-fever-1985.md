@@ -284,7 +284,37 @@ wikipedia:
   summary: "Hay Fever is a comic play written by Noël Coward in 1924. Its first production was in the West End in 1925 with Marie Tempest as Judith Bliss. A cross between high farce and a comedy of manners, the play is set in an English country house in the 1920s, and deals with the four eccentric members of the Bliss family and their outlandish behaviour when they each invite a guest to spend the weekend. The self-centred behaviour of the hosts finally drives their guests to flee while the Blisses are so engaged in a family row that they do not notice their guests' furtive departure.\nThe play's original production opened in London in 1925 and ran for 337 performances. Coward wrote the piece with Tempest in mind for the central role of Judith. In later productions the part has been played by such actresses as Constance Collier, Edith Evans, Constance Cummings, Rosemary Harris, Judi Dench, Geraldine McEwan and Felicity Kendal. Hay Fever has been continually revived in Britain, the US and elsewhere, and has been adapted frequently for radio and television."
   plot: "The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by the River Thames."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-actress-play-01"
+    award: "tony"
+    year: 1986
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Hay Fever"
+    production_ids:
+      - "bway-324350"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-revival-01"
+    award: "tony"
+    year: 1986
+    category: "Revival"
+    result: "nominated"
+    recipient: "Hay Fever"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hay Fever"
+    production_ids:
+      - "bway-324350"
+    note: "Produced by Roger Peters and MBS Co"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -297,7 +327,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -314,6 +344,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hay Fever
@@ -440,7 +473,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actress (Play) | Rosemary Harris | nominated |
+| 1986 | Revival | Hay Fever | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -456,7 +496,7 @@ The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by t
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -465,3 +505,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hay Fever (play)](https://en.wikipedia.org/wiki/Hay_Fever_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

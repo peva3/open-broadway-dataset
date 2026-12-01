@@ -998,7 +998,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actress-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Valisia LeKae"
+    recipient_type: "person"
+    person_id: "106651"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Charl Brown"
+    recipient_type: "person"
+    person_id: "15830"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-orchestrations-02"
+    award: "tony"
+    year: 2013
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Ethan Popp & Bryan Crook"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-sound-design-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1012,7 +1072,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1024,6 +1084,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Motown the Musical
@@ -1214,7 +1277,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actress (Musical) | Valisia LeKae | nominated |
+| 2013 | Actor (Featured Role – Musical) | Charl Brown | nominated |
+| 2013 | Orchestrations | Ethan Popp & Bryan Crook | nominated |
+| 2013 | Sound Design (Musical) | Peter Hylenski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1230,7 +1302,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -1238,3 +1310,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

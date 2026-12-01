@@ -306,7 +306,37 @@ wikipedia:
   summary: "The Marriage of Figaro (French: La Folle Journée, ou Le Mariage de Figaro (\"The Mad Day, or The Marriage of Figaro\")) is a comedy in five acts, written in 1778 by Pierre-Augustin de Beaumarchais.  This play is the second in the Figaro trilogy, preceded by The Barber of Seville and followed by The Guilty Mother.\nIn the first play, The Barber, the story begins with a simple love triangle in which a Spanish count has fallen in love with a girl called Rosine. He disguises himself to ensure that she will love him back for his character, not his wealth. But this is all foiled when Rosine's guardian, Doctor Bartholo, who wants her hand in marriage, confines her to the house. The Count runs into an ex-servant of his (now a barber), Figaro, and pressures him into setting up a meeting between the Count and Rosine. He succeeds and the lovers are married to end the first part of the trilogy.\nThe Marriage was written as a sequel to The Barber. In his preface to the play, Beaumarchais says that Louis François, Prince of Conti, had requested it. The play's denunciation of aristocratic privilege has been characterised as foreshadowing the French Revolution. The revolutionary leader Georges Danton …"
   plot: "The play is set at the castle of Aguas Frescas, three leagues from Seville."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-costume-designer-02"
+    award: "tony"
+    year: 1986
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Beni Montresor"
+    recipient_type: "person"
+    person_id: "9367"
+    productions:
+      - "The Marriage of Figaro"
+    production_ids:
+      - "bway-323859"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-scenic-designer-03"
+    award: "tony"
+    year: 1986
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Beni Montresor"
+    recipient_type: "person"
+    person_id: "9367"
+    productions:
+      - "The Marriage of Figaro"
+    production_ids:
+      - "bway-323859"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -319,7 +349,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -336,6 +366,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Marriage of Figaro
@@ -467,7 +500,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Costume Designer | Beni Montresor | nominated |
+| 1986 | Scenic Designer | Beni Montresor | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -483,7 +523,7 @@ The play is set at the castle of Aguas Frescas, three leagues from Seville.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -492,3 +532,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Marriage of Figaro (play)](https://en.wikipedia.org/wiki/The_Marriage_of_Figaro_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

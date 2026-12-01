@@ -337,7 +337,82 @@ wikipedia:
   summary: "The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its premiere on Broadway was at the Selwyn Theatre on 28 December 1927, where it ran for 345 performances to close in October 1928. It was included in Burns Mantle's The Best Plays of 1927–1928."
   plot: "The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman and Edna Ferber comedy."
   awards_text: "Awards\n1975 Drama Desk Award for Outstanding Revival of a Play\n2010 Nominated for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-2010-actress-play-04"
+    award: "tony"
+    year: 2010
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-actress-featured-role-play-02"
+    award: "tony"
+    year: 2010
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-costume-design-play-00"
+    award: "tony"
+    year: 2010
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-revival-play-02"
+    award: "tony"
+    year: 2010
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Royal Family"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: "Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-scenic-design-play-01"
+    award: "tony"
+    year: 2010
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -350,7 +425,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -367,6 +442,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Royal Family
@@ -508,7 +586,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Play) | Jan Maxwell | nominated |
+| 2010 | Actress (Featured Role – Play) | Rosemary Harris | nominated |
+| 2010 | Costume Design (Play) | Catherine Zuber | won |
+| 2010 | Revival (Play) | The Royal Family | nominated |
+| 2010 | Scenic Design (Play) | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -524,7 +612,7 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -533,3 +621,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -248,7 +248,52 @@ wikipedia:
   summary: "Stanley is a 1996 play written by English playwright Pam Gems. The play premiered at the Royal National Theatre's Cottesloe Theatre in London."
   plot: null
   awards_text: "Awards\n1996 Evening Standard Award for Best Play\n1997 Laurence Olivier Award for Best New Play\n1997 Laurence Olivier Award for Best Actor- Antony Sher\n1997 Laurence Olivier Award for Best Actress in a Supporting Role- Deborah Findlay\n1997 Laurence Olivier Award for Best Set Designer- Tim Hatley\nNominations\n1997 Tony Award for Best Play\n1997 Tony Award for Best Actor in a Play- Antony Sher\n1997 Tony Award for Best Direction of a Play- John Caird\n1997 Laurence Olivier Award for Best Actress in a Supporting Role- Anna Chancellor"
-awards: []
+awards:
+  - id: "tony-1997-actor-play-03"
+    award: "tony"
+    year: 1997
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Antony Sher"
+    recipient_type: "person"
+    person_id: "6394"
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-director-play-01"
+    award: "tony"
+    year: 1997
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "John Caird"
+    recipient_type: "person"
+    person_id: "57058"
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-play-02"
+    award: "tony"
+    year: 1997
+    category: "Play"
+    result: "nominated"
+    recipient: "Stanley"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: "by Pam Gems. Produced by Circle in the Square, Gregory Mosher, M. Edgar Rosenblum, The Royal National Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -262,7 +307,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -279,6 +324,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Stanley
@@ -402,7 +450,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actor (Play) | Antony Sher | nominated |
+| 1997 | Director (Play) | John Caird | nominated |
+| 1997 | Play | Stanley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -419,7 +475,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -428,3 +484,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stanley (play)](https://en.wikipedia.org/wiki/Stanley_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

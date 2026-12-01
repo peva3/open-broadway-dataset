@@ -154,7 +154,82 @@ wikipedia:
   summary: "The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anouilh."
   plot: "This bitter farce is set in 1910 France and focuses on General Léon Saint-Pé and his infatuation with Ghislaine, a woman with whom he danced at a garrison ball some 17 years earlier. Because of the General's commitment to his marriage, the couple's love remained unconsummated. Now faced by the reality of retirement with his hypochondriac wife, the General finds himself lost in fond memories of his old flirtation. When Ghislaine suddenly reappears, he is delighted — until he finds himself competing for her hand with a considerably younger suitor."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actor-play-04"
+    award: "tony"
+    year: 1957
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Ralph Richardson"
+    recipient_type: "person"
+    person_id: "91161"
+    productions:
+      - "The Waltz Of The Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actress-featured-role-play-03"
+    award: "tony"
+    year: 1957
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mildred Natwick"
+    recipient_type: "person"
+    person_id: "79839"
+    productions:
+      - "The Waltz Of The Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-director-play-or-musical-02"
+    award: "tony"
+    year: 1957
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Harold Clurman"
+    recipient_type: "person"
+    person_id: "43235"
+    productions:
+      - "The Waltz of the Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-play-03"
+    award: "tony"
+    year: 1957
+    category: "Play"
+    result: "nominated"
+    recipient: "The Waltz Of The Toreadors"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Waltz Of The Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: "by Jean Anouilh, translated by Lucienne Hill. Produced by The Producers Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-scenic-designer-02"
+    award: "tony"
+    year: 1957
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: "9169"
+    productions:
+      - "The Waltz Of The Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -169,7 +244,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -183,6 +258,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Waltz of the Toreadors
@@ -286,7 +364,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actor (Play) | Ralph Richardson | nominated |
+| 1957 | Actress (Featured Role – Play) | Mildred Natwick | nominated |
+| 1957 | Director [Play or Musical] | Harold Clurman | nominated |
+| 1957 | Play | The Waltz Of The Toreadors | nominated |
+| 1957 | Scenic Designer | Ben Edwards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -303,7 +391,7 @@ This bitter farce is set in 1910 France and focuses on General Léon Saint-Pé a
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -311,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

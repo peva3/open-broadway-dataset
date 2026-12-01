@@ -399,7 +399,52 @@ wikipedia:
   summary: "Ghost is a musical with book and lyrics by Bruce Joel Rubin and music and lyrics by Dave Stewart and Glen Ballard. Based on the hit 1990 romantic fantasy thriller film of the same name, it centres on lovers Sam and Molly, who are attacked as they are returning to their apartment. When Sam dies he becomes caught between the real world and the next. Molly is in danger and Sam cannot leave her. A medium, Oda Mae Brown, helps Sam to get in touch with Molly to warn her.\nThe musical had its world premiere at the Manchester Opera House in Manchester in March 2011. Ghost then began its West End premiere in summer 2011, opening on 19 July. A Broadway transfer opened in April 2012. It toured the UK in 2013, after the London production closed in October 2012."
   plot: "Sam Wheat and his long-time girlfriend, Molly Jensen, move into a loft apartment in Brooklyn together (\"Here Right Now\"). Sam is a banker and Molly a sculptor. Their friend Carl Bruner, one of Sam's co-workers, comes to help them settle in. The three of them are a tight-knit group. Although Sam and Molly are very much in love, Sam shies away from the word \"love\", which makes Molly visibly uncomfortable. She starts to address it, but soon stops herself. Sam distracts her with a rendition of \"Unchained Melody\", leaving her insecurities temporarily forgotten.\nAt work, Sam notices discrepancies with several accounts and is unwilling to let them go, even though he has a date with Molly that evening (\"More\"). He confides in Carl this discovery, who agrees to keep the findings a secret and also promises to investigate himself, so Sam can keep his date. Sam meets up with Molly, who confesses that she wants to marry him. Sam is taken aback and Molly asks why he never says that he loves her (\"Three Little Words\"); he assures Molly that while he may not say it in his words, he prefers to tell her in his actions. Molly tells him that she'd still like to hear it every now and again, but his reply reassures her nonetheless. After dinner, they're approached by an armed man that tries to steal Sam's wallet. Sam fights back instead of surrendering, and the two struggle for the gun. It goes off and Sam is fatally shot, leaving Molly to cry out for help. Sam dies. However, instead of following the light, Sam becomes a ghost and stays behind with Molly, invisible to her. He follows her to the hospital, and another ghost explains what he's become (\"Ball of Wax\"). A trapped Sam struggles to reach out to Molly (\"I Can't Breathe\").\nBack at the apartment, Carl helps Molly clear out some of Sam's old things. She and Sam both struggle to let go of the lives they led. Later when Molly is alone upstairs, Sam's killer sneaks in and begins to rob her. Sam, worried that his killer will hurt her, manages to spook the man and he flees. Needing to know who this man is, Sam pushes himself through the front door with great effort, and follows the man all the way back to his apartment. He finds out that the man's name is Willie Lopez, and that he'll eventually return to Molly's apartment, as he couldn't find what he was looking for. Desperate, Sam then seeks out a psychic, Oda Mae Brown, who seems to be a total fraud (\"Are You a Believer?\"). By some miracle, she actually hears Sam. He convinces her to go talk to Molly on his behalf - by singing '10,000 Bottles of Beer on the Wall' obnoxiously. In the meantime, Molly is grieving (\"With You\"). She gets a visit from Oda Mae, but Molly is hesitant to believe her. Sam then had Oda Mae starts parroting things that only Sam would know. Molly comes around, and agrees to listen. Through Oda Mae, Sam tells Molly that he was set up and murdered, urging her that she needs to go to the police. Oda Mae bails as soon as she hears the stakes of the situation. Molly goes to Carl, who tells her that it's crazy, but promises to check it out. She goes to the police, while Carl goes straight to Willie's place. There, Sam discovers the truth: Carl has been embezzling money through the accounts Sam noticed the discrepancies in, and that Carl hired Willie to rob him, which led to his murder. As Molly swears to suspend all disbelief, a drunken Carl wanders the streets trying to convince himself Sam's murder was not his fault (\"Suspend My Disbelief/I Had a Life\").\n\nAt the police station, Molly discovers Oda Mae has an extensive criminal record. Shaken and believing the psychic is a fraud, she loses hope and leaves, much to Sam's dismay (\"Rain/Hold On\"). At their apartment, Molly, in her anger, sits down to do some pottery and turns on the radio. Static is heard and Molly changes the station, but as she turns the dial, \"Unchained Melody\" suddenly plays. In shock, Molly quickly turns off the radio, but after a moment, she turns it back on …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Da'Vine Joy Randolph"
+    recipient_type: "person"
+    person_id: "20408"
+    productions:
+      - "Ghost the Musical"
+    production_ids:
+      - "bway-330044"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-lighting-design-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Hugh Vanstone"
+    recipient_type: "person"
+    person_id: "47745"
+    productions:
+      - "Ghost the Musical"
+    production_ids:
+      - "bway-330044"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-scenic-design-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Rob Howell and Jon Driscoll"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ghost the Musical"
+    production_ids:
+      - "bway-330044"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -413,7 +458,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -430,6 +475,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ghost the Musical
@@ -560,7 +608,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Featured Role – Musical) | Da'Vine Joy Randolph | nominated |
+| 2012 | Lighting Design (Musical) | Hugh Vanstone | nominated |
+| 2012 | Scenic Design (Musical) | Rob Howell and Jon Driscoll | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -581,7 +637,7 @@ At the police station, Molly discovers Oda Mae has an extensive criminal record.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -590,3 +646,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghost (musical)](https://en.wikipedia.org/wiki/Ghost_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -520,7 +520,157 @@ wikipedia:
   summary: "Grey Gardens is a musical with book by Doug Wright, music by Scott Frankel, and lyrics by Michael Korie, produced in 2006 and based on the 1975 documentary of the same title about the lives of Edith Ewing Bouvier Beale (\"Big Edie\") and her daughter Edith Bouvier Beale (\"Little Edie\") by Albert and David Maysles. The Beales were Jacqueline Kennedy's aunt and cousin, respectively.  Set at Grey Gardens, the Bouviers' mansion in East Hampton, New York, the musical tracks the progression of the two women's lives from their original status as rich and socially polished aristocrats to their eventual largely isolated existence in a home overrun by cats and cited for repeated health code violations. However, its more central purpose is to untangle the complicated dynamics of their dysfunctional mother/daughter relationship."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actress-musical-00"
+    award: "tony"
+    year: 2007
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Mary Louise Wilson"
+    recipient_type: "person"
+    person_id: "76021"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-book-musical-02"
+    award: "tony"
+    year: 2007
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Doug Wright"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-costume-design-musical-00"
+    award: "tony"
+    year: 2007
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-director-musical-03"
+    award: "tony"
+    year: 2007
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Greif"
+    recipient_type: "person"
+    person_id: "78731"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-lighting-design-musical-03"
+    award: "tony"
+    year: 2007
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-musical-02"
+    award: "tony"
+    year: 2007
+    category: "Musical"
+    result: "nominated"
+    recipient: "Grey Gardens"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: "Producers: East of Doheny, Staunch Entertainment, Randall Wreghitt/Mort Swinsky, Michael Alden, Edwin W. Schloss, Playwrights Horizons"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-orchestrations-01"
+    award: "tony"
+    year: 2007
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-original-musical-score-02"
+    award: "tony"
+    year: 2007
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Grey Gardens"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: "Music: Scott Frankel Lyrics: Michael Korie"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-scenic-design-musical-03"
+    award: "tony"
+    year: 2007
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Allen Moyer"
+    recipient_type: "person"
+    person_id: "3796"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -533,7 +683,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -550,6 +700,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Grey Gardens
@@ -705,7 +858,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actress (Musical) | Christine Ebersole | won |
+| 2007 | Actress (Featured Role – Musical) | Mary Louise Wilson | won |
+| 2007 | Book (Musical) | Doug Wright | nominated |
+| 2007 | Costume Design (Musical) | William Ivey Long | won |
+| 2007 | Director (Musical) | Michael Greif | nominated |
+| 2007 | Lighting Design (Musical) | Peter Kaczorowski | nominated |
+| 2007 | Musical | Grey Gardens | nominated |
+| 2007 | Orchestrations | Bruce Coughlin | nominated |
+| 2007 | Original Musical Score | Grey Gardens | nominated |
+| 2007 | Scenic Design (Musical) | Allen Moyer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -721,7 +889,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -730,3 +898,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grey Gardens (musical)](https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

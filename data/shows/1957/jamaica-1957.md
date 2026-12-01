@@ -436,7 +436,126 @@ wikipedia:
   summary: "Jamaica is a musical with a book by Yip Harburg and Fred Saidy, lyrics by Harburg, and music by Harold Arlen. It is set on a small island off the coast of Jamaica, and tells about a simple island community fighting to avoid being overrun by American commercialism.\nArlen's music parodies the popular form of Calypso, which was in vogue in the 1950s, largely as a result of the popularity of Harry Belafonte, for whom the musical originally was written. Belafonte withdrew from the production due to illness, and the musical was tailored around the talents of Lena Horne.  Harburg was blacklisted in Hollywood at the time of the writing of the musical, and the satire is unusually pointed. Many of the topics raised in the songs, including evolution, nuclear energy, and consumerism, remain topical today."
   plot: "Savannah, a beautiful island girl, longs to escape to New York City to live a life of modern conveniences. She is tempted to accept the marriage proposal of a New York businessman visiting the island. However, when Koli, an impoverished fisherman, saves her younger brother's life during a hurricane, she opts to remain with him."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actor-musical-01"
+    award: "tony"
+    year: 1958
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Ricardo Montalban"
+    recipient_type: "person"
+    person_id: "92420"
+    productions:
+      - "Jamaica"
+    production_ids:
+      - "bway-5292"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-musical-02"
+    award: "tony"
+    year: 1958
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Lena Horne"
+    recipient_type: "person"
+    person_id: "65943"
+    productions:
+      - "Jamaica"
+    production_ids:
+      - "bway-5292"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1958
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ossie Davis"
+    recipient_type: "person"
+    person_id: "86291"
+    productions:
+      - "Jamaica"
+    production_ids:
+      - "bway-5292"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-featured-role-musical-04"
+    award: "tony"
+    year: 1958
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Josephine Premice"
+    recipient_type: "person"
+    person_id: "60247"
+    productions:
+      - "Jamaica"
+    production_ids:
+      - "bway-5292"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-costume-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Miles White"
+    recipient_type: "person"
+    person_id: "79944"
+    productions:
+      - "Jamaica"
+      - "Time Remembered"
+      - "Oh, Captain!"
+    production_ids:
+      - "bway-5292"
+      - "bway-322949"
+      - "bway-6327"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-musical-04"
+    award: "tony"
+    year: 1958
+    category: "Musical"
+    result: "nominated"
+    recipient: "Jamaica"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jamaica"
+    production_ids:
+      - "bway-5292"
+    note: "Book by E. Y. Harburg and Fred Saidy, music by Harold Arlen, lyrics by E. Y. Harburg. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-scenic-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Brigadoon"
+      - "Carousel"
+      - "Jamaica"
+      - "Nude with Violin"
+      - "Time Remembered"
+      - "West Side Story"
+    production_ids:
+      - "bway-3690"
+      - "bway-3874"
+      - "bway-5292"
+      - "bway-322950"
+      - "bway-322949"
+      - "bway-7785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -451,7 +570,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -465,6 +584,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jamaica
@@ -615,7 +737,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actor (Musical) | Ricardo Montalban | nominated |
+| 1958 | Actress (Musical) | Lena Horne | nominated |
+| 1958 | Actor (Featured Role – Musical) | Ossie Davis | nominated |
+| 1958 | Actress (Featured Role – Musical) | Josephine Premice | nominated |
+| 1958 | Costume Designer | Miles White | nominated |
+| 1958 | Musical | Jamaica | nominated |
+| 1958 | Scenic Designer | Oliver Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -632,7 +766,7 @@ Savannah, a beautiful island girl, longs to escape to New York City to live a li
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -640,3 +774,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jamaica (musical)](https://en.wikipedia.org/wiki/Jamaica_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

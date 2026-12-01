@@ -178,7 +178,37 @@ wikipedia:
   summary: "Don't Dress for Dinner is an adaptation of a two-act play titled Pyjama Pour Six by French playwright Marc Camoletti, who wrote Boeing-Boeing. It ran in London for six years and opened on Broadway in 2012."
   plot: "Act 1\nIn a renovated French farmhouse about a two-hour drive from Paris, Bernard is hoping to send his wife, Jacqueline, to her mother's for the weekend, in hopes he can romance his mistress, Suzanne, a Parisian model.  Bernard has hired a Cordon Bleu cook, Suzette, and as an alibi invited his friend Robert to dinner.\nWhile Bernard is upstairs, the telephone rings. Jacqueline answers; it's the Bon Appetit catering agency confirming Suzette is on her way, which alerts her that something is up. Then Robert calls and Jacqueline again answers. He tells Jacqueline he is spending the weekend, a fact unknown to her. As Robert and Jacqueline talk on the phone, it becomes obvious that they are having an affair.\n\nJacqueline tells Bernard her mother has the flu and that she has cancelled their visit. Bernard panics, and when Robert arrives, he tells his friend about his affair with Suzanne. Since Suzanne is arriving at any minute, Bernard commands Robert against his will to tell Jacqueline that \"Suzy\" is his girlfriend.\nWhile Bernard and Jacqueline are out buying groceries, Suzy arrives but it is Suzette, the caterer, not Suzanne, the mistress. Robert doesn't realize, and introduces Suzette as his girlfriend when Bernard and Jacqueline return. Bernard is furious because of the mix-up, and Jacqueline feels betrayed because she thought she was Robert's only mistress.\nBernard and Robert secretly talk to Suzette, and for extra money she agrees to play Robert's mistress. Finally, Suzanne arrives and although alerted to and outraged at the fact that she now has to act as the cook, decides she has no option but to play her part in the deception. When Jacqueline eventually confronts Robert about Suzette, he avoids disaster by telling Jacqueline that Suzette is really his niece.\n\nAct 2\nRobert and Suzette are dancing drunkenly in and out of the room. When they have gone Jacqueline voices her frustration at Bernard's affair, which she discovered because of a note signed 'Suzy' and a receipt for a Chanel coat in Bernard's jacket pocket.  The coat was a gift for Bernard's mistress. Since the coat was passed off as Suzette's, Jacqueline is sure Bernard's affair is with Suzette.\nSuzanne thinks so as well; she and Jacqueline exact revenge on Robert and Suzette by pouring ice on them. Suzanne was satisfied but Jacqueline sprays Bernard with a soda siphon. More hijinks are brought out and confusion about Suzette being Robert's niece is brought to light.\nSuzette tells Bernard and Robert that she has a husband, George, who will kill anyone she is seen even suggesting an affair. Jacqueline comes downstairs in a negligee and tells Bernard about her affair. Bernard is mad and threatens to kill the adulterer. Jacqueline discloses Robert's name and all is set for hell when George, Suzette's husband, walks in. George is told to believe Suzette is at another house and that Suzanne is his wife, until Suzette comes out to greet him. After questioning George believes the evening was a game called \"Happy Families\" and they depart.\nAfter Bernard and Jacqueline go to bed, Suzanne visits Robert's bedroom, claims they should share it and that he deserves a reward for buying her a new Chanel coat (because Suzette took the old one)."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actress-featured-role-play-02"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Spencer Kayden"
+    recipient_type: "person"
+    person_id: "100682"
+    productions:
+      - "Don't Dress for Dinner"
+    production_ids:
+      - "bway-330126"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-costume-design-play-01"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Don't Dress for Dinner"
+    production_ids:
+      - "bway-330126"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -191,7 +221,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +238,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Don't Dress for Dinner
@@ -310,7 +343,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Featured Role – Play) | Spencer Kayden | nominated |
+| 2012 | Costume Design (Play) | William Ivey Long | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -338,7 +378,7 @@ After Bernard and Jacqueline go to bed, Suzanne visits Robert's bedroom, claims 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -347,3 +387,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Dress for Dinner](https://en.wikipedia.org/wiki/Don%27t_Dress_for_Dinner) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -176,7 +176,37 @@ wikipedia:
   summary: "The Lady from Dubuque is a play by Edward Albee, which premiered on Broadway in 1980 for a brief run. The play ran in London in 2007."
   plot: "The play's first act finds three young couples (Sam + Jo hosting Fred + Carol and Lucinda + Edgar) engaging in party games like Twenty Questions.  Jo's angry bitterness becomes apparent earlier than its source, which is the terminal disease that tortures her and will soon claim her life.  At the end of the act, after the mounting tension drives the guests to leave, Sam carries Jo up to bed.  Suddenly, a fourth couple appears from the wings: a glamorous older woman (Elizabeth) and her black companion (Oscar).  She asks the audience, \"Are we in time?  Is this the place?\" and answers her own questions: \"Yes, we are in time.  This is the place.\"  The curtain falls.\nIn Act One, the recurrent theme of the game was \"Who are you?\"  Now that question becomes more serious, as Sam, shocked by the appearance of these strangers in his house, repeatedly demands that Elizabeth reveal her identity.  She eventually insists that she is Jo's mother, come from Dubuque, Iowa \"for her daughter's dying\".  However, Sam knows Jo's mother as a small, balding woman with pink hair, who lives in New Jersey and is estranged from Jo, and Elizabeth is clearly not she.  Unfortunately for Sam, who vigorously protests the veracity of Elizabeth's claims, Jo runs into Elizabeth's arms and never questions her appearance or identity. Whoever she and Oscar may—or may not—be, they clearly represent the coming of Death, something familiar and unknown. At the end of the play, Oscar carries the dying Jo upstairs one last time. As the devastated Sam demands once more to learn Elizabeth's true identity, she ends the play with this line: \"Why, I'm the lady from Dubuque. I thought you knew. [to the audience] I thought he knew.\"\nElizabeth's curtain lines, quoted above, typify the Pirandellian style of the play's dialogue, in which characters frequently make comments directly to the audience (the first occurs very early, when Jo, observing the Twenty Questions game in progress, looks out at the audience and asks, \"Don't you hate party games?\").  These lines, reflected in the play's name, are a joke on the 1925 stereotyping editorial statement, \"[the New Yorker magazine] is not edited for the old lady in Dubuque.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1980-actor-featured-role-play-03"
+    award: "tony"
+    year: 1980
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Earle Hyman"
+    recipient_type: "person"
+    person_id: "26475"
+    productions:
+      - "The Lady from Dubuque"
+    production_ids:
+      - "bway-323416"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-actress-featured-role-play-01"
+    award: "tony"
+    year: 1980
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Maureen Anderman"
+    recipient_type: "person"
+    person_id: "77056"
+    productions:
+      - "The Lady from Dubuque"
+    production_ids:
+      - "bway-323416"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -191,7 +221,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -205,6 +235,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Lady from Dubuque
@@ -311,7 +344,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actor (Featured Role – Play) | Earle Hyman | nominated |
+| 1980 | Actress (Featured Role – Play) | Maureen Anderman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -330,7 +370,7 @@ Elizabeth's curtain lines, quoted above, typify the Pirandellian style of the pl
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -338,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady from Dubuque](https://en.wikipedia.org/wiki/The_Lady_from_Dubuque) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

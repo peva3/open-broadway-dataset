@@ -201,7 +201,30 @@ wikipedia:
   summary: "Summer and Smoke is a two-part, thirteen-scene play by Tennessee Williams, completed in 1948. He began working on the play in 1945 as Chart of Anatomy, derived from his short stories \"Oriflamme\" and \"Yellow Bird\", the latter still a work-in-progress. The phrase \"summer and smoke\" probably comes from the Hart Crane poem \"Emblems of Conduct\" in the 1926 collection White Buildings. After a disappointing Broadway run in 1948, the play was a hit Off-Broadway in 1952. Williams continued to revise Summer and Smoke in the 1950s, and in 1964 he rewrote the play as The Eccentricities of a Nightingale."
   plot: "Summer and Smoke is set in Glorious Hill, Mississippi, from the \"turn of the century through 1916\", and centers on Alma Winemiller, a highly strung, unmarried minister's daughter, and the spiritual romance that nearly blossoms between her and John Buchanan Jr., a  young doctor who grew up next door. She, ineffably refined, identifies with the Gothic cathedral, \"reaching up to something beyond attainment\"; her name, as Williams makes clear during the play, means \"soul\" in Spanish; by contrast Buchanan, a doctor and sensualist, defies her with the soulless anatomy chart.\nBy the play's end, Buchanan and Alma have traded places philosophically. She has been transformed. She throws herself at him, saying \"she doesn't exist any more, she died last summer — suffocated in smoke from something on fire inside her\". But he has changed, he is engaged to marry a respectable, younger girl, and as he tries to convince Alma that their relationship was indeed a \"spiritual bond\", she realizes that it is too late to rescue it. In the final scene, Alma accosts a young traveling salesman in the park and follows him to enjoy the entertainment at Moon Lake Casino."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1949-scenic-designer-00"
+    award: "tony"
+    year: 1949
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Sleepy Hollow"
+      - "Summer and Smoke"
+      - "Anne of the Thousand Days"
+      - "Death of a Salesman"
+      - "South Pacific"
+    production_ids:
+      - "bway-321041"
+      - "bway-322740"
+      - "bway-311718"
+      - "bway-322755"
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -216,7 +239,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -230,6 +253,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Summer and Smoke
@@ -337,7 +363,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Scenic Designer | Jo Mielziner | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -355,7 +387,7 @@ By the play's end, Buchanan and Alma have traded places philosophically. She has
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -363,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Summer and Smoke](https://en.wikipedia.org/wiki/Summer_and_Smoke) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -377,7 +377,97 @@ wikipedia:
   summary: "The Beauty Queen of Leenane is a 1996 dramatic play by Martin McDonagh which was premiered by the Druid Theatre Company in Galway, Ireland. It also enjoyed successful runs at London's West End, Broadway and Off-Broadway.\nThe original London production was nominated for Best New Play at the 1997 Laurence Olivier Awards, and the 1998 Broadway production was nominated for six Tony Awards, winning four, for Best Leading Actress in a Play (Marie Mullen), Best Featured Actor in a Play (Tom Murphy), Best Featured Actress in a Play (Anna Manahan), and Best Direction of a Play (Garry Hynes)."
   plot: null
   awards_text: "Best New Play (nomination)\n\nBest Play (nomination)\nBest Leading Actress in a Play – Marie Mullen (winner)\nBest Featured Actor in a Play – Tom Murphy (winner)\nBest Featured Actor in a Play – Brían F. O'Byrne (nomination)\nBest Featured Actress in a Play – Anna Manahan (winner)\nBest Direction of a Play – Garry Hynes (winner)\n\nOutstanding Play (winner)\nOutstanding Actress in a Play – Marie Mullen (nomination)\n\n1998 Drama League Award for Best Play (winner)\n1998 Lucille Lortel Award for Outstanding Play (winner)\n1998 Lucille Lortel Award for Outstanding Director (winner)\n1998 Outer Critics Circle Award Best Broadway Play (winner)\n1998 Drama Critics Circle Award (nomination)"
-awards: []
+awards:
+  - id: "tony-1998-actress-play-00"
+    award: "tony"
+    year: 1998
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Marie Mullen"
+    recipient_type: "person"
+    person_id: "73618"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actor-featured-role-play-00"
+    award: "tony"
+    year: 1998
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Tom Murphy"
+    recipient_type: "person"
+    person_id: "105528"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actor-featured-role-play-01"
+    award: "tony"
+    year: 1998
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: "12850"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actress-featured-role-play-00"
+    award: "tony"
+    year: 1998
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Anna Manahan"
+    recipient_type: "person"
+    person_id: "5623"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-director-play-00"
+    award: "tony"
+    year: 1998
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Garry Hynes"
+    recipient_type: "person"
+    person_id: "37653"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-play-03"
+    award: "tony"
+    year: 1998
+    category: "Play"
+    result: "nominated"
+    recipient: "The Beauty Queen of Leenane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: "by Martin McDonagh. Produced by Atlantic Theater Company, Randall Wreghitt, Chase Mishkin, Steven M. Levy, Leonard Soloway, Julian Schlossberg, Norma Langworthy, The Druid Theatre Company/Royal Court Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -391,7 +481,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -408,6 +498,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Beauty Queen of Leenane
@@ -525,7 +618,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actress (Play) | Marie Mullen | won |
+| 1998 | Actor (Featured Role – Play) | Tom Murphy | won |
+| 1998 | Actor (Featured Role – Play) | Brían F. O'Byrne | nominated |
+| 1998 | Actress (Featured Role – Play) | Anna Manahan | won |
+| 1998 | Director (Play) | Garry Hynes | won |
+| 1998 | Play | The Beauty Queen of Leenane | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -542,7 +646,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -551,3 +655,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beauty Queen of Leenane](https://en.wikipedia.org/wiki/The_Beauty_Queen_of_Leenane) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

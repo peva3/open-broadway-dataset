@@ -151,7 +151,82 @@ wikipedia:
   summary: "The Shadow Box is a play written by actor Michael Cristofer. The play made its Broadway debut on March 31, 1977. It is the winner of the 1977 Pulitzer Prize for Drama and Tony Award for Best Play. The play was made into a telefilm, directed by Paul Newman in 1980."
   plot: "The play takes place over 24 hours in three separate cottages on the grounds of a large hospital in the United States. Within the three cabins are three patients: Joe, Brian and Felicity, who are to live with their respective families as they have reached the end of their treatment. They have agreed to be part of a psychological program where they live within the hospital grounds and have interviews with a psychiatrist.\n\nAct One\nIt is morning, and Joe is sitting in the interview area talking to the interviewer. We are introduced to the idea that he is dying and that his family is about to arrive, whom he hasn’t seen for most of his treatment. The interviewer acts as a tool for each of the patients and their families to relay their feelings about their situation; the characters speak bluntly to the interviewer. Each of the families is introduced in this section of the play. When Joe’s wife Maggie and son Steve arrive, it quickly becomes apparent that Maggie is avoiding dealing with the prospect of her future without Joe. She refuses to enter their cabin, and Steve has no idea of his father’s impending death.\nBrian takes an aloof approach to his illness; he wants to live each day until the last. Rather than skirt the issues, he confronts them with a dark humor. His young gay lover Mark is with him at the camp. Beverly, Brian's \"trashy but devoted ex-wife,\" arrives.\nThe third family is Felicity and her daughter Agnes. Felicity is \"an old woman who drifts between senility and combative lucidness.\" Her daughter Agnes is \"a mousy, browbeaten spinster who tries to keep her mother happy with fictional letters from a daughter who in fact is long dead.\"\nIt is a normal day for each of these characters; getting to learn their individuality is the heart of the play. The act flows between the serious and the humorous. The first act reveals that each of the three characters is radically different. They are connected by their futures, whether they are terminal or not. As the act ends, Joe and Maggie are beginning to talk, Agnes is struggling to connect to her mother, and Brian and Beverly are dancing.\n\nAct Two\nIt is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian and Beverly are reminiscing, Mark is becoming frustrated by his lover's jollity, and Agnes is beginning to talk to the interviewer. As the act continues, cracks are shown in Brian’s brutal forthrightness about his illness and Mark's feelings about his impending death. Beverly provides some raw insight within her seemingly scattered exterior. Joe and Maggie continue to struggle to have a deeper conversation about their future. Agnes reveals a secret about her sister Claire. We learn that she died some years ago in an accident in Louisiana. Over the past two years, Agnes has been writing letters to her mother from her sister, and the interviewer presents her with some hard questions. More is learned about the characters' lives before they became ill, material that makes their current situation more poignant. By the end of the act, no moral conclusions have been drawn, no one has died, and no one is going to live forever. The audience thinks not about each person's impending death but what to do with this \"moment\" that each has to live."
   awards_text: "Source: PlaybillVault\n\nAwards\n1977 Tony Award for Best Play\n1977 Tony Award Direction of a Play (Gordon Davidson)\n1977 Pulitzer Prize for Drama\n1977 Clarence Derwent Award, Most Promising Female Performer (Rose Gregorio)\nNominations\n1977 Drama Desk Award for Outstanding New American Play\n1977 Drama Desk Award, Outstanding Featured Actress in a Play (Rose Gregorio, Joyce Ebert)\n1977 Tony Award, Featured Actor in a Play (Laurence Luckinbill)\n1977 Tony Award, Featured Actress in a Play (Rose Gregorio, Patricia Elliot)"
-awards: []
+awards:
+  - id: "tony-1977-actor-featured-role-play-03"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Laurence Luckinbill"
+    recipient_type: "person"
+    person_id: "65130"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-featured-role-play-01"
+    award: "tony"
+    year: 1977
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Patricia Elliott"
+    recipient_type: "person"
+    person_id: "86973"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-featured-role-play-02"
+    award: "tony"
+    year: 1977
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Rose Gregorio"
+    recipient_type: "person"
+    person_id: "96120"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-director-play-00"
+    award: "tony"
+    year: 1977
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Gordon Davidson"
+    recipient_type: "person"
+    person_id: "41263"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-play-00"
+    award: "tony"
+    year: 1977
+    category: "Play"
+    result: "won"
+    recipient: "The Shadow Box"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: "by Michael Cristofer. Produced by Allan Francis, Ken Marsolais, Lester Osterman, and Leonard Soloway"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -166,7 +241,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -180,6 +255,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Shadow Box
@@ -279,7 +357,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Featured Role – Play) | Laurence Luckinbill | nominated |
+| 1977 | Actress (Featured Role – Play) | Patricia Elliott | nominated |
+| 1977 | Actress (Featured Role – Play) | Rose Gregorio | nominated |
+| 1977 | Director (Play) | Gordon Davidson | won |
+| 1977 | Play | The Shadow Box | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -305,7 +393,7 @@ It is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -313,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shadow Box](https://en.wikipedia.org/wiki/The_Shadow_Box) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

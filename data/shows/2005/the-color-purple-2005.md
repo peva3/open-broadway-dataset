@@ -1067,7 +1067,172 @@ wikipedia:
   summary: "The Color Purple is a musical with music and lyrics by Brenda Russell, Allee Willis, and Stephen Bray, and book by Marsha Norman. Based on the 1982 novel The Color Purple by Alice Walker and its 1985 film adaptation, the musical follows the journey of Celie, an African American woman in the American South from the early to mid-20th century.\nThe original Broadway production ran from 2005 to 2008, earning eleven Tony Award nominations in 2006. An enthusiastically acclaimed Broadway revival opened in late 2015 and ran through early 2017, winning two 2016 Tony Awards—including Best Revival of a Musical.\nA film adaptation of the musical was released on December 25, 2023."
   plot: "On a Sunday morning in 1909, fourteen-year-old Celie – who has had one child by her father Alphonso and is now pregnant with her second – plays a clapping game with her younger sister Nettie (\"Huckleberry Pie\"). While attending services with the other members of their rural Georgia community, Celie goes into labor and is dragged out of the church as the congregation quietly looks on (\"Mysterious Ways\"). After Celie gives birth to a son, her father takes the child away and bluntly tells her he is going to get rid of it like the last one. Celie quietly says goodbye to her newborn and asks God for a sign (\"Somebody Gonna Love You\").\nFour years later, local farmer and widower Albert \"Mister\" Johnson approaches Alphonso and asks permission to marry one of his daughters. Alphonso agrees, offering him Celie, instead of Nettie, and throwing a cow into the bargain. Although the girls promise never to be separated, Celie goes with Mister to save Nettie's dreams of becoming a teacher (\"Our Prayer\"). The local Church Ladies cluck their approval (\"That Fine Mister\") while Mister's field hands introduce Celie to a life of hard work (\"Big Dog\").\nOne day, Nettie arrives, explaining that she is tired of Alphonso's lecherous attentions and asking if she can stay. Mister agrees, but later attacks Nettie while she is walking to school. She fights back, prompting Mister to kick her out (\"Mister / Nettie\"). Celie protests, but Mister swears they will never see each other again. As she leaves Mister's property, Nettie promises to write to Celie. But when she goes to the mailbox the next day, Mister slams the mailbox shut, threatening to kill her if he ever sees her touch it (\"Lily of the Field\").\nIn 1920, Mister's son Harpo brings home Sofia, a strong-willed woman whom he later marries (\"Dear God - Sofia\"). When he complains that he is tired of Sofia bossing him around, Mister and Celie tell him the only way to get her to listen is to beat her. Harpo attempts to do so but ends up being beaten by Sofia (\"A Tree Named Sofia\"). After confronting Celie, Sofia learns the extent of Mister's cruelty and tells Celie to stand up for herself before leaving home to spend time with her sisters (\"Hell No!\").\nHarpo decides to turn his house into a juke joint and engages in an affair with a waitress named Squeak, who moves in with him (\"Brown Betty\"). Sometime later, the community prepares for the arrival of jazz singer Shug Avery, who is revealed to be Mister's longtime lover (\"Shug Avery Comin' to Town\"). But when Shug arrives with her band, she is in such bad shape that Celie nurses her back to health despite local disapproval (\"All We've Got to Say\").\nWhile tailoring a dress for Shug's debut, Celie experiences feelings of warmth and tenderness for the first time (\"Dear God - Shug\"). Shug, meanwhile, learns more about Celie's relationship with Mister and encourages her to find her inner strength (\"Too Beautiful for Words\"').\nThat night, at Harpo's Juke Joint, Shug brings down the house with a raucous blues number (\"Push Da Button\"). Sofia arrives with her new boyfriend Buster and dances with Harpo, prompting Squeak to pick a fight with her (\"Uh-Oh!\"). The fight eventually escalates into a bar brawl, prompting Shug and Celie to escape.\nAfter returning to Mister's house, Shug and Celie explore their newfound relationship (\"What About Love?\"). Shug uncovers several letters for Celie that have come from Africa. Celie recognizes Nettie's handwriting and realizes her sister is alive (\"Act I Finale\").\n\nWhile reading the letters that Mister has hidden from her, Celie learns Nettie is in Africa and is living with the missionary family that adopted her children (\"African Homeland\"). In Georgia, Sofia is arrested for assaulting the mayor after refusing to work for his wife. When Celie goes to visit her, she learns Sofia will serve out her sentence in the Mayor's custody.\nIn 1932, Shug brings her lover Grady over for Easter. After learning the extent of Celie's anger …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actress-musical-00"
+    award: "tony"
+    year: 2006
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "LaChanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brandon Victor Dixon"
+    recipient_type: "person"
+    person_id: "12675"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Felicia P. Fields"
+    recipient_type: "person"
+    person_id: "33586"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Elisabeth Withers-Mendes"
+    recipient_type: "person"
+    person_id: "29409"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-book-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-choreographer-02"
+    award: "tony"
+    year: 2006
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Donald Byrd"
+    recipient_type: "person"
+    person_id: "24190"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-costume-design-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-lighting-design-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: "Producers: Oprah Winfrey, Scott Sanders, Roy Furman, Quincy Jones, Creative Battery, Anna Fantaci & Cheryl Lachowicz, Independent Presenters Network, David Lowy, Stephanie P. McClelland, Gary Winnick, Jan Kallish, Nederlander Presentations, Inc., Bob & Harvey Weinstein, Andrew Asnes & Adam Zotovich, Todd Johnson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-original-musical-score-01"
+    award: "tony"
+    year: 2006
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: "Music & Lyrics: Brenda Russell, Allee Willis, Stephen Bray"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1079,7 +1244,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1096,6 +1261,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Color Purple
@@ -1285,7 +1453,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 10 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actress (Musical) | LaChanze | won |
+| 2006 | Actor (Featured Role – Musical) | Brandon Victor Dixon | nominated |
+| 2006 | Actress (Featured Role – Musical) | Felicia P. Fields | nominated |
+| 2006 | Actress (Featured Role – Musical) | Elisabeth Withers-Mendes | nominated |
+| 2006 | Book (Musical) | Marsha Norman | nominated |
+| 2006 | Choreographer | Donald Byrd | nominated |
+| 2006 | Costume Design (Musical) | Paul Tazewell | nominated |
+| 2006 | Lighting Design (Musical) | Brian MacDevitt | nominated |
+| 2006 | Musical | The Color Purple | nominated |
+| 2006 | Original Musical Score | The Color Purple | nominated |
+| 2006 | Scenic Design (Musical) | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1310,7 +1494,7 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1319,3 +1503,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -951,7 +951,142 @@ wikipedia:
   summary: "Bring in 'da Noise, Bring in 'da Funk is a musical that debuted Off-Broadway at the New York Shakespeare Festival/Public Theater in 1995 and moved to Broadway in 1996. The show was conceived and directed by George C. Wolfe, and featured music by Daryl Waters, Zane Mark and Ann Duquesnay; lyrics by Reg E. Gaines, George C. Wolfe and Ann Duquesnay; and a book by Reg E. Gaines. The choreography was by Savion Glover."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-musical-01"
+    award: "tony"
+    year: 1996
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1996
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Ann Duquesnay"
+    recipient_type: "person"
+    person_id: "5255"
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-book-musical-02"
+    award: "tony"
+    year: 1996
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Reg E. Gaines"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-choreographer-00"
+    award: "tony"
+    year: 1996
+    category: "Choreographer"
+    result: "won"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-costume-designer-03"
+    award: "tony"
+    year: 1996
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-director-musical-00"
+    award: "tony"
+    year: 1996
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-lighting-designer-00"
+    award: "tony"
+    year: 1996
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jules Fisher and Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-musical-01"
+    award: "tony"
+    year: 1996
+    category: "Musical"
+    result: "nominated"
+    recipient: "Bring in 'da Noise/Bring in 'da Funk"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: "Produced by The Joseph Papp Public Theater/New York Shakespeare Festival, George C. Wolfe, Joey Parnes"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-original-musical-score-02"
+    award: "tony"
+    year: 1996
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Bring in 'da Noise/Bring in 'da Funk"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise/Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: "Music by Daryl Waters, Zane Mark and Ann Duquesnay/Lyrics by Reg E. Gaines, George C. Wolfe and Ann Duquesnay"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -965,7 +1100,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -982,6 +1117,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bring in 'Da Noise, Bring in 'Da Funk
@@ -1118,7 +1256,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Musical) | Savion Glover | nominated |
+| 1996 | Actress (Featured Role – Musical) | Ann Duquesnay | won |
+| 1996 | Book (Musical) | Reg E. Gaines | nominated |
+| 1996 | Choreographer | Savion Glover | won |
+| 1996 | Costume Designer | Paul Tazewell | nominated |
+| 1996 | Director (Musical) | George C. Wolfe | won |
+| 1996 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | won |
+| 1996 | Musical | Bring in 'da Noise/Bring in 'da Funk | nominated |
+| 1996 | Original Musical Score | Bring in 'da Noise/Bring in 'da Funk | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1135,7 +1287,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1144,3 +1296,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring in 'da Noise, Bring in 'da Funk](https://en.wikipedia.org/wiki/Bring_in_%27da_Noise%2C_Bring_in_%27da_Funk) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

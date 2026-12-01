@@ -621,7 +621,22 @@ wikipedia:
   summary: "As the Girls Go is a musical with music by Jimmy McHugh, lyrics by Harold Adamson and a book by William Roos.\nAfter an out-of-town tryout at the Opera House in Boston in October 1948, the original Broadway production of As the Girls Go opened at the Winter Garden Theatre on November 13, 1948, transferred to The Broadway Theatre and ran for a total of 420 performances.  The production was directed by Howard Bay, choreographed by Hermes Pan and produced by Michael Todd. It starred Bobby Clark and Irene Rich and featured Hobart Cavanaugh, Betty Jane Watson (replaced by Fran Warren), June Kirby, Jo Sullivan, and Pauline Hahn. A teenaged Abbe Lane, billed as Abbe Marshall, was in the ensemble. The production's musical director, Max Meth won a Tony Award for his work."
   plot: "In 1953 (four years ahead), a woman (Lucille Thompson Wellington) is elected President of the United States.  The First Husband (Waldo Wellington) gets around town quite a bit, presiding at events, receiving honorary degrees, and making a mess of protocol.  The first female president's foes try to cook up a scandal by throwing women into the path of the flirty First Spouse, but they have no luck."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1949-conductor-and-musical-director-00"
+    award: "tony"
+    year: 1949
+    category: "Conductor and Musical Director"
+    result: "won"
+    recipient: "Max Meth"
+    recipient_type: "person"
+    person_id: "77372"
+    productions:
+      - "As the Girls Go"
+    production_ids:
+      - "bway-3298"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -638,7 +653,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -653,6 +668,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # As the Girls Go
@@ -829,7 +847,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Conductor and Musical Director | Max Meth | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -847,7 +871,7 @@ In 1953 (four years ahead), a woman (Lucille Thompson Wellington) is elected Pre
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -856,3 +880,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [As the Girls Go](https://en.wikipedia.org/wiki/As_the_Girls_Go) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

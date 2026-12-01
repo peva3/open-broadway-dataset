@@ -894,7 +894,22 @@ wikipedia:
   summary: "Victor/Victoria is a musical with a book by Blake Edwards, music by Henry Mancini, lyrics by Leslie Bricusse and additional musical material (music and lyrics) by Frank Wildhorn. It is based on the 1982 film of the same name, which was a remake of the German film comedy Viktor und Viktoria shot by Reinhold Schünzel in 1933 from his own script.\nMancini died before he could complete the music, and Wildhorn was brought in to finish the score. The original 1995 Broadway production created mild controversy when actress Julie Andrews, feeling that the rest of the show had been overlooked, declined her (and the show's only) Tony Award nomination."
   plot: "Carroll \"Toddy\" Todd is tenuously employed as the resident performer at Henri Labisse's Left Bank gay club, Chez Lui. Toddy and Les Boys entertain the small but appreciative audience (Paris By Night). Toddy insults a group of customers which includes his ex-boyfriend Richard. Labisse threatens to fire him. A penniless English soprano, Victoria Grant, auditions unsuccessfully for Labisse. Toddy tries to help, but Labisse rejects her and fires him. Toddy befriends Victoria, and offers her shelter from the wet wintry night in his tiny apartment. They become instant buddies and confidantes. Toddy wishes he were a woman, like Victoria, while Victoria believes that there are far more advantages to being a man (If I Were a Man).\nRichard, the ex-boyfriend, arrives at Toddy's unexpectedly to collect his things. Victoria is by now wearing his hat and pajamas. Richard mistakenly thinks she is Toddy's new boyfriend and insults Toddy. Victoria punches Richard and kicks him out. Seeing that Richard believed Victoria to be a man, Toddy is struck by inspiration: Victoria could gain fame by disguising herself as a male female impersonator. Over Victoria's objections, he dreams up the persona of Count Victor Grazinsky – a gay Polish aristocrat and Toddy's new lover (Trust Me). Toddy drags the reluctant Victoria to meet Andre Cassell, Paris's leading impresario, who is dubious about \"Count Victor Grazinsky\" until he hears \"him\" hit a glass-shattering high G-flat. \"Victor\" is in business.\nLe Jazz Hot! introduces Victor to Paris café society. His show-stopping performance at once makes him the toast of Gay Paree. The only doubter of Victor's authenticity is a dashing American nightclub owner, King Marchan, visiting Paris with his brassy girlfriend Norma and his loyal bodyguard Squash. Norma mocks King for being attracted to a male impersonator, but King is determined to prove Victor is a woman. At Cassell's opening night party for Victor, King invites Victor to tango with Norma, hoping to prove his point (The Tango), but Victoria successfully avoids detection.\nBy an unwelcome coincidence, King and Norma and Squash find themselves in the adjoining hotel suite to the newly successful Toddy and Victor. Norma tries to seduce King (Paris Makes Me Horny) but she succeeds only in making him impotent. Next door, Victoria bemoans to Toddy that in King she thinks she has finally found the man of her dreams, but here she is trying to convince him that she is a man, too. (Crazy World).\n\nVictor continues to take Paris audiences by storm (Louis Says). Norma complains to Victor and Toddy that King is shipping her back to Chicago because he fancies Victor. King confronts his doubts about himself and Victor (King's Dilemma). He invites Victor and Toddy to dinner to try and find out. After dinner they visit Chez Lui, where Labisse also has his suspicions that Victor is a woman. He invites her/him to sing. Victor and Toddy oblige (You and Me). Richard's group arrives noisily in mid-song. Victor trips Richard and starts a major brawl in the club. The police arrive to break it up. Outside the club, King says he doesn't care if Victor is a man, and kisses him. Victoria admits she's not a man. King says he still doesn't care, and kisses her again (Paris By Night (Reprise)).\nBack in the hotel, Squash barges into King's bedroom and finds King and Victor in bed together: He apologizes profusely. King tries to explain. Squash admires King for coming out of the closet, and stuns his boss by revealing that he, too, is gay. Victor and King examine their potential problems if they are perceived publicly as two men. It won't work. (Almost a Love Song).\nBack in Chicago, Norma is performing in a night club (Chicago, Illinois). She informs King's gangster partner, Sal Andretti, that King has dumped her for another man – and is living with \"a gay Polish fairy.\" Sal is aghast, and says they're all going to Europe. Two weeks later, Toddy and Squash have become happy partners. Not so …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actress-musical-01"
+    award: "tony"
+    year: 1996
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Julie Andrews"
+    recipient_type: "person"
+    person_id: "61130"
+    productions:
+      - "Victor/Victoria"
+    production_ids:
+      - "bway-7721"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -907,7 +922,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -924,6 +939,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Victor/Victoria
@@ -1095,7 +1113,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actress (Musical) | Julie Andrews | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1118,7 +1142,7 @@ Back in Chicago, Norma is performing in a night club (Chicago, Illinois). She in
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1127,3 +1151,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Victor/Victoria (musical)](https://en.wikipedia.org/wiki/Victor/Victoria_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

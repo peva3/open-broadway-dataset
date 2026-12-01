@@ -807,7 +807,127 @@ wikipedia:
   summary: "Curtains is a musical mystery comedy with a book by Rupert Holmes, lyrics by Fred Ebb, and music by John Kander, with additional lyrics by Kander and Holmes.\nBased on the original book and concept of the same name by Peter Stone, the musical is a send-up of backstage murder mystery plots. Set in 1959 Boston, Massachusetts, it follows the fallout when Jessica Cranshaw, the supremely untalented star of Robbin' Hood of the Old West is murdered during her opening night curtain call.  It is up to Lt. Frank Cioffi, a police detective who moonlights as a musical theatre fan, to save the show, solve the case, and maybe even find love before the show reopens, without getting killed himself. Cioffi also dreams of being in musical theatre. The show opened on Broadway to mixed reviews, though several critics praised the libretto and the character of Lieutenant Cioffi, who critic Ben Brantley called \"the best damn musical theatre character since Mama Rose in Gypsy, and the best role of David Hyde Pierce's career.\""
   plot: "In 1959, a new musical called \"Robbin' Hood!\", a western version of Robin Hood, is in the midst of its preview performances at the Colonial Theatre in Boston, Massachusetts. During the closing number of one of the performances, Madame Marian, played by faded film star diva Jessica Cranshaw, looks on as Rob Hood, played by Bobby Pepper, wins a sharp-shooting contest and proposes to Miss Nancy, a schoolmarm, played by Niki Harris. The cast then sings the finale of the show, during which it is clear that Jessica can neither sing, dance, nor act (\"Wide Open Spaces\"). She takes her bow and, after receiving two bouquets, collapses behind the curtain.\nLater that night, Carmen Bernstein, the show's hard-bitten co-producer, divorced songwriting team Aaron Fox and Georgia Hendricks, and the show's financial backer, Oscar Shapiro, read the reviews, most of which are terrible, especially the Boston Globe's, which is the review they needed to make it to Broadway. The group wonders how anyone could be so heartless to become a critic (\"What Kind of Man?\"). The show's flamboyant English director, Christopher Belling, arrives, and says that he had an epiphany about how to fix the show after walking into a church. Just then, stage manager Johnny Harmon tells Carmen that there is a phone call for her. Carmen suspects that it's her philandering husband, Sidney Bernstein, the show's theatrical promoter. Meanwhile, Aaron argues with Georgia about the reason she joined the show, as he believes that she only wanted to rekindle a romance with the show's leading man, Bobby. Belling asks Georgia to sing Madame Marian's opening number. Everyone is pessimistic, but she does so spectacularly, and it is clear that she is thinking about her failed marriage with Aaron. Aaron begins to sing with her, but Bobby cuts him off and they finish the number together (\"Thinking of Him\").\nBelling then announces his plan: they are going to replace Jessica. Niki, the actress who plays Miss Nancy, steps forward and says she would feel terrible taking over, but Belling goes on to say that he is actually casting Georgia as Madame Marian. Bambi Bernét, the show's featured dancer, steps forward and says that Niki should get the role, but Belling sees right through her: Bambi is Niki's understudy, meaning if Niki got the lead, she'd get to play Miss Nancy. Georgia is cast, in spite of Aaron's disapproval. Carmen then enters and tells everyone that it was the hospital that had called and confirms that Jessica has died. The cast performs a brief ceremony, and it is clear that no one is sorry to see their leading lady die (\"The Woman's Dead\").\nLieutenant Frank Cioffi of the Boston Police Department then arrives to announce that he is there to investigate foul play in Jessica's death, as he reveals her death was caused by cyanide poisoning. Cioffi tells Belling to finish up his cast meeting before Cioffi begins questioning. The ensemble tries to leave, saying that they want to quit the show, but Carmen tries to convince them that the show must go on, though various members of the cast stand up to her, including Bambi, who is actually named Elaine and is in fact Carmen's daughter. Cioffi, an amateur performer himself, enthusiastically convinces them to do the show, and helps them realize how lucky they are to be actors and actresses (\"Show People\"). Thanks to the newfound energy and commitment, Carmen decides to treat everyone to a drink at the local bar. However, since Jessica was poisoned in the last ten minutes of the show and never left the stage thereafter, Cioffi believes that she must have been murdered by a member of the company, and he enforces a lockdown on the building and will not let anyone leave. Sidney, Carmen's husband, then arrives after flying in from New York, and Cioffi begins to suspect him, although Sidney claims to have been with a certain woman whose name he refuses to give.\nCioffi is left alone with the winsome Niki, who is now the understudy for Georgia. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actor-musical-00"
+    award: "tony"
+    year: 2007
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-musical-03"
+    award: "tony"
+    year: 2007
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-book-musical-01"
+    award: "tony"
+    year: 2007
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Rupert Holmes & Peter Stone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-choreographer-01"
+    award: "tony"
+    year: 2007
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-director-musical-02"
+    award: "tony"
+    year: 2007
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-musical-01"
+    award: "tony"
+    year: 2007
+    category: "Musical"
+    result: "nominated"
+    recipient: "Curtains"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: "Producers: Roger Berlind, Roger Horchow, Daryl Roth, Jane Bergere, Ted Hartley, Center Theatre Group"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-original-musical-score-01"
+    award: "tony"
+    year: 2007
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Curtains"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: "Music: John Kander Lyrics: Fred Ebb, John Kander & Rupert Holmes"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -819,7 +939,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -836,6 +956,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Curtains
@@ -1027,7 +1150,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Musical) | David Hyde Pierce | won |
+| 2007 | Actress (Musical) | Debra Monk | nominated |
+| 2007 | Actress (Featured Role – Musical) | Karen Ziemba | nominated |
+| 2007 | Book (Musical) | Rupert Holmes & Peter Stone | nominated |
+| 2007 | Choreographer | Rob Ashford | nominated |
+| 2007 | Director (Musical) | Scott Ellis | nominated |
+| 2007 | Musical | Curtains | nominated |
+| 2007 | Original Musical Score | Curtains | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1046,7 +1182,7 @@ Cioffi is left alone with the winsome Niki, who is now the understudy for Georgi
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1055,3 +1191,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Curtains (musical)](https://en.wikipedia.org/wiki/Curtains_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

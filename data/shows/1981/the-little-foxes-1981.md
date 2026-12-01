@@ -201,7 +201,82 @@ wikipedia:
   summary: "The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, \"Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes.\"  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens."
   plot: "The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.\nHer brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.\nHorace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be \"one who eats the earth,\" and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone."
   awards_text: "Tallulah Bankhead won Variety magazine's citation as best actress of the 1938–39 Broadway season."
-awards: []
+awards:
+  - id: "tony-1981-actress-play-03"
+    award: "tony"
+    year: 1981
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Elizabeth Taylor"
+    recipient_type: "person"
+    person_id: "29774"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actor-featured-role-play-01"
+    award: "tony"
+    year: 1981
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tom Aldredge"
+    recipient_type: "person"
+    person_id: "105275"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actress-featured-role-play-01"
+    award: "tony"
+    year: 1981
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Maureen Stapleton"
+    recipient_type: "person"
+    person_id: "77092"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-director-play-03"
+    award: "tony"
+    year: 1981
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Austin Pendleton"
+    recipient_type: "person"
+    person_id: "7797"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-revival-03"
+    award: "tony"
+    year: 1981
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Little Foxes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: "Produced by Zev Bufman, Donald C. Carter and Jon Cultler"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -216,7 +291,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -230,6 +305,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Little Foxes
@@ -342,7 +420,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actress (Play) | Elizabeth Taylor | nominated |
+| 1981 | Actor (Featured Role – Play) | Tom Aldredge | nominated |
+| 1981 | Actress (Featured Role – Play) | Maureen Stapleton | nominated |
+| 1981 | Director (Play) | Austin Pendleton | nominated |
+| 1981 | Revival | The Little Foxes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -361,7 +449,7 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -369,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

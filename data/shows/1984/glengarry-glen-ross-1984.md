@@ -148,7 +148,67 @@ wikipedia:
   summary: "Glengarry Glen Ross is a 1983 stage play written by the American playwright David Mamet. It is a two-act tragedy that depicts two days in the lives of four desperate Chicago real estate agents who are prepared to engage in any number of unethical, illegal acts—from lies and flattery to bribery, threats, intimidation, and burglary—to sell real estate to unwitting prospective buyers.\nGlengarry Glen Ross explores themes of capitalism, morality, and masculinity. The play's title comes from the two real estate developments frequently mentioned by the characters: Glengarry Highlands and Glen Ross Farms. The former is the prime real estate that all of the agents are trying to sell, while the latter was very lucrative for those who sold it several years ago. Glengarry Glen Ross premiered at the Cottesloe Theatre, the smallest house of London's National Theatre, on September 21, 1983. The production was directed by Bill Bryden and was acclaimed as a triumph of ensemble acting.\nGlengarry Glen Ross debuted on Broadway on March 25, 1984, at the John Golden Theatre, and closed on February 17, 1985, after 378 performances. Among its four nominations at the 38th Tony Awards, including Best Play …"
   plot: "Setting: a Chinese restaurant\nScene 1: Shelly Levene tries to convince office manager John Williamson to give him some of \"the Glengarry leads\" (names and phone numbers of promising potential clients for expensive properties). Williamson is willing to sell some of the prime leads, but demands cash in advance. Levene cannot come up with the cash and must leave without any good leads to work with.\nScene 2: Dave Moss and George Aaronow hate the pressure management has put on them to succeed. Moss tells Aaronow that they need to strike back by stealing all the Glengarry leads and selling them to another real estate agency. Moss's plan would require Aaronow to break into the office, stage a burglary, and steal all the prime leads. Aaronow wants no part of the plan, but Moss intimidates him, claiming that he is already an accomplice simply by listening to Moss's pitch.\nScene 3: Ricky Roma delivers a monologue to James Lingk. Roma does not bring up the real estate he wants to sell to Lingk until the very end. Instead, Roma preys upon Lingk's insecurities, and his sense that he has never done anything adventurous with his life.\n\nSetting: a real estate sales office\nThe burglary is discovered. Williamson has summoned a police detective. Shelly Levene is happy, because he has finally sold a large plot of land to a couple named Nyborg. James Lingk enters the office, looking for Ricky Roma. Lingk's wife has ordered him to cancel the sales\ncontract he signed with Roma. Roma attempts to smooth-talk Lingk into not canceling the contract, informing Lingk that his check has not yet been brought to the bank; this begins to have its intended calming effect on Lingk, who is clearly agitated. Levene supports the ruse, but Williamson, thinking Lingk is worried about the safety of his check, accidentally ruins Roma's ploy when he tells Lingk that his check has just been deposited.  Lingk abruptly leaves, telling Roma he's sorry for letting him down.\nRoma is furious at Williamson, who has blown a big sale. Levene picks up where Roma left off, and begins insulting Williamson. Mid-rant, Levene accidentally reveals his knowledge that Williamson made up the claim about the check being cashed, information he could not have known unless he had been in Williamson's office. Williamson accuses Levene of robbing the office. Levene quickly folds and admits that he and Dave Moss were the thieves. Levene tries to bribe Williamson, offering half of his future sales. Williamson reveals that the Nyborg sale is worthless, as the couple is elderly, mentally ill, and just like talking to salesmen because they're so lonely. Levene asks why Williamson wants him turned in, and why he wouldn't give him the leads in the first place. Williamson simply states he doesn't like Levene, for the years of verbal abuse, and the old man's flippant nature.  Roma comes back from his interrogation and Williamson goes in the back room to speak with the detective. Alone with a devastated Levene, Roma proposes the two men work together. The door opens and the detective demands to speak with Levene, shoving him into the back room.\nRoma, unaware of Levene's fate, reveals his true intentions behind the partnership. Roma orders Williamson to not only continue to hand him the best leads, but to add half of Levene's commissions. Williamson tells Roma not to worry about it but Roma won't listen. (This exchange is omitted in both the published play script and film adaptation.) Aaronow enters the office, desperate to know if they found the perpetrators. Roma says no and heads out to the restaurant."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actor-featured-role-play-00"
+    award: "tony"
+    year: 1984
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Joe Mantegna"
+    recipient_type: "person"
+    person_id: "56399"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actor-featured-role-play-02"
+    award: "tony"
+    year: 1984
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Robert Prosky"
+    recipient_type: "person"
+    person_id: "94683"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-director-play-03"
+    award: "tony"
+    year: 1984
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Gregory Mosher"
+    recipient_type: "person"
+    person_id: "41996"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-play-01"
+    award: "tony"
+    year: 1984
+    category: "Play"
+    result: "nominated"
+    recipient: "Glengarry Glen Ross"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: "by David Mamet. Produced by Elliot Martin, The Shubert Organization, Arnold Bernhard, and The Goodman Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -163,7 +223,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -177,6 +237,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Glengarry Glen Ross
@@ -283,7 +346,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Featured Role – Play) | Joe Mantegna | won |
+| 1984 | Actor (Featured Role – Play) | Robert Prosky | nominated |
+| 1984 | Director (Play) | Gregory Mosher | nominated |
+| 1984 | Play | Glengarry Glen Ross | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -309,7 +381,7 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -317,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

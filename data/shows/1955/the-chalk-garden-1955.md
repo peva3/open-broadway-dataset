@@ -147,7 +147,82 @@ wikipedia:
   summary: "The Chalk Garden is a play by Enid Bagnold that premiered in the USA in 1955 and was produced in Britain the following year. It tells the story of the imperious Mrs St Maugham and her granddaughter Laurel, a disturbed child under the care of Miss Madrigal, a governess, whose past life is a mystery that is solved during the action of the play. The work has been revived numerous times internationally, and was adapted for the cinema in 1964."
   plot: "Mrs St Maugham lives in her country house in a village in Sussex, where the garden is on lime and chalk, making it difficult for her to succeed in her determined but incompetent efforts as a gardener. She is taking care of her disturbed teenage grandchild, Laurel, who has been setting fires. Miss Madrigal, an expert gardener, is hired as a governess, despite her lack of references. Also in the household is a valet, Maitland, who has just been released from a five-year sentence in prison. Olivia, Laurel's mother, who has remarried, arrives for a visit. When the Judge comes to the house for lunch, he reveals that he had sentenced Miss Madrigal to jail for murder."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actress-play-02"
+    award: "tony"
+    year: 1956
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Gladys Cooper"
+    recipient_type: "person"
+    person_id: "40751"
+    productions:
+      - "The Chalk Garden"
+    production_ids:
+      - "bway-322915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actress-play-04"
+    award: "tony"
+    year: 1956
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Siobhan McKenna"
+    recipient_type: "person"
+    person_id: "100342"
+    productions:
+      - "The Chalk Garden"
+    production_ids:
+      - "bway-322915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actor-featured-role-play-04"
+    award: "tony"
+    year: 1956
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Fritz Weaver"
+    recipient_type: "person"
+    person_id: "37218"
+    productions:
+      - "The Chalk Garden"
+    production_ids:
+      - "bway-322915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-director-play-or-musical-06"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Albert Marre"
+    recipient_type: "person"
+    person_id: "2158"
+    productions:
+      - "The Chalk Garden"
+    production_ids:
+      - "bway-322915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-play-04"
+    award: "tony"
+    year: 1956
+    category: "Play"
+    result: "nominated"
+    recipient: "The Chalk Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Chalk Garden"
+    production_ids:
+      - "bway-322915"
+    note: "by Enid Bagnold. Produced by Irene Mayer Selznick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -162,7 +237,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -176,6 +251,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Chalk Garden
@@ -273,7 +351,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actress (Play) | Gladys Cooper | nominated |
+| 1956 | Actress (Play) | Siobhan McKenna | nominated |
+| 1956 | Actor (Featured Role – Play) | Fritz Weaver | nominated |
+| 1956 | Director [Play or Musical] | Albert Marre | nominated |
+| 1956 | Play | The Chalk Garden | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -290,7 +378,7 @@ Mrs St Maugham lives in her country house in a village in Sussex, where the gard
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -298,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chalk Garden (play)](https://en.wikipedia.org/wiki/The_Chalk_Garden_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

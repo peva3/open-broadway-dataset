@@ -339,7 +339,52 @@ wikipedia:
   summary: "Chronicle of a Death Foretold is a musical with a book and lyrics by Graciela Daniele and Jim Lewis (and additional material by Michael John LaChiusa) and music by Bob Telson.  It is  based on Gabriel García Márquez's 1981 novella of the same name."
   plot: "In a small town in South America, Bayardo San Roman, a newly married man rejects Angela Vicario, his young bride when he discovers that she is not a virgin. She returns to her family home, where they make her reveal her lover. She names Santiago, the best friend of her brothers, who is innocent. They are determined to avenge the family honor by killing their best friend: a \"death foretold.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-book-musical-03"
+    award: "tony"
+    year: 1996
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Graciela Daniele, Jim Lewis and Michael John LaChiusa"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-choreographer-01"
+    award: "tony"
+    year: 1996
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-musical-02"
+    award: "tony"
+    year: 1996
+    category: "Musical"
+    result: "nominated"
+    recipient: "Chronicle of a Death Foretold"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: "Produced by Lincoln Center Theater, André Bishop, Bernard Gersten, INTAR Hispanic Arts Center"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -352,7 +397,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -369,6 +414,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Chronicle of a Death Foretold
@@ -513,7 +561,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Book (Musical) | Graciela Daniele, Jim Lewis and Michael John LaChiusa | nominated |
+| 1996 | Choreographer | Graciela Daniele | nominated |
+| 1996 | Musical | Chronicle of a Death Foretold | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -529,7 +585,7 @@ In a small town in South America, Bayardo San Roman, a newly married man rejects
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -538,3 +594,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chronicle of a Death Foretold (musical)](https://en.wikipedia.org/wiki/Chronicle_of_a_Death_Foretold_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

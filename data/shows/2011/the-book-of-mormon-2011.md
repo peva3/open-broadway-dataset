@@ -4057,7 +4057,217 @@ wikipedia:
   summary: "The Book of Mormon is an American musical comedy with music, lyrics, and book by Trey Parker, Robert Lopez, and Matt Stone. The story follows two missionaries of the Church of Jesus Christ of Latter-day Saints as they attempt to preach the faith to the inhabitants of a remote Ugandan village. The earnest young men are challenged by the lack of interest from the locals, who are distracted by more pressing issues such as HIV/AIDS, famine, and oppression by the local warlord.\nThe show premiered on Broadway at the Eugene O'Neill Theatre in March 2011, starring Andrew Rannells and Josh Gad. It garnered critical acclaim and set records in ticket sales for the Eugene O'Neill Theatre. The Book of Mormon was awarded nine Tony Awards, including Best Musical, and a Grammy Award for Best Musical Theater Album. The success of the Broadway production has spawned many stagings worldwide, including a long-running West End replica and several US national tours.\nThe Book of Mormon has grossed over $900 million, making it one of the most successful musicals of all time. As of September 2026, it is the ninth longest-running Broadway show, having played more than 5,000 performances."
   plot: "At a Missionary Training Center of the Church of Jesus Christ of Latter-day Saints, devout missionary-to-be Elder Kevin Price leads his classmates in a demonstration of the door-to-door method to convert people to the Church of Jesus Christ of Latter-day Saints (\"Hello!\"). Price believes if he prays enough, he will be sent to Orlando, Florida, for his two-year mission. However, he learns he will instead be sent to Uganda and paired with Elder Arnold Cunningham, an insecure, pop culture–obsessed compulsive liar (\"Two by Two\"). Price is sure he is destined to do something incredible, while Cunningham is just happy to follow (\"You and Me (But Mostly Me)\").\nUpon arrival in northern Uganda, the two are robbed by soldiers of a local warlord, General Butt Fucking Naked. The missionaries are welcomed to the village by Mafala Hatimbi. A group of villagers share their daily reality of living in appalling conditions while being ruled by the General. To help them feel better in times of trouble, the villagers repeat a phrase that translates as \"Fuck you, God!\" (\"Hasa Diga Eebowai\").\nPrice and Cunningham are led to their living quarters by Nabulungi, Mafala's daughter. They meet their fellow missionaries stationed in the area, who have been unable to convert anyone to the Church. Elder McKinley, the district leader, teaches Price and Cunningham to suppress upsetting ideas (\"Turn It Off\"). By the time they retire for the night, Price is riddled with anxiety, but Cunningham reassures him that he will succeed and that, as his companion, Cunningham will be by his side no matter what (\"I Am Here for You\").\nPrice is confident he can succeed where the other elders have failed, teaching the villagers about Joseph Smith through a song that begins as a tribute to Smith but eventually descends into a tribute by Price to himself (\"All-American Prophet\"). The General arrives and announces his demand for the genital mutilation of all female villagers. After a villager protests, the General murders him. Taking every last measure to protect her, Mafala commands Nabulungi to stay in their house with all the doors locked and windows closed. She protests, insisting that the women of the village will not have to stay in hiding if they listen to the missionaries, as they hold the secrets to liberation, protection, and eternal happiness. Though her protests to go out and talk to them fail, she calms down after remembering how she was moved by Price's promise of an earthly paradise. She yearns to live in that new land, Salt Lake City, with all of her fellow villagers (\"Sal Tlay Ka Siti\").\nThe mission president has requested a progress report on their mission. Shocked by the execution and the reality of Africa, Price decides to abandon his mission and requests a transfer to Orlando. Meanwhile, ever-loyal Cunningham assures Price that he will follow him anywhere. However, Price unceremoniously dumps him as mission companion (\"I Am Here for You [Reprise]\"). Cunningham is crushed and alone, but Nabulungi comes to him, wanting to learn more about the Book of Mormon and having convinced the villagers to listen to him. Cunningham finds the courage to take control of the situation (\"Man Up\").\n\nCunningham attempts to teach the Book of Mormon to the villagers, but when they become frustrated and begin leaving, Cunningham quickly develops stories, combining what he knows of LDS Church doctrine with pieces of science fiction and fantasy. Cunningham's conscience (personified by his father, Joseph Smith, Hobbits, Lt. Uhura, Darth Vader, and Yoda) admonishes him, but he rationalizes that if it helps people, it surely cannot be wrong (\"Making Things Up Again\"). Meanwhile, Price joyfully arrives in Orlando, but then realizes that he is dreaming his childhood nightmares of Hell and sees Jesus, Satan, Genghis Khan, Jeffrey Epstein (it had previously been Jeffrey Dahmer prior to 2026), Adolf Hitler, and Johnnie Cochran, who all call him out on abandoning Cunningham (\"Spooky Mormon …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Josh Gad"
+    recipient_type: "person"
+    person_id: "60303"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Andrew Rannells"
+    recipient_type: "person"
+    person_id: "4780"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Rory O'Malley"
+    recipient_type: "person"
+    person_id: "95896"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Nikki M. James"
+    recipient_type: "person"
+    person_id: "84847"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-book-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Trey Parker, Robert Lopez and Matt Stone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-choreographer-02"
+    award: "tony"
+    year: 2011
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-costume-design-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-director-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Casey Nicholaw and Trey Parker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-lighting-design-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Musical"
+    result: "won"
+    recipient: "The Book of Mormon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: "Producers: Anne Garefino, Scott Rudin, Roger Berlind, Scott M. Delman, Jean Doumanian, Roy Furman, Important Musicals LLC, Stephanie P. McClelland, Kevin Morris, Jon B. Platt, Sonia Friedman Productions, Stuart Thompson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-orchestrations-00"
+    award: "tony"
+    year: 2011
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Larry Hochman & Stephen Oremus"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-original-musical-score-00"
+    award: "tony"
+    year: 2011
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Book of Mormon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: "Music & Lyrics: Trey Parker, Robert Lopez and Matt Stone"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-scenic-design-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Musical)"
+    result: "won"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -4069,7 +4279,7 @@ gaps:
   - "No closing date recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -4086,6 +4296,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Book of Mormon
@@ -4256,7 +4469,26 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 9 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Musical) | Josh Gad | nominated |
+| 2011 | Actor (Musical) | Andrew Rannells | nominated |
+| 2011 | Actor (Featured Role – Musical) | Rory O'Malley | nominated |
+| 2011 | Actress (Featured Role – Musical) | Nikki M. James | won |
+| 2011 | Book (Musical) | Trey Parker, Robert Lopez and Matt Stone | won |
+| 2011 | Choreographer | Casey Nicholaw | nominated |
+| 2011 | Costume Design (Musical) | Ann Roth | nominated |
+| 2011 | Director (Musical) | Casey Nicholaw and Trey Parker | won |
+| 2011 | Lighting Design (Musical) | Brian MacDevitt | won |
+| 2011 | Musical | The Book of Mormon | won |
+| 2011 | Orchestrations | Larry Hochman & Stephen Oremus | won |
+| 2011 | Original Musical Score | The Book of Mormon | won |
+| 2011 | Scenic Design (Musical) | Scott Pask | won |
+| 2011 | Sound Design (Musical) | Brian Ronan | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -4277,7 +4509,7 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 - No closing date recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -4286,3 +4518,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Book of Mormon (musical)](https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -274,7 +274,127 @@ wikipedia:
   summary: "Candide is an operetta with music composed by Leonard Bernstein and lyrics primarily by the poet Richard Wilbur, based on the 1759 novella of the same name by Voltaire. Other contributors to the text were John Latouche, Dorothy Parker, Lillian Hellman, Stephen Sondheim, John Mauceri, John Wells, and Bernstein himself. Maurice Peress and Hershy Kay contributed orchestrations.\nThe operetta was first performed in 1956 with a libretto by Lillian Hellman, but since 1974 it has been generally performed with a book by Hugh Wheeler, which is more faithful to Voltaire's novella. Although unsuccessful at its premiere, Candide has overcome the unenthusiastic reaction of early audiences and critics, and achieved more popularity."
   plot: "Act 1\nIn the country of Westphalia, Candide is about to be married to the lovely Cunegonde.  Dr. Pangloss, Candide's teacher, expounds his famous philosophy, to the effect that all is for the best (\"The Best of All Possible Worlds\")  The happy couple sing their marriage duet (\"Oh, Happy We\"), and the ceremony is about to take place (\"Wedding Chorale\") when war breaks out between Westphalia and Hesse.  Westphalia is destroyed, and Cunegonde is raped, multiple times, and seemingly killed.  Candide takes comfort in the Panglossian doctrine (\"It Must Be So\") and sets out on his journeys.\nIn the public square of Lisbon (\"Lisbon Fair\"), the Infant Casmira, a deranged mystic in the caravan of an Arab conjuror, predicts dire happenings (\"The Prediction\"), leaving the public in terror (\"Pray For Us\"). Candide discovers Pangloss, who has contracted syphilis, yet remains optimistic (\"Dear Boy\"*). The Inquisition appears, in the persons of two ancient Inquisitors and their lawyer, and many citizens are tried and sentenced to hang, including Candide and Dr. Pangloss (\"The Inquisition: Auto-da-Fé\"*).  Suddenly an earthquake occurs, killing Dr. Pangloss, and Candide barely escapes.\nCandide, faced with the loss of both Cunegonde and Dr. Pangloss, starts out for Paris.  He is unable to reconcile Dr. Pangloss's ideas with the bitter events that have occurred, but concludes that the fault must lie within himself, rather than in the philosophy of optimism (\"It Must Be Me\").\nCunegonde turns up alive in Paris (\"The Paris Waltz\"), a demi-mondaine in a house shared by a Marquis and a Sultan.  A party is in progress.  Urged by the Old Lady, who serves as her duenna, Cunegonde arrays herself in her jewels (\"Glitter and Be Gay\").  Candide stumbles into the scene and is amazed to find Cunegonde still alive (\"You Were Dead, You Know\"). In a duel, he kills both the Marquis and the Sultan, and flees with Cunegonde, accompanied by the Old Lady.\nThey fall in with a band of devout Pilgrims on their way to the New World and sail with them (\"Pilgrims' Procession\" / \"Alleluia\").  Arriving in Buenos Aires, the group is brought to the Governor's Palace (where Maximilian is alive and working for the Governor), where all except Cunegonde and the Old Lady are immediately enslaved.  A street cleaner appears in the person of the pessimistic Martin, warning Candide of the future. Candide and Maximilian are joyfully reunited, but when Candide states his intention to marry Cunegonde, Maximilian starts to strike him with a glove. Candide starts to strike him back, but before he actually does Maximilian drops, apparently dead.  The Governor serenades Cunegonde (\"My Love\") and she, abetted by the Old Lady, agrees to live in the palace (\"I Am Easily Assimilated\"). The Old Lady urges Candide to flee, but Candide, fired by reports of Eldorado from Martin, sets off to seek his fortune, planning to return for Cunegonde later (\"Quartet Finale\").\nAct 2\nIn the heat of Buenos Aires, Cunegonde, the Old Lady and the Governor display their fraying nerves  (\"Quiet\"), and the Governor resolves to get rid of the tiresome ladies.  Candide returns from Eldorado (\"Eldorado\"), his pockets full of gold and searches for Cunegonde.  The Governor, however, has had both Cunegonde and the Old Lady tied up in sacks and carried to a boat in the harbor.  He tells Candide that the women have sailed for Europe, and Candide eagerly purchases a leaky ship from the Governor and dashes off.  As the Governor and his suite watch from his terrace, the ship with Candide and Martin casts off and almost immediately sinks (\"Bon Voyage\").\nCandide and Martin have been rescued from the ship, and are floating about the ocean on a raft.  Martin is devoured by a shark, but Dr. Pangloss miraculously reappears.  Candide is overjoyed to find his old teacher, and Pangloss sets about repairing the damage done to his philosophy by Candide's experiences.\nIn a luxurious palazzo of Venice (\"Money, Money, Money\"), Cunegonde turns …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-actor-musical-03"
+    award: "tony"
+    year: 1974
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Lewis J. Stadlen"
+    recipient_type: "person"
+    person_id: "67033"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1974
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Mark Baker"
+    recipient_type: "person"
+    person_id: "74570"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Maureen Brennan"
+    recipient_type: "person"
+    person_id: "77059"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1974
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "June Gable"
+    recipient_type: "person"
+    person_id: "61425"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-book-musical-00"
+    award: "tony"
+    year: 1974
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Candide"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: "by Hugh Wheeler"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-costume-designer-00"
+    award: "tony"
+    year: 1974
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Franne Lee"
+    recipient_type: "person"
+    person_id: "36234"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-director-musical-00"
+    award: "tony"
+    year: 1974
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-scenic-designer-00"
+    award: "tony"
+    year: 1974
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Franne and Eugene Lee"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -288,7 +408,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -302,6 +422,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Candide
@@ -429,7 +552,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actor (Musical) | Lewis J. Stadlen | nominated |
+| 1974 | Actor (Featured Role – Musical) | Mark Baker | nominated |
+| 1974 | Actress (Featured Role – Musical) | Maureen Brennan | nominated |
+| 1974 | Actress (Featured Role – Musical) | June Gable | nominated |
+| 1974 | Book (Musical) | Candide | won |
+| 1974 | Costume Designer | Franne Lee | won |
+| 1974 | Director (Musical) | Harold Prince | won |
+| 1974 | Scenic Designer | Franne and Eugene Lee | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -454,7 +590,7 @@ In a luxurious palazzo of Venice ("Money, Money, Money"), Cunegonde turns …
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -462,3 +598,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candide (operetta)](https://en.wikipedia.org/wiki/Candide_%28operetta%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -234,7 +234,97 @@ wikipedia:
   summary: "Eclipsed is a play written by Danai Gurira. It takes place in 2003 and tells the story of five Liberian women and their tale of survival near the end of the Second Liberian Civil War. It became the first play with an all-black and female cast and creative team to premiere on Broadway.\nEclipsed premiered at Woolly Mammoth Theatre Company in Washington, DC in 2009, then opened in London at the Gate Theatre in April 2015 in a production starring Letitia Wright. An American Off-Broadway production followed shortly afterwards at The Public Theater in October 2015 with positive reviews and ran until November 2015. The following year, it transferred to Broadway, premiering at the John Golden Theatre with an opening on March 6, 2016. Its Broadway run closed on June 19, 2016."
   plot: "Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one room shack, which serves as an army camp for the rebel group called Liberians United for Reconciliation and Democracy (LURD), which aimed to depose Charles Taylor, the then president of Liberia. The unseen Commanding Officer kidnaps two young women (Helena & Bessie) and makes them his \"wives\" by forcing them to have sex with him whenever he wants it. The women are helping to care for a bright 15-year-old (The Girl), who has also been abducted and raped after being discovered by the C.O.. Soon, Maima returns from the battlefield, where she was fighting as a soldier. She tries to convince The Girl to leave the C.O. and become a soldier with her. Rita, who works for a peace organization, makes occasional visits at the compound to end conflict. The Girl now seems to resign herself to her new life in the compound with limited options to choose from—stay with an abusive C.O. or become a soldier, while the others will try to make sense of this difficult situation."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actress-play-02"
+    award: "tony"
+    year: 2016
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Lupita Nyong'o"
+    recipient_type: "person"
+    person_id: "70230"
+    productions:
+      - "Eclipsed"
+    production_ids:
+      - "bway-331413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-featured-role-play-01"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Pascale Armand"
+    recipient_type: "person"
+    person_id: "86752"
+    productions:
+      - "Eclipsed"
+    production_ids:
+      - "bway-331413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-featured-role-play-04"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Saycon Sengbloh"
+    recipient_type: "person"
+    person_id: "98898"
+    productions:
+      - "Eclipsed"
+    production_ids:
+      - "bway-331413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-costume-design-play-00"
+    award: "tony"
+    year: 2016
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Clint Ramos"
+    recipient_type: "person"
+    person_id: "19145"
+    productions:
+      - "Eclipsed"
+    production_ids:
+      - "bway-331413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-director-play-04"
+    award: "tony"
+    year: 2016
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Liesl Tommy"
+    recipient_type: "person"
+    person_id: "67176"
+    productions:
+      - "Eclipsed"
+    production_ids:
+      - "bway-331413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-play-01"
+    award: "tony"
+    year: 2016
+    category: "Play"
+    result: "nominated"
+    recipient: "Eclipsed"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Eclipsed"
+    production_ids:
+      - "bway-331413"
+    note: "Author: Danai Gurira Producers: Stephen C. Byrd, Alia Jones-Harvey, Paula Marie Black, Carole Shorenstein Hays, Alani Lala Anthony, Michael Magers, Kenny Ozoude, Willette Klausner, Davelle, Dominion Pictures, Emanon Productions, FG Productions, The Forstalls, MA Theatricals, The Public Theater, Oskar Eustis, Patrick Willingham"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -247,7 +337,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -264,6 +354,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Eclipsed
@@ -371,7 +464,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actress (Play) | Lupita Nyong'o | nominated |
+| 2016 | Actress (Featured Role – Play) | Pascale Armand | nominated |
+| 2016 | Actress (Featured Role – Play) | Saycon Sengbloh | nominated |
+| 2016 | Costume Design (Play) | Clint Ramos | won |
+| 2016 | Director (Play) | Liesl Tommy | nominated |
+| 2016 | Play | Eclipsed | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -387,7 +491,7 @@ Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one ro
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -396,3 +500,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eclipsed (play)](https://en.wikipedia.org/wiki/Eclipsed_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -192,7 +192,37 @@ wikipedia:
   summary: "Comedians is a play by Trevor Griffiths, set in a Manchester evening class for aspiring working-class comedians. It was first performed at the Nottingham Playhouse on 20 February 1975, in a production directed by Richard Eyre. The cast included Jonathan Pryce as the main character, Gethin Price, Stephen Rea and the comedian and music hall performer Jimmy Jewel as the teacher. The play deals with political issues such as sexism and racism."
   plot: "The play opens in a classroom on a rainy night, where the school caretaker is cleaning graffiti off a blackboard. Gethin Price, a young man, enters and begins to shave. One by one, Phil Murray, George McBrain, Sammy Samuels and Mick Connor file into the room, as they discuss their outfits for later that night. Eddie Waters, the teacher of their stand-up comedy evening class, comes in. Eventually Ged Murray completes the class, and they swap jokes and begin to warm up. Later on, they will perform in front of Bert Challenor, the president of the Comedy Federation, who has come up from London to scout for talent. Waters takes exception to a misogynistic rhyme told by Price, and takes the opportunity to denounce sexist, racist and other such forms of comedy, explaining that they feed on ignorance and \"starve the audience\". Mr Patel, an Asian man, walks into the room, having mistaken this class for a different one. Waters welcomes him and allows him to stay in the room. Waters then makes the stand-ups recount a serious story from their past, creating a tense and emotional atmosphere. Breaking into this, Challenor enters and greets the men who will perform for him tonight. He gives some words of advice about what he is looking for, in stark contradiction to the lessons Waters has been trying to teach, and leaves. In his wake, the men have frantic arguments over whether to change their act to please the scout.\n\nThe action moves to the club, the scene of the men's performances. First on is Mick Connor, who delivers a routine based on his identity as an Irishman in England, staying true to his previous stand-up. Next up is Sammy Samuels, who offers a fast-paced collection of jokes about women and sex, as well as satirising his Jewishness. He has sold out for a shot at fame. Thirdly, the brothers Ged and Phil Murray begin a chaotic performance in which they have an argument onstage about their act, resulting in a dismal failure. Then George McBrain tells a range of racist and sexist jokes. Lastly, Gethin Price comes carrying a tiny violin and bow, dressed in a bizarre mime-style outfit. After crushing the violin, he launches into a kata and other kung fu exercises. Two shop mannequins, a man and woman, are illuminated in the corner. Price begins a crazed conversation with the dummies before stabbing them and shouting a stream-of-consciousness monologue. He plays The Red Flag on another, unbroken violin, and leaves. The club secretary restarts the bingo.\n\nThe comedians are back in the classroom after the show. Samuels and McBrain attack Price for his surrealist routine, while Connor, Ged and Phil feel dejected after their performances. Challenor enters and assesses the men act by act. Connor and the Murray brothers are admonished, while Samuels and McBrain are praised for their stereotyped jokes that titillate the audience. He reserves the strongest condemnation for Price, who he describes as \"aggressively unfunny\" and \"repulsive\". After summarising, Challenor reveals that he will take Samuels and McBrain under his wing, and exits. Most of the men leave for the pub, and only Waters, Price and Mr Patel remain. Waters tells Price that his act was brilliant, and goes on to tell an emotionally charged anecdote about performing comedy during the Second World War in Bielefeld. Price leaves, the men parting on good terms. Finally, Mr Patel tells a joke to Waters, and they exit the classroom."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actor-featured-role-play-00"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-director-play-02"
+    award: "tony"
+    year: 1977
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -207,7 +237,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -221,6 +251,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Comedians
@@ -330,7 +363,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Featured Role – Play) | Jonathan Pryce | won |
+| 1977 | Director (Play) | Mike Nichols | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -351,7 +391,7 @@ The comedians are back in the classroom after the show. Samuels and McBrain atta
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -359,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Comedians (play)](https://en.wikipedia.org/wiki/Comedians_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

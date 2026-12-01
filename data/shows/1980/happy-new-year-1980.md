@@ -260,7 +260,22 @@ wikipedia:
   summary: "Happy New Year is a musical with a book by Burt Shevelove and music and lyrics by Cole Porter.\nBased on Philip Barry's comic 1928 play Holiday and its subsequent 1930 film adaptation and better known 1938 remake, it focuses on hedonistic young Wall Street attorney Johnny Case who, driven by his passion to live life as a holiday, contemplates abandoning his career for a carefree existence by marrying wealthy upper class Julia Seton."
   plot: "The Narrator introduces the Seton family, who in December 1933 live in a five-story townhouse on Fifth Avenue in New York City. He relates their story.\nSuccessful Wall Street lawyer Johnny Case has become engaged to Julia Seton. Julia and her sister Linda celebrate the engagement (\"At Long Last Love\").  However, Johnny has decided to abandon his well-paid career and instead live a life of pleasure, using Julia's money. Julia's banker father Edward is very upset and her willful sister Linda is fascinated. Johnny begins to realize that he loves the unconventional Linda, and they become a couple, disregarding the \"old money and values\" of others for a life together."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1980-costume-designer-01"
+    award: "tony"
+    year: 1980
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Pierre Balmain"
+    recipient_type: "person"
+    person_id: "90152"
+    productions:
+      - "Happy New Year"
+    production_ids:
+      - "bway-5012"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -275,7 +290,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +304,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Happy New Year
@@ -420,7 +438,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Costume Designer | Pierre Balmain | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -438,7 +462,7 @@ Successful Wall Street lawyer Johnny Case has become engaged to Julia Seton. Jul
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -446,3 +470,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy New Year (musical)](https://en.wikipedia.org/wiki/Happy_New_Year_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

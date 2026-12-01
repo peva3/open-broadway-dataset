@@ -326,7 +326,112 @@ wikipedia:
   summary: "Grind is a 1985 musical with music by Larry Grossman, lyrics by Ellen Fitzhugh, and a book by Fay Kanin. Grind is a portrait of a largely African-American burlesque house in Chicago in the Thirties.\nReviews of the production were mixed at best. In his The New York Times review, Frank Rich wrote: \"...the show has become a desperate barrage of arbitrary musical numbers, portentous staging devices, extravagant costumes..., confused plot twists and sociological bromides...\"\nGrind eventually closed after a run of slightly more than two months, losing its entire $4.75 million investment. It was one of a string of six Broadway flops directed by Hal Prince in the 1980s, and Prince and three other members of the creative team were suspended by the Dramatists Guild for signing a \"substandard contract.\"\nIn a Broadway season described by theater historian Ken Mandelbaum as \"dismal\" for new musicals, Grind was nominated for seven Tony Awards, including Best Musical; it eventually won two, for Best Featured Actress in a Musical (Leilani Jones) and Best Costume Design (Florence Klotz)."
   plot: "The Prologue\nThe singers, dancers, comedians, and strippers who make up the ensemble of Harry Earle's Burlesque take the stage and welcome the audience (“This Must Be the Place”). The year is 1933 and the city is Chicago. We are introduced to the white characters: HARRY EARLE, the owner of the venue; his wife, ROMAINE, who is a stripper; and the lead white comedians, SOLLY and GUS. We are also introduced to the black characters: LEROY, the lead black comedian; SATIN, who is also a stripper; and MAYBELLE, the wardrobe lady for the black performers.\n\nAct One\nBackstage, the color lines are harshly drawn: The white performers congregate in one dressing room, while the black performers congregate in another. Black and white performers do not perform together onstage during the various acts, as dictated by the local authorities.\nLeroy, a known playboy who has had affairs with many of the black chorus girls, flirts with Satin and orders ribs for the women. Harry interviews LINETTE, who is applying to become one of the black chorus girls. In a private moment, Gus confesses to Solly that he's been losing his eyesight. Solly assures that Gus that as long as the routines go well, no one will notice.\nOnstage, Gus performs a hospital sketch with Romaine (who plays a sexy nurse) and an actor referred to as The Stooge (“Cadaver”). The sketch goes awry when Gus accidentally sticks The Stooge with a prop needle, which causes the actor to quit the show. Gus tries to brush off the incident, but Harry is quick to point out that this is the third “Stooge” to quit in two weeks. Satin goes onstage to perform a strip routine (“A Sweet Thing Like Me”).\nGus, unable to find a replacement sketch partner, enters the alley outside the venue so he can think (“I Get Myself Out”). In a moment of desperation, he enlists DOYLE, one of the many homeless men who reside in the alley. Doyle is drunk and doesn't speak, but Gus moves forward.\nInside the venue, Harry speaks with DIX, a neighborhood cop. Dix is assured that none of the performers are violating color lines and is invited to take a look around to ensure this fact. Gus introduces Doyle to Harry, who rejects the bum outright. Nevertheless, Gus tells Doyle to wait for him in his dressing room. Doyle, confused and unfamiliar with the venue, walks upstairs to the black dressing room.\nLeroy arrives with ribs and continues to flirt with Satin, who has been unsettled by the appearance of Dix. Leroy assures her and the black chorus girls that everything will be fine (“My Daddy Always Taught Me to Share”). When he goes upstairs to the black dressing room, Leroy is surprised to find Doyle waiting. He leads the stranger downstairs to the white dressing room and offers him a bottle of whiskey, which Doyle eagerly accepts. Gus, Solly, and Romaine desperately try to sober Doyle up in time for his first performance.\nIn the alley, Satin meets with her kid brother, GROVER. Satin has been giving Grover money she's earned to help their mother, MRS. OVETHA FAYE. Mrs. Faye, who appears in the alley, makes it clear that she does not want her daughter's money, as it has been earned working at the burlesque venue. Mrs. Faye exits with Grover, leaving Satin to fume. Leroy tries to comfort her, though she assumes it is yet another pass. She reveals her true name (Laticia) and insists that the woman Leroy sees onstage every night is not the woman he'd be bringing home. When she eventually settles down, it will be with the kind of man “they don’t make anymore” (“All Things To One Man”. Leroy, taken aback by her display of emotion, makes a joke before heading onstage. During his routine (“The Line”), Leroy despairs over his inability to be serious when the moment counts.\nGus and Doyle, having managed to squeak through their first performance, exit into the alley. When Gus tries to worm his way out of paying Doyle, the latter lashes out. Gus begs Doyle to return the next day so that they may continue working together. Doyle, left …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1985
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Leilani Jones"
+    recipient_type: "person"
+    person_id: "65866"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-book-musical-01"
+    award: "tony"
+    year: 1985
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Grind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: "by Fay Kanin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-costume-designer-00"
+    award: "tony"
+    year: 1985
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-director-musical-03"
+    award: "tony"
+    year: 1985
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-musical-01"
+    award: "tony"
+    year: 1985
+    category: "Musical"
+    result: "nominated"
+    recipient: "Grind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: "Produced by Kenneth D. Greenblatt, John J. Pomerantz, Mary Lea Johnson, Martin Richards, James M. Nederlander, Harold Prince, Michael Frazier, Susan Madden Samson, and Jonathan Farkas"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-original-musical-score-01"
+    award: "tony"
+    year: 1985
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Grind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: "Music by Larry Grossman, and lyrics by Ellen Fitzhugh"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-scenic-designer-01"
+    award: "tony"
+    year: 1985
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Clarke Dunham"
+    recipient_type: "person"
+    person_id: "18736"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -341,7 +446,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -355,6 +460,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Grind
@@ -493,7 +601,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actress (Featured Role – Musical) | Leilani Jones | won |
+| 1985 | Book (Musical) | Grind | nominated |
+| 1985 | Costume Designer | Florence Klotz | won |
+| 1985 | Director (Musical) | Harold Prince | nominated |
+| 1985 | Musical | Grind | nominated |
+| 1985 | Original Musical Score | Grind | nominated |
+| 1985 | Scenic Designer | Clarke Dunham | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -521,7 +641,7 @@ Gus and Doyle, having managed to squeak through their first performance, exit in
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -529,3 +649,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grind (musical)](https://en.wikipedia.org/wiki/Grind_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

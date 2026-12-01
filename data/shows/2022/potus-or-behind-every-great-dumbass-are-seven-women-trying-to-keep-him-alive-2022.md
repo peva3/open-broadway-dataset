@@ -150,7 +150,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2022-best-performance-by-an-actress-in-a-featured-role-in-a-play-02"
+    award: "tony"
+    year: 2022
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Rachel Dratch"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "POTUS: Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive"
+    production_ids:
+      - "pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-performance-by-an-actress-in-a-featured-role-in-a-play-04"
+    award: "tony"
+    year: 2022
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Julie White"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "POTUS: Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive"
+    production_ids:
+      - "pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-scenic-design-of-a-play-01"
+    award: "tony"
+    year: 2022
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "POTUS: Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive"
+    production_ids:
+      - "pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -170,7 +215,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -182,6 +227,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive
@@ -260,7 +308,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Best Performance by an Actress in a Featured Role in a Play | Rachel Dratch | nominated |
+| 2022 | Best Performance by an Actress in a Featured Role in a Play | Julie White | nominated |
+| 2022 | Best Scenic Design of a Play | Beowulf Boritt | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -279,7 +335,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -289,3 +345,4 @@ Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discov
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -5,7 +5,7 @@ title: "The Minutes"
 slug: "the-minutes"
 aliases: []
 show_type: "play"
-production_type: "original"
+production_type: "return engagement"
 is_revival: false
 status: "closed"
 dates:
@@ -145,7 +145,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2022-best-play-03"
+    award: "tony"
+    year: 2022
+    category: "Best Play"
+    result: "nominated"
+    recipient: "The Minutes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Minutes"
+    production_ids:
+      - "pb-theminutes-2022-04-03"
+    note: "Author: Tracy Letts"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -158,6 +173,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
+  - "return-engagement"
 gaps:
   - "No opening date in the seed source."
   - "No preview start recorded; the preview count is also unknown."
@@ -167,7 +183,8 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
+  - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -179,11 +196,14 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Minutes
 
-*Original play · opened date unknown at the Studio 54, New York*
+*Return engagement play · opened date unknown at the Studio 54, New York*
 
 ## Run
 
@@ -257,7 +277,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Best Play | The Minutes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -277,13 +303,15 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
+- This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`, `return-engagement`
 
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

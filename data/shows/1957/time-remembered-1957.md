@@ -235,7 +235,126 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actor-play-01"
+    award: "tony"
+    year: 1958
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Richard Burton"
+    recipient_type: "person"
+    person_id: "92566"
+    productions:
+      - "Time Remembered"
+    production_ids:
+      - "bway-322949"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-play-00"
+    award: "tony"
+    year: 1958
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Helen Hayes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Time Remembered"
+    production_ids:
+      - "bway-322949"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actor-featured-role-play-01"
+    award: "tony"
+    year: 1958
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sig Arno"
+    recipient_type: "person"
+    person_id: "100209"
+    productions:
+      - "Time Remembered"
+    production_ids:
+      - "bway-322949"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-costume-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Miles White"
+    recipient_type: "person"
+    person_id: "79944"
+    productions:
+      - "Jamaica"
+      - "Time Remembered"
+      - "Oh, Captain!"
+    production_ids:
+      - "bway-5292"
+      - "bway-322949"
+      - "bway-6327"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-play-03"
+    award: "tony"
+    year: 1958
+    category: "Play"
+    result: "nominated"
+    recipient: "Time Remembered"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Time Remembered"
+    production_ids:
+      - "bway-322949"
+    note: "by Jean Anouilh. English version by Patricia Moyes. Produced by the Playwrights Company, in association with Milton Sperling"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-scenic-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Brigadoon"
+      - "Carousel"
+      - "Jamaica"
+      - "Nude with Violin"
+      - "Time Remembered"
+      - "West Side Story"
+    production_ids:
+      - "bway-3690"
+      - "bway-3874"
+      - "bway-5292"
+      - "bway-322950"
+      - "bway-322949"
+      - "bway-7785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-stage-technician-00"
+    award: "tony"
+    year: 1958
+    category: "Stage Technician"
+    result: "won"
+    recipient: "Harry Romar"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Time Remembered"
+    production_ids:
+      - "bway-322949"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -252,7 +371,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -261,6 +380,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Time Remembered
@@ -377,7 +499,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actor (Play) | Richard Burton | nominated |
+| 1958 | Actress (Play) | Helen Hayes | won |
+| 1958 | Actor (Featured Role – Play) | Sig Arno | nominated |
+| 1958 | Costume Designer | Miles White | nominated |
+| 1958 | Play | Time Remembered | nominated |
+| 1958 | Scenic Designer | Oliver Smith | nominated |
+| 1958 | Stage Technician | Harry Romar | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -395,10 +529,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

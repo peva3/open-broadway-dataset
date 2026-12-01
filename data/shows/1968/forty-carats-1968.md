@@ -207,7 +207,22 @@ wikipedia:
   summary: "Forty Carats is a play by Jay Presson Allen. Adapted from the French original by Pierre Barillet and Jean-Pierre Gredy, the comedy revolves around a 40-year-old American divorcee who is assisted by a 22-year-old when her car breaks down during a vacation in Greece. Their ensuing romantic interlude changes from a brief encounter to a potentially serious relationship when he turns up on her New York City doorstep to take her 17-year-old daughter on a date. Finding the attraction between them still irresistibly strong, she must overcome her resistance to a May–December romance while contending with her mother, ex-husband, and a real estate client who wants to discuss more than business.\nAfter two previews, the Broadway production, directed by Abe Burrows, opened on December 26, 1968, at the Morosco Theatre, where it ran for 780 performances. The opening-night cast included Julie Harris (Ann Stanley), Marco St. John (Peter Latham), Iva Withers (Mrs. Adams), Polly Rowles (Mrs. Margolin), Murray Hamilton (Billy Boylan), Franklin Cover (Eddy Edwards), Glenda Farrell (Maud Hayes), Gretchen Corbett (Trina Stanley), Nancy Marchand (Mrs. Latham), John Cecil Holm (Mr. Latham), and Michael …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actress-play-00"
+    award: "tony"
+    year: 1969
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "Forty Carats"
+    production_ids:
+      - "bway-323199"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -223,7 +238,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -237,6 +252,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Forty Carats
@@ -354,7 +372,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actress (Play) | Julie Harris | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -372,7 +396,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -380,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Forty Carats](https://en.wikipedia.org/wiki/Forty_Carats) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

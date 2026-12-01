@@ -189,7 +189,67 @@ wikipedia:
   summary: "Betrayal is a play written by Harold Pinter in 1978. Critically regarded as one of the English playwright's major dramatic works, it features his characteristically economical dialogue, characters' hidden emotions and veiled motivations, and their self-absorbed competitive one-upmanship, face-saving, dishonesty, and (self-) deceptions.\nInspired by Pinter's clandestine extramarital affair with BBC Television presenter Joan Bakewell, which spanned seven years, from 1962 to 1969, the plot of Betrayal integrates different permutations of betrayal relating to a seven-year affair involving a married couple, Emma and Robert, and Robert's \"close friend\" Jerry, who is also married, to a woman named Judith.  For five years, Jerry and Emma carry on their affair without Robert's knowledge, both cuckolding Robert and betraying Judith, until Emma, without telling Jerry she has done so, admits her infidelity to Robert (in effect, betraying Jerry), although she continues their affair.  In 1977, four years after exposing the affair (in 1973) and two years after their subsequent break up (in 1975), Emma meets Jerry to tell him that her marriage to Robert is over.  She then lies to Jerry in telling …"
   plot: "The years between 1968 and 1977 occur in reverse order; scenes within years 1977 and 1973 move forward.\n\n1977\nScene One: Pub. 1977. Spring.\nEmma and Jerry meet for the first time in two years. For seven years they had an affair and a secret flat, and Jerry says no one else knew. Now Emma is having an affair with Casey, an author whose agent is Jerry and whose publisher is Robert, Emma's husband. Emma says she found out last night that Robert has betrayed her with other women for years, and admits she revealed her affair with Jerry.\nScene Two: Jerry's House. Later the same day.\nJerry meets Robert to talk about the affair. Robert reveals that in fact he learned about it four years ago. Since then their friendship has continued, albeit without playing squash.\n1975\nScene Three: Flat. 1975.  Winter.\nIt is the end of Jerry and Emma's affair. They rarely meet, and Emma's hopes that the flat would be a different kind of home are unfulfilled. They agree to give it up.\n1974\nScene Four: Robert and Emma's House. Living room.  1974. Autumn.\nJerry visits Robert and Emma at home. He reveals that Casey has left his wife and is living nearby. Jerry and Robert plan to play squash, but Jerry reveals that first he is visiting New York with Casey.\n1973\nScene Five: Hotel Room. 1973.  Summer.\nRobert and Emma are on holiday, intending to visit Torcello tomorrow. Emma is reading a book by Spinks, another author whose agent is Jerry. Robert says he refused to publish it because there is not much more to say about betrayal. Robert has discovered that Emma has received a private letter from Jerry. Emma admits they are having an affair.\nScene Six: Flat. 1973. Summer.\nEmma has returned from the holiday with Robert in Venice. She has bought a tablecloth for the flat. Jerry reveals that despite the affair he continues to lunch with Robert.\nScene Seven: Restaurant. 1973.  Summer.\nRobert gets drunk over lunch with Jerry. He says he hates modern novels, and that he went to Torcello on his own and read Yeats.\n1971\nScene Eight: Flat. 1971. Summer.\nEmma wants to know whether Jerry's wife suspects his affair, and announces that while Jerry was in America she became pregnant with Robert's child.\n1968\nScene Nine: Robert and Emma's House. Bedroom. 1968.  Winter.\nDuring a party Jerry surprises Emma in her bedroom and declares his love for her. He tells Robert he is his oldest friend as well as his best man."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-revival-of-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Revival of a Play"
+    result: "nominated"
+    recipient: "Betrayal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-333170"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Tom Hiddleston"
+    recipient_type: "person"
+    person_id: "105441"
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-333170"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Soutra Gilmour"
+    recipient_type: "person"
+    person_id: "100654"
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-333170"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "Jamie Lloyd"
+    recipient_type: "person"
+    person_id: "52353"
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-333170"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -202,7 +262,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -219,6 +279,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Betrayal
@@ -319,7 +382,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Revival of a Play | Betrayal | nominated |
+| 2020 | Best Performance by an Actor in a Leading Role in a Play | Tom Hiddleston | nominated |
+| 2020 | Best Scenic Design of a Play | Soutra Gilmour | nominated |
+| 2020 | Best Direction of a Play | Jamie Lloyd | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -360,7 +432,7 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -369,3 +441,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -397,7 +397,127 @@ wikipedia:
   summary: "Ballroom is a stage musical with a book by Jerome Kass and music by Billy Goldenberg and lyrics by Alan and Marilyn Bergman. Debuting on Broadway in 1978, it was nominated for the Tony Award for Best Musical. \nBased on Kass's teleplay for the 1975 Emmy Award-winning television drama Queen of the Stardust Ballroom starring Maureen Stapleton, the plot focuses on lonely widow Bea Asher, who becomes romantically involved with Alfred Rossi, a mail carrier she meets at the local dance hall. Her dream of a happily-ever-after relationship is shattered when she discovers Alfred hasn't been as honest about his personal life as she thought."
   plot: "Bea Asher has been widowed for a year, but while her family has virtually enshrined her late husband, Bea won't accept \"widow\" as her designation for the rest of her life. She has opened a thrift shop that amounts to an ongoing garage sale of her own belongings. When her friend Angie urges her to get out of the shop and start living again and suggests that she visit a local dance hall, the Stardust Ballroom, Bea agrees. Outside the hall that night, Bea summons her courage and goes in. The Stardust represents the American ballroom-dancing tradition that thrived in an earlier era; time seems to have flattened out. There are no young people here to carry on the tradition — but the Stardust regulars will keep the flame burning.\nOn the Stardust floor, a foxtrot is in progress featuring the house band and singers. One spectacular dance succeeds another as Bea is drawn into the excitement. She meets Al Rossi, a mailman (\"I'm in the government\"). Like the other regulars, Al shakes off the tedium and the fear of daily life by dancing, and he spins Bea through cha-cha, merengue, waltz and, finally, a foxtrot. Bea hasn't felt this way in years. Al asks to drive her home, but Bea demurs; she goes home happy, however, and proud.\nHelen, sister of Bea's late husband, waits for her to return home, thinking something terrible has happened. When she discovers that Bea has been out enjoying herself, she becomes outraged at the insult to her brother's memory. A moment after Helen furiously departs, Al phones Bea to say what a fine time he had and how much he hopes to see her again. Bea asks Al to phone again — but at the shop, not at home.\nA month later, the ballroom regulars are in the middle of the Tango. Tonight, Bea lets Al take her home and invites him in for coffee. Haltingly, Al tries to tell her how he feels about her, and Bea has what she feared she would never have again, the feeling of being loved. But the next day, her family again intrudes. At the junk shop, Bea realises her plans to go back to the Stardust that evening conflict with an earlier promise to baby-sit for her daughter, Diane. Bea tries to get her sister-in-law to help, with no luck, then offers to pay for a sitter. When Diane tries to insist, Bea makes it clear that she has begun a new chapter in her life and that the ballroom will take priority.\nThat night, Al again waits for Bea at the Stardust. When she appears, she is no longer gray-haired and simply dressed, but has dyed her hair red and wears a beautiful gown. The transformation is Bea's brightest moment, and Al takes her around the floor in celebration. Al and Bea return to her home, obviously very much in love, and it appears Bea's fairy tale has reached its happy conclusion, but Al can no longer keep back the truth: he is married, and while he and his wife do not love each other, he will never end the union. This is all of Al that Bea will ever have, and the scene ends as she tries to come to terms with that.\nThe next week at the Stardust, the regulars learn the \"new\" dance craze, the hustle; tonight, also, the dancers will nominate candidates for a new Queen of the Stardust Ballroom. Angie nominates Bea, but Bea is distracted because Al isn't there. Finally, as everyone departs, Al arrives, all apologies, but even though Bea thinks she has accepted that this is how things must be, she feels afraid and vulnerable. She runs off, with Al watching her go. She returns home to find her family waiting for her: her sister-in-law has summoned Bea's son, David, from California to help them talk Bea out of her new way of life. Everyone except David attacks her, but Bea remains unshaken in her resolve: \"Have you ever been in this house alone? Have you ever been everywhere alone?\" Finally, Bea throws them all out. Left alone again, Bea confronts her situation and accepts her relationship with Al for what it is. \nThe ballroom holds the biggest night of the year. All the regulars wear tuxedos and gowns. When a drum roll …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actor-musical-01"
+    award: "tony"
+    year: 1979
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Vincent Gardenia"
+    recipient_type: "person"
+    person_id: "107424"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-musical-02"
+    award: "tony"
+    year: 1979
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Dorothy Loudon"
+    recipient_type: "person"
+    person_id: "25242"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-book-musical-01"
+    award: "tony"
+    year: 1979
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Ballroom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: "by Jerome Kass"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-choreographer-00"
+    award: "tony"
+    year: 1979
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Bennett and Bob Avian"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-costume-designer-01"
+    award: "tony"
+    year: 1979
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-director-musical-01"
+    award: "tony"
+    year: 1979
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-lighting-designer-03"
+    award: "tony"
+    year: 1979
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-musical-01"
+    award: "tony"
+    year: 1979
+    category: "Musical"
+    result: "nominated"
+    recipient: "Ballroom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: "Produced by Michael Bennett, Bob Avian, Bernard Gersten, and Susan MacNair"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -412,7 +532,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -426,6 +546,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ballroom
@@ -571,7 +694,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Musical) | Vincent Gardenia | nominated |
+| 1979 | Actress (Musical) | Dorothy Loudon | nominated |
+| 1979 | Book (Musical) | Ballroom | nominated |
+| 1979 | Choreographer | Michael Bennett and Bob Avian | won |
+| 1979 | Costume Designer | Theoni V. Aldredge | nominated |
+| 1979 | Director (Musical) | Michael Bennett | nominated |
+| 1979 | Lighting Designer | Tharon Musser | nominated |
+| 1979 | Musical | Ballroom | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -594,7 +730,7 @@ The ballroom holds the biggest night of the year. All the regulars wear tuxedos 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -602,3 +738,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ballroom (musical)](https://en.wikipedia.org/wiki/Ballroom_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

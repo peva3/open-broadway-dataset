@@ -205,7 +205,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2022-best-revival-of-a-play-00"
+    award: "tony"
+    year: 2022
+    category: "Best Revival of a Play"
+    result: "won"
+    recipient: "Take Me Out"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "pb-takemeout-2022-03-13"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-performance-by-an-actor-in-a-featured-role-in-a-play-00"
+    award: "tony"
+    year: 2022
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "won"
+    recipient: "Jesse Tyler Ferguson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "pb-takemeout-2022-03-13"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-performance-by-an-actor-in-a-featured-role-in-a-play-04"
+    award: "tony"
+    year: 2022
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Michael Oberholtzer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "pb-takemeout-2022-03-13"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-performance-by-an-actor-in-a-featured-role-in-a-play-05"
+    award: "tony"
+    year: 2022
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Jesse Williams"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "pb-takemeout-2022-03-13"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -226,7 +286,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
@@ -239,6 +299,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Take Me Out
@@ -317,7 +380,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Best Revival of a Play | Take Me Out | won |
+| 2022 | Best Performance by an Actor in a Featured Role in a Play | Jesse Tyler Ferguson | won |
+| 2022 | Best Performance by an Actor in a Featured Role in a Play | Michael Oberholtzer | nominated |
+| 2022 | Best Performance by an Actor in a Featured Role in a Play | Jesse Williams | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -336,7 +408,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
@@ -347,3 +419,4 @@ Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discov
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

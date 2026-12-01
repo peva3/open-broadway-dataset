@@ -417,7 +417,22 @@ wikipedia:
   summary: "Holiday Inn (also known as Holiday Inn, The New Irving Berlin Musical) is a musical based on the Paramount Pictures 1942 film of the same name. The libretto is by Gordon Greenberg and Chad Hodge, with music and lyrics by Irving Berlin. The musical opened on Broadway in 2016 after premiering at the Goodspeed Opera House in 2014."
   plot: "In August 1946, song-and-dance trio Jim Hardy, Ted Hanover, and Lila Dixon perform at a club in New York City (\"Steppin' Out With My Baby/I'll Capture Her Heart\"). Afterwards, Jim proposes to Lila. She accepts, and he tells her that he bought Mason Farm in Midville, Connecticut, intending for them to leave show business to raise a family (\"The Little Things in Life\"). Lila is reluctant to give up performing. When Ted and his manager Danny announce that the trio has booked a six-week tour, Jim rejects the offer, but Lila agrees to tour with Ted as a duo, promising to join Jim in Connecticut after the tour. Eager to settle down, Jim moves to Midville (\"Blue Skies\").\nJim finds the old farmhouse falling apart, and local boy Charlie Winslow, on behalf of the local bank, presents Jim with a bill for back taxes. Jim is visited by the spirited Linda Mason, an aspiring performer-turned-schoolteacher who had lived on the farm. Linda and Jim are attracted to each other and awkwardly express their shared loneliness and longing to move forward with their lives (\"Marching Along With Time\"). Linda introduces Jim to Louise Badger, an overly enthusiastic farmhand who has worked at Mason Farm since Linda was a child. Jim and Louise tend to the farm with little success. Jim misses Lila; meanwhile, Ted and Lila have a successful tour (\"Heat Wave\"). Lila finally visits Jim (\"It's A Lovely Day Today\"), but she breaks off their engagement; she will continue performing with Ted.\nBy Thanksgiving, Ted and Lila are in Las Vegas (\"Plenty to Be Thankful For\"); although Louise tries to push Linda and Jim closer together, the two fail to connect, and Linda laments her loneliness (\"Nothing More to Say\"). On Christmas Eve, Jim and Louise decorate the farmhouse; he notes the irony of decorating a house for only themselves, but Louise has invited Jim's old performing friends to visit, so they all throw a party (\"Shakin' the Blues Away\"). Linda arrives and is impressed by the festivities. Jim realizes how much he misses performing. He and Louise decide to turn the farm into an inn – only open on holidays – as a way to satisfy his desire to perform while still living a quiet life most of the year, and to bring in money. Jim will write songs for each holiday, to be performed by him, Linda, and his friends. He plays Linda a Christmas song he wrote as an example of the type of song he might perform at the Inn (\"White Christmas\"), and he decides to stage the first performance on New Year's Eve.\nA week later, \"Holiday Inn\" is having its inaugural performance, and it proves popular (\"Happy Holiday\"). To ring in both the new year and Jim's new business, Linda performs publicly for the first time in many years (\"Let's Start the New Year Right\"). Ted drunkenly wanders into the inn, interrupts the song and begins dancing with her. Jim jealously punches Ted in the face, and Linda storms out.\n\nTed wakes up in Louise's bed, hung over; Lila has left their act to marry a millionaire in Texas; he cannot remember who he danced with before passing out, but he decides she must be his new dance partner. Jim, worried that Ted will steal Linda from him, pretends not to have seen Ted's new partner. Ted sets out to dance with every woman he sees, trying to track down the right one (\"You're Easy to Dance With\"). Linda is humiliated by Jim and Ted's behavior; Jim apologizes and offers to start over (\"Let's Take an Old-Fashioned Walk\"). She agrees to give him another chance, and in time they begin a relationship.\nBy the Valentine's Day show, Jim loves Linda, and he writes a song about her for the Inn (\"Be Careful, It's My Heart\"). While he sings it to her, Ted walks in and realizes Linda is the girl he seeks. Jim objects that he does not want Ted to steal Linda from him, but Ted and Linda reassure him and perform together for the first time, headlining the performance. Jim jealously tries to prevent Ted and Linda from getting too close to each other, by cuing the band to change style and …"
   awards_text: "The musical received one 2017 Tony Award nomination, for Best Choreography for Denis Jones. The musical was nominated for the 2017 Drama Desk Award for Outstanding Choreography."
-awards: []
+awards:
+  - id: "tony-2017-choreographer-03"
+    award: "tony"
+    year: 2017
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -430,7 +445,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -447,6 +462,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Holiday Inn: The New Irving Berlin Musical
@@ -586,7 +604,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Choreographer | Denis Jones | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -608,7 +632,7 @@ By the Valentine's Day show, Jim loves Linda, and he writes a song about her for
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -617,3 +641,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday Inn (musical)](https://en.wikipedia.org/wiki/Holiday_Inn_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

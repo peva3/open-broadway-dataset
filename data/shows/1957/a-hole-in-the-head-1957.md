@@ -176,7 +176,43 @@ wikipedia:
   summary: "A Hole in the Head is a 1959 DeLuxe Color CinemaScope American comedy film directed by Frank Capra and starring Frank Sinatra, Edward G. Robinson, Eleanor Parker, Keenan Wynn, Carolyn Jones and Thelma Ritter and released by United Artists. It was based upon the play of the same name by Arnold Schulman.\nThe film introduced the Academy Award-winning song \"High Hopes\" by Sammy Cahn and Jimmy Van Heusen, a Sinatra standard used as a campaign song by John F. Kennedy during the presidential election the following year. Sinatra sings \"All My Tomorrows,\" another Cahn/Van Heusen song, under the opening titles."
   plot: "Tony Manetta moved from New York to Miami with two friends 20 years ago, searching for wealth and success. One friend, Jerry Marks, became a prosperous promoter while his younger friend drives a taxi. Tony manages a small hotel called the Garden of Eden. He was raised poor but spoiled, spending money on expensive suits and a Cadillac despite always being in debt and refusing to become more responsible. He is also the widowed father of 11-year-old son Ally.\nIn debt with the rent five months in arrears, Tony is given 48 hours by his landlord to raise $5,300 or else lose the hotel. In desperation, Tony calls his older brother Mario, who owns a clothing store and has loaned Tony money multiple times. Tony lies and says that he needs a loan because Ally is ill. Mario and his wife Sophie fly to Miami and discover the truth.\nIn Mario's eyes, Tony is a bum who wastes money on fanciful dreams rather than performing honest, hard work. He agrees to stake Tony the funds but only for a sensible small business, not dreams of fancy hotels or casinos. Mario arranges for Tony to meet Eloise Rogers, a widow and an acquaintance of Sophie, who is considered a more appropriate companion for Tony than his current girlfriend Shirl.\nTony is impressed with Eloise and Ally likes her as well. Mario offends her with prying questions about her late husband's will and finances, causing Tony to confess why they were introduced. Eloise reveals to Tony that, having lost both her husband and son, she wants to be with someone who needs her.\nJerry invites Tony to a party. Pretending to be prosperous, Tony explains his scheme to buy land in Florida and open a second Disneyland there. Jerry seems interested in being his partner again. He takes Tony to a greyhound racing track, where Tony uses the $500 that he earned from selling his Cadillac to match Jerry's large bet. His dog wins, but he lets it ride in the next race. The obvious desperation in Tony's voice as he roots for the dog to win indicates to Jerry that Tony is not a man of means. Jerry chastises him and tries to insultingly hand him some cash. When Tony throws the cash handout in Jerry's face, Tony is punched by one of Jerry's bodyguards.\nTony decides that it would be best if Ally lived in New York with Mario and Sophie and tells Ally that he is unwanted. Tony goes to the beach by himself, but Ally finds him, and soon Eloise joins them. Mario and Sophie take a long overdue vacation."
   awards_text: "The film's song \"High Hopes\" was nominated by the American Film Institute for inclusion in its 2004 AFI's 100 Years...100 Songs list."
-awards: []
+awards:
+  - id: "tony-1957-scenic-designer-01"
+    award: "tony"
+    year: 1957
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "A Hole In The Head"
+      - "Small War on Murray Hill"
+    production_ids:
+      - "bway-321285"
+      - "bway-321279"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1958-scenic-designer-01"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Orpheus Descending"
+      - "A Hole in the Head"
+      - "The Rope Dancers"
+    production_ids:
+      - "bway-321288"
+      - "bway-321285"
+      - "bway-322951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -191,7 +227,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -205,6 +241,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Hole in the Head
@@ -305,7 +344,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Scenic Designer | Boris Aronson | nominated |
+| 1958 | Scenic Designer | Boris Aronson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -327,7 +373,7 @@ Tony decides that it would be best if Ally lived in New York with Mario and Soph
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -335,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Hole in the Head](https://en.wikipedia.org/wiki/A_Hole_in_the_Head) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

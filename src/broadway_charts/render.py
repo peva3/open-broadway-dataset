@@ -18,6 +18,7 @@ from datetime import date
 from .grosses import BoxOffice
 from .obd import Person, Show, Theatre
 from .roles import DEPARTMENTS, department
+from .tony import Award
 from .wikipedia import WikiMatch
 
 NEW_YORK_CITIES = {"new york", "new york city", "nyc", "manhattan"}
@@ -60,17 +61,19 @@ def render_show(
     theatres: dict[str, Theatre],
     wiki: WikiMatch | None = None,
     box_office: BoxOffice | None = None,
+    awards: list[Award] | None = None,
 ) -> str:
+    awards = awards or []
     theatre = theatres.get(show.theatre_id)
     broadway, pre_broadway = _venues(show, theatre)
     cast, understudies, other = _split_credits(show)
     flags = _flags(show, theatre, broadway, cast, other, box_office, wiki)
-    gaps = _gaps(show, theatre, broadway, cast, other, box_office, wiki)
+    gaps = _gaps(show, theatre, broadway, cast, other, box_office, wiki, awards)
     lines: list[str] = []
 
     lines.extend(
         _front_matter(show, theatre, broadway, pre_broadway, cast, understudies, other,
-                      flags, gaps, wiki, box_office, people)
+                      flags, gaps, wiki, box_office, people, awards)
     )
     lines.append(f"# {show.title}")
     lines.append("")
@@ -87,11 +90,11 @@ def render_show(
     for key in _DEPARTMENT_ORDER:
         lines.extend(_credit_table(key, other.get(key, []), people))
     lines.extend(_box_office_section(box_office))
-    lines.extend(_awards_section())
+    lines.extend(_awards_section(awards))
     lines.extend(_adaptations_section())
     lines.extend(_plot_section(wiki))
     lines.extend(_gaps_section(gaps, flags))
-    lines.extend(_sources_section(show, wiki, box_office))
+    lines.extend(_sources_section(show, wiki, box_office, awards))
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -143,6 +146,11 @@ def _split_credits(
     return cast, understudies, other
 
 
+def _public_id(show_id: str) -> str:
+    """Render the stable identifier used in files; seed ids gain a bway- prefix."""
+    return show_id if show_id.startswith("pb-") else f"bway-{show_id}"
+
+
 def _front_matter(
     show: Show,
     theatre: Theatre | None,
@@ -156,10 +164,11 @@ def _front_matter(
     wiki: WikiMatch | None,
     box_office: BoxOffice | None,
     people: dict[str, Person],
+    awards: list[Award],
 ) -> list[str]:
     data = {
         "schema_version": 2,
-        "id": show.id if show.id.startswith("pb-") else f"bway-{show.id}",
+        "id": _public_id(show.id),
         "title": show.title,
         "slug": file_slug(show),
         "aliases": _aliases(show.other_titles),
@@ -236,13 +245,30 @@ def _front_matter(
             "plot": wiki.plot if wiki else None,
             "awards_text": wiki.awards if wiki else None,
         },
-        "awards": [],
+        "awards": [
+            {
+                "id": award.id,
+                "award": "tony",
+                "year": award.year,
+                "category": award.category,
+                "result": award.result,
+                "recipient": award.recipient,
+                "recipient_type": award.recipient_type,
+                "person_id": award.person_id,
+                "productions": list(award.productions),
+                "production_ids": [_public_id(pid) for pid in award.production_ids],
+                "note": award.note,
+                "source": "tonyawards",
+                "url": award.url,
+            }
+            for award in awards
+        ],
         "source_material": {"work": None, "author": None},
         "adaptations": [],
         "recordings": [],
         "flags": flags,
         "gaps": gaps,
-        "sources": _sources(show, wiki, box_office),
+        "sources": _sources(show, wiki, box_office, awards),
     }
     lines = ["---"]
     lines.extend(_yaml(data))
@@ -342,7 +368,10 @@ def _box_office(box_office: BoxOffice | None) -> dict:
 
 
 def _sources(
-    show: Show, wiki: WikiMatch | None, box_office: BoxOffice | None
+    show: Show,
+    wiki: WikiMatch | None,
+    box_office: BoxOffice | None,
+    awards: list[Award],
 ) -> list[dict]:
     sources: dict[str, list[str]] = {}
     if show.discovered:
@@ -357,6 +386,8 @@ def _sources(
         fields = sources.setdefault(box_office.source, [])
         if "box_office" not in fields:
             fields.append("box_office")
+    if awards:
+        sources["tonyawards"] = ["awards"]
     return [{"id": key, "fields": value} for key, value in sources.items()]
 
 
@@ -508,14 +539,35 @@ def _box_office_section(box_office: BoxOffice | None) -> list[str]:
     return lines
 
 
-def _awards_section() -> list[str]:
-    return [
-        "## Awards",
-        "",
-        "No structured award records imported yet; the article's awards text, when "
-        "available, is stored under `wikipedia.awards_text`.",
-        "",
-    ]
+def _awards_section(awards: list[Award]) -> list[str]:
+    lines = ["## Awards", ""]
+    if not awards:
+        lines.append("No Tony Award nominations or wins recorded for this production.")
+        lines.append("")
+        return lines
+    wins = sum(1 for award in awards if award.result == "won")
+    nominations = sum(1 for award in awards if award.result == "nominated")
+    honours = sum(1 for award in awards if award.result == "honored")
+    summary = [f"{wins} win{'s' if wins != 1 else ''}"]
+    summary.append(f"{nominations} nomination{'s' if nominations != 1 else ''}")
+    if honours:
+        summary.append(f"{honours} honorary award{'s' if honours != 1 else ''}")
+    lines.append("Tony Awards: " + ", ".join(summary) + ".")
+    lines.append("")
+    lines.extend(
+        ["| Year | Category | Recipient | Result |", "| --- | --- | --- | --- |"]
+    )
+    for award in awards:
+        lines.append(
+            f"| {award.year} | {_cell(award.category)} | {_cell(award.recipient)} | "
+            f"{award.result} |"
+        )
+    lines.append("")
+    lines.append(
+        "Only Tony Awards are imported so far; other awards are not yet covered."
+    )
+    lines.append("")
+    return lines
 
 
 def _adaptations_section() -> list[str]:
@@ -549,7 +601,10 @@ def _gaps_section(gaps: list[str], flags: list[str]) -> list[str]:
 
 
 def _sources_section(
-    show: Show, wiki: WikiMatch | None, box_office: BoxOffice | None
+    show: Show,
+    wiki: WikiMatch | None,
+    box_office: BoxOffice | None,
+    awards: list[Award],
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -569,6 +624,11 @@ def _sources_section(
             lines.append(
                 f"- `{box_office.source}` — weekly Broadway box-office reports."
             )
+    if awards:
+        lines.append(
+            "- `tonyawards` — [American Theatre Wing Tony Awards]"
+            "(https://www.tonyawards.com/nominees/): nominations and wins by ceremony year."
+        )
     lines.append("")
     return lines
 
@@ -618,6 +678,7 @@ def _gaps(
     other: dict[str, list[tuple[str, str]]],
     box_office: BoxOffice | None,
     wiki: WikiMatch | None,
+    awards: list[Award],
 ) -> list[str]:
     gaps: list[str] = []
     if not show.opening_date:
@@ -645,7 +706,9 @@ def _gaps(
     elif not wiki.plot:
         gaps.append("No plot section found in the matched article.")
     gaps.append("Casting-change dates and replacement timelines are not recorded.")
-    gaps.append("Awards, source material, adaptations and recordings are not imported yet.")
+    gaps.append("Source material, adaptations and recordings are not imported yet.")
+    if not awards:
+        gaps.append("No Tony Award nominations or wins recorded for this production.")
     if theatre and theatre.city and theatre.city.strip().lower() not in NEW_YORK_CITIES:
         gaps.append(
             "The only recorded venue is outside New York; the Broadway house and "

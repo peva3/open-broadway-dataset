@@ -147,7 +147,86 @@ wikipedia:
   summary: "The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 1965, the characters were revived in a successful 1968 film and 1970s television series, as well as several other derivative works and spin-offs.  The plot concerns two mismatched roommates: the neat, uptight Felix Ungar and the slovenly, easygoing Oscar Madison.  Simon adapted the play in 1985 to feature a pair of female roommates (Florence Ungar and Olive Madison) in The Female Odd Couple.  An updated version of the 1965 show appeared in 2002 with the title Oscar and Felix: A New Look at the Odd Couple."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actor-play-00"
+    award: "tony"
+    year: 1965
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Walter Matthau"
+    recipient_type: "person"
+    person_id: "109196"
+    productions:
+      - "The Odd Couple"
+    production_ids:
+      - "bway-11548"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-author-play-00"
+    award: "tony"
+    year: 1965
+    category: "Author (Play)"
+    result: "won"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "The Odd Couple"
+    production_ids:
+      - "bway-11548"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-director-play-00"
+    award: "tony"
+    year: 1965
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Luv"
+      - "The Odd Couple"
+    production_ids:
+      - "bway-323118"
+      - "bway-11548"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-play-02"
+    award: "tony"
+    year: 1965
+    category: "Play"
+    result: "nominated"
+    recipient: "The Odd Couple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Odd Couple"
+    production_ids:
+      - "bway-11548"
+    note: "by Neil Simon. Produced by Saint-Subber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-scenic-designer-00"
+    award: "tony"
+    year: 1965
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: "85993"
+    productions:
+      - "Baker Street, Luv"
+      - "The Odd Couple"
+    production_ids:
+      - "bway-3359"
+      - "bway-11548"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -163,7 +242,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -177,6 +256,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Odd Couple
@@ -279,7 +361,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actor (Play) | Walter Matthau | won |
+| 1965 | Author (Play) | Neil Simon | won |
+| 1965 | Director (Play) | Mike Nichols | won |
+| 1965 | Play | The Odd Couple | nominated |
+| 1965 | Scenic Designer | Oliver Smith | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -297,7 +389,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -305,3 +397,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

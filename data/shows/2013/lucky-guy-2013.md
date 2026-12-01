@@ -348,7 +348,97 @@ wikipedia:
   summary: "Lucky Guy is a play by Nora Ephron that premiered in 2013, the year after her death. It was Ephron's final work and marked Tom Hanks's Broadway debut, in which he earned a Theatre World Award and a Tony nomination. It depicts the story of journalist Mike McAlary beginning in 1985 and ending with his death at the age of 41 in 1998. The plot covers the high points and tribulations of McAlary's career as he traverses the clubby atmosphere of the New York City tabloid industry in what some regard as its heyday. The play includes his near fatal automobile accident and devotes a large portion to his recovery.\nOriginally conceived as a television film in 1999, the play spent years under revision before finally opening on Broadway in 2013. Regarded as an elegy, the story harkens back to the days of tabloid journalism before the 24-hour news reporting cycle. The production received six nominations for Tony Awards, winning two, including Courtney B. Vance for Tony Award for Best Featured Actor in a Play. The play received considerable critical comment, partly because it was Ephron's last play and partly because of Hanks's debut. Critical reaction was generally warm to mixed, and the limited …"
   plot: "Act I\nMike McAlary, from 1985 to 1993, bounds from one New York City newsroom to another as he achieves career success, covering such stories as the tainted Tylenol case and the Buddy Boys of the 7-7 scandal. His salary increases as he ascends from being a cub reporter to star crime reporter to star columnist. In 1993, McAlary's suffers a near-fatal auto accident that leaves him physically impaired.\n\nAct II\nMcAlary recovers from the accident and writes two defining stories of his career: the Jane Doe rape case, during which he is sued for libel after his column questions the truthfulness of the victim, and the Abner Louima story, for which he wins the Pulitzer. Eight months after he publishes the Louima story, on Christmas Day 1998, he succumbs to cancer at age 41."
   awards_text: "The play received six Tony Awards nominations for the 67th Tony Awards to be held on June 9. Courtney B. Vance won the Tony Award for Best Featured Actor in a Play The Best Lighting Design of a Play award went to Jules Fisher and Peggy Eisenhauer. Tom Hanks received a Theatre World Award for Outstanding Broadway or Off-Broadway Debut Performance.\nThe production received Drama League Award nominations for Outstanding Production of a Broadway or Off-Broadway Play and distinguished Performance Award nominations for both Tom Hanks and Courtney B. Vance. The production received two Outer Critics Circle Award nominations, but did not win: Outstanding New Broadway Play and Outstanding Actor in a Play (Tom Hanks). Hanks received the play's only Drama Desk nomination."
-awards: []
+awards:
+  - id: "tony-2013-actor-play-01"
+    award: "tony"
+    year: 2013
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tom Hanks"
+    recipient_type: "person"
+    person_id: "105429"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-featured-role-play-00"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Courtney B. Vance"
+    recipient_type: "person"
+    person_id: "19898"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-director-play-03"
+    award: "tony"
+    year: 2013
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-lighting-design-play-00"
+    award: "tony"
+    year: 2013
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Jules Fisher & Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-play-02"
+    award: "tony"
+    year: 2013
+    category: "Play"
+    result: "nominated"
+    recipient: "Lucky Guy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: "Author: Nora Ephron; Producers: Colin Callender, Roy Furman, Arielle Tepper Madover, Roger & William Berlind, Stacey Mindich, Robert Cole & Frederick Zollo, David Mirvish, Daryl Roth, James D. Stern/Douglas L. Meyer, Scott & Brian Zeilinger, Sonia Friedman Productions, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-scenic-design-play-02"
+    award: "tony"
+    year: 2013
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -359,7 +449,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -376,6 +466,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lucky Guy
@@ -507,7 +600,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Play) | Tom Hanks | nominated |
+| 2013 | Actor (Featured Role – Play) | Courtney B. Vance | won |
+| 2013 | Director (Play) | George C. Wolfe | nominated |
+| 2013 | Lighting Design (Play) | Jules Fisher & Peggy Eisenhauer | won |
+| 2013 | Play | Lucky Guy | nominated |
+| 2013 | Scenic Design (Play) | David Rockwell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -525,7 +629,7 @@ McAlary recovers from the accident and writes two defining stories of his career
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -534,3 +638,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lucky Guy (play)](https://en.wikipedia.org/wiki/Lucky_Guy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

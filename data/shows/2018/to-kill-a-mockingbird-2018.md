@@ -689,7 +689,142 @@ wikipedia:
   summary: "To Kill a Mockingbird is a 2018 play based on the 1960 novel of the same name by Harper Lee, adapted for the stage by Aaron Sorkin. It opened on Broadway at the Shubert Theatre on December 13, 2018. The play opened in London's West End at the Gielgud Theatre in March 2022. The show follows the story of Atticus Finch, a lawyer in 1930s Alabama, as he defends Tom Robinson, a black man falsely accused of rape. Varying from the book, the play has Atticus as the protagonist, not his daughter Scout, allowing his character to change throughout the show. During development the show was involved in two legal disputes, the first with the Lee estate over the faithfulness of the play to the original book, and the second was due to exclusivity to the rights with productions using an earlier script by Christopher Sergel. During opening week, the production garnered more than $1.5 million in box office sales and reviews by publications such as the New York Times, LA Times and AMNY were positive but not without criticism."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-original-score-music-and-or-lyrics-written-for-the-theatre-04"
+    award: "tony"
+    year: 2019
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "To Kill a Mockingbird"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: "Music: Adam Guettel"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Jeff Daniels"
+    recipient_type: "person"
+    person_id: "54162"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-featured-role-in-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Gideon Glick"
+    recipient_type: "person"
+    person_id: "40424"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-featured-role-in-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "won"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: "15725"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-scenic-design-of-a-play-01"
+    award: "tony"
+    year: 2019
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Miriam Buether"
+    recipient_type: "person"
+    person_id: "80375"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-costume-design-of-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-play-03"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-sound-design-of-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-direction-of-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "To Kill a Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -704,7 +839,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -721,6 +856,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # To Kill A Mockingbird
@@ -846,7 +984,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | To Kill a Mockingbird | nominated |
+| 2019 | Best Performance by an Actor in a Leading Role in a Play | Jeff Daniels | nominated |
+| 2019 | Best Performance by an Actor in a Featured Role in a Play | Gideon Glick | nominated |
+| 2019 | Best Performance by an Actress in a Featured Role in a Play | Celia Keenan-Bolger | won |
+| 2019 | Best Scenic Design of a Play | Miriam Buether | nominated |
+| 2019 | Best Costume Design of a Play | Ann Roth | nominated |
+| 2019 | Best Lighting Design of a Play | Jennifer Tipton | nominated |
+| 2019 | Best Sound Design of a Play | Scott Lehrer | nominated |
+| 2019 | Best Direction of a Play | Bartlett Sher | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -864,7 +1016,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -873,3 +1025,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [To Kill a Mockingbird (2018 play)](https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_%282018_play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

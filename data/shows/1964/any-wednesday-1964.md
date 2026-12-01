@@ -135,7 +135,37 @@ wikipedia:
   summary: "Any Wednesday is a 1964 American stage play by Muriel Resnik. It ran for 983 performances from 1964 to 1966, making it one of the most successful comedies on Broadway in the 1960s, and was turned into a feature film of the same name in 1966.\nThe play's star, Sandy Dennis, won a Tony Award for her performance; William Goldman called it \"one of the personal triumphs of the decade.\" It was also an early success in the career of Gene Hackman.\nThe show had a tortured history. The script began as a short piece for the Actors Studio to use as a rehearsal scene before being expanded. It went through four different directors, and star Michael Rennie left the cast, being replaced at short notice by Don Porter.\nAmanda Barrie played the lead role in the London production which was less successful."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actress-play-00"
+    award: "tony"
+    year: 1964
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Sandy Dennis"
+    recipient_type: "person"
+    person_id: "98536"
+    productions:
+      - "Any Wednesday"
+    production_ids:
+      - "bway-323103"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actress-featured-role-play-01"
+    award: "tony"
+    year: 1964
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Rosemary Murphy"
+    recipient_type: "person"
+    person_id: "96296"
+    productions:
+      - "Any Wednesday"
+    production_ids:
+      - "bway-323103"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -151,7 +181,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -165,6 +195,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Any Wednesday
@@ -269,7 +302,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actress (Play) | Sandy Dennis | won |
+| 1964 | Actress (Featured Role – Play) | Rosemary Murphy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -287,7 +327,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -295,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Any Wednesday (play)](https://en.wikipedia.org/wiki/Any_Wednesday_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

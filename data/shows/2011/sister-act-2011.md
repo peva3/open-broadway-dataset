@@ -727,7 +727,82 @@ wikipedia:
   summary: "Sister Act is a musical based on the 1992 film of the same name with music by Alan Menken, lyrics by Glenn Slater, book by Bill and Cheri Steinkellner, and additional material by Douglas Carter Beane. After having a regional premiere in 2006, in Pasadena, California, the original West End production opened on June 2, 2009, at the London Palladium, starring Patina Miller. Subsequent productions have been seen on Broadway and in many countries around the world. The Broadway musical is produced by Whoopi Goldberg and Stage Entertainment in association with The Shubert Organization and Disney Theatrical Productions."
   plot: "Act 1\nIn Philadelphia, the Mother Superior declares that the convent is in need (Prologue) before Deloris Van Cartier, crowned 'Lady Fabulous' of 1978, is seen performing in the night club run by her gangster boyfriend Curtis Shank (\"Take Me to Heaven\"). Deloris is overjoyed as she believes her boyfriend is going to introduce her to a record producer on that day (her birthday), although she soon learns that this is not to be. Hurt and frustrated, Deloris goes to her backup singers KT and LaRosa, about her dreams of stardom and fame (\"Fabulous, Baby!\"). She decides to break up with Shank and head out of Philadelphia to go fulfill her dreams on her own. However she gets to Shank just in time to see him and his crew made up of nephew TJ, Bones, and Dinero, shoot someone who they believe has \"squealed\" about them to the cops. Horrified, Deloris runs away and Shank orders his men to get her and bring her back. Deloris runs to a police station and tells the desk chief, Eddie, about what happened. The two recognize each other as old friends from school with Deloris calling him \"Sweaty Eddie\". Eddie decides that Deloris needs to go into the witness protection program and sends her to the place he believes Shank will never find her - a convent called The Holy Order of the Little Sisters of Our Mother of Perpetual Faith.\nDeloris is disappointed by this idea as she learns from the Mother Superior that contact with the outside world is limited, and that she cannot smoke, drink, or wear any of her less than appropriate clothing (\"Here Within These Walls\"). Deloris joins the other nuns for dinner and after several comedic interactions with the overly perky Sister Mary Patrick, Deloris discovers how the other nuns got their \"calling\" from the Lord (\"How I Got the Calling\"). They then ask Deloris to share her story with them and she lies.\nMeanwhile, back in his nightclub, Shank is frustrated that he cannot find Deloris anywhere. He tells his goons how he will not stop until he finds and kills Deloris (\"When I Find My Baby\"). Back at the convent Deloris is bored by the simple life of the nuns and decides to hit the town. She goes across the street to a slinky bar, and is followed by Sister Mary Lazarus, Sister Mary Patrick, and Sister Mary Robert. When the three nuns arrive they are shocked to find Sister Mary Clarence (Deloris' undercover name) drinking and dancing, however they assume that she is attempting to save the lost souls in the bar. Deloris goes along with this idea and gets the whole bar dancing (\"Do the Sacred Mass\"). However, the joyful mood is quickly destroyed when Deloris recognises Shank's boys entering the bar. She tries to hide herself as they ask people in the bar if they've seen Deloris. Suddenly there is a fight in the bar which has to be broken up by Eddie and the Mother Superior, who orders the nuns to go back to the convent. She then confronts Deloris telling her that she must conform to the life of the nuns.  Eddie agrees, telling Deloris that Shank has upped the price on her head, so she needs to be careful. Deloris storms back to the convent after being informed that she has to wake up at 5 a.m. and join the choir. Eddie, now alone with only the drunks and homeless on the street, sings of his desire to be cool, to let go, and impress Deloris (\"I Could Be That Guy\").\nThe following morning Deloris attends the choir practice and loudly admits that the choir sounds terrible. This prompts the Mother superior to let Deloris lead the choir. Deloris does so and teaches the nuns how to sing on key and on time. She also manages to break the quiet and timid Sister Mary Robert out of her shell (\"Raise Your Voice\"). That Sunday, the choir perform an up-tempo hymn (\"Take Me to Heaven (Reprise)\") which to the struggling church's surprise brings in more people and more donations. The Mother Superior, however, is horrified how the simple traditional choir she knew has changed and become modern.  The news of the choir soon spreads …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Patina Miller"
+    recipient_type: "person"
+    person_id: "86897"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-book-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Cheri Steinkellner, Bill Steinkellner and Douglas Carter Beane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Musical"
+    result: "nominated"
+    recipient: "Sister Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: "Producers: Whoopi Goldberg & Stage Entertainment, The Shubert Organization and Disney Theatrical Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-original-musical-score-02"
+    award: "tony"
+    year: 2011
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Sister Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: "Music: Alan Menken Lyrics: Glenn Slater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -741,7 +816,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -758,6 +833,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sister Act
@@ -902,7 +980,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Musical) | Patina Miller | nominated |
+| 2011 | Actress (Featured Role – Musical) | Victoria Clark | nominated |
+| 2011 | Book (Musical) | Cheri Steinkellner, Bill Steinkellner and Douglas Carter Beane | nominated |
+| 2011 | Musical | Sister Act | nominated |
+| 2011 | Original Musical Score | Sister Act | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -923,7 +1011,7 @@ The following morning Deloris attends the choir practice and loudly admits that 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -932,3 +1020,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sister Act (musical)](https://en.wikipedia.org/wiki/Sister_Act_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -327,7 +327,52 @@ wikipedia:
   summary: "Guys and Dolls is a musical with music and lyrics by Frank Loesser and book by Jo Swerling and Abe Burrows. It is based on \"The Idyll of Miss Sarah Brown\" (1933) and \"Blood Pressure\", which are two short stories by Damon Runyon, and also borrows characters and plot elements from other Runyon stories, such as \"Pick the Winner\".\nThe show premiered on Broadway on November 24, 1950, where it ran for 1,200 performances and won the Tony Award for Best Musical. The musical has had several revivals on both Broadway and the West End, as well as a 1955 film adaptation starring Frank Sinatra, Marlon Brando, Jean Simmons, and Vivian Blaine, who reprised her role of Adelaide from Broadway.\nGuys and Dolls is considered one of the greatest Broadway musicals. In 1998, Vivian Blaine, Sam Levene, Robert Alda and Isabel Bigley, along with the original Broadway cast of the 1950 Decca cast album, were \ninducted into the Grammy Hall of Fame."
   plot: "A pantomime of never-ceasing activities depicts the hustle and bustle of New York City (\"Runyonland\"). Three small-time gamblers, Nicely-Nicely Johnson, Benny Southstreet, and Rusty Charlie, argue over which horse will win a big race (\"Fugue for Tinhorns\"). The band members of the Save-a-Soul Mission, led by the pious and beautiful Sergeant Sarah Brown, call for sinners to \"Follow the Fold\" and repent (\"Follow the Fold\"). Nicely and Benny's employer, Nathan Detroit, runs an illegal floating craps game. Due to local policeman Lt. Brannigan's strong-armed presence, he has found only one likely spot to hold the game: the \"Biltmore garage\". Its owner, Joey Biltmore requires a $1,000 security deposit, and Nathan is broke (\"The Oldest Established\"). Nathan hopes to win a $1,000 bet against Sky Masterson, a notoriously lucky gambler willing to bet on virtually anything. Nathan proposes a bet he believes he cannot lose: Sky must take a woman of Nathan's choice to dinner in Havana, Cuba. Sky agrees, and Nathan chooses Sarah Brown.\nAt the mission, Sky attempts to make a deal with Sarah; offering her \"one dozen genuine sinners\" in exchange for the date in Havana. Sarah refuses, and they argue over whom they will fall in love with (\"I'll Know\"). Sky kisses Sarah, and she slaps him. Nathan goes to watch his fiancée of 14 years, Adelaide, perform her nightclub act (\"A Bushel and a Peck\"). After her show, she asks him to marry her once again, telling him that she has been sending her mother letters for twelve years claiming that they have been married with five children. She finds out that Nathan is still running the craps game. After kicking him out, she reads a medical book telling her that her long-running cold may be due to Nathan's refusal to marry her (\"Adelaide's Lament\").\nThe next day, Nicely and Benny watch as Sky pursues Sarah, and Nathan tries to win back Adelaide's favor. They declare that guys will do anything for the women they love (\"Guys and Dolls\"). General Cartwright, the leader of Save-a-Soul, visits the mission and explains that she will be forced to close the branch unless they succeed in bringing some sinners to the upcoming revival meeting. Sarah, desperate to save the mission, promises the General \"one dozen genuine sinners\", implicitly accepting Sky's deal. Brannigan discovers a group of gamblers waiting for Nathan's craps game, and to convince him of their innocence, they tell Brannigan their gathering is Nathan's \"surprise bachelor party\". This satisfies Brannigan, and Nathan resigns himself to eloping with Adelaide. Adelaide goes home to pack, promising to meet him after her show the next afternoon. The Save-A-Soul Mission band passes by, and Nathan sees that Sarah is not in it; he realizes that he lost the bet and faints.\nIn a Havana nightclub, Sky buys a \"Cuban milkshake\" for himself and Sarah, which contains Bacardi rum. After a long dance sequence (\"Havana\"), a fight breaks out in the nightclub, and they flee. Outside, a drunk Sarah kisses Sky (\"If I Were a Bell\"). Sky realizes that he genuinely cares for Sarah, and he takes her back to New York. They return at around 4:00 a.m., and Sky tells Sarah how much he loves the early morning (\"My Time of Day\"). They both spontaneously admit that they're in love (\"I've Never Been in Love Before\"). A siren sounds and gamblers run out of the Mission, where Nathan has been holding the craps game. Sarah assumes that Sky took her to Havana so Nathan could run the game in the mission, and she walks out on him.\n\nThe next evening, Adelaide performs her act (\"Take Back Your Mink\"). Afterwards, Nicely and Sky inform her that Nathan once again will not be making an appearance. Adelaide and Sky argue about their respective relationships and their outlooks on life. He leaves, and she sadly reflects on Nathan standing her up again (\"Adelaide's Second Lament\").\nBack in the Mission, Sarah admits to Arvide and Martha that she does love Sky, but she will not see him again. Arvide, her …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actor-musical-01"
+    award: "tony"
+    year: 1977
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Robert Guillaume"
+    recipient_type: "person"
+    person_id: "94181"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4936"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-musical-02"
+    award: "tony"
+    year: 1977
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Ernestine Jackson"
+    recipient_type: "person"
+    person_id: "31617"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4936"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-revival-01"
+    award: "tony"
+    year: 1977
+    category: "Revival"
+    result: "nominated"
+    recipient: "Guys and Dolls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4936"
+    note: "Produced by Moe Septee in association with Victor H. Potamkin, Carmen F. Zollo, and Ashton Springer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -342,7 +387,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -356,6 +401,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Guys and Dolls
@@ -495,7 +543,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Musical) | Robert Guillaume | nominated |
+| 1977 | Actress (Musical) | Ernestine Jackson | nominated |
+| 1977 | Revival | Guys and Dolls | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -518,7 +574,7 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -526,3 +582,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

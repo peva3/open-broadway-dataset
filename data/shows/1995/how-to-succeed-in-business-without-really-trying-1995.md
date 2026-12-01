@@ -730,7 +730,67 @@ wikipedia:
   summary: "How to Succeed in Business Without Really Trying is a 1961 musical by Frank Loesser and book by Abe Burrows, Jack Weinstock, and Willie Gilbert, based on Shepherd Mead's 1952 book of the same name. The story concerns young, ambitious J. Pierrepont Finch, who, with the help of the book How to Succeed in Business Without Really Trying, rises from window washer to chairman of the board of the World Wide Wicket Company.\nThe musical, starring Robert Morse and Rudy Vallée, opened at the 46th Street Theatre on Broadway in October 1961, running for 1,417 performances. The show won seven Tony Awards, the New York Drama Critics' Circle award, and the 1962 Pulitzer Prize for Drama.\nIn 1967, a film based on the musical was released by United Artists, with Morse, Vallee, Sammy Smith, and Ruth Kobart re-creating their stage roles.\nA 1995 revival was mounted at the same theatre as the original production (now named the Richard Rodgers Theatre). It ran for 548 performances and starred Matthew Broderick and Megan Mullally. A 50th-anniversary Broadway revival directed and choreographed by Rob Ashford and starring Daniel Radcliffe and John Larroquette opened on March 27, 2011, at the Al Hirschfeld …"
   plot: "J. Pierrepont Finch, a young window cleaner in New York City, reads the book How to Succeed in Business Without Really Trying as he works. The \"Book Voice\" tells him that he will succeed if he follows the book's advice. He enters the World Wide Wicket Company searching for a job (\"How To Succeed\").\nFinch bumps into J. B. Biggley, the president of the company, who dismisses him to the personnel manager, Mr. Bratt. Rosemary Pilkington, an ambitious young secretary, helps Finch meet Mr. Bratt. Finch tells Bratt that Biggley sent him, and Bratt gives him a job in the mailroom, where he works with Mr. Biggley's lazy, arrogant, and nepotism-minded nephew Bud Frump. Rosemary dreams of a life with Finch in the suburbs (\"Happy To Keep His Dinner Warm\"). The fatigued workers rush to get their coffee break (\"Coffee Break\"). In the mailroom, Finch earns favor with the long-time head of the mailroom, Mr. Twimble, who tells him the secret to longevity at the company (\"The Company Way\").\nTwimble is promoted to head of the shipping department and has to choose his replacement as head of the mailroom. The book warns not to stay in the mailroom too long, so Finch recommends Frump instead of himself. Twimble is reluctant to promote the lazy Frump, but Frump promises to be a good employee (\"The Company Way (Reprise)\"). Twimble and Bratt are impressed by Finch's apparent selflessness, and Bratt offers him a job as a junior executive in the Plans and Systems department, headed by Mr. Gatch.\nAn extremely attractive but air-headed woman named Hedy LaRue, who is Mr. Biggley's secret mistress, is hired as a secretary. On her first day of work, the male employees are instantly attracted to her, but Mr. Bratt warns them against taking advantage of their employees (\"A Secretary Is Not a Toy\"). Finch learns from Mr. Biggley's secretary, Miss Jones, that Biggley is a proud alumnus of Old Ivy College. In the elevator at the end of the workday, Rosemary's fellow secretary Smitty helps her and Finch set up a date (\"Been a Long Day\"). Frump runs into Biggley and Hedy and realizes their relationship, and he blackmails Biggley into giving him a promotion (\"Been a Long Day (Reprise)\").\nFinch arrives early Saturday morning and sets up the office so it looks like he has been working all night. Biggley believes Finch's ruse, and Finch convinces Biggley that he, too, is a proud alumnus of Old Ivy (a \"Groundhog\"), and they sing the Old Ivy fight song (\"Grand Old Ivy\"). Biggley insists that Finch be given his own office and secretary, Hedy. With the book's help, Finch realizes that Biggley must be Hedy's advocate and sends her on an errand to Gatch, knowing that Gatch will make a pass at her. Gatch falls for the trap and is dispatched to Venezuela, and Finch is promoted to his position as head of Plans and Systems.\nAt a reception for the new Advertising Department head, Benjamin Burton Daniel Ovington, Rosemary hopes to impress Finch with her new \"Paris original\" dress, but all the other women arrive at the reception wearing the same dress (\"Paris Original\"). Frump schemes for Biggley to catch Finch kissing LaRue in his office, but after LaRue blackmails Finch into kissing her, he realizes he's actually in love with Rosemary (\"Rosemary\"). After some farcical complications, Frump and Biggley walk into the office just as Finch embraces Rosemary. Ovington is forced to resign when Biggley learns that he is a graduate from Northern State, Old Ivy's bitterest rival (a \"Chipmunk\"). Biggley names Finch vice-president in charge of advertising. Biggley leaves as Finch and Rosemary declare their love for each other, and Bud Frump vows revenge (\"Act I Finale\").\n\nTwo days later, Rosemary has been neglected by Finch. She decides to quit, but her fellow secretaries convince her to stay because she's living their dream of marrying an executive (\"Cinderella, Darling\"). (In the 1995 revival, this song was replaced with a reprise of \"How to Succeed\", with the lyrics suggesting ways in …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actor-musical-00"
+    award: "tony"
+    year: 1995
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-choreographer-02"
+    award: "tony"
+    year: 1995
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Wayne Cilento"
+    recipient_type: "person"
+    person_id: "109592"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-director-musical-01"
+    award: "tony"
+    year: 1995
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-revival-musical-01"
+    award: "tony"
+    year: 1995
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "How to Succeed in Business Without Really Trying"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: "Produced by Dodger Productions & Kardana Productions, Inc., The John F. Kennedy Center for the Performing Arts, The Nederlander Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -742,7 +802,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -759,6 +819,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # How to Succeed in Business Without Really Trying
@@ -928,7 +991,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actor (Musical) | Matthew Broderick | won |
+| 1995 | Choreographer | Wayne Cilento | nominated |
+| 1995 | Director (Musical) | Des McAnuff | nominated |
+| 1995 | Revival (Musical) | How to Succeed in Business Without Really Trying | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -950,7 +1022,7 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -959,3 +1031,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -851,7 +851,157 @@ wikipedia:
   summary: "Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine. The musical intertwines the plots of several Brothers Grimm fairy tales, exploring the consequences of the characters' wishes and quests. The main characters are taken from \"Little Red Riding Hood\" (spelled \"Ridinghood\" in the published vocal score), \"Jack and the Beanstalk\", \"Rapunzel\", \"Cinderella\", and several others. The musical is tied together by a story involving a childless baker and his wife and their quest to begin a family (the original beginning of the Grimm Brothers' \"Rapunzel\"), their interaction with a witch who has placed a curse on them and encounters with other storybook characters during their journey.\nThe second collaboration between Sondheim and Lapine after Sunday in the Park with George (1984), Into the Woods premiered in San Diego, California, at the Old Globe Theatre in 1986 and transferred to Broadway on November 5, 1987, where it won three 1988 Tony Awards (Best Score, Best Book, and Best Actress in a Musical for Joanna Gleason). The musical has since been produced many times, including a 1988 U.S. national tour, a 1990 West End production, a 2002 …"
   plot: "The Narrator introduces the main characters in the story. Cinderella wishes to attend a festival held by the king, but her Stepmother refuses. Jack wishes his cow, Milky White, would give milk, and his Mother wishes that Jack would sell Milky White. A Baker and his Wife wish to have a child, and Little Red Riding Hood wishes for bread to bring to her ill Grandmother. Little Red obtains bread from the Baker, who then is visited by his neighbor, an ugly old Witch. She reveals that the Baker and his Wife cannot have children because, when the Baker's father stole vegetables from her garden, she cursed his family tree to \"be a barren one\" and took the couple's other child, Rapunzel. If the Witch is brought four items – \"the cow as white as milk, the cape as red as blood, the hair as yellow as corn, and the slipper as pure as gold\" – in three days time, she will lift the curse. All begin their journey into the woods: Jack to sell Milky White, Cinderella to visit her mother's grave after her family left for the festival without her, Little Red to visit her Grandmother, and the Baker – refusing his wife's help – to find the ingredients (\"Into the Woods\"). \nCinderella receives a gown and golden slippers from her mother's spirit (\"Cinderella at the Grave\"). A Mysterious Man mocks Jack for valuing his cow more than a \"sack of beans\". Little Red meets a hungry Wolf who intends to eat her (\"Hello, Little Girl\"), which The Baker sees, and notices her cape. His Wife follows him; they meet Jack and convince him to trade Milky White for beans found in the Baker's jacket after lying and saying they're magic. Jack bids a tearful goodbye to Milky White (\"I Guess This Is Goodbye\"). The Baker regrets lying, but his Wife reassures him (\"Maybe They're Magic\").\nThe Witch has raised Rapunzel in a tall tower accessible only by climbing Rapunzel's long, golden hair (\"Our Little World\"), and a Prince spies Rapunzel, falling in love. Little Red and her Grandmother are eaten by the Wolf, but the Baker, in pursuit of the cape, saves them and kills the wolf. To thank the Baker, Little Red gifts him the cape (\"I Know Things Now\"). Jack returns to his Mother with the beans, which she angrily throws on the ground. After attending the festival, Cinderella flees from a Prince who has fallen in love with her. She meets the Baker's Wife who helps her hide (\"A Very Nice Prince\"). The Baker's Wife tries to grab one of Cinderella's slippers, but loses Milky White. As the day ends, the characters recall their morals from the day (\"First Midnight\").\nJack describes his adventure climbing a beanstalk the beans sprouted and meeting a giant couple (\"Giants in The Sky\"). Having stolen money from the giants, he tries to buy Milky White back, though the Baker refuses. After Jack returns up the beanstalk to get more treasure, the Mysterious Man takes the money from the Baker. Cinderella and Rapunzel's Princes, who are brothers, compare their maidens (\"Agony\"). The Baker's Wife, hearing of a girl with golden hair, finds Rapunzel, fools her into letting down her hair, and plucks some strands. The Mysterious Man finds Milky White and returns her to the Baker, and the Baker's Wife again fails to take Cinderella's slippers. The Baker admits they must work together (\"It Takes Two\"). Jack arrives with a hen that lays golden eggs, but Milky White keels over dead as midnight chimes (\"Second Midnight\").\nThe Witch discovers the Prince's visits to Rapunzel and demands she stay sheltered from the world. Rapunzel refuses, and the Witch cuts off her hair and banishes her to a remote desert (\"Stay with Me\"). The Mysterious Man gives the Baker money to buy another cow. Jack meets Little Red, now sporting a cape made from the wolf skin, and she goads him into stealing more from the giants. Torn between staying with her Prince or escaping, Cinderella leaves him a slipper as a clue (\"On the Steps of the Palace\") and trades shoes with the Baker's Wife. The Baker buys a new cow, and the two find …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actress-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1988
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Robert Westenberg"
+    recipient_type: "person"
+    person_id: "94987"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-book-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: "by James Lapine"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-choreographer-01"
+    award: "tony"
+    year: 1988
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Lar Lubovitch"
+    recipient_type: "person"
+    person_id: "64610"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-costume-designer-01"
+    award: "tony"
+    year: 1988
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Ann Hould-Ward"
+    recipient_type: "person"
+    person_id: "5304"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-lighting-designer-02"
+    award: "tony"
+    year: 1988
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Richard Nelson"
+    recipient_type: "person"
+    person_id: "93005"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Musical"
+    result: "nominated"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: "Produced by Heidi Landesman, Rocco Landesman, Rick Steiner, M .Anthony Fisher, Frederic H. Mayerson, and Jujamcyn Theatres"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-original-musical-score-00"
+    award: "tony"
+    year: 1988
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-scenic-designer-02"
+    award: "tony"
+    year: 1988
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Straiges"
+    recipient_type: "person"
+    person_id: "105972"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -863,7 +1013,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -880,6 +1030,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Into the Woods
@@ -1041,7 +1194,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actress (Musical) | Joanna Gleason | won |
+| 1988 | Actor (Featured Role – Musical) | Robert Westenberg | nominated |
+| 1988 | Book (Musical) | Into the Woods | won |
+| 1988 | Choreographer | Lar Lubovitch | nominated |
+| 1988 | Costume Designer | Ann Hould-Ward | nominated |
+| 1988 | Director (Musical) | James Lapine | nominated |
+| 1988 | Lighting Designer | Richard Nelson | nominated |
+| 1988 | Musical | Into the Woods | nominated |
+| 1988 | Original Musical Score | Into the Woods | won |
+| 1988 | Scenic Designer | Tony Straiges | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1060,7 +1228,7 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1069,3 +1237,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

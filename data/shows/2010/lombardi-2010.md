@@ -387,7 +387,22 @@ wikipedia:
   summary: "Lombardi is a play by Eric Simonson, based on the book When Pride Still Mattered: A Life of Vince Lombardi by Pulitzer Prize-winning author David Maraniss."
   plot: "The play follows Green Bay Packers coach Vince Lombardi through a week in the 1965 NFL season as he attempts to lead his team to the championship. (The Packers won the NFL championship that year, which would be the last season before the introduction of the Super Bowl.) A \"Look Magazine\" reporter, Michael McCormick, wants to \"find out what makes Lombardi win\". However, players on the team refuse to be interviewed, wary of giving up information. He goes instead to Lombardi's wife, Marie, for answers. Meanwhile, in a flashback, Lombardi frets over his lack of promotion and contemplates quitting football. His wife reveals that the family had an emotional move to Green Bay, Wisconsin when Lombardi joined the Packers.\nLombardi ends up yelling at Michael in front of the team, prompting both to storm off. Linebacker and place kicker Dave Robinson comforts Michael at a local bar, sharing stories about his initial impressions of the coach, the \"honor of being barked at\" by Lombardi, and the equality established on the team. After more positive insight from running back, option quarterback and kicker Paul Hornung and fullback Jim Taylor, Michael decides to attend the next game. As he narrates what happened at the game, the Packers win.\nAfter he writes his news story, Michael reveals to Lombardi that he is quitting \"Look Magazine\" to form his own publishing company. Lombardi congratulates him on his move to independence and celebrates the win with Michael and Marie. Michael realizes that Lombardi is \"the most imperfect, perfect man\" he ever met."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-featured-role-play-02"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Judith Light"
+    recipient_type: "person"
+    person_id: "60713"
+    productions:
+      - "Lombardi"
+    production_ids:
+      - "bway-329640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -400,7 +415,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -417,6 +432,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lombardi
@@ -552,7 +570,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Featured Role – Play) | Judith Light | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -570,7 +594,7 @@ After he writes his news story, Michael reveals to Lombardi that he is quitting 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -579,3 +603,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lombardi (play)](https://en.wikipedia.org/wiki/Lombardi_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

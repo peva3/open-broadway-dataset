@@ -419,7 +419,22 @@ wikipedia:
   summary: "Maggie Flynn is a 1968 musical with a book by Morton DaCosta and music and lyrics by Hugo Peretti, Luigi Creatore, and George David Weiss.\nBased on an idea by John Flaxman, it was inspired by a true story set in the New York City draft riots of 1863. The title character, an Irish woman providing asylum for orphaned children of refugee slaves, is on the verge of marrying a Union Army colonel.  Her vagabond husband Phineas Flynn (who abandoned her to pursue a theatrical career and whom she had presumed was dead) returns to the scene.  The cast of characters includes Confederate insurgents, prostitutes and drunks, bigoted socialites, circus performers, and some African-American children endangered by the draft riots."
   plot: "During the American Civil War, Maggie Flynn, a young Irish woman living in New York City, marries Phineas, a charming scoundrel who leaves her to join the circus. Maggie runs an orphanage for black orphans, and soon is engaged to Colonel John Farraday, a steady and faithful beau. However, Phineas, now called \"The Clown,\" returns to win back his wife.  They become caught up in the New York Draft Riots of 1863, and the orphanage is burned down."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actor-musical-02"
+    award: "tony"
+    year: 1969
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jack Cassidy"
+    recipient_type: "person"
+    person_id: "50132"
+    productions:
+      - "Maggie Flynn"
+    production_ids:
+      - "bway-5813"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -434,7 +449,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -448,6 +463,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Maggie Flynn
@@ -593,7 +611,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actor (Musical) | Jack Cassidy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -610,7 +634,7 @@ During the American Civil War, Maggie Flynn, a young Irish woman living in New Y
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -618,3 +642,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Maggie Flynn](https://en.wikipedia.org/wiki/Maggie_Flynn) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

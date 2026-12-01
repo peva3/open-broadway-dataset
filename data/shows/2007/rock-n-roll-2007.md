@@ -346,7 +346,67 @@ wikipedia:
   summary: "Rock 'n' Roll is a play by British playwright Tom Stoppard that premiered at the Royal Court Theatre, London, in 2006."
   plot: "The play is concerned with the significance of rock and roll in the emergence of the socialist movement in Eastern-Bloc Czechoslovakia between the Prague Spring of 1968 and the Velvet Revolution of 1989. Taking place in Cambridge, England and in Prague, the play contrasts the attitudes of a young Czech PhD student and rock music fan, who becomes appalled by the repressive regime in his home country, with those of his British Marxist professor, who unrepentantly continues to believe in the Soviet ideal.\nThe play takes place over several decades, from the late 1960s until 1990, ending with a concert given by the Rolling Stones that year in Prague. Recurrent references are made to a glimpse by one of the main characters of the young Syd Barrett performing Golden Hair. Barrett's physical and mental decline also plays a role in the drama (Barrett in fact died during the play's run). The underground Czech group the Plastic People of the Universe are held up by another character as an ideal of resistance to Communism. The poetry of Sappho is another recurrent motif; its pagan sensualism is implicitly compared with the anarchic erotic force of rock music.\nOne of the characters, a Czech writer, is named Ferdinand as an homage to Václav Havel. Havel wrote three plays with a protagonist named Ferdinand Vaněk, a stand-in for Havel himself. These plays were distributed by samizdat and became a symbol of the resistance. A number of Havel's friends then wrote their own Vaněk plays, with Ferdinand Vaněk as a character. Stoppard continues in that tradition.\nThis play is one of several works in Stoppard's oeuvre concerned with artistic dissent against the Communist Party of Czechoslovakia: Dogg's Hamlet, Cahoot's Macbeth also addresses this, as do Every Good Boy Deserves Favour and Professional Foul."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-play-03"
+    award: "tony"
+    year: 2008
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Rufus Sewell"
+    recipient_type: "person"
+    person_id: "96852"
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-featured-role-play-01"
+    award: "tony"
+    year: 2008
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sinead Cusack"
+    recipient_type: "person"
+    person_id: "100336"
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-play-01"
+    award: "tony"
+    year: 2008
+    category: "Play"
+    result: "nominated"
+    recipient: "Rock 'n' Roll"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: "Author: Tom Stoppard; Producers: Bob Boyett & Sonia Friedman Productions, Ostar Productions, Roger Berlind, Tulchin/Bartner, Douglas G. Smith, Dancap Productions, Jam Theatricals, The Weinstein Company, Lincoln Center Theater, The Royal Court Theatre London"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-sound-design-play-03"
+    award: "tony"
+    year: 2008
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Ian Dickinson"
+    recipient_type: "person"
+    person_id: "47908"
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -359,7 +419,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -376,6 +436,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rock 'n' Roll
@@ -515,7 +578,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Play) | Rufus Sewell | nominated |
+| 2008 | Actress (Featured Role – Play) | Sinead Cusack | nominated |
+| 2008 | Play | Rock 'n' Roll | nominated |
+| 2008 | Sound Design (Play) | Ian Dickinson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -534,7 +606,7 @@ This play is one of several works in Stoppard's oeuvre concerned with artistic d
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -543,3 +615,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rock 'n' Roll (play)](https://en.wikipedia.org/wiki/Rock_%27n%27_Roll_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

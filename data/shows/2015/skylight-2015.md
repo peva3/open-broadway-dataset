@@ -181,7 +181,112 @@ wikipedia:
   summary: "Skylight is a play by British dramatist David Hare. The play premiered in the West End at the Royal National Theatre in 1995, moving to the Wyndham's Theatre in 1996. After opening on Broadway in 1996, it played again in the West End in 1997 at the Vaudeville Theatre. It was revived at Wyndham's Theatre in the West End in 2014, and that production transferred to Broadway in 2015."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-actor-play-04"
+    award: "tony"
+    year: 2015
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Bill Nighy"
+    recipient_type: "person"
+    person_id: "11224"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-play-03"
+    award: "tony"
+    year: 2015
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Carey Mulligan"
+    recipient_type: "person"
+    person_id: "14201"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-play-01"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Matthew Beard"
+    recipient_type: "person"
+    person_id: "76660"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-play-01"
+    award: "tony"
+    year: 2015
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-lighting-design-play-02"
+    award: "tony"
+    year: 2015
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-revival-play-00"
+    award: "tony"
+    year: 2015
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Skylight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: "Producers: Robert Fox, Scott Rudin, Eli Bush, Roger Berlind, William Berlind, Roy Furman, Jon B. Platt, The Shubert Organization, Stephanie P. McClelland, Catherine Adler, Jay Alix & Una Jackman, Scott M. Delman, Heni Koenigsberg, Spring Sirkin, Stuart Thompson, True Love Productions, The Araca Group, Carlos Arana, David Mirvish, Joey Parnes, Sue Wagner, John Johnson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-scenic-design-play-01"
+    award: "tony"
+    year: 2015
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-331120"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +299,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +316,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Skylight
@@ -314,7 +422,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Play) | Bill Nighy | nominated |
+| 2015 | Actress (Play) | Carey Mulligan | nominated |
+| 2015 | Actor (Featured Role – Play) | Matthew Beard | nominated |
+| 2015 | Director (Play) | Stephen Daldry | nominated |
+| 2015 | Lighting Design (Play) | Natasha Katz | nominated |
+| 2015 | Revival (Play) | Skylight | won |
+| 2015 | Scenic Design (Play) | Bob Crowley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -330,7 +450,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -339,3 +459,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -342,7 +342,67 @@ wikipedia:
   summary: "LoveMusik is a musical written by Alfred Uhry, using a selection of music by Kurt Weill. The story explores the romance and lives of Kurt Weill and Lotte Lenya, based on Speak Low (When You Speak Love): The Letters of Kurt Weill and Lotte Lenya, edited and translated by Lys Symonette and Kim H. Kowalke. Harold Prince had read Speak Low and suggested the idea for a musical to Uhry. Uhry and Prince worked on LoveMusik for four years to develop it into a stage work. The story spans over 25 years, from the first meeting of Lenya and Weill as struggling young artists, to their popularity in Europe and America, to Weill's death from a heart attack at age 50."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actor-musical-01"
+    award: "tony"
+    year: 2007
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "LoveMusik"
+    production_ids:
+      - "bway-10719"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-musical-04"
+    award: "tony"
+    year: 2007
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "LoveMusik"
+    production_ids:
+      - "bway-10719"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "David Pittu"
+    recipient_type: "person"
+    person_id: "22143"
+    productions:
+      - "LoveMusik"
+    production_ids:
+      - "bway-10719"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-orchestrations-02"
+    award: "tony"
+    year: 2007
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "LoveMusik"
+    production_ids:
+      - "bway-10719"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -355,7 +415,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -372,6 +432,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # LoveMusik
@@ -526,7 +589,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Musical) | Michael Cerveris | nominated |
+| 2007 | Actress (Musical) | Donna Murphy | nominated |
+| 2007 | Actor (Featured Role – Musical) | David Pittu | nominated |
+| 2007 | Orchestrations | Jonathan Tunick | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -542,7 +614,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -551,3 +623,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [LoveMusik](https://en.wikipedia.org/wiki/LoveMusik) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

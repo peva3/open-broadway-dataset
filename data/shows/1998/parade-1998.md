@@ -527,7 +527,142 @@ wikipedia:
   summary: "Parade is a musical with a book by Alfred Uhry and music and lyrics by Jason Robert Brown. The musical is a dramatization of the 1913 trial and imprisonment and 1915 lynching of Jewish American Leo Frank in Georgia.\nThe musical premiered on Broadway in December 1998 and won Tony Awards for Best Book and Best Original Score (out of nine nominations) and six Drama Desk Awards. After closing on Broadway in February 1999, the show has had a US national tour and a few professional productions in the US and UK. Its 2023 Broadway staging was nominated for six Tony Awards, winning two, including Best Revival of a Musical."
   plot: "In Marietta, Georgia, during the American Civil War, the sounds of drums herald the appearance of a young Confederate soldier who bids farewell to his sweetheart as he goes to fight for his homeland. The years pass, and it is 1913. The soldier has become an old one-legged veteran preparing to march in the annual Confederate Memorial Day parade (\"The Old Red Hills of Home\"). As the parade begins (\"The Dream of Atlanta\"), Leo Frank, a Jewish man from Brooklyn, New York, is deeply uncomfortable living here due to his religion, college education and the cultural differences between the North and South (\"How Can I Call This Home?\"). His discomfort spills into his relationship with his wife Lucille, a more assimilated Jewish Georgian, who has planned an outdoor meal spoiled by Leo's decision to go in to work on a holiday. Meanwhile, two local teens, Frankie Epps and Mary Phagan, ride a trolley car and flirt. Frankie wants Mary to go to the movies with him, but Mary playfully resists, insisting her mother will not let her (\"The Picture Show\").  Mary, who has recently been laid off, leaves to collect her final paycheck from the pencil factory managed by Leo.\nLucille bemoans the state of her marriage, feeling unappreciated by a man so wrapped up in himself and unfulfilled in life; she wonders whether Leo was the right match for her (\"Leo at Work\" / \"What Am I Waiting For?\"). Mary arrives in Leo's office to collect her paycheck. That night, police Detective Starnes and Officer Ivey rouse Leo from his sleep, and without telling him why, demand he accompany them to the factory, where Mary has been found raped and murdered in the basement. The police immediately suspect Newt Lee, the African-American night watchman who discovered the body (\"Interrogation\"). Lee, under interrogation, maintains his innocence, but he inadvertently directs Starnes' suspicion upon Leo, who did not answer his telephone when Lee called him to report the incident. Leo is arrested, but not charged. Mrs. Phagan, Mary's mother, becomes aware of Mary's death.\nReporter Britt Craig sees in Mary's murder the possibility of a career-making story (\"Big News\"). Craig attends Mary's funeral, where the townspeople of Marietta are angry, mournful, and baffled by the shattering tragedy (\"There is a Fountain\" / \"It Don't Make Sense\"). Frankie and Tom Watson, editor of The Jeffersonian, an extremist right-wing newspaper, swear revenge on Mary's killer (\"Tom Watson's Lullaby\"). Governor John Slaton pressures the local prosecutor Hugh Dorsey to get to the bottom of the crime. Dorsey, an ambitious politician with a \"lousy conviction record\", together with Starnes and Ivey, interrogate Newt Lee, learning nothing. Dorsey releases Newt, reasoning that \"hanging another Nigra ain't enough this time. We gotta do better.\" He blames Leo and sends Starnes and a reluctant Ivey to find eyewitnesses (\"Something Ain't Right\"). Craig eagerly begins an effective campaign vilifying Leo (\"Real Big News\").\nLeo meets with his lawyer Luther Z. Rosser, who vows to win the case. Meanwhile, Dorsey makes a deal with factory janitor and ex-convict Jim Conley to testify against Leo in exchange for immunity for a previous escape from prison. Lucille, hounded by reporters, collapses from the strain and rebukes Craig when he attempts to obtain an interview (\"You Don't Know This Man\"). She tells Leo that she cannot bear to see his trial, but he begs her to stay in the courtroom, as her absence would make him look guilty.\nLeo's trial begins, presided over by Judge Roan. A hysterical crowd gathers outside the courtroom, as Watson spews invective (\"Hammer of Justice\") and Dorsey begins his prosecution (\"Twenty Miles from Marietta\"). He produces a series of witnesses, most of whom give trumped evidence fed to them by Dorsey. Frankie testifies, falsely, that Mary said Leo \"looks at her funny\", a sentiment echoed verbatim by three of Mary's teenage co-workers, Iola, Essie and Monteen (\"The Factory Girls\"). In a …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actor-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Brent Carver"
+    recipient_type: "person"
+    person_id: "12755"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-actress-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-book-musical-00"
+    award: "tony"
+    year: 1999
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Alfred Uhry"
+    recipient_type: "person"
+    person_id: "3070"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-choreographer-01"
+    award: "tony"
+    year: 1999
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-director-musical-03"
+    award: "tony"
+    year: 1999
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-musical-03"
+    award: "tony"
+    year: 1999
+    category: "Musical"
+    result: "nominated"
+    recipient: "Parade."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade."
+    production_ids:
+      - "bway-6521"
+    note: "Produced by Lincoln Center Theater, André Bishop, Bernard Gersten, Livent, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-orchestrations-02"
+    award: "tony"
+    year: 1999
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Don Sebesky"
+    recipient_type: "person"
+    person_id: "24103"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-original-musical-score-00"
+    award: "tony"
+    year: 1999
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Parade."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade."
+    production_ids:
+      - "bway-6521"
+    note: "Music and lyrics by Jason Robert Brown"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-scenic-designer-03"
+    award: "tony"
+    year: 1999
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ricardo Hernandez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -539,7 +674,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -556,6 +691,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Parade
@@ -730,7 +868,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actor (Musical) | Brent Carver | nominated |
+| 1999 | Actress (Musical) | Carolee Carmello | nominated |
+| 1999 | Book (Musical) | Alfred Uhry | won |
+| 1999 | Choreographer | Patricia Birch | nominated |
+| 1999 | Director (Musical) | Harold Prince | nominated |
+| 1999 | Musical | Parade. | nominated |
+| 1999 | Orchestrations | Don Sebesky | nominated |
+| 1999 | Original Musical Score | Parade. | won |
+| 1999 | Scenic Designer | Ricardo Hernandez | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -749,7 +901,7 @@ Leo's trial begins, presided over by Judge Roan. A hysterical crowd gathers outs
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -758,3 +910,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Parade (musical)](https://en.wikipedia.org/wiki/Parade_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

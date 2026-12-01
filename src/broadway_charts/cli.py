@@ -13,6 +13,9 @@ from .obd import Dataset, Show
 from .playbill import fetch_range
 from .render import file_slug, render_show
 from .roles import department
+from .tony import FIRST_YEAR as TONY_FIRST_YEAR
+from .tony import fetch_years, link as link_awards, load as load_awards
+from .tony import summary as awards_summary
 from .wikipedia import load_index, resolve_all
 
 DEFAULT_CACHE = Path("data/cache/wikipedia")
@@ -41,6 +44,10 @@ def main(argv: list[str] | None = None) -> int:
         help="Playbill weekly gross cache written by the boxoffice command",
     )
     gen.add_argument(
+        "--tony", type=Path, default=Path("data/cache/tony"),
+        help="Tony Awards ceremony cache written by the awards command",
+    )
+    gen.add_argument(
         "--no-discover", action="store_true",
         help="do not add runs found in the box-office cache but missing from the seed",
     )
@@ -53,6 +60,13 @@ def main(argv: list[str] | None = None) -> int:
     enrich.add_argument("--min-performances", type=int, default=0)
     enrich.add_argument("--limit", type=int, default=0)
     enrich.add_argument("--refresh", action="store_true")
+
+    awards = sub.add_parser("awards", help="fetch Tony Awards ceremony pages")
+    awards.add_argument("--start", type=int, default=TONY_FIRST_YEAR)
+    awards.add_argument("--end", type=int, default=date.today().year)
+    awards.add_argument("--cache", type=Path, default=Path("data/cache/tony"))
+    awards.add_argument("--delay", type=float, default=0.4)
+    awards.add_argument("--refresh", action="store_true")
 
     box = sub.add_parser("boxoffice", help="fetch Playbill weekly gross reports")
     box.add_argument("--start", type=date.fromisoformat, default=date(1985, 6, 9))
@@ -68,6 +82,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.command == "boxoffice":
         return _boxoffice(args)
+    if args.command == "awards":
+        return _awards(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
@@ -100,11 +116,9 @@ def _folder(show: Show, box_office: BoxOffice | None) -> str:
 
 def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     if args.show_id:
-        shows = [dataset.shows[args.show_id]]
+        shows = [dataset.shows[args.show_id]] if args.show_id in dataset.shows else []
     else:
         shows = _selected(dataset, args.min_year)
-    if args.limit:
-        shows = shows[: args.limit]
 
     wiki_index = load_index(args.wiki) if args.wiki.is_file() else {}
     datasets = []
@@ -120,18 +134,29 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         dataset.theatres.update(new_theatres)
         if discovered:
             print(f"discovered {len(discovered)} runs missing from the seed dataset")
-            shows = _selected(dataset, args.min_year)
+            if args.show_id:
+                shows = [dataset.shows[args.show_id]] if args.show_id in dataset.shows else []
+            else:
+                shows = _selected(dataset, args.min_year)
+
+    if args.limit:
+        shows = shows[: args.limit]
+
+    tony_awards, _missing = load_awards(args.tony) if args.tony.is_dir() else ([], [])
+    awards_by_show = link_awards(tony_awards, dataset) if tony_awards else {}
 
     used: set[tuple[str, str]] = set()
     written = 0
-    matched_wiki = matched_box = 0
+    matched_wiki = matched_box = matched_awards = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
             wiki = None
         box_office = match(show, grosses) if grosses and not show.never_opened else None
+        awards = awards_by_show.get(show.id, [])
         matched_wiki += bool(wiki)
         matched_box += bool(box_office)
+        matched_awards += bool(awards)
         directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
         if (str(directory), slug) in used:
@@ -139,13 +164,20 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         used.add((str(directory), slug))
         directory.mkdir(parents=True, exist_ok=True)
         (directory / f"{slug}.md").write_text(
-            render_show(show, dataset.people, dataset.theatres, wiki=wiki, box_office=box_office),
+            render_show(
+                show,
+                dataset.people,
+                dataset.theatres,
+                wiki=wiki,
+                box_office=box_office,
+                awards=awards,
+            ),
             encoding="utf-8",
         )
         written += 1
     print(
         f"wrote {written} files under {args.out} "
-        f"(wikipedia {matched_wiki}, box office {matched_box})"
+        f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards})"
     )
     return 0
 
@@ -161,6 +193,26 @@ def _enrich(dataset: Dataset, args: argparse.Namespace) -> int:
     with_plot = sum(1 for match in matches.values() if match.plot)
     print(f"matched {len(matches)} articles ({with_plot} with a plot section)")
     return 0
+
+
+def _awards(args: argparse.Namespace) -> int:
+    print(f"fetching Tony Awards ceremonies {args.start}-{args.end} into {args.cache}")
+    downloaded, failures = fetch_years(
+        args.start, args.end, args.cache, delay=args.delay, refresh=args.refresh
+    )
+    print(f"downloaded {downloaded} ceremony pages")
+    if failures:
+        print(f"failed years: {', '.join(str(year) for year in failures)}")
+    awards, missing = load_awards(args.cache, args.start, args.end)
+    counts = awards_summary(awards)
+    print(
+        f"parsed {counts['records']} records "
+        f"({counts['wins']} wins, {counts['nominated']} nominations, "
+        f"{counts['honored']} honorary)"
+    )
+    if missing:
+        print(f"missing ceremony pages: {', '.join(str(year) for year in missing)}")
+    return 0 if not failures else 1
 
 
 def _boxoffice(args: argparse.Namespace) -> int:

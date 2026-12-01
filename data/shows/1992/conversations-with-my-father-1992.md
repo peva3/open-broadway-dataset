@@ -486,7 +486,52 @@ wikipedia:
   summary: "Conversations with My Father is a play by Herb Gardner. The play, which ran on Broadway in 1992 to 1993, was a finalist for the 1992 Pulitzer Prize for Drama."
   plot: null
   awards_text: "Source: PlaybillVault\n\nTony Award for Best Actor in Play (Hirsch, winner)\nTony Award for Best Featured Actor in a Play (Shalhoub, nominee)\nTony Award for Best Direction of a Play (nominee)\n1992 Pulitzer Prize for Drama (nominee)"
-awards: []
+awards:
+  - id: "tony-1992-actor-play-00"
+    award: "tony"
+    year: 1992
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "Conversations With My Father"
+    production_ids:
+      - "bway-324003"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actor-featured-role-play-03"
+    award: "tony"
+    year: 1992
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "Conversations With My Father"
+    production_ids:
+      - "bway-324003"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-director-play-03"
+    award: "tony"
+    year: 1992
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Conversations With My Father"
+    production_ids:
+      - "bway-324003"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -500,7 +545,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -517,6 +562,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Conversations With My Father
@@ -642,7 +690,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actor (Play) | Judd Hirsch | won |
+| 1992 | Actor (Featured Role – Play) | Tony Shalhoub | nominated |
+| 1992 | Director (Play) | Daniel Sullivan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -659,7 +715,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -668,3 +724,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Conversations with My Father](https://en.wikipedia.org/wiki/Conversations_with_My_Father) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

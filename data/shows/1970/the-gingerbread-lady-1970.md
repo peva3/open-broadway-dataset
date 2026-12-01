@@ -162,7 +162,22 @@ wikipedia:
   summary: "The Gingerbread Lady is a play by Neil Simon.  It was widely believed to have been written specifically for actress Maureen Stapleton, who won both the Tony Award and Drama Desk Award for her performance.  But in a later autobiography, Simon wrote that he'd feared Stapleton might be \"hurt\" if she assumed the character's flaws and personal damage were a direct dramatization of her life.  Simon said that it was director Mike Nichols' suggestion to cast Stapleton in the role, and that Simon responded, \"This is not really Maureen. It's ten, twenty different actresses I've met over the years.\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1971-actress-play-00"
+    award: "tony"
+    year: 1971
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Maureen Stapleton"
+    recipient_type: "person"
+    person_id: "77092"
+    productions:
+      - "The Gingerbread Lady"
+    production_ids:
+      - "bway-323236"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -178,7 +193,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -192,6 +207,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Gingerbread Lady
@@ -296,7 +314,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actress (Play) | Maureen Stapleton | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -314,7 +338,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -322,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gingerbread Lady](https://en.wikipedia.org/wiki/The_Gingerbread_Lady) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

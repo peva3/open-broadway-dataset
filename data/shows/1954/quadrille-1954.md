@@ -207,7 +207,37 @@ wikipedia:
   summary: "Quadrille is a play by Noël Coward. It is a romantic comedy set in the mid-Victorian era, and depicts the romantic permutations when an English aristocrat elopes with the wife of an American businessman and the American falls in love with the aristocrat's deserted wife.\nThe play premiered in London in 1952, starring Lynn Fontanne and Alfred Lunt. It played on Broadway in 1955, with the same two players in the lead roles."
   plot: "A uniformed Courier ushers in Hubert, Marquess of Heronden and Mrs Axel Diensen (Charlotte). They have left their spouses and are eloping together. Charlotte is edgy and worries that Hubert's wife Serena, and her own husband, an American railway magnate, will pursue them. She is also apprehensive about how she and Hubert will be received by the English community in Nice, where they are heading. Also in the buffet are an English clergyman, Mr Spevin and his family, en route to Nice, where he has been appointed Vicar of the English church at Nice. His wife spots that the woman with Hubert is not the Marchioness. Their train arrives and they embark.\n\nSerena, Lady Heronden has returned from the country with her friend, Lady Harriet Ripley. The butler tells her that the Marquess has left a note for her. She opens it but does not reveal its contents to her inquisitive friend. Harriet leaves as an unexpected visitor, Axel Diensen, arrives. He reveals that his wife and the Marquess have eloped.\nHe suggests the both follow the eloping couple; Serena is reluctant at first but he persuades her and they agree to take the night train for the Continent.\n\nHubert and Charlotte find that the first rapture has worn off their romance. Hubert's attempts to soothe Charlotte are interrupted by the arrival of Serena and Axel. Serena announces her intention of staying to lunch and then indefinitely, despite Hubert's attempts to dissuade her. Hubert takes Charlotte out on to the terrace. Serena asks Axel if he is not afraid to leave them together under the sky. He comments wryly \"They'll be back soon. It is beginning to rain.\" They look at each other and smile.\n\nAxel and Serena are still at the villa. She insists on a serious talk with Charlotte, warning her that Hubert has had short infatuations before and may well go off the idea of the elopement when reality sinks in. When Charlotte is alone Hubert enters. She tells him that Serena asked if she truly loved him, and having seen him at close quarters her answer is \"No\". She is ready to return to London with her husband. She makes a dignified exit, while Hubert struts off in a rage. Serena and Axel seem to have won, but are emotionally exhausted. They are interrupted by Octavia, Countess of Bonnington, an eccentric elderly neighbour. Having heard that a pair of illicit lovers are at the Villa, she assumes they are Serena and Axel, and proceeds to congratulate them, ignoring all Serena's attempts to explain the situation. Finally, she dashes out with an invitation to visit her at her Villa la Joie. Axel, who has taken a liking to her, raises his glass and drinks to her. Serena says he must be as mad as Lady Bonnington.\n\nThe two couples, in their travelling clothes, are drinking coffee. The atmosphere is rather strained as they wait for the carriage to take them to the station. Charlotte goes to pack, leaving Serena and Axel together. In a long, intimate talk, he describes his early days: how he started work at thirteen and gradually made a fortune. He asks Serena to come to America some day, and then kisses her hand. Hubert comes back and the couples leave.\n\nIt is a year later. Hubert announces his intention of going big-game hunting in Africa with a new friend called Mallory. Lady Harriet arrives for afternoon tea. She is in gossipy mood, and says that Charlotte Diensen is back in America awaiting a divorce. She also remarks that Hubert has a new \"friend\", a Mrs Mallory. Hearing the name, Serena realises the real nature of Hubert's \"big-game\" expedition. \"Poor Hubert!\" she exclaims. Harriet is surprised at Serena's mood of elation and excitement. When she has gone, Serena rings for the butler, and gives him a letter to hand to Hubert after she has left the house.\n\nThe Spevins are on their way back to England. Axel and Serena enter. Spevin recognises them and comes over to their table. He assumes Hubert is travelling with them, and Serena does not correct him. He does not realise that Axel and Serena …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1955-actor-play-00"
+    award: "tony"
+    year: 1955
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Alfred Lunt"
+    recipient_type: "person"
+    person_id: "3008"
+    productions:
+      - "Quadrille"
+    production_ids:
+      - "bway-322884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
+  - id: "tony-1955-costume-designer-00"
+    award: "tony"
+    year: 1955
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Cecil Beaton"
+    recipient_type: "person"
+    person_id: "15567"
+    productions:
+      - "Quadrille"
+    production_ids:
+      - "bway-322884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -222,7 +252,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -236,6 +266,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Quadrille
@@ -345,7 +378,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Actor (Play) | Alfred Lunt | won |
+| 1955 | Costume Designer | Cecil Beaton | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -375,7 +415,7 @@ The Spevins are on their way back to England. Axel and Serena enter. Spevin reco
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -383,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Quadrille (play)](https://en.wikipedia.org/wiki/Quadrille_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

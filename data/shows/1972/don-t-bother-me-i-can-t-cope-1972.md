@@ -196,7 +196,67 @@ wikipedia:
   summary: "Don't Bother Me, I Can't Cope is a musical revue first staged in 1971 with music, lyrics and book by Micki Grant. It was originally produced by Edward Padula."
   plot: null
   awards_text: "Outer Critics Circle Award, best musical, 1972\nDrama Desk Award for Outstanding Performance (Grant)\nDrama Desk Award for Most Promising Lyricist\nObie Award for Best Actor in a Musical (Bradford)\nGrammy Award for Best Score from an Original Cast Show Album (Grant & Ragavoy)\nLos Angeles Drama Critics Circle Award, Distinguished Direction, 1972 (Carroll)\nLos Angeles Drama Critics Circle Award, Distinguished Performance (Kelly)\nLos Angeles Drama Critics Circle Award, Distinguished Choreography (Claude Thompson)\nLos Angeles Drama Critics Circle Award, Distinguished Musical Direction and Arranging (H.B. Barnum)\nnominee, Tony Award for Best Musical, 1973\nnominee, Tony Award for Best Book of a Musical\nnominee, Tony Award for Best Original Score\nnominee, Tony Award for Best Direction of a Musical"
-awards: []
+awards:
+  - id: "tony-1973-book-musical-01"
+    award: "tony"
+    year: 1973
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Don't Bother Me, I Can't Cope"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Don't Bother Me, I Can't Cope"
+    production_ids:
+      - "bway-4291"
+    note: "by Micki Grant"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-musical-01"
+    award: "tony"
+    year: 1973
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Vinnette Carroll"
+    recipient_type: "person"
+    person_id: "107510"
+    productions:
+      - "Don't Bother Me, I Can't Cope"
+    production_ids:
+      - "bway-4291"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-musical-01"
+    award: "tony"
+    year: 1973
+    category: "Musical"
+    result: "nominated"
+    recipient: "Don't Bother Me, I Can't Cope"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Don't Bother Me, I Can't Cope"
+    production_ids:
+      - "bway-4291"
+    note: "Produced by Edward Padula and Arch Lustberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-original-musical-score-01"
+    award: "tony"
+    year: 1973
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Don't Bother Me, I Can't Cope"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Don't Bother Me, I Can't Cope"
+    production_ids:
+      - "bway-4291"
+    note: "Music and lyrics by Micki Grant"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -211,7 +271,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -225,6 +285,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Don't Bother Me, I Can't Cope
@@ -333,7 +396,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Book (Musical) | Don't Bother Me, I Can't Cope | nominated |
+| 1973 | Director (Musical) | Vinnette Carroll | nominated |
+| 1973 | Musical | Don't Bother Me, I Can't Cope | nominated |
+| 1973 | Original Musical Score | Don't Bother Me, I Can't Cope | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -350,7 +422,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -358,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Bother Me, I Can't Cope](https://en.wikipedia.org/wiki/Don%27t_Bother_Me%2C_I_Can%27t_Cope) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -202,7 +202,97 @@ wikipedia:
   summary: "The Sound Inside is a play written by Adam Rapp. The play premiered at the Williamstown Theatre Festival, running from June 27 to July 8, 2018. The production was directed by David Cromer and starred Mary-Louise Parker and Will Hochman. The play premiered on Broadway at Studio 54 with the same cast and creative team, premiering in previews on September 14, 2019 and officially on October 17. It closed on January 12, 2020. The play received six Tony Award nominations, including for Best Play; Parker won the Tony Award for Best Actress in a Play.\nInternational stagings include a 2025 production at Circa Theatre in Wellington New Zealand, directed by Stella Reid and starring Dulcie Smart and Kieran Charnock. Broadway World described the performances as a masterclass in subtlety and emotional precision. The production won in 5 categories at the 2025 Wellington Theatre Awards including Director of the Year for Stella Reid, Outstanding Performance for Dulcie Smart and Set Designer of the Year for Meg Rollandi."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Play"
+    result: "nominated"
+    recipient: "The Sound Inside"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: "Author: Adam Rapp"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-original-score-music-and-or-lyrics-written-for-the-theatre-04"
+    award: "tony"
+    year: 2020
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "The Sound Inside"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: "Music: Daniel Kluger"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-leading-role-in-a-play-00"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "won"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: "76018"
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Heather Gilbert"
+    recipient_type: "person"
+    person_id: "44856"
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Daniel Kluger"
+    recipient_type: "person"
+    person_id: "20970"
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "David Cromer"
+    recipient_type: "person"
+    person_id: "21645"
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -216,7 +306,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -233,6 +323,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Sound Inside
@@ -333,7 +426,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Play | The Sound Inside | nominated |
+| 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | The Sound Inside | nominated |
+| 2020 | Best Performance by an Actress in a Leading Role in a Play | Mary-Louise Parker | won |
+| 2020 | Best Lighting Design of a Play | Heather Gilbert | nominated |
+| 2020 | Best Sound Design of a Play | Daniel Kluger | nominated |
+| 2020 | Best Direction of a Play | David Cromer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -350,7 +454,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -359,3 +463,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sound Inside (play)](https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

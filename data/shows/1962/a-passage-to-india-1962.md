@@ -211,7 +211,37 @@ wikipedia:
   summary: "A Passage to India is a stage play written by Indian-American playwright Santha Rama Rau (1923–2009), based on E. M. Forster's 1924 novel of the same name."
   plot: "The play begins with two English women, Mrs. Moore and Adela Quested. They travel to 1920s India, where Mrs. Moore's son, Ronny, is working. Ronny is supposed to be engaged to Adela. The women hope to experience India while they are there. Adela and Ronny are unsure if they are meant to be together. While on a hike led by Dr. Aziz, Adela is attacked in the Marabar Caves. She assumes it was Dr. Aziz, but later while testifying in court, which becomes a media sensation, she realizes Dr. Aziz is not the person who attacked her. Dr. Aziz brings up the racial tensions he feels between the English and the Indians."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actress-play-01"
+    award: "tony"
+    year: 1962
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Gladys Cooper"
+    recipient_type: "person"
+    person_id: "40751"
+    productions:
+      - "A Passage to India"
+    production_ids:
+      - "bway-321417"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-scenic-designer-01"
+    award: "tony"
+    year: 1962
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Rouben Ter-Arutunian"
+    recipient_type: "person"
+    person_id: "96433"
+    productions:
+      - "A Passage to India"
+    production_ids:
+      - "bway-321417"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -226,7 +256,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -240,6 +270,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Passage to India
@@ -343,7 +376,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actress (Play) | Gladys Cooper | nominated |
+| 1962 | Scenic Designer | Rouben Ter-Arutunian | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -360,7 +400,7 @@ The play begins with two English women, Mrs. Moore and Adela Quested. They trave
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -368,3 +408,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Passage to India (play)](https://en.wikipedia.org/wiki/A_Passage_to_India_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

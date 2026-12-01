@@ -263,7 +263,97 @@ wikipedia:
   summary: "Working is a musical with a book by Stephen Schwartz and Nina Faso, music by Schwartz, Craig Carnelia, Micki Grant, Mary Rodgers, and James Taylor, and lyrics by Schwartz, Carnelia, Grant, Taylor, and Susan Birkenhead.\nThe musical is based on the Studs Terkel book Working: People Talk About What They Do All Day and How They Feel About What They Do (1974), which has interviews with people from different regions and occupations."
   plot: "In the morning all the workers are getting ready for their jobs (All the Livelong Day). Mike Dillard, a steelworker, talks about the dangers of his job. Some people get caught in a (Traffic Jam) on the highway. Some of the cars stop at an office building where Al Calinda, a parking lot attendant is working. He parks the cars and states that he has been parking cars his whole life, and probably will for the rest of his life (Lovin Al). On top of the parking lot there is an office building. Amanda McKenny is displeased that people stereotype her with her job. She has a strained relationship with her boss, Rex Winship, who tells us he wants to be a teacher. Rose Hoffman, a teacher who has one year left until retirement, is unhappy with the changes she sees in the school system (Nobody Tells Me How). She remembers a student of hers, Babe Secoli, who is now a checker at the Treasure Island Supermarket. Babe explains that her job requires work from every part of the body (I'm Just Movin). Her bag boy, Roberto Núñez, is unhappy with the music that is playing in the market, which is the Cuban Revolution celebratory song along with the hardships of working on a farm and hopes a better day will come (Un Mejor Día Vendrá). In the neighborhood, Conrad Swibel is on his UPS delivery route, talking about the perks of his job: meeting women, and the bad parts, getting chased by dogs. After he leaves, John Rushton delivers the newspaper and tells of his dreams for the future (Neat to be a Newsboy). His mother, Kate Rushton, a housewife, who complains that people doubt her intelligence because she chooses to stay at home and look after her family (Just a Housewife). Candy Cottingham says that she needs to separate people from their jobs for her job as a political fundraiser. Grace Clements explains that she does not want to see any young people doing her job as a millworker because of the physical stress on the body (Millwork). As evening rolls in, all the workers remember their dreams of old (If I Could've Been).\n\nAnthony Coelho likes his job because in a hundred years people will still see his work (The Mason). On the highway, Frank Decker and Dave are driving their truck (Brother Trucker). Frank explains that he barely sees his family because of his schedule. He makes a call and because of the signal is transferred to the operator, Heather Lamb. She, Sharon Atkins, and Enid DuBois explain that sometimes it's hard not to listen in on phone conversations. Dolores Dante loves her job and is proud to be a waitress (It's an Art). At the park Joe Zutty, a retired man, talks about his life (Joe). He spends his days as a volunteer firefighter. Tom Patrick, who also works as a firefighter, gets emotional talking about the lives he saved. Maggie Holmes talks about wanting a better life for her daughter (Cleanin' Women). Finally, Ralph Werner recounts his dream life. Mike Dillard comes back and relates how much time he has missed with his family because of work (Fathers and Sons). The ensemble boasts about their accomplishments as workers (Something to Point To)."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1978
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Steven Boockvor"
+    recipient_type: "person"
+    person_id: "101628"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1978
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Rex Everhart"
+    recipient_type: "person"
+    person_id: "92318"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-book-musical-03"
+    award: "tony"
+    year: 1978
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Working"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: "by Stephen Schwartz"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-lighting-designer-03"
+    award: "tony"
+    year: 1978
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-original-musical-score-03"
+    award: "tony"
+    year: 1978
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Working"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: "Music and lyrics by Craig Carnelia, Micki Grant, Mary Rodgers, Susan Birkenhead, Stephen Schwartz, and James Taylor"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-scenic-designer-03"
+    award: "tony"
+    year: 1978
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "David Mitchell"
+    recipient_type: "person"
+    person_id: "22071"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -278,7 +368,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -292,6 +382,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Working
@@ -420,7 +513,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actor (Featured Role – Musical) | Steven Boockvor | nominated |
+| 1978 | Actor (Featured Role – Musical) | Rex Everhart | nominated |
+| 1978 | Book (Musical) | Working | nominated |
+| 1978 | Lighting Designer | Ken Billington | nominated |
+| 1978 | Original Musical Score | Working | nominated |
+| 1978 | Scenic Designer | David Mitchell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -439,7 +543,7 @@ Anthony Coelho likes his job because in a hundred years people will still see hi
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -447,3 +551,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Working (musical)](https://en.wikipedia.org/wiki/Working_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

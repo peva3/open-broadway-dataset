@@ -222,7 +222,67 @@ wikipedia:
   summary: "Broadway is a 1926 Broadway play  produced by Jed Harris and written and directed by George Abbott and Philip Dunning. It was Abbott's first big hit on his way to becoming \"the most famous play doctor of all time\" after he \"rejiggered\" Dunning's play. The crime drama used \"contemporary street slang and a hard-boiled, realistic atmosphere\" to depict the New York City underworld during Prohibition. It opened on September 16, 1926, at the Broadhurst Theatre and was one of the venue's greatest hits, running for 603 performances."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-actress-play-00"
+    award: "tony"
+    year: 1987
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-324358"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actor-featured-role-play-00"
+    award: "tony"
+    year: 1987
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "John Randolph"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-324358"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-featured-role-play-02"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Phyllis Newman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-324358"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-play-01"
+    award: "tony"
+    year: 1987
+    category: "Play"
+    result: "nominated"
+    recipient: "Broadway Bound"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-324358"
+    note: "by Neil Simon. Produced by Emanuel Azenberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -238,7 +298,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -252,6 +312,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Broadway
@@ -362,7 +425,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actress (Play) | Linda Lavin | won |
+| 1987 | Actor (Featured Role – Play) | John Randolph | won |
+| 1987 | Actress (Featured Role – Play) | Phyllis Newman | nominated |
+| 1987 | Play | Broadway Bound | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -380,7 +452,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -388,3 +460,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway (play)](https://en.wikipedia.org/wiki/Broadway_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

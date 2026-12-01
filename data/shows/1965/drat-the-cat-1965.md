@@ -343,7 +343,22 @@ wikipedia:
   summary: "Drat! The Cat! is a 1965 musical comedy that follows a gilded age police officer's attempts to arrest The Cat, a notorious jewel thief whose civilian alter ego he is deeply in love with. Its Broadway run lasted just eight days. The show features a book and lyrics by Ira Levin with music by Milton Schafer."
   plot: "The spoof of late-Victorian melodrama has at its core Alice Van Guilder, who wants to be a career girl at a time when nice young ladies marry well instead of having careers. Frustrated by the obstacles standing in her way, she becomes a cat burglar and plunders the homes of Manhattan's high society in the 1890s."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-scenic-designer-02"
+    award: "tony"
+    year: 1966
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "David Hays"
+    recipient_type: "person"
+    person_id: "21829"
+    productions:
+      - "Drat! The Cat!"
+    production_ids:
+      - "bway-4318"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -358,7 +373,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -372,6 +387,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Drat! The Cat!
@@ -498,7 +516,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Scenic Designer | David Hays | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -515,7 +539,7 @@ The spoof of late-Victorian melodrama has at its core Alice Van Guilder, who wan
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -523,3 +547,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Drat! The Cat!](https://en.wikipedia.org/wiki/Drat%21_The_Cat%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

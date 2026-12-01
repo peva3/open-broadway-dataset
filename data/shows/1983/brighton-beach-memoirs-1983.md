@@ -238,7 +238,67 @@ wikipedia:
   summary: "Brighton Beach Memoirs is a semi-autobiographical play by Neil Simon. The play is a coming of age comedy focused on the main character of Eugene Morris Jerome, a Jewish teenager from a Polish immigrant family. It is set in September 1937 in the Brighton Beach section of Brooklyn, New York, during the Great Depression. According to Simon, the play tells its story \"through the eyes of a 15-year-old boy who is writing his memoirs—which is what I did when I was 15\".\nBrighton Beach Memoirs premiered in December 1982. In 1983, it received the New York Drama Critics' Circle Award for Best Play and was nominated for the Drama Desk Award for Outstanding New Play. Brighton Beach Memoirs is the first play in what is known as Simon's Eugene trilogy, and was followed by Biloxi Blues (1984) and Broadway Bound (1986). The play was adapted into a film of the same name in 1986."
   plot: null
   awards_text: "Tony Award for Best Performance by a Featured Actor in a Play (Broderick, winner; Ivanek, nominee)\nTony Award for Best Performance by a Featured Actress in a Play (Franz, nominee)\nTony Award for Best Direction of a Play (Saks, winner)\nTheatre World Award (Broderick, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (Broderick, nominee)\nNew York Drama Critics' Circle Award for Best Play (winner)"
-awards: []
+awards:
+  - id: "tony-1983-actor-featured-role-play-00"
+    award: "tony"
+    year: 1983
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-actor-featured-role-play-01"
+    award: "tony"
+    year: 1983
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Zeljko Ivanek"
+    recipient_type: "person"
+    person_id: "112675"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-actress-featured-role-play-01"
+    award: "tony"
+    year: 1983
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Elizabeth Franz"
+    recipient_type: "person"
+    person_id: "29570"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-director-play-00"
+    award: "tony"
+    year: 1983
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -252,7 +312,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -269,6 +329,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Brighton Beach Memoirs
@@ -398,7 +461,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actor (Featured Role – Play) | Matthew Broderick | won |
+| 1983 | Actor (Featured Role – Play) | Zeljko Ivanek | nominated |
+| 1983 | Actress (Featured Role – Play) | Elizabeth Franz | nominated |
+| 1983 | Director (Play) | Gene Saks | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -415,7 +487,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -424,3 +496,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brighton Beach Memoirs](https://en.wikipedia.org/wiki/Brighton_Beach_Memoirs) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

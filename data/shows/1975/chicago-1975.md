@@ -296,7 +296,172 @@ wikipedia:
   summary: "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse. Set in Chicago in the Jazz Age, the musical is based on the 1926 play of the same name by Maurine Dallas Watkins, then a journalist covering the city's courthouse beat. A satire on corruption in the administration of criminal justice, the plot follows felons who manipulate their stories to develop celebrity status.\nThe original Broadway production opened in June 1975 at the 46th Street Theatre and ran for 936 performances, closing in August 1977. Fosse directed and choreographed the original production, and his style is strongly identified with the show. The original West End production opened in 1979, running for 600 performances.\nThe ongoing 1996 revival of Chicago is the longest-running show currently on Broadway, holding the record as the longest-running musical revival and the longest-running American musical in Broadway history. The lengthy run ranks second only to The Phantom of the Opera, having surpassed Cats on November 23, 2014, upon its 7,486th performance. The 1997 West End revival became the longest-running American musical in West End history. Chicago has …"
   plot: "Velma Kelly is a vaudevillian who welcomes the audience to tonight's show (\"All That Jazz\"). Interplayed with the opening number, the scene cuts to February 14, 1928 in the bedroom of a wannabe star Roxie Hart. Roxie fatally shoots Fred Casely as he attempts to break off an affair with her.\nRoxie convinces her husband Amos that the victim was a burglar; Amos agrees to take the blame. Roxie expresses her appreciation of her husband's willingness to do anything for her (\"Funny Honey\"). However, when the police mention the deceased's name, Amos belatedly realizes that Roxie has lied to him. With both Roxie and Amos furious at each other for the other's betrayal, Roxie confesses and is arrested. She is sent to the women's block in the Cook County Jail, where several women accused of killing their lovers are held (\"Cell Block Tango\"); among the inmates is Velma Kelly, revealing herself to have been involved in the death of her husband and sister after she caught them having sex, though she denies committing the act on account of blacking out from the sight. The block is presided over by Matron \"Mama\" Morton, whose system of taking bribes (\"When You're Good to Mama\") perfectly suits her better-heeled clientele. She has helped Velma become the media's top murderer-of-the-week and is acting as a booking agent for Velma's big return to vaudeville.\nVelma is not happy to see Roxie, who is stealing not only her limelight but also her lawyer, Billy Flynn. Roxie convinces Amos to pay for Billy Flynn to be her lawyer (\"A Tap Dance\"), though Amos lacks the funds. Nonetheless, Billy takes the case. Eagerly awaited by his all-woman clientele at the prison, Billy sings his anthem, complete with a chorus of fan dancers (\"All I Care About\"). Amos can only raise half the amount Billy demands as a retainer. To make up the difference, Billy turns the case into a media circus and rearranges Roxie's story for public consumption with help from sympathetic tabloid columnist Mary Sunshine (\"A Little Bit of Good\"), hoping to raise funds by auctioning off Roxie's belongings at inflated prices. Roxie's press conference turns into a ventriloquist act, with Billy dictating a new version of the truth (\"We Both Reached for the Gun\") to the reporters while Roxie mouths the words.\nRoxie becomes the most popular celebrity in Chicago, as she boastfully proclaims while planning for her future career in vaudeville (\"Roxie\"). As Roxie's fame grows, Velma's notoriety subsides, and in an act of desperation she tries to talk Roxie into recreating the sister act (\"I Can't Do It Alone\"). Roxie turns her down, only to find her own headlines replaced by a newer sordid and sanguinary crime of passion by a woman (Go-To-Hell-Kitty) who kills her husband and the two women she found with him in bed (\"I Can't Do It Alone (Reprise)\"). Separately, Roxie and Velma realize there is no one they can count on but themselves (\"My Own Best Friend\"), and Roxie decides that being pregnant in prison would put her back on the front page.\n\nVelma returns to introduce the opening act, resentful of Roxie's manipulation of the system (\"I Know a Girl\") and ability to seduce a doctor into saying Roxie is pregnant; as Roxie emerges, she sings gleefully of the future of her unborn (nonexistent) child (\"Me and My Baby\"). Amos proudly claims paternity, but still, nobody notices him, and Billy exposes holes in Roxie's story by noting that she and Amos had not had sex in four months, meaning if she were pregnant, the child was not Amos's, in hopes that Amos will divorce her and look like a villain, which Amos almost does (\"Mister Cellophane\"). Velma tries to show Billy all the tricks she has planned for her trial (\"When Velma Takes The Stand\"), which Roxie treats skeptically. Roxie, upset with being treated like a \"common criminal\" and considering herself a celebrity, has a heated argument with Billy and fires him; Billy warns her that her kind of celebrity is fleeting and that she would be just as famous …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-actor-musical-02"
+    award: "tony"
+    year: 1976
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jerry Orbach"
+    recipient_type: "person"
+    person_id: "55001"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-actress-musical-02"
+    award: "tony"
+    year: 1976
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-actress-musical-03"
+    award: "tony"
+    year: 1976
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Gwen Verdon"
+    recipient_type: "person"
+    person_id: "42421"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-book-musical-01"
+    award: "tony"
+    year: 1976
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: "by Fred Ebb and Bob Fosse"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-choreographer-02"
+    award: "tony"
+    year: 1976
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-costume-designer-03"
+    award: "tony"
+    year: 1976
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Patricia Zipprodt"
+    recipient_type: "person"
+    person_id: "87134"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-director-musical-01"
+    award: "tony"
+    year: 1976
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-lighting-designer-02"
+    award: "tony"
+    year: 1976
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-musical-02"
+    award: "tony"
+    year: 1976
+    category: "Musical"
+    result: "nominated"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: "Produced by Robert Fryer and James Cresson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-original-musical-score-01"
+    award: "tony"
+    year: 1976
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: "Music by John Kander, lyrics by Fred Ebb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-scenic-designer-03"
+    award: "tony"
+    year: 1976
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -311,7 +476,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -325,6 +490,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Chicago
@@ -459,7 +627,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 11 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actor (Musical) | Jerry Orbach | nominated |
+| 1976 | Actress (Musical) | Chita Rivera | nominated |
+| 1976 | Actress (Musical) | Gwen Verdon | nominated |
+| 1976 | Book (Musical) | Chicago | nominated |
+| 1976 | Choreographer | Bob Fosse | nominated |
+| 1976 | Costume Designer | Patricia Zipprodt | nominated |
+| 1976 | Director (Musical) | Bob Fosse | nominated |
+| 1976 | Lighting Designer | Jules Fisher | nominated |
+| 1976 | Musical | Chicago | nominated |
+| 1976 | Original Musical Score | Chicago | nominated |
+| 1976 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -481,7 +665,7 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -489,3 +673,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -354,7 +354,37 @@ wikipedia:
   summary: "The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation."
   plot: null
   awards_text: "The play received the Tony Award for Best Play and was nominated for Best Actress (Susan Strasberg), Best Scenic Design (Boris Aronson), Best Costume Design (Helene Pons), Best Director (Garson Kanin). The play received the Pulitzer Prize for Drama for Albert Hackett and Frances Goodrich. Susan Strasberg won the 1956 Theatre World Award. The play received the 1956 New York Drama Critics Circle award for best play."
-awards: []
+awards:
+  - id: "tony-1998-actress-featured-role-play-02"
+    award: "tony"
+    year: 1998
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-revival-play-03"
+    award: "tony"
+    year: 1998
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Diary of Anne Frank"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: "Produced by David Stone, Amy Nederlander-Case, Jon B. Platt, Jujamcyn Theaters, Hal Luftig, Harriet Newman Leve, James D. Stern"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -368,7 +398,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -385,6 +415,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Diary of Anne Frank
@@ -513,7 +546,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actress (Featured Role – Play) | Linda Lavin | nominated |
+| 1998 | Revival (Play) | The Diary of Anne Frank | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -530,7 +570,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -539,3 +579,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

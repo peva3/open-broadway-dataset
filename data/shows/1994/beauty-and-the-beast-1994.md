@@ -3978,7 +3978,142 @@ wikipedia:
   summary: "Beauty and the Beast is a musical, with music by Alan Menken, lyrics by Howard Ashman and Tim Rice, and book by Linda Woolverton. Adapted from Walt Disney Animation Studios's 1991 film – which in turn was based on \"Beauty and the Beast\" by Jeanne-Marie Leprince de Beaumont – it tells the story of an unkind prince who has been magically transformed into an unsightly creature as punishment for his selfish ways. To revert into his true human form, the Beast must learn to love a bright, beautiful young lady who he has imprisoned in his enchanted castle and earn her love in return before it is too late.\nCritics, most of whom hailed the original film as one of the finest musicals in years, instantly noted its Broadway musical potential when it was first released in 1991, encouraging Disney CEO Michael Eisner to venture into Broadway. All eight songs from the animated film were reused in the musical, including a resurrected musical number which had been cut from the motion picture. Original songwriter Menken composed six new songs for the production alongside lyricist Rice, replacing Ashman, who died during the production of the film. Woolverton, who was writing the film's screenplay, …"
   plot: "On a cold winter's night, an old beggar woman comes to a young spoiled prince's castle, offering him a single rose in return for shelter, but the prince turns her away solely for her appearance. The woman warns him not to be deceived by appearances, for beauty is found within, only to be rejected again. She then transforms into a beautiful enchantress and turns the prince into a hideous Beast and his servants into various household objects, while giving him the rose to use as an hourglass. The only way he can break the spell is to learn to love another and earn her love in return before the last petal falls (\"Prologue\").\nTen years later, a beautiful young girl named Belle makes her way into town one morning to get a book from the local bookseller. On the way, she expresses her wish to live in a world like her books, full of adventure, while the townspeople note her unparalleled beauty but find her love of books odd (\"Belle\"). Belle has also attracted the attention of Gaston, the local hunter and town hero, who admires her only for her beauty. Belle, however, is not oblivious to her peers' views of her, and voices her concerns about it to her eccentric father and inventor, Maurice, who assures her that she is anything but strange (\"No Matter What\"). The two then put the finishing touches on his invention, and Maurice heads off to an invention fair donning a scarf knitted for him by Belle (\"No Matter What (Reprise)\"), but becomes lost in the woods and is attacked by a pack of wolves. After surviving the wolf attack, he enters the Beast's castle, where he meets the servants, including Lumière, a maître d' turned into a candelabra, Cogsworth, the head of household turned into a clock, Babette, a maid turned into a feather duster, Mrs. Potts, the head of the kitchen turned into a teapot, and Chip, her son turned into a teacup. They welcome him, but the horrid Beast arrives and locks Maurice away in the dungeon for trespassing.\nBack in town, Gaston proposes to Belle, which she politely rejects (\"Me\"). Appalled by Gaston's forwardness, Belle once again voices her need for a life outside this provincial life (\"Belle (Reprise)\"). Gaston's sidekick, LeFou, returns from the woods wearing the scarf Belle knitted for Maurice. Belle realizes her father is in danger and heads into the woods to look for him. She ends up at the castle, where she finds her father locked away in a dungeon. She makes a deal with the Beast, Maurice goes free, but she remains instead. They agree, and Maurice is sent back to town without being allowed to say goodbye. Belle is given a guest room and ordered by the Beast to join him for dinner. She mourns her situation (\"Home\"), but Mrs. Potts and Madame de la Grande Bouche, an operatic wardrobe, attempt to cheer her up (\"Home (Reprise)\").\nBack in town, at the local tavern, Gaston sulks at his loss of a bride, though LeFou and the patrons successfully attempt to cheer him up (\"Gaston\"). When Maurice rushes in, claiming a Beast has Belle locked away, they laugh at him, but Gaston is inspired by Maurice's claims to formulate a sinister plan (\"Gaston (Reprise)\"). Back at the castle, the Beast grows impatient as Belle has yet to join him for dinner, and when Cogsworth informs him she refuses to come, a shouting match between Belle and the Beast ensues (which ends in a victory for Belle), and the Beast then tells her if she cannot eat with him, then she will not eat at all. He storms back to his quarters and begins to sulk, noting his fate should the spell not break (\"How Long Must This Go On?\"). Eventually, Belle does become hungry and ventures into the kitchen where the servants offer her dinner despite their master's orders, and they treat her to an amazing cabaret show (\"Be Our Guest\").\nAfter dinner, Belle gets a tour of the castle courtesy of Cogsworth and Lumière. Her curiosity leads her to enter the West Wing, a place the Beast told her was forbidden. Mesmerized by a mysterious rose floating in a bell jar, she …"
   awards_text: "\"Be Our Guest\" was used as the commercial for the 1994 Tony Awards. Michael Goldstein of New York correctly predicted that Mann would earn a Tony Award nomination for his performance. Despite having been nominated for a total of nine individual awards, Beauty and the Beast was ultimately shunned at the ceremony, winning only one award – Best Costume Design – for Hould-Ward. Nominated for the Tony Award for Best Musical, the production famously lost to Stephen Sondheim's Passion, which is considered to be his own version of the \"Beauty and the Beast\" fairy tale. In 1995, some of Hould-Ward's costumes, namely Lumiere, were put on display in Nordstrom stores. Meanwhile, Belle and the Beast's ballroom costumes were exhibited at Westside Pavilion, and Mrs. Potts and LeFou appeared at South Coast Plaza."
-awards: []
+awards:
+  - id: "tony-1994-actor-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Terrence Mann"
+    recipient_type: "person"
+    person_id: "103492"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actress-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Susan Egan"
+    recipient_type: "person"
+    person_id: "102079"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gary Beach"
+    recipient_type: "person"
+    person_id: "37674"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-book-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Beauty and the Beast"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: "by Linda Woolverton"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-costume-designer-00"
+    award: "tony"
+    year: 1994
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Ann Hould-Ward"
+    recipient_type: "person"
+    person_id: "5304"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-director-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Robert Jess Roth"
+    recipient_type: "person"
+    person_id: "94310"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-lighting-designer-03"
+    award: "tony"
+    year: 1994
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Musical"
+    result: "nominated"
+    recipient: "Beauty and the Beast"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: "Produced by Walt Disney Theatrical Productions/ Robert McTyre and Ron Logan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-original-musical-score-01"
+    award: "tony"
+    year: 1994
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Beauty and the Beast"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: "Music by Alan Menken, lyrics by Howard Ashman and Tim Rice"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -3990,7 +4125,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -4007,6 +4142,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Beauty and the Beast
@@ -4212,7 +4350,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actor (Musical) | Terrence Mann | nominated |
+| 1994 | Actress (Musical) | Susan Egan | nominated |
+| 1994 | Actor (Featured Role – Musical) | Gary Beach | nominated |
+| 1994 | Book (Musical) | Beauty and the Beast | nominated |
+| 1994 | Costume Designer | Ann Hould-Ward | won |
+| 1994 | Director (Musical) | Robert Jess Roth | nominated |
+| 1994 | Lighting Designer | Natasha Katz | nominated |
+| 1994 | Musical | Beauty and the Beast | nominated |
+| 1994 | Original Musical Score | Beauty and the Beast | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -4231,7 +4383,7 @@ After dinner, Belle gets a tour of the castle courtesy of Cogsworth and Lumière
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -4240,3 +4392,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beauty and the Beast (musical)](https://en.wikipedia.org/wiki/Beauty_and_the_Beast_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

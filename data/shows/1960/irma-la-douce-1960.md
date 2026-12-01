@@ -270,7 +270,112 @@ wikipedia:
   summary: "Irma la douce ([iʁ.ma la dus], \"Irma the Sweet\") is a 1956 French musical with music by Marguerite Monnot and lyrics and book by Alexandre Breffort. The musical premiered in Paris in 1956, and was subsequently produced in the West End in 1958 and on Broadway, by David Merrick, in 1960. The English lyrics and book (1958) are by Julian More, David Heneker, and Monty Norman."
   plot: "Irma La Douce is a successful prostitute in Paris. A poor law student, Nestor le Fripé, falls in love with her and is jealous of her clients. In order to keep her for himself, he assumes the disguise of a rich older man, \"Oscar\", and takes many jobs. Finally no longer able to sustain his exhausting life, he \"kills\" Oscar, is convicted of murder, and is transported to the Devil's Island penal colony. He escapes and returns to Paris, and proves that he is innocent. He and Irma reunite."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-actress-musical-00"
+    award: "tony"
+    year: 1961
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Elizabeth Seal"
+    recipient_type: "person"
+    person_id: "29748"
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Clive Revill"
+    recipient_type: "person"
+    person_id: "19190"
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-choreographer-01"
+    award: "tony"
+    year: 1961
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Onna White"
+    recipient_type: "person"
+    person_id: "86080"
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-conductor-and-musical-director-02"
+    award: "tony"
+    year: 1961
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Stanley Lebowsky"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-costume-design-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Rolf Gerard"
+    recipient_type: "person"
+    person_id: "95537"
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-director-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Peter Brook"
+    recipient_type: "person"
+    person_id: "89048"
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-musical-02"
+    award: "tony"
+    year: 1961
+    category: "Musical"
+    result: "nominated"
+    recipient: "Irma La Douce"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Irma La Douce"
+    production_ids:
+      - "bway-5247"
+    note: "Book and lyrics by Alexandre Breffort, music by Marguerite Monnot. English book and lyrics by Julian More, David Heneker, and Monty Norman. Produced by David Merrick in association with Donald Albery and H. M. Tennent, Ltd"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -285,7 +390,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -299,6 +404,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Irma La Douce
@@ -425,7 +533,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actress (Musical) | Elizabeth Seal | won |
+| 1961 | Actor (Featured Role – Musical) | Clive Revill | nominated |
+| 1961 | Choreographer | Onna White | nominated |
+| 1961 | Conductor and Musical Director | Stanley Lebowsky | nominated |
+| 1961 | Costume Design (Musical) | Rolf Gerard | nominated |
+| 1961 | Director (Musical) | Peter Brook | nominated |
+| 1961 | Musical | Irma La Douce | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -442,7 +562,7 @@ Irma La Douce is a successful prostitute in Paris. A poor law student, Nestor le
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -450,3 +570,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irma La Douce (musical)](https://en.wikipedia.org/wiki/Irma_La_Douce_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

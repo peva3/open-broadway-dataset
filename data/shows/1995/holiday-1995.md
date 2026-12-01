@@ -233,7 +233,22 @@ wikipedia:
   summary: "Holiday is a 1928 play by Philip Barry which was twice adapted to film. The original play opened in New York on November 26, 1928, at the Plymouth Theatre and closed in June 1929, after 229 performances. It was directed by Arthur Hopkins, set design by Robert Edmond Jones, and costume design by Margaret Pemberton."
   plot: "The story follows Johnny Case, a corporate lawyer on Wall Street. He has abundant financial prospects but little social background. Before the start of the play, Julia, the eldest daughter of the Seton family, has met Johnny at Lake Placid. During the ten-day trip, they have fallen in love and are to be married. But there is one person who does not want the marriage this quickly: Julia's father, Edward, who questions Johnny's life's goal \"to retire early and work late.\"\nAfter Johnny makes $25,000, he plans to go away and enjoy life while he is still physically capable. The stock market being what it is in 1928, stocks keep climbing and climbing. Johnny achieves his goal and announces his plans even as Julia's father is announcing the engagement. Julia is upset at his decision; she wants a proper house in town and a place in the country. Now the woman Johnny met and fell in love with at Lake Placid is gone; she is just as materialistic as her father."
   awards_text: "Holiday was included in Burns Mantle's The Best Plays of 1928–29."
-awards: []
+awards:
+  - id: "tony-1996-actor-featured-role-play-03"
+    award: "tony"
+    year: 1996
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Reg Rogers"
+    recipient_type: "person"
+    person_id: "91966"
+    productions:
+      - "Holiday"
+    production_ids:
+      - "bway-324432"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -246,7 +261,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -263,6 +278,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Holiday
@@ -381,7 +399,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Featured Role – Play) | Reg Rogers | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -398,7 +422,7 @@ After Johnny makes $25,000, he plans to go away and enjoy life while he is still
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -407,3 +431,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

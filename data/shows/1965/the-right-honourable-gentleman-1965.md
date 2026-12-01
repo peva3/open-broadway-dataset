@@ -179,7 +179,37 @@ wikipedia:
   summary: "The Right Honourable Gentleman is a 1962 play by Michael Dyne, first staged in 1964."
   plot: "The Right Honourable Gentleman  is a dramatization of the rather complicated real-life Crawford scandal of Victorian England. Sir Charles Dilke, an important Liberal member of Parliament, is seen as a possible successor to Gladstone as Prime Minister. The circumstances leading to his destruction, his private affairs as contrasted with those of the Empire, form the crux of the play.\nThe play introduce Dilke in his finest hour, an obvious choice for the new cabinet. But a certain Mr. Crawford sues his wife for divorce, naming Sir Charles as an involved party, based on his wife's confession that she had been having an affair with Sir Charles for some time. Mrs. Crawford provides dates and facts and is quite credible, while Sir Charles offers avowals of complete innocence, not just publicly but solemnly sworn to in private to his fiancee.\nAnd in fact Mrs. Crawford is lying, and instead is madly in love and carrying on with a certain Captain Foster, which may have been a reason for inventing her charges against the unfortunate Sir Charles. But Sir Charles had been conducting a long-term affair with Mrs. Crawford's mother, which, when it comes out, destroys his reputation and career."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-costume-designer-01"
+    award: "tony"
+    year: 1966
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Loudon Sainthill"
+    recipient_type: "person"
+    person_id: "68960"
+    productions:
+      - "The Right Honourable Gentleman"
+    production_ids:
+      - "bway-321530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-play-03"
+    award: "tony"
+    year: 1966
+    category: "Play"
+    result: "nominated"
+    recipient: "The Right Honourable Gentleman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Right Honourable Gentleman"
+    production_ids:
+      - "bway-321530"
+    note: "by Michael Dyne. Produced by Peter Cookson, Amy Lynn, and Walter Schwimmer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +224,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +238,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Right Honourable Gentleman
@@ -306,7 +339,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Costume Designer | Loudon Sainthill | nominated |
+| 1966 | Play | The Right Honourable Gentleman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -325,7 +365,7 @@ And in fact Mrs. Crawford is lying, and instead is madly in love and carrying on
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -333,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Right Honourable Gentleman](https://en.wikipedia.org/wiki/The_Right_Honourable_Gentleman) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

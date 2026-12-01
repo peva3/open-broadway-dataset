@@ -364,7 +364,37 @@ wikipedia:
   summary: "A Patriot for Me is a 1965 play by the English playwright John Osborne, based on the true story of Alfred Redl. The controversial refusal of a performance licence by the Lord Chamberlain's Office played a role in the passage of the Theatres Act 1968."
   plot: "The play depicts Redl, a homosexual in the Austro-Hungarian intelligence service in the 1890s, as he is blackmailed by the Russians into a series of treasonous betrayals. The play highlights the dangers that a non-conformist faces in a declining empire. Its dramatic climax, and the scene that most excited the censor, is the Drag Ball, in which members of the upper echelons of Viennese society appear in drag. Mary McCarthy, the American novelist, wrote in The Observer that the play's \"chief merit is to provide work for a number of homosexual actors, or normal actors who can pass as homosexual\". A Patriot for Me remains rarely performed because of the large cast required."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1970-actor-featured-role-play-02"
+    award: "tony"
+    year: 1970
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dennis King"
+    recipient_type: "person"
+    person_id: "23046"
+    productions:
+      - "A Patriot for Me"
+    production_ids:
+      - "bway-323208"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-costume-designer-03"
+    award: "tony"
+    year: 1970
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Freddy Wittop"
+    recipient_type: "person"
+    person_id: "36774"
+    productions:
+      - "A Patriot for Me"
+    production_ids:
+      - "bway-323208"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -378,7 +408,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -392,6 +422,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Patriot for Me
@@ -531,7 +564,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Actor (Featured Role – Play) | Dennis King | nominated |
+| 1970 | Costume Designer | Freddy Wittop | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -547,7 +587,7 @@ The play depicts Redl, a homosexual in the Austro-Hungarian intelligence service
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -555,3 +595,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Patriot for Me](https://en.wikipedia.org/wiki/A_Patriot_for_Me) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

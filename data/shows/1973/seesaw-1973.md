@@ -401,7 +401,112 @@ wikipedia:
   summary: "Seesaw is a 1973 American musical with a book by Michael Bennett, music by Cy Coleman, and lyrics by Dorothy Fields.\nBased on the William Gibson play Two for the Seesaw, the plot focuses on a brief affair between Jerry Ryan, a young lawyer from Nebraska, and Gittel Mosca, a kooky, streetwise dancer from the Bronx. The musical numbers evoke colorful aspects of New York City life but have relatively little to do with the story. The most notable feature of the score's original orchestrations by Larry Fallon was their wide use of brass instruments."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-actress-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Michele Lee"
+    recipient_type: "person"
+    person_id: "79383"
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1974
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-book-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Seesaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: "by Michael Bennett"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-choreographer-00"
+    award: "tony"
+    year: 1974
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-director-musical-01"
+    award: "tony"
+    year: 1974
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Musical"
+    result: "nominated"
+    recipient: "Seesaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: "Produced by Joseph Kipness, Lawrence Kasha, James Nederlander, George M. Steinbrenner III, and Lorin E. Price"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-original-musical-score-03"
+    award: "tony"
+    year: 1974
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Seesaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seesaw"
+    production_ids:
+      - "bway-2768"
+    note: "Music by Cy Coleman, lyrics by Dorothy Fields"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -419,7 +524,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -434,6 +539,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Seesaw
@@ -589,7 +697,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actress (Musical) | Michele Lee | nominated |
+| 1974 | Actor (Featured Role – Musical) | Tommy Tune | won |
+| 1974 | Book (Musical) | Seesaw | nominated |
+| 1974 | Choreographer | Michael Bennett | won |
+| 1974 | Director (Musical) | Michael Bennett | nominated |
+| 1974 | Musical | Seesaw | nominated |
+| 1974 | Original Musical Score | Seesaw | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -608,7 +728,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -617,3 +737,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seesaw (musical)](https://en.wikipedia.org/wiki/Seesaw_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

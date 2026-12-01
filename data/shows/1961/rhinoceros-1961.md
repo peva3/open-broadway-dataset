@@ -216,7 +216,37 @@ wikipedia:
   summary: "Rhinoceros (French: Rhinocéros) is a play by playwright Eugène Ionesco, written in 1959.  The play was included in Martin Esslin's essay on post-war avant-garde drama \"The Theatre of the Absurd\", although scholars have also rejected this label as too interpretatively narrow. Over the course of three acts, the inhabitants of a small, provincial French town turn into rhinoceroses; ultimately the only human who does not succumb to this mass metamorphosis is the central character, Bérenger, a flustered everyman figure who is initially criticized in the play for his drinking, tardiness, and slovenly lifestyle and then, later, for his increasing paranoia and obsession with the rhinoceroses. The play is often read as a response to and criticism of the sudden upsurge of Fascism and Nazism during the events preceding World War II, and explores the themes of conformity, culture, fascism, responsibility, logic, mass movements, mob mentality, philosophy and morality."
   plot: "The play starts in the town square of a small provincial French village. Two friends meet at a coffee shop: eloquent, intellectual and prideful Jean, and the simple, shy, kind-hearted drunkard Bérenger. They have met to discuss an unspecified but important matter. Rather than talk about it, Jean berates Bérenger for his tardiness and drunkenness, until a rhinoceros rampages across the square, causing a commotion. During the discussion that follows, a second rhinoceros appears and crushes a woman's cat. This generates an outrage and the villagers band together to argue that the presence of the rhinoceroses should not be allowed. A discussion about whether they saw two different rhinoceroses or the same one twice leads to a heated argument between Bérenger and Jean, shouting at the top of their voices, eventually causing Jean to walk away in a huff.\nBérenger arrives late for work at the local newspaper office. Daisy, the receptionist, with whom Bérenger is in love, covers for him by sneaking him a time sheet. At the office, an argument has broken out between sensitive and logical Dudard and the violent, temperamental Botard. The latter does not believe a rhinoceros could appear in France.\nMrs. Bœuf (the wife of an employee) says that her husband is unwell and that she was chased all the way to the office by a rhinoceros. Botard scoffs at the so-called \"rhinoceritis\" movement and says that the local people are too intelligent to be swayed by empty rhetoric. A rhinoceros arrives and destroys the staircase that leads out of the office, trapping all the workers inside. Mrs. Bœuf recognizes the rhinoceros as her husband, transformed. Despite a warning, she joins him by jumping down the stairwell onto her husband’s back. Daisy has called the firemen. The office workers escape through a window.\n\nBérenger visits Jean in order to apologize for the previous day's argument. He finds Jean sick and in bed. They argue once more, this time about whether people can transform into rhinoceroses and then about the morality of such a change. Jean is at first against it, then more lenient. Jean begins to gradually transform. Finally, Jean proclaims that they have just as much of a right to life as humans, then says that \"Humanism is dead, those who follow it are just old sentimentalists\". After\ntransforming fully, he chases Bérenger out of the apartment.\n\nBérenger is at home having a nightmare. He fears transforming like Jean did earlier. He has a sip of brandy and retires to bed. Dudard visits him and they have nearly the same exchange as with Jean earlier. Only this time, Dudard is accepting of the transformation and Bérenger resists the idea and denies that he will change.\nDaisy arrives with a basket of love. Both Dudard and Bérenger desire her. Botard, Daisy reveals, has also changed. Many villagers, including firemen, have begun to transform. Dudard leaves, wanting to see firsthand. Bérenger tries to stop him. Dudard turns into a rhinoceros himself.\nBérenger laments the loss of Dudard. Daisy tells Bérenger that they have no right to interfere in others’ lives. Bérenger says he will defend her. He blames both himself and Daisy for aiding, through lack of sympathy, the transformations of Jean and Papillon, respectively. Daisy allays his guilt.\nThe phone rings, but they hear only rhino trumpeting on the line. They turn to the radio for help, but the rhinos have taken that over, too. Bérenger professes his love for Daisy. She seems to reciprocate. They attempt to have a normal life amongst beasts. Bérenger suggests that they attempt to repopulate the human race. Daisy begins to move away from him, suggesting that Bérenger does not understand love. She has come to believe the rhinoceroses are truly passionate.\nBérenger slaps Daisy without thinking and then immediately recants. Bérenger exclaims that, \"in just a few minutes we have gone through twenty-five years of married life!\"  They attempt to reconcile, but once more fight. As Bérenger examines …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-actor-play-00"
+    award: "tony"
+    year: 1961
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Zero Mostel"
+    recipient_type: "person"
+    person_id: "112582"
+    productions:
+      - "Rhinoceros"
+    production_ids:
+      - "bway-323035"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-director-play-01"
+    award: "tony"
+    year: 1961
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Joseph Anthony"
+    recipient_type: "person"
+    person_id: "59389"
+    productions:
+      - "Rhinoceros"
+    production_ids:
+      - "bway-323035"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -231,7 +261,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -245,6 +275,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rhinoceros
@@ -355,7 +388,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actor (Play) | Zero Mostel | won |
+| 1961 | Director (Play) | Joseph Anthony | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -383,7 +423,7 @@ Bérenger slaps Daisy without thinking and then immediately recants. Bérenger e
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -391,3 +431,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rhinoceros (play)](https://en.wikipedia.org/wiki/Rhinoceros_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

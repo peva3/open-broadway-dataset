@@ -929,7 +929,112 @@ wikipedia:
   summary: "Starlight Express is a 1984 musical with music by Andrew Lloyd Webber and lyrics by Richard Stilgoe. It tells the story of a young but obsolete steam engine, Rusty, that races in a championship against modern locomotives of diesel and electric engines in the hope of impressing a first-class/observation car, Pearl. The actors perform on roller skates.\nRunning for 7,409 performances in London, Starlight Express is the tenth-longest-running West End show. It is the most successful musical in Germany, where it has been performed in a purpose-built theatre since 1988, holding the Guinness World Record for most visitors to a musical in a single theatre."
   plot: "Starlight Express has been revised many times since it was first produced. These revisions range from tweaks to lyrics to adding or removing entire songs, characters and subplots. The fundamental story, however, has stayed the same.\nThis synopsis reflects the show as it was first produced, in the West End in 1984."
   awards_text: "Original London production\n\nOriginal Broadway production\n\nWembley/London Revival (2024)"
-awards: []
+awards:
+  - id: "tony-1987-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1987
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Robert Torti"
+    recipient_type: "person"
+    person_id: "94903"
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-choreographer-03"
+    award: "tony"
+    year: 1987
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Arlene Philips"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-costume-designer-00"
+    award: "tony"
+    year: 1987
+    category: "Costume Designer"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-director-musical-02"
+    award: "tony"
+    year: 1987
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-lighting-designer-02"
+    award: "tony"
+    year: 1987
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-musical-03"
+    award: "tony"
+    year: 1987
+    category: "Musical"
+    result: "nominated"
+    recipient: "Starlight Express"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: "Produced by Martin Starger and Lord Grade"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-original-musical-score-03"
+    award: "tony"
+    year: 1987
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Starlight Express"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: "Music by Andrew Lloyd Webber, lyrics by Richard Stilgoe"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -942,7 +1047,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -959,6 +1064,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Starlight Express
@@ -1122,7 +1230,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actor (Featured Role – Musical) | Robert Torti | nominated |
+| 1987 | Choreographer | Arlene Philips | nominated |
+| 1987 | Costume Designer | John Napier | won |
+| 1987 | Director (Musical) | Trevor Nunn | nominated |
+| 1987 | Lighting Designer | David Hersey | nominated |
+| 1987 | Musical | Starlight Express | nominated |
+| 1987 | Original Musical Score | Starlight Express | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1139,7 +1259,7 @@ This synopsis reflects the show as it was first produced, in the West End in 198
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1148,3 +1268,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Starlight Express](https://en.wikipedia.org/wiki/Starlight_Express) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

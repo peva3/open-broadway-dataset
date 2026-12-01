@@ -201,7 +201,22 @@ wikipedia:
   summary: "Meteor Shower is a 2016 play written by Steve Martin. The play, a comedy, is set in 1993 in Ojai, California. It premiered on Broadway in 2017. Amy Schumer received the production's sole Tony Award nomination."
   plot: "In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm invite another couple for dinner, Gerald and Laura. Over the course of the evening, Gerald and Laura are belligerent and aggressive."
   awards_text: "2018 Original Broadway Production"
-awards: []
+awards:
+  - id: "tony-2018-actress-play-03"
+    award: "tony"
+    year: 2018
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Amy Schumer"
+    recipient_type: "person"
+    person_id: "4432"
+    productions:
+      - "Meteor Shower"
+    production_ids:
+      - "bway-332190"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -213,7 +228,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -230,6 +245,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Meteor Shower
@@ -341,7 +359,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actress (Play) | Amy Schumer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -356,7 +380,7 @@ In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm 
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -365,3 +389,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Meteor Shower (play)](https://en.wikipedia.org/wiki/Meteor_Shower_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

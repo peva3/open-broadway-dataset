@@ -574,7 +574,22 @@ wikipedia:
   summary: "Seussical, sometimes called Seussical the Musical, is a musical with lyrics by Lynn Ahrens, music by Stephen Flaherty, and a story co-written by both. It is based on the works of Dr. Seuss, with most of its plot drawing from Horton Hears a Who!, Gertrude McFuzz, and Horton Hatches the Egg. The title is a portmanteau of \"Seuss\" and \"musical\". Despite a negative critical reception and significant financial losses during its initial Broadway run in 2000, Seussical has since had a revival in popularity, with two US national tours, a West End production, and numerous adaptations for schools and regional theaters."
   plot: "This synopsis describes the tour version of the show, currently being licensed as \"Seussical the Musical\" by Music Theatre International (MTI). The story follows Horton and Gertrude as they band together to save the Whos, free Horton, and restore peace to the Jungle of Nool. The themes of the show include the power of being unique and the importance of fighting for one's beliefs."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actor-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Kevin Chamberlin"
+    recipient_type: "person"
+    person_id: "63612"
+    productions:
+      - "Seussical"
+    production_ids:
+      - "bway-7072"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -588,7 +603,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -606,6 +621,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Seussical
@@ -783,7 +801,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Musical) | Kevin Chamberlin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -799,7 +823,7 @@ This synopsis describes the tour version of the show, currently being licensed a
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -809,3 +833,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seussical](https://en.wikipedia.org/wiki/Seussical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

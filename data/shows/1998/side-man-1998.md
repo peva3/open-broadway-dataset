@@ -541,7 +541,37 @@ wikipedia:
   summary: "Side Man is a memory play by Warren Leight. His inspiration was his father Donald, who worked as a sideman, in jazz parlance a musician for hire who can blend in with the band or star as a solo performer, according to what is required by the gig."
   plot: "The play starts in the 1950s and follows the family through the next 35 years. The play's narrator is Clifford Glimmer, the only son of Gene, a talented but self-absorbed jazz trumpeter, and his alcoholic wife Terry, who describes the tumultuous relationship his parents shared and the haphazard career journey Gene followed over the course of three decades. Dedicated more to his music than his family, he refuses to accept a regular job to support them, and their home life gradually unravels. Clifford eventually assumes the role of breadwinner his father has forsaken and offers his mother the emotional support Gene cannot. Scenes alternate between the family's Spartan New York City apartment and the smoke-filled nightclubs and cabarets of another era."
   awards_text: "2000 Helen Hayes Award, Outstanding Lead Actress (Angelica Torn, winner)\n1999 Pulitzer Prize for Drama (finalist)\n1999 Tony Award for Best Play (winner)\n1999 Tony Award, Featured Actor in a Play (Frank Wood, winner)\n1999 Drama League, Distinguished Production of a Play (nominee)\n1999 Friends of New York Theater Award, Best Play (winner)\n1999 Friends of New York Theater Award, Outstanding Supporting Actress in a Play (Angelica Torn, winner)\n1998 Drama Desk Award for Outstanding New Play (nominee)\n1998 Drama Desk Award, Outstanding Actress in a Play (Edie Falco, nominee)\n1998 Outer Critics Circle Award for Outstanding New Play (nominee)"
-awards: []
+awards:
+  - id: "tony-1999-actor-featured-role-play-00"
+    award: "tony"
+    year: 1999
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Frank Wood"
+    recipient_type: "person"
+    person_id: "36102"
+    productions:
+      - "Side Man"
+    production_ids:
+      - "bway-311884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-play-00"
+    award: "tony"
+    year: 1999
+    category: "Play"
+    result: "won"
+    recipient: "Side Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Side Man"
+    production_ids:
+      - "bway-311884"
+    note: "by Warren Leight. Produced by Weissberger Theater Group, Jay Harris, Peter Manning, Roundabout Theatre Company, Todd Haimes, Ellen Richard, Ron Kastner, James Cushing, Joan Stein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -554,7 +584,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -571,6 +601,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Side Man
@@ -700,7 +733,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actor (Featured Role – Play) | Frank Wood | won |
+| 1999 | Play | Side Man | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -716,7 +756,7 @@ The play starts in the 1950s and follows the family through the next 35 years. T
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -725,3 +765,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side Man](https://en.wikipedia.org/wiki/Side_Man) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -357,7 +357,37 @@ wikipedia:
   summary: "The Green Bird (Italian: L'augellino belverde) is a 1765 commedia dell'arte play by Carlo Gozzi. It is a sequel to The Love of Three Oranges. The main plot of The Green Bird has several similarities with the widespread tale The Dancing Water, the Singing Apple, and the Speaking Bird."
   plot: "The play is set in the imaginary city of Monterotondo.\nPantalone remembers how 18 years ago, King Tartaglia left for the wars, leaving his wicked mother, Tartagliona, in control of the government. Tartagliona buried alive her daughter-in-law, Queen Ninetta, and ordered Pantalone to kill her twin children, Barbarina and Renzo. Pantalone instead wrapped them tightly in oilcloth and threw them in the river, tricking Tartagliona by showing her the hearts of two young goats. Pantalone still doubts that the twins could have survived. Yet Pantalone now hears Brighella the soothsayer utter a prophecy which predicts that the King, the Queen, and the twins will return, along with other fantastical events. Pantalone is sceptical.\nTruffaldino is a grumpy butcher. He talks with his wife Smeraldina about how, 18 years ago, they rescued twins named Barbarina and Renzo and raised them as their own. He then informs the twins, to their horror, that they are bastards and that they must leave as he can no longer afford to feed them. Renzo has been reading philosophy books and informs the doubtful Barberina that humans are motivated purely by selfishness; they must avoid all pleasure and be sceptical of all friendship that they encounter. Barberina wonders if this includes the friendly green bird that often flutters around her.\nIn the drains below the palace, Queen Ninetta has been trapped for 18 years. Her only friend is the green bird, who brings her food. To her astonishment, the green bird suddenly speaks. He explains that he is a king transformed by an ogre, that Tartagliona fooled King Tartaglia into agreeing to Ninetta's imprisonment, that her children are alive, and that if they discover their true parentage, Tartagliona will be overthrown and the green bird will return to human form and, he hopes, marry Barberina.\nOn a beach, the freezing, hungry Barberina is increasingly sceptical of Renzo's self-denying philosophy. Suddenly Calmon, King of the Statues, appears and tells Renzo that his philosophy is too extreme. He tells them they must find their true parents, that the green bird is key to the mystery, that if they need help they should call on him, and that if they throw a pebble at the palace they will become rich.\nKing Tartaglia returns from the wars, depressed because he misses Ninetta. Truffaldino, his former cook, is friendly to him, but admits that he's only doing so because he needs money, at which the King rejects him, feeling entirely unloved. Tartagliona tries to cheer him up, but he sends her away. She then encounters Brighella, who flatters her, although his prophecies are ominous.\nOutside the palace, Barberina throw the pebble but vows that if riches do come, they'll not be spoiled by them but will humbly remember they came from a mere pebble. Out of the pebble a mansions grows, with servants, and their clothes become rich. Barberina remains sceptical that happiness will come of this. She is right, as she and Renzo are soon corrupted by snobbery; Barberina even talks down to her foster mother, Smeraldina, whom she hires as a servant, and Renzo hires his foster father, Truffaldino, as a clown.\nBarberina goes out onto the mansion's balcony, where she is seen by the King from the balcony of his own palace next door. The two are attracted to each other and flirt from their respective balconies. Then Tartagliona, following the advice of Brighella, fills Barberina with the desire for the ultimate in unattainable possessions: the legendary singing apple and dancing waters.\nRenzo, meanwhile, has fallen in love with a statue in the garden and has found a mysterious dagger. Barberina begs him to go on the quest for the singing apple and dancing waters; he wonders if they could help bring the statue to life. He sets off with Truffaldino, leaving the dagger with Barberina: if he dies, its blade will appear bloodstained. Meanwhile, the green bird updates Ninetta in her prison, fearing that incest is imminent.\nRenzo finds the singing …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-actor-featured-role-play-03"
+    award: "tony"
+    year: 2000
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Derek Smith"
+    recipient_type: "person"
+    person_id: "23130"
+    productions:
+      - "The Green Bird"
+    production_ids:
+      - "bway-4919"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-costume-designer-02"
+    award: "tony"
+    year: 2000
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Constance Hoffman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Green Bird"
+    production_ids:
+      - "bway-4919"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -369,7 +399,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -386,6 +416,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Green Bird
@@ -536,7 +569,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actor (Featured Role – Play) | Derek Smith | nominated |
+| 2000 | Costume Designer | Constance Hoffman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -560,7 +600,7 @@ Renzo finds the singing …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -569,3 +609,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Green Bird](https://en.wikipedia.org/wiki/The_Green_Bird) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

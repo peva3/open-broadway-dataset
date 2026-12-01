@@ -254,7 +254,112 @@ wikipedia:
   summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
   plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-play-01"
+    award: "tony"
+    year: 2012
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Philip Seymour Hoffman"
+    recipient_type: "person"
+    person_id: "89845"
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-featured-role-play-03"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Andrew Garfield"
+    recipient_type: "person"
+    person_id: "4702"
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actress-featured-role-play-01"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Linda Emond"
+    recipient_type: "person"
+    person_id: "67741"
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-play-00"
+    award: "tony"
+    year: 2012
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-lighting-design-play-02"
+    award: "tony"
+    year: 2012
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-revival-play-00"
+    award: "tony"
+    year: 2012
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Arthur Miller's Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: "Producers: Scott Rudin, Stuart Thompson, Jon B. Platt, Columbia Pictures, Jean Doumanian, Merritt Forrest Baer, Roger Berlind, Scott M. Delman, Sonia Friedman Productions, Ruth Hendel, Carl Moellenberg, Scott & Brian Zeilinger, Eli Bush"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-play-02"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "Arthur Miller's Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -267,7 +372,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -284,6 +389,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Death of a Salesman
@@ -393,7 +501,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Play) | Philip Seymour Hoffman | nominated |
+| 2012 | Actor (Featured Role – Play) | Andrew Garfield | nominated |
+| 2012 | Actress (Featured Role – Play) | Linda Emond | nominated |
+| 2012 | Director (Play) | Mike Nichols | won |
+| 2012 | Lighting Design (Play) | Brian MacDevitt | nominated |
+| 2012 | Revival (Play) | Arthur Miller's Death of a Salesman | won |
+| 2012 | Sound Design (Play) | Scott Lehrer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -409,7 +529,7 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -418,3 +538,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -460,7 +460,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Roger Bart"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Back to the Future: The Musical"
+    production_ids:
+      - "pb-backtothefuture-2023-07-02"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-scenic-design-of-a-musical-06"
+    award: "tony"
+    year: 2024
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Tim Hatley and Finn Ross"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Back to the Future: The Musical"
+    production_ids:
+      - "pb-backtothefuture-2023-07-02"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -484,7 +514,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
@@ -497,6 +527,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Back To The Future
@@ -579,7 +612,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Best Performance by an Actor in a Featured Role in a Musical | Roger Bart | nominated |
+| 2024 | Best Scenic Design of a Musical | Tim Hatley and Finn Ross | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -600,7 +640,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
@@ -611,3 +651,4 @@ Flags: `missing-opening-date`, `non-new-york-venue`, `no-cast`, `no-credits`, `n
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -467,7 +467,37 @@ wikipedia:
   summary: "Wish You Were Here is a musical with a book by Arthur Kober and Joshua Logan and music and lyrics by Harold Rome. The musical was adapted from Kober's 1937 play, Having Wonderful Time, and revolves around a summer camp for adults. It is known for the song \"Wish You Were Here\"."
   plot: "The show opens with a P.A. announcement welcoming a busload of new guests to Camp Karefree, a two-week summer camp for adults in the Catskills. Camp host Lou Kandel gives the newcomers, mostly women, the rundown of the place; first, he introduces the waiters, mostly college men. Then he tells everyone the two rules - Camp Karefree cares for you, and when the lights flicker the girls go to the girls' side and the boys go to the boys' (\"Camp Karefree Song\").\nEnter Teddy Stern, a young woman soon to be wed to a stuffy, older man: Herman Fabricant. Teddy has been crying uncontrollably since her engagement, so her doctor suggested she get some rest before the wedding. Teddy's friend Fay, a screwball blonde, meets her and takes her under her wing. Herman leaves. After he is gone, Teddy confesses she is having second thoughts about her marriage, and that is why the doctor said she needed a change. With that, Fay takes Teddy's wedding ring - just for the time that they are at camp - so Teddy can have a real change. Fay introduces the now \"single\" Teddy to her friends (\"There's Nothing Nicer Than People\"). Teddy then meets Itchy Flexner, the social director who does it all: imitations, singing, dancing, and telling stories. He just loves to entertain (\"Social Director\"). He engages the entire camp with his talent. An announcement over the loudspeaker tells everyone to change for dinner. As she heads to her cabin, Teddy meets Pinky Harris - a dashing, womanizing fellow who takes an interest in her. After Teddy has changed for dinner, she notices Fay flirting with Harry \"Muscles\" Green - the new athletic director. It seems that Fay has her eye on every available man at Camp Karefree. She confesses that she just loves to flirt (\"Shopping Around\"). The scene shifts to the locker room for the waiters listlessly wipe the water glasses and reflect on what they have to do to put themselves through school (\"Bright College Days\"). \nKandel enters and reminds the waiters that part of their job is to entertain the ladies - all of them, not just the pretty ones - by dancing and talking with them. Chick, a law student, is tired of being a waiter by day and gigolo by night - he wants to meet a real girl, not these eager beavers, as he calls them, at Camp Karefree. But the boys remind him it is either socializing or getting fired (\"Mix and Mingle\"). On the Social Hall Porch, the girls want to dance, but the men are playing poker. When the waiters arrive, the girls rush inside excitedly to dance with them. Teddy, however, does not feel like dancing. She listens to the other girls speculate that tonight could be the night they fall in love, looks at her ring finger, and starts crying (\"Could Be\"). Chick casually enters and stands unaware of Teddy. Schmutz, one of Itchy's assistants, enters and tells Chick that he better start dancing because word has gotten back to Kandel that Chick would not dance with one of the girls. Chick quickly convinces the reluctant Teddy to dance with him just as Kandel enters. Inside the social hall, Itchy directs everyone in a get-acquainted dance (\"Tripping the Light Fantastic\"). \nIn the end, ready to escort her home, Chick is still with Teddy and thanks her for getting him out of a tight spot. It is here that Pinky makes it very evident that he has designs on Teddy. In fact, he wants Itchy to help him survey the situation and see just how he can lure Teddy to him. Itchy agrees - on the condition Pinky gets him a TV audition. Next, Muscles comes over and asks Itchy for advice on wooing a girl. Itchy is happy to oblige, until he finds out the girl is Fay who Itchy also wants! To Itchy's dismay, Muscles and Fay leave together. (\"Social Director - Reprise\"). Walking through the woods, Chick and Teddy hear the band playing the song Chick sang in the waiter's show last year. It is about a boy and a girl who met at camp, and the following season she did not come back (\"Wish You Were Here\"). They run into Fay who had gone to Eagle …"
   awards_text: "Sheila Bond won the Tony Award for Best Featured Actress in a Musical. Abe Kurnit won the Tony Award for Best Stage Technician (a retired category)."
-awards: []
+awards:
+  - id: "tony-1953-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1953
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Sheila Bond"
+    recipient_type: "person"
+    person_id: "99615"
+    productions:
+      - "Wish You Were Here"
+    production_ids:
+      - "bway-7884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
+  - id: "tony-1953-stage-technician-00"
+    award: "tony"
+    year: 1953
+    category: "Stage Technician"
+    result: "won"
+    recipient: "Abe Kurnit"
+    recipient_type: "person"
+    person_id: "566"
+    productions:
+      - "Wish You Were Here"
+    production_ids:
+      - "bway-7884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -482,7 +512,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -496,6 +526,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Wish You Were Here
@@ -648,7 +681,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1953 | Actress (Featured Role – Musical) | Sheila Bond | won |
+| 1953 | Stage Technician | Abe Kurnit | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -668,7 +708,7 @@ In the end, ready to escort her home, Chick is still with Teddy and thanks her f
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -676,3 +716,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wish You Were Here (musical)](https://en.wikipedia.org/wiki/Wish_You_Were_Here_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

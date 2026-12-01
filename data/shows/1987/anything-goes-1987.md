@@ -884,7 +884,157 @@ wikipedia:
   summary: "Anything Goes is a musical with music and lyrics by Cole Porter. The original book was a collaborative effort by Guy Bolton and P. G. Wodehouse, revised considerably by the team of Howard Lindsay and Russel Crouse. The story concerns madcap antics aboard an ocean liner bound from New York to London. Billy Crocker is a stowaway in love with heiress Hope Harcourt, who is engaged to Lord Evelyn Oakleigh. Nightclub singer Reno Sweeney and Public Enemy Number 13, \"Moonface\" Martin, aid Billy in his quest to win Hope. Songs introduced that later became pop and jazz standards are \"Anything Goes\", \"You're the Top\", \"All Through the Night\", and \"I Get a Kick Out of You\".\nSince its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Simon Theatre) on Broadway, the musical has been revived several times in the United States and Britain. It has been adapted for film three times (in 1936, 1956 and a filmed version of a stage production in 2021), and adapted for television also three times (in 1950, 1954 and 1962). The musical has long been a popular choice for school and community productions."
   plot: "Five versions of the libretto of Anything Goes exist: the original 1934 libretto, the 1962 off-Broadway revival libretto, the 1987 revival libretto, the 2011 revival libretto, and the 2022 revised libretto. The story has been revised, though all involve similar romantic complications aboard the SS American and feature the same major characters. The score has been altered, with some songs cut and others reassigned to different scenes and characters, and augmented with various Porter songs from other shows."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-musical-03"
+    award: "tony"
+    year: 1988
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Howard McGillin"
+    recipient_type: "person"
+    person_id: "47485"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-musical-03"
+    award: "tony"
+    year: 1988
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Bill McCutcheon"
+    recipient_type: "person"
+    person_id: "11204"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Anthony Heald"
+    recipient_type: "person"
+    person_id: "6177"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-choreographer-00"
+    award: "tony"
+    year: 1988
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Smuin"
+    recipient_type: "person"
+    person_id: "79189"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-costume-designer-03"
+    award: "tony"
+    year: 1988
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-musical-03"
+    award: "tony"
+    year: 1988
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-lighting-designer-01"
+    award: "tony"
+    year: 1988
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-revival-00"
+    award: "tony"
+    year: 1988
+    category: "Revival"
+    result: "won"
+    recipient: "Anything Goes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: "Produced by Lincoln Center Theater, Gregory Mosher, and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-scenic-designer-03"
+    award: "tony"
+    year: 1988
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-3240"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -897,7 +1047,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -914,6 +1064,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Anything Goes
@@ -1067,7 +1220,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Musical) | Howard McGillin | nominated |
+| 1988 | Actress (Musical) | Patti LuPone | nominated |
+| 1988 | Actor (Featured Role – Musical) | Bill McCutcheon | won |
+| 1988 | Actor (Featured Role – Musical) | Anthony Heald | nominated |
+| 1988 | Choreographer | Michael Smuin | won |
+| 1988 | Costume Designer | Tony Walton | nominated |
+| 1988 | Director (Musical) | Jerry Zaks | nominated |
+| 1988 | Lighting Designer | Paul Gallo | nominated |
+| 1988 | Revival | Anything Goes | won |
+| 1988 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1083,7 +1251,7 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1092,3 +1260,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

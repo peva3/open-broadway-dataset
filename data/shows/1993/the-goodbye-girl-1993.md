@@ -519,7 +519,82 @@ wikipedia:
   summary: "The Goodbye Girl is a musical with a book by Neil Simon, lyrics by David Zippel, and music by Marvin Hamlisch, based on Simon's original screenplay for the 1977 film of the same name."
   plot: "Egotistical actor Elliot Garfield sublets a friend's Manhattan apartment only to discover it is still occupied by his friend's ex-girlfriend Paula, a former dancer, and her precocious pre-teen daughter Lucy. Initially suspicious and antagonistic, Elliot and Paula arrive at an uneasy truce. Paula, fed up with being hurt by boyfriend-actors, rashly vows never to become involved again (\"No More\"), while Elliot sets down the rules for the living arrangements (\"My Rules/Elliot Garfield Grant\").  Paula decides to return to work as a dancer, but during dance class finds it difficult (\"A Beat Behind\").\nWhile attempting to cohabit as peacefully as possible, despite their differences of opinion and temperament, Elliot and Paula find themselves attracted to each other (\"Paula (An Improvised Love Song)\"). Although Elliot finds a job out-of-town, Paula realizes that this is the true love she has been seeking, and they reach a happy ending (\"What a Guy\")."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-choreographer-01"
+    award: "tony"
+    year: 1993
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-musical-02"
+    award: "tony"
+    year: 1993
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Kidd"
+    recipient_type: "person"
+    person_id: "78848"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-musical-02"
+    award: "tony"
+    year: 1993
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Goodbye Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: "Produced by Office Two-One Inc., Gladys Nederlander, Stewart F. Lane, James M. Nederlander, Richard Kagan, and Emanuel Azenberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -531,7 +606,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -548,6 +623,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Goodbye Girl
@@ -715,7 +793,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Musical) | Martin Short | nominated |
+| 1993 | Actress (Musical) | Bernadette Peters | nominated |
+| 1993 | Choreographer | Graciela Daniele | nominated |
+| 1993 | Director (Musical) | Michael Kidd | nominated |
+| 1993 | Musical | The Goodbye Girl | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -731,7 +819,7 @@ While attempting to cohabit as peacefully as possible, despite their differences
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -740,3 +828,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goodbye Girl (musical)](https://en.wikipedia.org/wiki/The_Goodbye_Girl_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -293,7 +293,37 @@ wikipedia:
   summary: "Enchanted April is a 2003 stage play by Matthew Barber, adapted from Elizabeth von Arnim's 1922 novel The Enchanted April.  The play opened on Broadway at the Belasco Theatre on April 29, 2003, in a production directed by Michael Wilson."
   plot: "Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-war society, two London housewives pool their savings to rent a villa in Italy for a ladies-only holiday away, reluctantly recruiting a pair of difficult upper-class women to share the cost and the experience.  Together under the Mediterranean sun, the four women clash — and then begin to bond and bloom — until men once again upset the balance."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-actress-play-01"
+    award: "tony"
+    year: 2003
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Jayne Atkinson"
+    recipient_type: "person"
+    person_id: "53380"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-play-01"
+    award: "tony"
+    year: 2003
+    category: "Play"
+    result: "nominated"
+    recipient: "Enchanted April"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: "by Matthew Barber. Producers: Jeffrey Richards, Richard Gross/Ellen Berman/Les Goldman, Raymond J. & Pearl Berman Greenwald, Irving Welzer, Tonia Walker Davidson, Libby Adler Mages/Mari Glick, Howard R. Berlin, Jerry Frankel, Terry E. Schnuck, Frederic B. Vogel, Dori Berinstein/Barrie & Jim Loeks/Dramatic Forces"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -306,7 +336,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -323,6 +353,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Enchanted April
@@ -448,7 +481,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actress (Play) | Jayne Atkinson | nominated |
+| 2003 | Play | Enchanted April | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -464,7 +504,7 @@ Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -473,3 +513,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enchanted April (play)](https://en.wikipedia.org/wiki/Enchanted_April_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

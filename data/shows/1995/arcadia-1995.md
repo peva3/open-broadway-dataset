@@ -372,7 +372,52 @@ wikipedia:
   summary: "Arcadia is a 1993 stage play written by English playwright Tom Stoppard, which explores the relationship between past and present, order and disorder, certainty and uncertainty. It has been praised by many critics as the finest play from \"one of the most significant contemporary playwrights\" in the English language.  In 2006, the Royal Institution of Great Britain named it one of the best science-related works ever written."
   plot: "In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager with ideas about mathematics, nature, and physics well ahead of her time. She studies with her tutor Septimus Hodge, a friend of Lord Byron (an unseen guest in the house). In the present, writer Hannah Jarvis and literature professor Bernard Nightingale converge on the house: she is investigating a hermit who once lived on the grounds; he is researching a mysterious chapter in the life of Byron. As their studies unfold – with the help of Valentine Coverly, a post-graduate student in mathematical biology – the truth about what happened in Thomasina's time is gradually revealed."
   awards_text: "Awards\n1993 Laurence Olivier Award for Best New Play\nNominations\n1995 Drama Desk Award for Outstanding Play\n1995 Tony Award for Best Play\n2006 Arcadia was voted onto the shortlist for the Royal Institution award for \"the best science book ever written\". The winner, announced on 19 October 2006, was The Periodic Table by Primo Levi.\n2011 Tony Award for Best Revival of a Play\n2026 Laurence Olivier Award for Best Revival\n2026 Laurence Olivier Award for Best Actress in a Supporting Role"
-awards: []
+awards:
+  - id: "tony-1995-lighting-designer-03"
+    award: "tony"
+    year: 1995
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Paul Pyant"
+    recipient_type: "person"
+    person_id: "87923"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-play-01"
+    award: "tony"
+    year: 1995
+    category: "Play"
+    result: "nominated"
+    recipient: "Arcadia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: "by Tom Stoppard. Produced by Lincoln Center Theater, André Bishop and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-scenic-designer-03"
+    award: "tony"
+    year: 1995
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -385,7 +430,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -402,6 +447,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Arcadia
@@ -535,7 +583,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Lighting Designer | Paul Pyant | nominated |
+| 1995 | Play | Arcadia | nominated |
+| 1995 | Scenic Designer | Mark Thompson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -551,7 +607,7 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -560,3 +616,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arcadia (play)](https://en.wikipedia.org/wiki/Arcadia_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

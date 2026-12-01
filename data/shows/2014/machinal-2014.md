@@ -279,7 +279,67 @@ wikipedia:
   summary: "Machinal is a 1928  play by American playwright and journalist Sophie Treadwell, inspired by the real-life case of convicted and executed murderer Ruth Snyder. Its Broadway premiere, directed by Arthur Hopkins, is considered one of the highpoints of Expressionist theatre in history of the American stage.\nMachinal has appeared on a variety of lists of the greatest plays."
   plot: "A young woman works as a low-level stenographer and lives with her mother. She follows the rituals that society expects of a woman, however resistant she may feel about them. She subsequently marries her boss, whom she finds repulsive. After having a baby with him, she has an affair with a younger man who fuels her lust for life. Driven to murder her husband, she is convicted of the crime and is executed in the electric chair."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-costume-design-play-02"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Michael Krass"
+    recipient_type: "person"
+    person_id: "78863"
+    productions:
+      - "Machinal"
+    production_ids:
+      - "bway-330794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-play-02"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Jane Cox"
+    recipient_type: "person"
+    person_id: "52524"
+    productions:
+      - "Machinal"
+    production_ids:
+      - "bway-330794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-play-02"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Es Devlin"
+    recipient_type: "person"
+    person_id: "31696"
+    productions:
+      - "Machinal"
+    production_ids:
+      - "bway-330794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-sound-design-play-03"
+    award: "tony"
+    year: 2014
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Matt Tierney"
+    recipient_type: "person"
+    person_id: "76635"
+    productions:
+      - "Machinal"
+    production_ids:
+      - "bway-330794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -293,7 +353,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -310,6 +370,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Machinal
@@ -431,7 +494,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Costume Design (Play) | Michael Krass | nominated |
+| 2014 | Lighting Design (Play) | Jane Cox | nominated |
+| 2014 | Scenic Design (Play) | Es Devlin | nominated |
+| 2014 | Sound Design (Play) | Matt Tierney | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -448,7 +520,7 @@ A young woman works as a low-level stenographer and lives with her mother. She f
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -457,3 +529,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Machinal](https://en.wikipedia.org/wiki/Machinal) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

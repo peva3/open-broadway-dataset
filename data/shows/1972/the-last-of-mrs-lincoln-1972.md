@@ -217,7 +217,37 @@ wikipedia:
   summary: "The Last of Mrs. Lincoln is a play by James Prideaux depicting Mary Todd Lincoln in the 17 years following her husband's assassination.\nThe play ran on Broadway from December 12, 1972 to February 4, 1973, starring Julie Harris, with George Connolly, Kate Wilkinson, Tobias Haller, David Rounds, and Leora Dana. Harris and Dana won Tony awards for their performances on stage.\nHarris and Wilkinson reprised their roles in the 1976 television film adaptation of the play, which also featured Denver Pyle, for Hollywood Television Theatre on PBS."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actress-play-00"
+    award: "tony"
+    year: 1973
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "The Last of Mrs. Lincoln"
+    production_ids:
+      - "bway-321729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actress-featured-role-play-00"
+    award: "tony"
+    year: 1973
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Leora Dana"
+    recipient_type: "person"
+    person_id: "66575"
+    productions:
+      - "The Last of Mrs. Lincoln"
+    production_ids:
+      - "bway-321729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -233,7 +263,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -247,6 +277,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Last of Mrs. Lincoln
@@ -354,7 +387,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actress (Play) | Julie Harris | won |
+| 1973 | Actress (Featured Role – Play) | Leora Dana | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -372,7 +412,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -380,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last of Mrs. Lincoln](https://en.wikipedia.org/wiki/The_Last_of_Mrs._Lincoln) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

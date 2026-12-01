@@ -459,7 +459,142 @@ wikipedia:
   summary: "The Pajama Game is a musical based on the 1953 novel 7½ Cents by Richard Bissell.\nThe book is by George Abbott and Richard Bissell; the music and lyrics are by Richard Adler and Jerry Ross. Dances were staged by Bob Fosse in his choreography debut. The story deals with labor troubles and romance in a pajama factory.\nThe original Broadway production opened on May 13, 1954, at the St. James Theatre, and ran for 1,063 performances, with a brief stop at the Shubert Theatre at the end of the run. It was revived in 1973, and again in 2006 by The Roundabout Theatre Company. The original production, produced by Frederick Brisson, Robert E. Griffith and Harold S. Prince, won a Tony Award for Best Musical. The 2006 Broadway revival won a Tony Award for Best Revival of a Musical.  The musical is a popular choice for community and school group productions.\nThe original West End production opened at the London Coliseum on October 13, 1955, where it ran for 588 performances."
   plot: "Act I\nVernon Hines, the efficiency expert at the Sleep-Tite Pajama Factory in Cedar Rapids, Iowa, breaks the fourth wall to introduce the story (\"The Pajama Game Opening\"). Inside the factory, workers churn out pajamas at a backbreaking pace (\"Racing with the Clock\"). In the middle of this, Sid Sorokin has come from out of town to work in the factory as the new superintendent (\"A New Town Is a Blue Town\"). The union, led by Prez, is seeking a wage raise of seven-and-a-half cents an hour, though the company president, Myron Hasler, refuses to give way. Katherine \"Babe\" Williams is the leader of the Union Grievance Committee. Sid and Babe are in opposite camps, yet romantic interest is sparked at their first encounter. Despite cajoling from her fellow garment workers, Babe appears to reject Sid (\"I'm Not At All in Love\"). Meanwhile, Hines is in love with Gladys Hotchkiss, the company president's secretary, but is pushing her away with his jealous behavior. After witnessing a fight between the couple, Sid's secretary, Mabel, tries to help Hines break from his jealous ways (\"I'll Never Be Jealous Again\"). Meanwhile, Sid, rejected again by Babe, is forced to confide his feelings to a dictaphone (\"Hey There\").\nDuring the annual company picnic, kicked off with the official Sleep-Tite Company Anthem (\"Sleep-Tite\"), Hines demonstrates his knife throwing act while intoxicated, almost striking Babe while attempting to knock an apple off her head. Prez chases after Gladys, who rejects his advances (\"Her Is\"). Babe warms up to Sid, and they turn the entire picnic into a celebratory dance (\"Once a Year Day\"). As the picnic-goers head home, Prez turns his attentions to Mae, who responds in the positive far more quickly and aggressively than he'd expected (\"Her Is (Reprise)\"). At Babe's home, Sid's romantic overtures are deflected by Babe, who makes casual conversation on tangential subjects (\"Small Talk\"). Eventually the walls come down between the two, who admit their love for one another (\"There Once Was a Man\"), but their estrangement is reinforced when they return to the factory. A slow-down is staged by the union, strongly supported by Babe (\"Racing with the Clock (Reprise)\"). Sid, as factory superintendent, demands an \"honest day's work\" and threatens to fire slackers. Babe, however, is still determined to fight for their cause, and intentionally jams the factory line, causing a breakdown, and Sid reluctantly fires her. As she leaves, he begins to wonder again whether a romance with her is a mistake (\"Hey There (Reprise)\").\nAct II\nAt the Union meeting, after a rallying speech by Prez, Gladys (Mae in the 2006 revival) performs for the rest of the union, with \"the boys from the cutting room floor\" (\"Steam Heat\"). After the main meeting, the Grievance Committee meets at Babe's house, to discuss further tactics, such as mismatching sizes of pajamas and sewing the fly-buttons onto the bottoms such that they are likely to come off and leave their wearer pants-less. At the meeting, as Prez and Mae's relationship is waning, Sid arrives and tries to smooth things over with Babe. Despite her feelings for Sid, she pushes him away (\"Hey There (Reprise)\").\nBack at the factory, the girls reassure Hines, who is personally offended by the slow down, that he is doing nothing wrong (\"Think of the Time I Save\"). Hasler has a meeting in his office with Max, one of the company's traveling salesmen, about an incident that occurred in Peoria, Illinois. Hines is called in to try on pajama pants, which fall down in front of everybody just as Gladys walks in. Believing that he is fooling around, she angrily dismisses him. Sid, now convinced that Babe's championship of the union is justified, takes Gladys out for the evening to a night club, Hernando's Hideaway (\"Hernando's Hideaway\"), where he wheedles the key to the company's books from her. Hines and Babe each discover the pair and assume they are becoming romantically involved. Babe storms out, and Hines …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actor-musical-02"
+    award: "tony"
+    year: 2006
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Harry Connick, Jr."
+    recipient_type: "person"
+    person_id: "43851"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Megan Lawrence"
+    recipient_type: "person"
+    person_id: "77963"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-choreographer-00"
+    award: "tony"
+    year: 2006
+    category: "Choreographer"
+    result: "won"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-costume-design-musical-02"
+    award: "tony"
+    year: 2006
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-director-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-orchestrations-02"
+    award: "tony"
+    year: 2006
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Dick Lieb and Danny Troob"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-revival-musical-00"
+    award: "tony"
+    year: 2006
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "The Pajama Game"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Jeffrey Richards, James Fuld, Jr., Scott Landis"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-musical-02"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "The Pajama Game"
+    production_ids:
+      - "bway-6502"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -471,7 +606,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -488,6 +623,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Pajama Game
@@ -650,7 +788,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actor (Musical) | Harry Connick, Jr. | nominated |
+| 2006 | Actress (Musical) | Kelli O'Hara | nominated |
+| 2006 | Actress (Featured Role – Musical) | Megan Lawrence | nominated |
+| 2006 | Choreographer | Kathleen Marshall | won |
+| 2006 | Costume Design (Musical) | Martin Pakledinaz | nominated |
+| 2006 | Director (Musical) | Kathleen Marshall | nominated |
+| 2006 | Orchestrations | Dick Lieb and Danny Troob | nominated |
+| 2006 | Revival (Musical) | The Pajama Game | won |
+| 2006 | Scenic Design (Musical) | Derek McLane | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -670,7 +822,7 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -679,3 +831,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

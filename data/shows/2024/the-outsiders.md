@@ -1,0 +1,1109 @@
+---
+schema_version: 2
+id: "pb-theoutsiders-2024-03-17"
+title: "The Outsiders"
+slug: "the-outsiders"
+aliases: []
+show_type: "musical"
+production_type: "original"
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: null
+  closing: null
+counts:
+  previews: null
+  performances: 1090
+  intermissions: null
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Bernard B. Jacobs Theatre"
+      city: "New York"
+      start: null
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast: []
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2024-03-17"
+  last_week: "2026-11-22"
+  weeks: 141
+  total_gross: 162723244
+  total_attendance: 1112636
+  total_performances: 1090
+  average_ticket: 146.25
+  average_capacity_pct: 97.5
+  best_week: "2024-12-29"
+  best_week_gross: 2015452
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2024-03-17"
+      gross: 149970
+      attendance: 1015
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2024-03-24"
+      gross: 725439
+      attendance: 7052
+      capacity_pct: 99.25
+      performances: 0
+    - week: "2024-03-31"
+      gross: 701781
+      attendance: 6090
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2024-04-07"
+      gross: 732072
+      attendance: 7119
+      capacity_pct: 100.2
+      performances: 0
+    - week: "2024-04-14"
+      gross: 787966
+      attendance: 8143
+      capacity_pct: 99.5
+      performances: 4
+    - week: "2024-04-21"
+      gross: 889737
+      attendance: 8078
+      capacity_pct: 98.7
+      performances: 8
+    - week: "2024-04-28"
+      gross: 923688
+      attendance: 8007
+      capacity_pct: 97.84
+      performances: 8
+    - week: "2024-05-05"
+      gross: 894176
+      attendance: 8054
+      capacity_pct: 98.41
+      performances: 8
+    - week: "2024-05-12"
+      gross: 1023826
+      attendance: 8199
+      capacity_pct: 100.18
+      performances: 8
+    - week: "2024-05-19"
+      gross: 990000
+      attendance: 8263
+      capacity_pct: 100.97
+      performances: 8
+    - week: "2024-05-26"
+      gross: 1023984
+      attendance: 8369
+      capacity_pct: 102.16
+      performances: 8
+    - week: "2024-06-02"
+      gross: 1024250
+      attendance: 8246
+      capacity_pct: 100.66
+      performances: 8
+    - week: "2024-06-09"
+      gross: 1101597
+      attendance: 8359
+      capacity_pct: 102.04
+      performances: 8
+    - week: "2024-06-16"
+      gross: 1023804
+      attendance: 7354
+      capacity_pct: 102.59
+      performances: 7
+    - week: "2024-06-23"
+      gross: 1307256
+      attendance: 8377
+      capacity_pct: 102.26
+      performances: 8
+    - week: "2024-06-30"
+      gross: 1338555
+      attendance: 8394
+      capacity_pct: 102.47
+      performances: 8
+    - week: "2024-07-07"
+      gross: 1375671
+      attendance: 8389
+      capacity_pct: 102.4
+      performances: 8
+    - week: "2024-07-14"
+      gross: 1390233
+      attendance: 8373
+      capacity_pct: 102.21
+      performances: 8
+    - week: "2024-07-21"
+      gross: 1432115
+      attendance: 8383
+      capacity_pct: 102.33
+      performances: 8
+    - week: "2024-07-28"
+      gross: 1461305
+      attendance: 8395
+      capacity_pct: 102.48
+      performances: 8
+    - week: "2024-08-04"
+      gross: 1488298
+      attendance: 8396
+      capacity_pct: 102.49
+      performances: 8
+    - week: "2024-08-11"
+      gross: 1486922
+      attendance: 8369
+      capacity_pct: 102.16
+      performances: 8
+    - week: "2024-08-18"
+      gross: 1452387
+      attendance: 8370
+      capacity_pct: 102.17
+      performances: 8
+    - week: "2024-08-25"
+      gross: 1428278
+      attendance: 8385
+      capacity_pct: 102.36
+      performances: 8
+    - week: "2024-09-01"
+      gross: 1525433
+      attendance: 8393
+      capacity_pct: 102.45
+      performances: 8
+    - week: "2024-09-08"
+      gross: 1307391
+      attendance: 8291
+      capacity_pct: 101.21
+      performances: 8
+    - week: "2024-09-15"
+      gross: 1263418
+      attendance: 7995
+      capacity_pct: 97.6
+      performances: 8
+    - week: "2024-09-22"
+      gross: 1320126
+      attendance: 8249
+      capacity_pct: 100.7
+      performances: 8
+    - week: "2024-09-29"
+      gross: 1337388
+      attendance: 8354
+      capacity_pct: 101.98
+      performances: 8
+    - week: "2024-10-06"
+      gross: 1405118
+      attendance: 8355
+      capacity_pct: 101.99
+      performances: 8
+    - week: "2024-10-13"
+      gross: 1502466
+      attendance: 8392
+      capacity_pct: 102.44
+      performances: 8
+    - week: "2024-10-20"
+      gross: 1468608
+      attendance: 8378
+      capacity_pct: 102.27
+      performances: 8
+    - week: "2024-10-27"
+      gross: 1435426
+      attendance: 8375
+      capacity_pct: 102.23
+      performances: 8
+    - week: "2024-11-03"
+      gross: 1331593
+      attendance: 8265
+      capacity_pct: 100.89
+      performances: 8
+    - week: "2024-11-10"
+      gross: 1408499
+      attendance: 8349
+      capacity_pct: 101.92
+      performances: 8
+    - week: "2024-11-17"
+      gross: 1422143
+      attendance: 8296
+      capacity_pct: 101.27
+      performances: 8
+    - week: "2024-11-24"
+      gross: 1425531
+      attendance: 8283
+      capacity_pct: 101.11
+      performances: 8
+    - week: "2024-12-01"
+      gross: 1840605
+      attendance: 8363
+      capacity_pct: 102.09
+      performances: 8
+    - week: "2024-12-08"
+      gross: 1527289
+      attendance: 8344
+      capacity_pct: 101.86
+      performances: 8
+    - week: "2024-12-15"
+      gross: 1587269
+      attendance: 8373
+      capacity_pct: 102.21
+      performances: 8
+    - week: "2024-12-22"
+      gross: 1729870
+      attendance: 8374
+      capacity_pct: 102.22
+      performances: 8
+    - week: "2024-12-29"
+      gross: 2015452
+      attendance: 8399
+      capacity_pct: 102.53
+      performances: 8
+    - week: "2025-01-05"
+      gross: 1892154
+      attendance: 8388
+      capacity_pct: 102.39
+      performances: 8
+    - week: "2025-01-12"
+      gross: 1455203
+      attendance: 8398
+      capacity_pct: 102.51
+      performances: 8
+    - week: "2025-01-19"
+      gross: 1552415
+      attendance: 8397
+      capacity_pct: 102.5
+      performances: 8
+    - week: "2025-01-26"
+      gross: 1136472
+      attendance: 7270
+      capacity_pct: 101.42
+      performances: 7
+    - week: "2025-02-02"
+      gross: 1338182
+      attendance: 8290
+      capacity_pct: 101.2
+      performances: 8
+    - week: "2025-02-09"
+      gross: 1234295
+      attendance: 8233
+      capacity_pct: 100.5
+      performances: 8
+    - week: "2025-02-16"
+      gross: 1548537
+      attendance: 8253
+      capacity_pct: 100.74
+      performances: 8
+    - week: "2025-02-23"
+      gross: 1443575
+      attendance: 8395
+      capacity_pct: 102.48
+      performances: 8
+    - week: "2025-03-02"
+      gross: 1283718
+      attendance: 8281
+      capacity_pct: 101.09
+      performances: 8
+    - week: "2025-03-09"
+      gross: 1306481
+      attendance: 8335
+      capacity_pct: 101.75
+      performances: 8
+    - week: "2025-03-16"
+      gross: 1500894
+      attendance: 8381
+      capacity_pct: 102.31
+      performances: 8
+    - week: "2025-03-23"
+      gross: 1428807
+      attendance: 8384
+      capacity_pct: 102.34
+      performances: 8
+    - week: "2025-03-30"
+      gross: 1459996
+      attendance: 8392
+      capacity_pct: 102.44
+      performances: 8
+    - week: "2025-04-06"
+      gross: 1350835
+      attendance: 8321
+      capacity_pct: 101.57
+      performances: 8
+    - week: "2025-04-13"
+      gross: 1322444
+      attendance: 8257
+      capacity_pct: 100.79
+      performances: 8
+    - week: "2025-04-20"
+      gross: 1454880
+      attendance: 8373
+      capacity_pct: 102.21
+      performances: 8
+    - week: "2025-04-27"
+      gross: 1329200
+      attendance: 8340
+      capacity_pct: 101.81
+      performances: 8
+    - week: "2025-05-04"
+      gross: 1124988
+      attendance: 8152
+      capacity_pct: 99.51
+      performances: 8
+    - week: "2025-05-11"
+      gross: 1102032
+      attendance: 8154
+      capacity_pct: 99.54
+      performances: 8
+    - week: "2025-05-18"
+      gross: 1164483
+      attendance: 8192
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2025-05-25"
+      gross: 1268157
+      attendance: 8311
+      capacity_pct: 101.45
+      performances: 8
+    - week: "2025-06-01"
+      gross: 1201656
+      attendance: 8248
+      capacity_pct: 100.68
+      performances: 8
+    - week: "2025-06-08"
+      gross: 1216708
+      attendance: 8297
+      capacity_pct: 101.28
+      performances: 8
+    - week: "2025-06-15"
+      gross: 1246335
+      attendance: 8311
+      capacity_pct: 101.45
+      performances: 8
+    - week: "2025-06-22"
+      gross: 1354761
+      attendance: 8374
+      capacity_pct: 102.22
+      performances: 8
+    - week: "2025-06-29"
+      gross: 1247919
+      attendance: 8352
+      capacity_pct: 101.95
+      performances: 8
+    - week: "2025-07-06"
+      gross: 1146604
+      attendance: 8335
+      capacity_pct: 101.75
+      performances: 8
+    - week: "2025-07-13"
+      gross: 1157679
+      attendance: 8316
+      capacity_pct: 101.51
+      performances: 8
+    - week: "2025-07-20"
+      gross: 1207052
+      attendance: 8359
+      capacity_pct: 102.04
+      performances: 8
+    - week: "2025-07-27"
+      gross: 1237576
+      attendance: 8373
+      capacity_pct: 102.21
+      performances: 8
+    - week: "2025-08-03"
+      gross: 1231912
+      attendance: 8363
+      capacity_pct: 102.09
+      performances: 8
+    - week: "2025-08-10"
+      gross: 1189621
+      attendance: 8352
+      capacity_pct: 101.95
+      performances: 8
+    - week: "2025-08-17"
+      gross: 1062849
+      attendance: 8161
+      capacity_pct: 99.62
+      performances: 8
+    - week: "2025-08-24"
+      gross: 1050969
+      attendance: 8192
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2025-08-31"
+      gross: 1198029
+      attendance: 8284
+      capacity_pct: 101.12
+      performances: 8
+    - week: "2025-09-07"
+      gross: 750426
+      attendance: 6717
+      capacity_pct: 81.99
+      performances: 8
+    - week: "2025-09-14"
+      gross: 1000244
+      attendance: 7788
+      capacity_pct: 95.07
+      performances: 8
+    - week: "2025-09-21"
+      gross: 1209897
+      attendance: 8173
+      capacity_pct: 99.77
+      performances: 8
+    - week: "2025-09-28"
+      gross: 871701
+      attendance: 7149
+      capacity_pct: 87.27
+      performances: 8
+    - week: "2025-10-05"
+      gross: 895796
+      attendance: 7069
+      capacity_pct: 86.29
+      performances: 8
+    - week: "2025-10-12"
+      gross: 1229319
+      attendance: 8104
+      capacity_pct: 98.93
+      performances: 8
+    - week: "2025-10-19"
+      gross: 1103237
+      attendance: 7976
+      capacity_pct: 97.36
+      performances: 8
+    - week: "2025-10-26"
+      gross: 990986
+      attendance: 7779
+      capacity_pct: 94.96
+      performances: 8
+    - week: "2025-11-02"
+      gross: 736474
+      attendance: 6874
+      capacity_pct: 83.91
+      performances: 8
+    - week: "2025-11-09"
+      gross: 1051987
+      attendance: 7971
+      capacity_pct: 97.3
+      performances: 8
+    - week: "2025-11-16"
+      gross: 1000054
+      attendance: 7841
+      capacity_pct: 95.72
+      performances: 8
+    - week: "2025-11-23"
+      gross: 1000204
+      attendance: 7684
+      capacity_pct: 93.8
+      performances: 8
+    - week: "2025-11-30"
+      gross: 1562113
+      attendance: 8062
+      capacity_pct: 98.41
+      performances: 8
+    - week: "2025-12-07"
+      gross: 1199930
+      attendance: 7620
+      capacity_pct: 93.02
+      performances: 8
+    - week: "2025-12-14"
+      gross: 1205240
+      attendance: 7869
+      capacity_pct: 96.06
+      performances: 8
+    - week: "2025-12-21"
+      gross: 1433622
+      attendance: 8110
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2025-12-28"
+      gross: 1656355
+      attendance: 7236
+      capacity_pct: 100.95
+      performances: 7
+    - week: "2026-01-04"
+      gross: 1792024
+      attendance: 9427
+      capacity_pct: 102.29
+      performances: 9
+    - week: "2026-01-11"
+      gross: 1055397
+      attendance: 7919
+      capacity_pct: 96.67
+      performances: 8
+    - week: "2026-01-18"
+      gross: 1106945
+      attendance: 7849
+      capacity_pct: 95.81
+      performances: 8
+    - week: "2026-01-25"
+      gross: 879003
+      attendance: 7330
+      capacity_pct: 89.48
+      performances: 8
+    - week: "2026-02-01"
+      gross: 930502
+      attendance: 7537
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2026-02-08"
+      gross: 931783
+      attendance: 7834
+      capacity_pct: 95.63
+      performances: 8
+    - week: "2026-02-15"
+      gross: 1220793
+      attendance: 8208
+      capacity_pct: 100.2
+      performances: 8
+    - week: "2026-02-22"
+      gross: 1059260
+      attendance: 8020
+      capacity_pct: 97.9
+      performances: 8
+    - week: "2026-03-01"
+      gross: 871521
+      attendance: 7636
+      capacity_pct: 93.21
+      performances: 8
+    - week: "2026-03-08"
+      gross: 988919
+      attendance: 7725
+      capacity_pct: 94.3
+      performances: 8
+    - week: "2026-03-15"
+      gross: 1296242
+      attendance: 8285
+      capacity_pct: 101.14
+      performances: 8
+    - week: "2026-03-22"
+      gross: 1234665
+      attendance: 8290
+      capacity_pct: 101.2
+      performances: 8
+    - week: "2026-03-29"
+      gross: 1097104
+      attendance: 8074
+      capacity_pct: 98.56
+      performances: 8
+    - week: "2026-04-05"
+      gross: 1267584
+      attendance: 8297
+      capacity_pct: 101.28
+      performances: 8
+    - week: "2026-04-12"
+      gross: 1152930
+      attendance: 8062
+      capacity_pct: 98.41
+      performances: 8
+    - week: "2026-04-19"
+      gross: 873717
+      attendance: 7262
+      capacity_pct: 88.65
+      performances: 8
+    - week: "2026-04-26"
+      gross: 908436
+      attendance: 7419
+      capacity_pct: 90.56
+      performances: 8
+    - week: "2026-05-03"
+      gross: 765513
+      attendance: 6994
+      capacity_pct: 85.38
+      performances: 8
+    - week: "2026-05-10"
+      gross: 752255
+      attendance: 6897
+      capacity_pct: 84.19
+      performances: 8
+    - week: "2026-05-17"
+      gross: 794707
+      attendance: 7177
+      capacity_pct: 87.61
+      performances: 8
+    - week: "2026-05-24"
+      gross: 930284
+      attendance: 7676
+      capacity_pct: 93.7
+      performances: 8
+    - week: "2026-05-31"
+      gross: 927794
+      attendance: 7746
+      capacity_pct: 94.56
+      performances: 8
+    - week: "2026-06-07"
+      gross: 1003475
+      attendance: 7782
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-06-14"
+      gross: 935697
+      attendance: 7544
+      capacity_pct: 92.09
+      performances: 8
+    - week: "2026-06-21"
+      gross: 1038688
+      attendance: 8031
+      capacity_pct: 98.03
+      performances: 8
+    - week: "2026-06-28"
+      gross: 922668
+      attendance: 7776
+      capacity_pct: 94.92
+      performances: 8
+    - week: "2026-07-05"
+      gross: 776472
+      attendance: 7041
+      capacity_pct: 85.95
+      performances: 8
+    - week: "2026-07-12"
+      gross: 961645
+      attendance: 7799
+      capacity_pct: 95.2
+      performances: 8
+    - week: "2026-07-19"
+      gross: 921203
+      attendance: 7680
+      capacity_pct: 93.75
+      performances: 8
+    - week: "2026-07-26"
+      gross: 1063040
+      attendance: 8218
+      capacity_pct: 100.32
+      performances: 8
+    - week: "2026-08-02"
+      gross: 1043758
+      attendance: 8232
+      capacity_pct: 100.49
+      performances: 8
+    - week: "2026-08-09"
+      gross: 955757
+      attendance: 7927
+      capacity_pct: 96.77
+      performances: 8
+    - week: "2026-08-16"
+      gross: 831818
+      attendance: 7272
+      capacity_pct: 88.77
+      performances: 8
+    - week: "2026-08-23"
+      gross: 761449
+      attendance: 6852
+      capacity_pct: 83.64
+      performances: 8
+    - week: "2026-08-30"
+      gross: 834837
+      attendance: 7238
+      capacity_pct: 88.35
+      performances: 8
+    - week: "2026-09-06"
+      gross: 954014
+      attendance: 7210
+      capacity_pct: 88.01
+      performances: 8
+    - week: "2026-09-13"
+      gross: 759287
+      attendance: 6587
+      capacity_pct: 80.41
+      performances: 8
+    - week: "2026-09-20"
+      gross: 856221
+      attendance: 7410
+      capacity_pct: 90.45
+      performances: 8
+    - week: "2026-09-27"
+      gross: 697321
+      attendance: 5997
+      capacity_pct: 73.21
+      performances: 8
+    - week: "2026-10-04"
+      gross: 785885
+      attendance: 6404
+      capacity_pct: 78.17
+      performances: 8
+    - week: "2026-10-11"
+      gross: 1103884
+      attendance: 7784
+      capacity_pct: 95.02
+      performances: 8
+    - week: "2026-10-18"
+      gross: 1000018
+      attendance: 7928
+      capacity_pct: 96.78
+      performances: 8
+    - week: "2026-10-25"
+      gross: 924516
+      attendance: 7576
+      capacity_pct: 92.48
+      performances: 8
+    - week: "2026-11-01"
+      gross: 605946
+      attendance: 6161
+      capacity_pct: 75.21
+      performances: 8
+    - week: "2026-11-08"
+      gross: 857164
+      attendance: 7340
+      capacity_pct: 89.6
+      performances: 8
+    - week: "2026-11-15"
+      gross: 1016868
+      attendance: 7870
+      capacity_pct: 96.07
+      performances: 8
+    - week: "2026-11-22"
+      gross: 922297
+      attendance: 7470
+      capacity_pct: 91.19
+      performances: 8
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards:
+  - id: "tony-2024-best-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Musical"
+    result: "won"
+    recipient: "The Outsiders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-book-of-a-musical-03"
+    award: "tony"
+    year: 2024
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "The Outsiders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-original-score-music-and-or-lyrics-written-for-the-theatre-03"
+    award: "tony"
+    year: 2024
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "The Outsiders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: "Music & Lyrics: Jamestown Revival (Jonathan Clay and Zach Chance) and Justin Levine"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Brody Grant"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-musical-02"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Joshua Boone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Sky Lakota-Lynch"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-scenic-design-of-a-musical-02"
+    award: "tony"
+    year: 2024
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "AMP featuring Tatiana Kahvegian"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-lighting-design-of-a-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Lighting Design of a Musical"
+    result: "won"
+    recipient: "Brian MacDevitt and Hana S. Kim"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-sound-design-of-a-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Sound Design of a Musical"
+    result: "won"
+    recipient: "Cody Spencer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-direction-of-a-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Direction of a Musical"
+    result: "won"
+    recipient: "Danya Taymor"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-choreography-03"
+    award: "tony"
+    year: 2024
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Rick Kuperman and Jeff Kuperman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-orchestrations-04"
+    award: "tony"
+    year: 2024
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Justin Levine, Matt Hinkley and Jamestown Revival (Jonathan Clay and Zach Chance)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
+flags:
+  - "missing-opening-date"
+  - "no-cast"
+  - "no-credits"
+  - "no-understudies"
+  - "no-wikipedia-match"
+  - "discovered-from-box-office"
+gaps:
+  - "No opening date in the seed source."
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No cast credits recorded."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Source material, adaptations and recordings are not imported yet."
+  - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
+sources:
+  - id: "playbill-weekly"
+    fields:
+      - "discovery"
+      - "venues"
+      - "performances"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
+---
+
+# The Outsiders
+
+*Original musical · opened date unknown at the Bernard B. Jacobs Theatre, New York*
+
+## Run
+
+| Field | Value |
+| --- | --- |
+| Opened | unknown |
+| Previewed from | — |
+| Closed | open-ended |
+| Performances | 1,090 |
+| Intermissions | unknown |
+| Runtime | unknown |
+| Broadway theatre | Bernard B. Jacobs Theatre, New York |
+| Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
+
+## Cast
+
+No cast credits recorded.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
+## Producing and Management
+
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+| Field | Value |
+| --- | --- |
+| Reported weeks | 141 |
+| First report | 2024-03-17 |
+| Last report | 2026-11-22 |
+| Total gross | $162,723,244 |
+| Paid attendance | 1,112,636 |
+| Reported performances | 1,090 |
+| Average ticket | $146.25 |
+| Average capacity | 97.5% |
+| Best week | 2024-12-29 · $2,015,452 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+
+## Awards
+
+Tony Awards: 4 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Best Musical | The Outsiders | won |
+| 2024 | Best Book of a Musical | The Outsiders | nominated |
+| 2024 | Best Original Score (Music and/or Lyrics) Written for the Theatre | The Outsiders | nominated |
+| 2024 | Best Performance by an Actor in a Leading Role in a Musical | Brody Grant | nominated |
+| 2024 | Best Performance by an Actor in a Featured Role in a Musical | Joshua Boone | nominated |
+| 2024 | Best Performance by an Actor in a Featured Role in a Musical | Sky Lakota-Lynch | nominated |
+| 2024 | Best Scenic Design of a Musical | AMP featuring Tatiana Kahvegian | nominated |
+| 2024 | Best Lighting Design of a Musical | Brian MacDevitt and Hana S. Kim | won |
+| 2024 | Best Sound Design of a Musical | Cody Spencer | won |
+| 2024 | Best Direction of a Musical | Danya Taymor | won |
+| 2024 | Best Choreography | Rick Kuperman and Jeff Kuperman | nominated |
+| 2024 | Best Orchestrations | Justin Levine, Matt Hinkley and Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No opening date in the seed source.
+- No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
+- No cast credits recorded.
+- No understudies, standbys or swings recorded.
+- No orchestra players or instruments recorded.
+- No stage crew recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Source material, adaptations and recordings are not imported yet.
+- This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
+
+Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+
+## Sources
+
+- `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

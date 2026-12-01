@@ -737,7 +737,52 @@ wikipedia:
   summary: "I'm Not Rappaport is a play by Herb Gardner, which originally ran on Broadway in 1985."
   plot: "Inspired by two elderly men Gardner met in New York City's Central Park, the play focuses on Nat Moyer, a feisty Jew, and Midge Carter, a cantankerous African-American, who spend their days sitting on a bench. They both mask the realities of aging, sharing tall tales that Nat spins. The play touches on several issues, including society's treatment of the aging, the difficulties dealing with adult children who think they know what's best for their parents, and the dangers that lurk in urban areas.\nIts title comes from an old vaudeville joke, a variation of which evolved into dialogue between the two protagonists:\n\nNat: Hey, Rappaport! I haven't seen you in ages. How have you been?\nMidge: I'm not Rappaport.\nNat: Rappaport, what happened to you? You used to be a short fat guy, and now you're a tall skinny guy.\nMidge: I'm not Rappaport.\nNat: Rappaport, you used to be a young guy with a beard, and now you're an old guy with a mustache.\nMidge: I'm not Rappaport.\nNat: Rappaport, how has this happened? You used to be a cowardly little white guy, and now you're a big imposing black guy.\nMidge: I'm not Rappaport.\nNat: And you changed your name, too!"
   awards_text: "Source: PlaybillVault\n\n1986 Tony Award for Best Play – winner\n1986 Tony Award, Actor in a Play (Hirsch) – winner\n1986 Tony Award, Lighting Design (Play or Musical) (Pat Collins) – winner\n1986 Outer Critics Circle Award, John Gassner Award (Gardner) – winner\n1986 Outer Critics Circle Award, Outstanding Actor in a Play (Hirsch) – winner\n1986 Outer Critics Circle Award, Outstanding New Broadway Play – winner"
-awards: []
+awards:
+  - id: "tony-1986-actor-play-00"
+    award: "tony"
+    year: 1986
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "I'm Not Rappaport"
+    production_ids:
+      - "bway-11551"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-lighting-designer-00"
+    award: "tony"
+    year: 1986
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Pat Collins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "I'm Not Rappaport"
+    production_ids:
+      - "bway-11551"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-play-00"
+    award: "tony"
+    year: 1986
+    category: "Play"
+    result: "won"
+    recipient: "I'm Not Rappaport"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "I'm Not Rappaport"
+    production_ids:
+      - "bway-11551"
+    note: "by Herb Gardner. Produced by James Walsh, Lewis Allen, and Martin Heinfling"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -750,7 +795,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -767,6 +812,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # I'm Not Rappaport
@@ -886,7 +934,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actor (Play) | Judd Hirsch | won |
+| 1986 | Lighting Designer | Pat Collins | won |
+| 1986 | Play | I'm Not Rappaport | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -913,7 +969,7 @@ Nat: And you changed your name, too!
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -922,3 +978,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I'm Not Rappaport](https://en.wikipedia.org/wiki/I%27m_Not_Rappaport) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

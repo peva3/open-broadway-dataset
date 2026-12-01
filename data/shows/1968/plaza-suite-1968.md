@@ -152,7 +152,52 @@ wikipedia:
   summary: "Plaza Suite is a comedy play by Neil Simon."
   plot: "The play is composed of three acts, each involving different characters but all set in Suite 719 of New York City's Plaza Hotel. The first act, Visitor From Mamaroneck, introduces the audience to not-so-blissfully wedded couple Sam and Karen Nash, who are revisiting their honeymoon suite in an attempt by Karen to bring the love back into their marriage. Her plan backfires and the two become embroiled in a heated argument about whether or not Sam is having an affair with his secretary. The act ends with Sam leaving (allegedly to attend to urgent business) and Karen sadly reflecting on how much things have changed since they were young.\nThe second act, Visitor from Hollywood, involves a meeting between movie producer Jesse Kiplinger and his childhood sweetheart, suburban housewife Muriel Tate. Serial divorcé Jesse attempts to seduce Muriel, who represents to him a longed-for innocence and purity. Meanwhile, celebrity-obsessed Muriel wants to hear every sordid detail of Hollywood life. She attempts to maintain her virtuous self-image which becomes increasingly at odds with her behaviour, and the act ends with the pair beginning to have sex as Muriel makes Jesse recite the names of the celebrities he sat nearby at the most recent Academy Awards dinner.\nThe third act, Visitor from Forest Hills, revolves around married couple Roy and Norma Hubley on their daughter Mimsey's wedding day. In a rush of nervousness, Mimsey has locked herself in the suite's bathroom and refuses to leave. Her parents make frantic attempts to cajole her into attending her wedding while the gathered guests await the trio's arrival downstairs. It appears that the marriage will go ahead, as the act ends."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actress-play-02"
+    award: "tony"
+    year: 1968
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Maureen Stapleton"
+    recipient_type: "person"
+    person_id: "77092"
+    productions:
+      - "Plaza Suite"
+    production_ids:
+      - "bway-323185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-director-play-00"
+    award: "tony"
+    year: 1968
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Plaza Suite"
+    production_ids:
+      - "bway-323185"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-play-02"
+    award: "tony"
+    year: 1968
+    category: "Play"
+    result: "nominated"
+    recipient: "Plaza Suite"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Plaza Suite"
+    production_ids:
+      - "bway-323185"
+    note: "by Neil Simon. Produced by Saint-Subber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -167,7 +212,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -181,6 +226,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Plaza Suite
@@ -285,7 +333,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actress (Play) | Maureen Stapleton | nominated |
+| 1968 | Director (Play) | Mike Nichols | won |
+| 1968 | Play | Plaza Suite | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -304,7 +360,7 @@ The third act, Visitor from Forest Hills, revolves around married couple Roy and
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -312,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plaza Suite](https://en.wikipedia.org/wiki/Plaza_Suite) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -339,7 +339,59 @@ wikipedia:
   summary: "The Ponder Heart is a novella written by Eudora Welty and illustrated by Joe Krush, originally published in The New Yorker in 1953, and republished by Harcourt Brace in 1954. The plot of The Ponder Heart follows Daniel Ponder, a wealthy heir, and is told through the narration of Edna Earle Ponder, Daniel's niece. In 1956, the story was made into a Broadway play by Joseph Fields and Jerome Chodorov. Una Merkel won the Tony Award for Best Featured Actress in a Play for her portrayal of Edna Earle Ponder in the Broadway play."
   plot: "The novella is set in fictional rural Clay County, Mississippi, home to the Ponders, the richest family in the county. Daniel Ponder, a \"mildly retarded man\" according to literary scholars, is the heir to his father Sam Ponder's wealth. \nThe story is narrated through the perspective of Edna Earle. As Daniel generously gives away his possessions, including a gas station and heirloom watches, his father and his niece, Edna Earle Ponder, try to save their family fortune by having Daniel institutionalized to a psychiatric hospital. When Sam instead of Daniel is institutionalized by accident, the two try to have Daniel marry Teacake Magee, an eligible widow. The marriage only lasts two months.\nWhen Daniel proposes to wed 17-year-old Bonnie Dee Peacock, of a very poor and unrespected family who comes to the town of Clay to seek work, elderly Sam Ponder dies of a heart attack. After five years of marriage, Bonnie runs away. Edna Earle suspects the young woman felt awkward, and perhaps trapped, within the rural mansion and with its Black servants. The young wife seems to be the only possession Daniel wants to keep.\nBonnie Dee returns to Daniel's house. She soon puts out her husband but eventually summons him after dinner (lunch) one day. A storm is brewing as Edna Earle drives her uncle to the house, where they find Bonnie Dee dead under mysterious circumstances. \nAfter the funeral, the Peacock family, under the advice of district attorney Dorris Gladney, indict Daniel on murder charges. A parade of witnesses - white and black - are called to testify. Contrary to his own legal counsel DeYancey Clanahan, Uncle Daniel convinces the judge and jury of his innocence. Without Bonnie Dee, the man returns to eagerly giving away his riches -- in cash and coin -- to all present at the trial, including the Peacocks. \nPeople of all ages in the courtroom don't leave empty-handed. The money now separates the townspeople, who used to gather at the Beulah Hotel which Edna Earle operates."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actress-featured-role-play-00"
+    award: "tony"
+    year: 1956
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Una Merkel"
+    recipient_type: "person"
+    person_id: "106417"
+    productions:
+      - "The Ponder Heart"
+    production_ids:
+      - "bway-322922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-02"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: "9169"
+    productions:
+      - "The Ponder Heart"
+      - "Someone Waiting"
+      - "The Honeys"
+    production_ids:
+      - "bway-322922"
+      - "bway-321251"
+      - "bway-322905"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-stage-technician-01"
+    award: "tony"
+    year: 1956
+    category: "Stage Technician"
+    result: "nominated"
+    recipient: "Larry Bland, carpenter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Middle of the Night"
+      - "The Ponder Heart"
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-312458"
+      - "bway-322922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -354,7 +406,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -368,6 +420,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Ponder Heart
@@ -498,7 +553,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actress (Featured Role – Play) | Una Merkel | won |
+| 1956 | Scenic Designer | Ben Edwards | nominated |
+| 1956 | Stage Technician | Larry Bland, carpenter | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -520,7 +583,7 @@ People of all ages in the courtroom don't leave empty-handed. The money now sepa
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -528,3 +591,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ponder Heart](https://en.wikipedia.org/wiki/The_Ponder_Heart) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

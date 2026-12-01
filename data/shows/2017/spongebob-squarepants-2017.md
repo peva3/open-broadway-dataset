@@ -276,7 +276,187 @@ wikipedia:
   summary: "SpongeBob SquarePants: The Broadway Musical (originally titled The SpongeBob Musical, later retitled for the national tour) is a musical, co-conceived and directed by Tina Landau with songs by various artists and a book by Kyle Jarrow. It is based on the Nickelodeon animated television series SpongeBob SquarePants and made its world premiere in June 2016 at the Oriental Theatre in Chicago. Following a month of previews, the musical opened on Broadway at the Palace Theatre in December 2017.\nThe musical follows SpongeBob SquarePants’ attempts to avert a volcanic eruption that could potentially wipe out all life in Bikini Bottom.\nThe show was produced by Nickelodeon, The Araca Group, Sony Music Masterworks and Kelp on the Road.\nThe musical opened to critical acclaim. With twelve Tony Award nominations, it tied with Mean Girls for the most-nominated production at the 72nd Tony Awards in 2018. The show closed at the Palace Theatre on September 16, 2018, due to theatre renovations. At the time of its closing, it had played 29 previews and 327 regular performances. A non-Equity North American tour opened on September 22, 2019, at Proctors Theatre in Schenectady, New York. On December 7, …"
   plot: "Patchy the Pirate, SpongeBob's number one fan, and President of the SpongeBob fan club, sits on the stage after the audience has taken their seats. He reveals he has traveled from Encino, California, to record the musical on his phone and make a \"pirate copy\". Two security guards tell Patchy to leave, as the show is about to begin. Patchy objects but gets kicked out as he claims he is a victim of pirate discrimination and sings a protest chant, \"Yo ho, we won't go\". One of the guards apologizes, reminds the audience to put away their phones (pointing out one member of the audience), then tells the audience to enjoy the show. In the television special, this prologue is replaced by an animated segment about theatre etiquette.\n\nSpongeBob SquarePants awakens and welcomes the day with his pet sea snail, Gary (\"Bikini Bottom Day\"). He greets various friends in his hometown of Bikini Bottom—including his best friend Patrick Star, his neighbor Squidward Tentacles, and his friend Sandy Cheeks—as he walks to the Krusty Krab restaurant. At work, his boss Mr. Krabs tells his daughter Pearl Krabs that she will manage the restaurant one day. With Pearl uninterested, SpongeBob hints at his desire to become the manager. Mr. Krabs laughs at the idea, telling SpongeBob he is \"just a simple sponge\" (\"Bikini Bottom Day\" (Reprise 1)). Then, a violent tremor suddenly rocks the entire town.\nNews reporter Perch Perkins reveals that the tremor was caused by the nearby Mount Humongous, a volcano that will soon erupt, throwing the town into a panic (\"No Control\"). SpongeBob cheers up an upset Patrick by reiterating that they are best friends forever (\"BFF\"). With the town in a panic over the impending doom, married villains Plankton and Karen try to convince the citizens to enter an escape pod that ensures safety—a cover-up for their secret scheme to hypnotize the citizens in the pod into liking the chum that they serve at their restaurant, the Chum Bucket (\"When the Going Gets Tough\"). The townspeople, unknowingly, support this idea and decide to hold a last-minute music concert to raise enough money to build the pod. Squidward's idea of his one-man show is immediately shut down. Instead, Pearl suggests that a famous rock band, the Electric Skates, play at the concert. Everyone agrees and Squidward is named manager of the event. Despite Sandy's pleas that science could help them solve the problem, the townsfolk ignore her for being a land mammal.\nSpongeBob, however, is against the idea of leaving town and believes the citizens should save Bikini Bottom. SpongeBob thinks back on Mr. Krabs' words from earlier and wonders if he could save the town (\"(Just a) Simple Sponge\"). He goes to Patrick and Sandy for help. Mr. Krabs sees the upcoming disaster as a money-making opportunity, holding an \"apocalypse sale\". Pearl worries about her father's greed, believing that it overshadows his care for her (\"Daddy Knows Best\").\nMeanwhile, SpongeBob convinces Patrick and Sandy to team up, climb the volcano, and stop it from erupting with a bubble device Sandy will build. The friends are determined to succeed (\"Hero Is My Middle Name\"). Before they start their plan, a group of cultist sardines appear. They found wisdom in Patrick's thoughts at the town meeting and decide to make him their new leader (\"Super Sea Star Savior\"). Patrick likes the idea and decides to back out of SpongeBob's plan so that he can bask in self-glory, angering SpongeBob. The two argue and end their \"BFF\" status. After Patrick leaves, Sandy reminds SpongeBob that things are bound to be okay. The entire company reveals their personal thoughts and feelings about the impending disaster (\"Tomorrow Is\").\n\nPatchy again sneaks onstage, telling the audience that pirates are persecuted by others because of stereotypes (\"Poor Pirates\"), supported in song by a group of pirates he met during the show's first act after wandering into a dive bar in the nearby Hell's Kitchen. (In the Chicago run, he stated he …"
   awards_text: "1 Tied with Bartlett Sher for My Fair Lady"
-awards: []
+awards:
+  - id: "tony-2018-actor-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Ethan Slater"
+    recipient_type: "person"
+    person_id: "31921"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2018
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-book-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Kyle Jarrow"
+    recipient_type: "person"
+    person_id: "64270"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-choreographer-02"
+    award: "tony"
+    year: 2018
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-costume-design-musical-04"
+    award: "tony"
+    year: 2018
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-director-musical-02"
+    award: "tony"
+    year: 2018
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Tina Landau"
+    recipient_type: "person"
+    person_id: "105133"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-lighting-design-musical-01"
+    award: "tony"
+    year: 2018
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Musical"
+    result: "nominated"
+    recipient: "SpongeBob SquarePants: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: "Producers: Nickelodeon, The Araca Group, Sony Music Masterworks, Kelp on the Road"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-orchestrations-02"
+    award: "tony"
+    year: 2018
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-original-musical-score-04"
+    award: "tony"
+    year: 2018
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "SpongeBob SquarePants: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: "Music & Lyrics: Yolanda Adams, Steven Tyler & Joe Perry of Aerosmith, Sara Bareilles, Jonathan Coulton, Alex Ebert of Edward Sharpe & The Magnetic Zeros, The Flaming Lips, Lady Antebellum, Cyndi Lauper & Rob Hyman, John Legend, Panic! at the Disco, Plain White T's, They Might Be Giants, T.I., Domani & Lil'C"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-scenic-design-musical-00"
+    award: "tony"
+    year: 2018
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-sound-design-musical-04"
+    award: "tony"
+    year: 2018
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Walter Trarbach and Mike Dobson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SpongeBob SquarePants: The Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -291,7 +471,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -305,6 +485,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # SpongeBob SquarePants
@@ -426,7 +609,24 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 11 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actor (Musical) | Ethan Slater | nominated |
+| 2018 | Actor (Featured Role – Musical) | Gavin Lee | nominated |
+| 2018 | Book (Musical) | Kyle Jarrow | nominated |
+| 2018 | Choreographer | Christopher Gattelli | nominated |
+| 2018 | Costume Design (Musical) | David Zinn | nominated |
+| 2018 | Director (Musical) | Tina Landau | nominated |
+| 2018 | Lighting Design (Musical) | Kevin Adams | nominated |
+| 2018 | Musical | SpongeBob SquarePants: The Musical | nominated |
+| 2018 | Orchestrations | Tom Kitt | nominated |
+| 2018 | Original Musical Score | SpongeBob SquarePants: The Musical | nominated |
+| 2018 | Scenic Design (Musical) | David Zinn | won |
+| 2018 | Sound Design (Musical) | Walter Trarbach and Mike Dobson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -450,7 +650,7 @@ Patchy again sneaks onstage, telling the audience that pirates are persecuted by
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -458,3 +658,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [SpongeBob SquarePants (musical)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

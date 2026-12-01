@@ -330,7 +330,97 @@ wikipedia:
   summary: "Joe Turner's Come and Gone is a play by American playwright August Wilson. It is the second installment of his decade-by-decade chronicle of the African-American experience, The Pittsburgh Cycle, also known as The American Century Cycle. The play was first workshopped in 1984 at the Eugene O'Neill Theater Center and opened on Broadway in 1988. It received Broadway revivals in 2009 and 2026."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-featured-role-play-00"
+    award: "tony"
+    year: 2009
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Roger Robinson"
+    recipient_type: "person"
+    person_id: "95456"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-director-play-02"
+    award: "tony"
+    year: 2009
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-lighting-design-play-00"
+    award: "tony"
+    year: 2009
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-revival-play-01"
+    award: "tony"
+    year: 2009
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Joe Turner's Come and Gone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-scenic-design-play-03"
+    award: "tony"
+    year: 2009
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-sound-design-play-03"
+    award: "tony"
+    year: 2009
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Scott Lehrer and Leon Rothenberg"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -343,7 +433,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -360,6 +450,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Joe Turner's Come and Gone
@@ -499,7 +592,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Featured Role – Play) | Roger Robinson | won |
+| 2009 | Director (Play) | Bartlett Sher | nominated |
+| 2009 | Lighting Design (Play) | Brian MacDevitt | won |
+| 2009 | Revival (Play) | Joe Turner's Come and Gone | nominated |
+| 2009 | Scenic Design (Play) | Michael Yeargan | nominated |
+| 2009 | Sound Design (Play) | Scott Lehrer and Leon Rothenberg | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -515,7 +619,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -524,3 +628,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

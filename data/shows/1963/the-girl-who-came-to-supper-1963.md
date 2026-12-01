@@ -422,7 +422,52 @@ wikipedia:
   summary: "The Girl Who Came to Supper is a musical with a book by Harry Kurnitz and music and lyrics by Noël Coward, based on Terence Rattigan's 1953 play The Sleeping Prince. The musical premiered on Broadway in 1963."
   plot: "The story is set in 1911 London at the time of George V's coronation. American-born chorus girl Mary Morgan becomes involved with Balkan archduke Charles, the widowed prince regent of Carpathia, after he sees a performance of her West End musical The Coconut Girl.  She soon becomes involved with the actions of his teenaged son, King Nicholas, as well as the Queen Mother."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1964
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Tessie O'Shea"
+    recipient_type: "person"
+    person_id: "103614"
+    productions:
+      - "The Girl Who Came to Supper"
+    production_ids:
+      - "bway-4801"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-book-musical-01"
+    award: "tony"
+    year: 1964
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Noel Coward and Harry Kurnitz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Girl Who Came to Supper"
+    production_ids:
+      - "bway-4801"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-costume-designer-01"
+    award: "tony"
+    year: 1964
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Irene Sharaff"
+    recipient_type: "person"
+    person_id: "48549"
+    productions:
+      - "The Girl Who Came to Supper"
+    production_ids:
+      - "bway-4801"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -437,7 +482,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -451,6 +496,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Girl Who Came to Supper
@@ -590,7 +638,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actress (Featured Role – Musical) | Tessie O'Shea | won |
+| 1964 | Book (Musical) | Noel Coward and Harry Kurnitz | nominated |
+| 1964 | Costume Designer | Irene Sharaff | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -607,7 +663,7 @@ The story is set in 1911 London at the time of George V's coronation. American-b
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -615,3 +671,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Girl Who Came to Supper](https://en.wikipedia.org/wiki/The_Girl_Who_Came_to_Supper) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

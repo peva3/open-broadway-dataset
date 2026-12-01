@@ -370,7 +370,22 @@ wikipedia:
   summary: "The Search for Signs of Intelligent Life in the Universe (1991) is a one-woman stage show written by Jane Wagner. The original Broadway production starred Lily Tomlin, won the Drama Desk Award for Unique Theatrical Experience, and was turned into a film in 1991.\nThe show, Tomlin's second Broadway billing as a solo performer, follows Tomlin as she performs various characters or personae, all while wearing simple black pants and a white blouse. The show appears disparate at first, but becomes unified under the sensibility of the opening \"bag lady\" persona as the performance progresses. The show is often praised or considered controversial for its feminist material, most notably the compressed history of the feminist movement offered in Act 2. For her stage performance, Tomlin won a Tony, Drama Desk, and Outer Critics' Circle awards.\nA film version was directed by John Bailey and edited by Sally Menke, and stays true to the original stage performance. The film earned the Golden Space Needle Award at the Seattle International Film Festival. For her efforts on the film, Tomlin received a Funniest Actress in a Motion Picture American Comedy Awards, amongst other notable accolades. A …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-actress-play-00"
+    award: "tony"
+    year: 1986
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Lily Tomlin"
+    recipient_type: "person"
+    person_id: "67671"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -384,7 +399,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -401,6 +416,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Search for Signs of Intelligent Life in the Universe
@@ -510,7 +528,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actress (Play) | Lily Tomlin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -527,7 +551,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -536,3 +560,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

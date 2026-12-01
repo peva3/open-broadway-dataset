@@ -356,7 +356,97 @@ wikipedia:
   summary: "The Song of Jacob Zulu is an American play that debuted on Broadway in 1993. Written by Tug Yourgrau, with lyrics by Tug Yourgrau and Ladysmith Black Mambazo and music by Ladysmith Black Mambazo and produced by the Steppenwolf Theatre Company, the play is a drama set during Apartheid in South Africa. The play's Broadway production was nominated for six Tony Awards, including Best Play, Best Actor in a Play for K. Todd Freeman, and Best Featured Actor in a Play for Zakes Mokae."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-play-01"
+    award: "tony"
+    year: 1993
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "K. Todd Freeman"
+    recipient_type: "person"
+    person_id: "61666"
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actor-featured-role-play-03"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Zakes Mokae"
+    recipient_type: "person"
+    person_id: "112504"
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-costume-designer-02"
+    award: "tony"
+    year: 1993
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Erin Quigley"
+    recipient_type: "person"
+    person_id: "31388"
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-play-02"
+    award: "tony"
+    year: 1993
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Eric Simonson"
+    recipient_type: "person"
+    person_id: "31253"
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-original-musical-score-04"
+    award: "tony"
+    year: 1993
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Song of Jacob Zulu"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: "Music by Ladysmith Black Mambazo, lyrics by Tug Yourgrau and Ladysmith Black Mambazo"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-play-03"
+    award: "tony"
+    year: 1993
+    category: "Play"
+    result: "nominated"
+    recipient: "The Song of Jacob Zulu"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: "by Tug Yourgrau. Produced by Steppenwolf Theatre Co., Randall Arney, Stephen Eich, Albert Poland, Susan Liederman, Bette Cerf Hill, and Maurice Rosenfield"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -370,7 +460,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -387,6 +477,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Song of Jacob Zulu
@@ -528,7 +621,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Play) | K. Todd Freeman | nominated |
+| 1993 | Actor (Featured Role – Play) | Zakes Mokae | nominated |
+| 1993 | Costume Designer | Erin Quigley | nominated |
+| 1993 | Director (Play) | Eric Simonson | nominated |
+| 1993 | Original Musical Score | The Song of Jacob Zulu | nominated |
+| 1993 | Play | The Song of Jacob Zulu | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -545,7 +649,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -554,3 +658,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Song of Jacob Zulu](https://en.wikipedia.org/wiki/The_Song_of_Jacob_Zulu) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

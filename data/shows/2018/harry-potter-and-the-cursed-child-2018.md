@@ -2199,7 +2199,157 @@ wikipedia:
   summary: "Harry Potter and the Cursed Child is a play written by Jack Thorne from an original story by Thorne, J. K. Rowling, and John Tiffany. The plot occurs nineteen years after the events of Rowling's novel Harry Potter and the Deathly Hallows. It follows Albus Severus Potter, the second son of Harry Potter, now the Head of the Department of Magical Law Enforcement at the Ministry of Magic. When Albus arrives at Hogwarts to get sorted into Gryffindor, he gets officially sorted into Slytherin and feels unable to live up to his father's legacy, making him resentful of his father.\nSince its premiere, Harry Potter and the Cursed Child has received mostly positive reviews from critics for its performances, story, illusions, and stage wizardry, though reception from the Harry Potter fandom was more polarised. The original West End production premiered at the Palace Theatre on 7 June 2016. It received a record-breaking (at the time) eleven nominations and won a to-this-day unprecedented tally of nine awards, including Best New Play, at the 2017 Laurence Olivier Awards. A Broadway production opened at the Lyric Theatre on 22 April 2018. That production received ten nominations and won six …"
   plot: "The play is divided into two parts, consisting of two acts each."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2018-actor-play-02"
+    award: "tony"
+    year: 2018
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jamie Parker"
+    recipient_type: "person"
+    person_id: "52357"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actor-featured-role-play-01"
+    award: "tony"
+    year: 2018
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anthony Boyle"
+    recipient_type: "person"
+    person_id: "6132"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actress-featured-role-play-02"
+    award: "tony"
+    year: 2018
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Noma Dumezweni"
+    recipient_type: "person"
+    person_id: "85140"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-choreographer-03"
+    award: "tony"
+    year: 2018
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Steven Hoggett"
+    recipient_type: "person"
+    person_id: "101660"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-costume-design-play-00"
+    award: "tony"
+    year: 2018
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Katrina Lindsay"
+    recipient_type: "person"
+    person_id: "62786"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-director-play-00"
+    award: "tony"
+    year: 2018
+    category: "Director (Play)"
+    result: "won"
+    recipient: "John Tiffany"
+    recipient_type: "person"
+    person_id: "58679"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-lighting-design-play-00"
+    award: "tony"
+    year: 2018
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-play-00"
+    award: "tony"
+    year: 2018
+    category: "Play"
+    result: "won"
+    recipient: "Harry Potter and the Cursed Child, Parts One and Two"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: "Author: Jack Thorne Producers: Sonia Friedman Productions, Colin Callender, Harry Potter Theatrical Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-scenic-design-play-00"
+    award: "tony"
+    year: 2018
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Christine Jones"
+    recipient_type: "person"
+    person_id: "17932"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-sound-design-play-00"
+    award: "tony"
+    year: 2018
+    category: "Sound Design (Play)"
+    result: "won"
+    recipient: "Gareth Fry"
+    recipient_type: "person"
+    person_id: "37592"
+    productions:
+      - "Harry Potter and the Cursed Child, Parts One and Two"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -2213,7 +2363,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2230,6 +2380,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Harry Potter and the Cursed Child
@@ -2380,7 +2533,22 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actor (Play) | Jamie Parker | nominated |
+| 2018 | Actor (Featured Role – Play) | Anthony Boyle | nominated |
+| 2018 | Actress (Featured Role – Play) | Noma Dumezweni | nominated |
+| 2018 | Choreographer | Steven Hoggett | nominated |
+| 2018 | Costume Design (Play) | Katrina Lindsay | won |
+| 2018 | Director (Play) | John Tiffany | won |
+| 2018 | Lighting Design (Play) | Neil Austin | won |
+| 2018 | Play | Harry Potter and the Cursed Child, Parts One and Two | won |
+| 2018 | Scenic Design (Play) | Christine Jones | won |
+| 2018 | Sound Design (Play) | Gareth Fry | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2397,7 +2565,7 @@ The play is divided into two parts, consisting of two acts each.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2406,3 +2574,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harry Potter and the Cursed Child](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

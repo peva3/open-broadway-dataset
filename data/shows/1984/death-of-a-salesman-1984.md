@@ -215,7 +215,22 @@ wikipedia:
   summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
   plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-revival-00"
+    award: "tony"
+    year: 1984
+    category: "Revival"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: "Produced by Robert Whitehead and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -230,7 +245,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -244,6 +259,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Death of a Salesman
@@ -357,7 +375,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Revival | Death of a Salesman | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -374,7 +398,7 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -382,3 +406,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -368,7 +368,37 @@ wikipedia:
   summary: "Bloody Bloody Andrew Jackson is a satirical historical rock musical with music and lyrics written by Michael Friedman and a book written by its director Alex Timbers.\nThe show is about the founding of the Democratic Party. It redefines Andrew Jackson, America's seventh President, as an emo rock star and focuses on populism, the Indian Removal Act, and his relationship with his wife Rachel."
   plot: "The show opens when the cast, dressed as 19th-century American cowboys and prostitutes, take the stage.  They are led by Andrew Jackson.  They sing about their eagerness to strip the English, Spanish, French, and, most importantly, the Native Americans, of their land in North America, and their desire to bring political power back to the public and away from the elite (\"Populism, Yea Yea\"). This section also introduces the Storyteller, a historian who tells the audience what his legacy was after certain notable events.\nJackson's childhood is shown in the Tennessee hills during the late 18th century.   His family and the local shoe cobbler die of cholera and an Indian attack.  This leads him to join the military, where he is imprisoned by the British.  Jackson begins to express his disdain for the U.S. government's lack of involvement with the people of the frontier and how he wishes someone would stand up to them (\"I'm Not That Guy\").\nJackson is then shown as a young adult, regaling local tavern goers with his short meeting with George Washington.  He is interrupted and attacked by several Spaniards.  Jackson defeats them, but is injured in the process.  A woman named Rachel helps him to recover from his injuries.  They bond over a shared habit of self-harm, playing on emo music's frequent glorification of pain, and reference Illness as Metaphor by Susan Sontag as a way to ground their fantasies. Jackson and Rachel eventually marry, though Rachel is not yet divorced from her current husband (\"Illness as a Metaphor\").  At the end of the song, news comes that British, Indian, and Spanish forces are making advances into American territory.  Meanwhile, the U.S. government continues to do nothing to stop the attacks. Jackson realizes that if he wants this cycle to end, he must change things himself and takes a stand, shooting the Storyteller in the neck and saying that he'll take it from there (\"I'm So That Guy\").\nJackson organizes a militia to drive Indian nations out of the Southeast (\"Ten Little Indians\"). In the aftermath of a battle, he adopts a young Native American child called Lyncoya.  John Quincy Adams, Henry Clay, John Calhoun, and Martin Van Buren are introduced as they express their concern over Jackson's unauthorized territorial expansion. Jackson rebuffs their pleas, explaining how he has driven out the French and the Spanish, while acquiring more land than Thomas Jefferson.\nThe Battle of New Orleans transforms Jackson into a national hero. He becomes Governor of Florida and decides to run for United States President in 1824. Although he receives the most popular and Electoral votes, he does not have a majority, leading to a loss in the subsequent contingent election in the House of Representatives. (\"The Corrupt Bargain\"). Jackson spends the four years after the election at his home, The Hermitage.  He returns from political exile and forms the Democratic Party.  During the presidential election of 1828, Andrew Jackson becomes a surprise candidate and mocks the others for not being able to handle the pressure of politics (\"Rock Star\"). However, his campaign is grueling both publicly and personally to Jackson and his family.  Rachel dislikes not having a private life, feels as though she has been making more compromises in their relationship than he has, and questions Andrew's devotion to her versus the American People (\"The Great Compromise\").\nDays before the election, a Senate panel led by Clay investigates Jackson's past wrongdoings and slings accusations, including accusing Rachel of bigamy.  Jackson wins the election despite this and becomes the 7th President of the United States.  However, the accusation of his rivals, along with the stress of the election, leads to Rachel dying of grief.  He vows to use both his presidency and his wife's death as a mandate to \"take this country back\" (\"Public Life\").\nOnce in office, Jackson is faced with a plethora of problems, ranging from the National Bank to questions …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-book-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Alex Timbers"
+    recipient_type: "person"
+    person_id: "2555"
+    productions:
+      - "Bloody Bloody Andrew Jackson"
+    production_ids:
+      - "bway-329807"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-scenic-design-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Donyale Werle"
+    recipient_type: "person"
+    person_id: "24510"
+    productions:
+      - "Bloody Bloody Andrew Jackson"
+    production_ids:
+      - "bway-329807"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -380,7 +410,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -397,6 +427,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bloody Bloody Andrew Jackson
@@ -548,7 +581,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Book (Musical) | Alex Timbers | nominated |
+| 2011 | Scenic Design (Musical) | Donyale Werle | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -569,7 +609,7 @@ Once in office, Jackson is faced with a plethora of problems, ranging from the N
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -578,3 +618,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bloody Bloody Andrew Jackson](https://en.wikipedia.org/wiki/Bloody_Bloody_Andrew_Jackson) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

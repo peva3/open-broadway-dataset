@@ -145,7 +145,52 @@ wikipedia:
   summary: "Butterflies Are Free is a 1972 American comedy-drama film directed by Milton Katselas from a screenplay by Leonard Gershe, based on Gershe's 1969 play. The film stars Goldie Hawn, Eileen Heckart, and Edward Albert. It follows Jill Tanner (Hawn), a free-spirited young woman who becomes romantically involved with her new next-door neighbor, a blind man named Don Baker (Albert), who has recently moved out to live on his own. However, Don's overly protective mother (Heckart) tries to end their romance, fearing that Jill will break her son's heart.\nThe film was released in the United States on July 6, 1972 by Columbia Pictures. It received mostly positive reviews from critics, with particular praise for the performances of Hawn, Heckart, and Albert as well as Leonard Gershe's screenplay. It was a box-office success, grossing roughly $6.7 million on a $1.2 million budget. While the original play was set in East Village, Manhattan, the screenplay written for the film was set in the 1355, 1355A, 1357, 1359 Grant Avenue building in North Beach, San Francisco.\nAt the 30th Golden Globe Awards, the film received five nominations including Best Motion Picture – Musical or Comedy, Best Actress …"
   plot: "In the bohemian San Francisco of the early 1970s, 19-year-old Jill Tanner rents an apartment to discover her next-door neighbor, 20-year-old aspiring singer-songwriter Don Baker, peering through a window. The next day, through their paper-thin walls, she overhears him arguing with his overprotective mother Florence on the phone. Intrigued, Jill introduces herself to Don.\nDon explains that he has made a pact with Florence, allowing him to live independently for two months without her interference. Jill, who had a six-day marriage at the age of 16, reveals that she has sworn off commitments to avoid hurting people. When she learns that Don is blind, he tells her that he possesses \"shadow vision\", which gives him the ability to sense obstacles in front of him and thus avoid potential accidents.\nJill, who has a strong desire for freedom, shares her favorite quote with Don, which she misattributes to Mark Twain. Don informs her that the quote is from Charles Dickens' Bleak House: \"I only ask to be free. The butterflies are free. Mankind will surely not deny to Harold Skimpole what it concedes to the butterflies.\" Don incorporates the quote into a song he is writing, naming it \"Butterflies Are Free\".\nJill encourages Don to wear stylish clothes instead of the clothes his mother bought him. As they walk together to a bohemian clothing store on Union Street, Jill tells Don about her upcoming audition with theater director Ralph Santore, who wishes to marry her. At Jill's suggestion, Don purchases a bold outfit that makes him look like a musician.\nBack at his apartment, Don discusses Florence's children's books featuring the character Donnie Dark, a young blind superhero. Despite his mother's intentions to inspire him, Don felt inadequate under her high expectations. Jill proposes that they unlock the door connecting their apartments so they can become closer. She offers for Don to touch her face, allowing him to \"see\" her, and they eventually sleep together.\nThe next morning, Jill expresses her joy over their intimacy and shares her keepsake box's secrets with Don. They are interrupted when Florence arrives unexpectedly, appalled by Don's living conditions and Jill's presence in her underwear. Don and Jill arrange to have dinner together that evening, and she returns to her apartment to prepare for her audition. Florence questions Jill's suitability and persistently tries to convince Don to come home with her, but he refuses and leaves to go shopping for dinner.\nIn Don's absence, Florence invites Jill to lunch, hoping to persuade her to leave Don. Florence discusses his previous involvement with a woman who motivated him to leave home, and with whom he fell in love, but who ultimately broke his heart. She insists that Don needs a woman who can commit to him, citing Jill's inability to sustain a long-term relationship. Despite admitting she might not be the ideal woman for Don, Jill argues that Florence is the one stunting his growth and self-confidence.\nThat night, while awaiting Jill's return, Don scolds Florence for secretly talking to Jill earlier. When Jill finally arrives with Ralph, she reveals that she has been given a minor role in the play, which will include a nude scene. Jill announces her decision to move in with Ralph, which devastates Don. After Jill and Ralph leave, Don tearfully implores Florence to take him back home. Florence shares that the motivation behind the Donnie Dark books was to help Don confront his fears. She admits that she struggles to accept that she is no longer needed, but leaves after embracing her son.\nAs Jill returns to Don's apartment to say goodbye, he deduces that she does not love Ralph. She reaffirms her freedom to leave whenever she wants and reveals that she fears hurting Don. He accuses her of being emotionally crippled because of her refusal to commit to a relationship. Jill leaves to meet Ralph, and Don has a breakdown while listening to \"Butterflies Are Free\". Shortly afterwards, Jill …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1970-actress-featured-role-play-00"
+    award: "tony"
+    year: 1970
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Blythe Danner"
+    recipient_type: "person"
+    person_id: "11908"
+    productions:
+      - "Butterflies Are Free"
+    production_ids:
+      - "bway-8456"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-actress-featured-role-play-02"
+    award: "tony"
+    year: 1970
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Eileen Heckart"
+    recipient_type: "person"
+    person_id: "28759"
+    productions:
+      - "Butterflies Are Free"
+    production_ids:
+      - "bway-8456"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-director-play-01"
+    award: "tony"
+    year: 1970
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Milton Katselas"
+    recipient_type: "person"
+    person_id: "80091"
+    productions:
+      - "Butterflies Are Free"
+    production_ids:
+      - "bway-8456"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -160,7 +205,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -174,6 +219,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Butterflies Are Free
@@ -279,7 +327,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Actress (Featured Role – Play) | Blythe Danner | won |
+| 1970 | Actress (Featured Role – Play) | Eileen Heckart | nominated |
+| 1970 | Director (Play) | Milton Katselas | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -304,7 +360,7 @@ As Jill returns to Don's apartment to say goodbye, he deduces that she does not 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -312,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Butterflies Are Free](https://en.wikipedia.org/wiki/Butterflies_Are_Free) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

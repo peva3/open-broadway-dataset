@@ -137,7 +137,67 @@ wikipedia:
   summary: "Tchin-Tchin, also known as Chin-Chin, is a Paris-based romantic comedy by François Billetdoux (1927–1991). Directed by François Darbon and designed by Francine Gaillard-Risler, it premiered at the Théâtre de Poche in Montparnasse, Paris, on January 26, 1959. The author himself played the role of Cesareo Grimaldi, and Katharina Renn played Pamela Pusey-Picq."
   plot: "Pamela and Cesareo's respective spouses are having an affair. When they discover this, they meet. The initially priggish English lady is slowly seduced by the vibrant Italian. Unfortunately, his joie-de-vivre is mainly due to alcohol and she too becomes dependent on it, initiating a decline and fall."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-actress-play-02"
+    award: "tony"
+    year: 1963
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Margaret Leighton"
+    recipient_type: "person"
+    person_id: "72521"
+    productions:
+      - "Tchin-Tchin"
+    production_ids:
+      - "bway-323074"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-director-play-03"
+    award: "tony"
+    year: 1963
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Peter Glenville"
+    recipient_type: "person"
+    person_id: "89174"
+    productions:
+      - "Tchin-Tchin"
+    production_ids:
+      - "bway-323074"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-play-03"
+    award: "tony"
+    year: 1963
+    category: "Play"
+    result: "nominated"
+    recipient: "Tchin-Tchin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tchin-Tchin"
+    production_ids:
+      - "bway-323074"
+    note: "by Sidney Michaels. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-scenic-designer-01"
+    award: "tony"
+    year: 1963
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Will Steven Armstrong"
+    recipient_type: "person"
+    person_id: "110050"
+    productions:
+      - "Tchin-Tchin"
+    production_ids:
+      - "bway-323074"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -152,7 +212,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -166,6 +226,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Tchin-Tchin
@@ -267,7 +330,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Actress (Play) | Margaret Leighton | nominated |
+| 1963 | Director (Play) | Peter Glenville | nominated |
+| 1963 | Play | Tchin-Tchin | nominated |
+| 1963 | Scenic Designer | Will Steven Armstrong | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -284,7 +356,7 @@ Pamela and Cesareo's respective spouses are having an affair. When they discover
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -292,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tchin-Tchin](https://en.wikipedia.org/wiki/Tchin-Tchin) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

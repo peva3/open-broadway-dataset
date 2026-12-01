@@ -445,7 +445,142 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2024-best-revival-of-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Revival of a Musical"
+    result: "nominated"
+    recipient: "Cabaret at the Kit Kat Club"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-leading-role-in-a-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Eddie Redmayne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-leading-role-in-a-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Gayle Rankin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-musical-05"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Steven Skybell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-featured-role-in-a-musical-06"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-scenic-design-of-a-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Scenic Design of a Musical"
+    result: "won"
+    recipient: "Tom Scutt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-costume-design-of-a-musical-03"
+    award: "tony"
+    year: 2024
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Tom Scutt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-lighting-design-of-a-musical-03"
+    award: "tony"
+    year: 2024
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Isabella Byrd"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-sound-design-of-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Nick Lidster for Autograph"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret at the Kit Kat Club"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -467,7 +602,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -479,6 +614,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cabaret
@@ -557,7 +695,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Best Revival of a Musical | Cabaret at the Kit Kat Club | nominated |
+| 2024 | Best Performance by an Actor in a Leading Role in a Musical | Eddie Redmayne | nominated |
+| 2024 | Best Performance by an Actress in a Leading Role in a Musical | Gayle Rankin | nominated |
+| 2024 | Best Performance by an Actor in a Featured Role in a Musical | Steven Skybell | nominated |
+| 2024 | Best Performance by an Actress in a Featured Role in a Musical | Bebe Neuwirth | nominated |
+| 2024 | Best Scenic Design of a Musical | Tom Scutt | won |
+| 2024 | Best Costume Design of a Musical | Tom Scutt | nominated |
+| 2024 | Best Lighting Design of a Musical | Isabella Byrd | nominated |
+| 2024 | Best Sound Design of a Musical | Nick Lidster for Autograph | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -577,7 +729,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -587,3 +739,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

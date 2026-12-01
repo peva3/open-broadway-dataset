@@ -242,7 +242,69 @@ wikipedia:
   summary: "Ondine is a play written in 1938 by French dramatist Jean Giraudoux, based on the 1811 novella Undine by the German Romantic Friedrich de la Motte Fouqué that tells the story of Hans and Ondine.  Hans is a knight-errant who has been sent off on a quest by his betrothed.  In the forest he meets and falls in love with Ondine, a water sprite who is attracted to the world of mortal man. The subsequent marriage of people from different worlds is, of course, folly."
   plot: "The play opens in a fisherman's hut near a lake in the forest. Outside a storm rages.  Here live the old fisherman Auguste and his wife Eugenie.  And here lives Ondine whom the old couple found as a baby at the edge of the lake, and brought up in place of their own daughter who was mysteriously snatched away as an infant.  Auguste is upset because Ondine is out somewhere in the storm. As Auguste rages, naiads, the wind, and even the King of the Ondines himself (throughout the play referred to as the Old One) peer in at the windows gently mocking Auguste.  Evidently this is not unusual—the  old couple are well aware that Ondine is \"not like anyone else\". \nA knight-errant, Hans von Wittenstein zu Wittenstein, arrives seeking shelter\nand he is welcomed.  While he is in the midst of telling Auguste and Eugenie about his betrothal to the princess Bertha, Ondine appears. On seeing Hans she says, \"How beautiful he is!\"  In spite of taunts from Ondine's sister naiads, and against the advice of Auguste, Hans immediately falls in love with Ondine.  All thought of Bertha, his \"dark angel\" — the woman who sent him off on his quest — is banished.  Ondine in turn swears eternal love for  Hans.  The Old One warns her, \"The man will deceive you. He will abandon you.\"  Ondine does not believe him.  He gives a final warning \"You will remember our pact.\" Ondine reluctantly agrees.\n\nIn the great hall of the king's palace, it is the day that Hans is to present his bride Ondine at court.  The Lord Chamberlain, who needs to arrange an entertainment for the day's ceremonies, is in conference with the director of the royal theater, the trainer of the seals, and the Illusionist (in actuality the King of the Ondines).  Soon they are joined by the poet Bertram and several ladies of the court. The Illusionist says he will arrange a little private entertainment while they are waiting. As to what they would like to see, everyone is curious to see what will happen when Hans and the embittered Bertha finally meet after avoiding each other for three months. The Illusionist says he can arrange for this event to take place at once.  Bertram objects asking, \"Why are we doing this evil thing?\" The Chamberlain cynically replies, \"Sooner or later it would have to happen.  That's life.\" They all conceal themselves behind a pillar and watch as the inevitable events unfold.  Hans and Bertha meet.  Bertha manipulates Hans with guilt. The Illusionist gives the spectators a further glimpse into the future showing them the scene when Hans realizes that he married the wrong woman.  Bertha intimately knows the Wittenstein family history, she plays the lute, she recites, she illuminates manuscripts—she is the perfect woman.  When Bertha asks Hans what Ondine does that might advance her husband's interests at court, he replies, \"Oh, she swims.  Occasionally.\"\nContinuing the play-within-a-play structure, the Illusionist presents the remaining events of the day in scenes which the astonished participants themselves watch from behind the pillar. The Chamberlain just has time to prepare Ondine for her reception with the king. Ondine is particularly advised not to mention the wart on the king's nose. Ondine tactlessly mentions that the Chamberlain's hand is damp and constantly interrupts him to talk to Bertram with whom she immediately establishes a rapport. At the king's reception Ondine cannot take her eyes off Bertha.  She accuses Bertha of trying to steal Hans from her. The King says, \"Bertha only wants to be your friend.\" Ondine replies, \"You are entirely mistaken! Bertha is a hypocrite. She flatters you constantly. Has she ever dared to speak to you about...the wart on your nose?\" In panic, the Chamberlain clears the room. Ondine is alone with the king. The king asks, \"Who are you, Ondine?\" Ondine explains everything and says that she weeps because \"they are trying to take Hans away from me.\" \"But what if they did\", the king asks. \"Would that be such a misfortune?\" Ondine …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1954-actress-play-00"
+    award: "tony"
+    year: 1954
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Audrey Hepburn"
+    recipient_type: "person"
+    person_id: "7620"
+    productions:
+      - "Ondine"
+    production_ids:
+      - "bway-322870"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-costume-designer-00"
+    award: "tony"
+    year: 1954
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Richard Whorf"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ondine"
+    production_ids:
+      - "bway-322870"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-director-play-or-musical-00"
+    award: "tony"
+    year: 1954
+    category: "Director [Play or Musical]"
+    result: "won"
+    recipient: "Alfred Lunt"
+    recipient_type: "person"
+    person_id: "3008"
+    productions:
+      - "Ondine"
+    production_ids:
+      - "bway-322870"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-scenic-designer-00"
+    award: "tony"
+    year: 1954
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ondine"
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322870"
+      - "bway-322854"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -257,7 +319,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -271,6 +333,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ondine
@@ -386,7 +451,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Actress (Play) | Audrey Hepburn | won |
+| 1954 | Costume Designer | Richard Whorf | won |
+| 1954 | Director [Play or Musical] | Alfred Lunt | won |
+| 1954 | Scenic Designer | Peter Larkin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -408,7 +482,7 @@ Continuing the play-within-a-play structure, the Illusionist presents the remain
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -416,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ondine (play)](https://en.wikipedia.org/wiki/Ondine_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

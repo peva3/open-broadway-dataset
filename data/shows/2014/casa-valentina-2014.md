@@ -243,7 +243,67 @@ wikipedia:
   summary: "Casa Valentina is a 2014 American play written by Harvey Fierstein which premiered on Broadway in April 2014 and opened in London in September 2015. It tells the story of men who spend weekends at a resort in the Catskill mountains, dressed as women."
   plot: "Casa Valentina is a small hotel in the resort area of the Catskill Mountains in New York. In the early 1960s, Casa Valentina has, as guests, heterosexual men who dress and act as women. They are faced with a decision whether to become an official organization."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-featured-role-play-01"
+    award: "tony"
+    year: 2014
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Reed Birney"
+    recipient_type: "person"
+    person_id: "91940"
+    productions:
+      - "Casa Valentina"
+    production_ids:
+      - "bway-330822"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actress-featured-role-play-04"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mare Winningham"
+    recipient_type: "person"
+    person_id: "72251"
+    productions:
+      - "Casa Valentina"
+    production_ids:
+      - "bway-330822"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-costume-design-play-03"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Rita Ryack"
+    recipient_type: "person"
+    person_id: "93540"
+    productions:
+      - "Casa Valentina"
+    production_ids:
+      - "bway-330822"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-play-02"
+    award: "tony"
+    year: 2014
+    category: "Play"
+    result: "nominated"
+    recipient: "Casa Valentina"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Casa Valentina"
+    production_ids:
+      - "bway-330822"
+    note: "Author: Harvey Fierstein Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove, Colin Callender, Robert Cole, Frederick Zollo, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -255,7 +315,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -272,6 +332,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Casa Valentina
@@ -390,7 +453,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Featured Role – Play) | Reed Birney | nominated |
+| 2014 | Actress (Featured Role – Play) | Mare Winningham | nominated |
+| 2014 | Costume Design (Play) | Rita Ryack | nominated |
+| 2014 | Play | Casa Valentina | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -405,7 +477,7 @@ Casa Valentina is a small hotel in the resort area of the Catskill Mountains in 
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -414,3 +486,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Casa Valentina](https://en.wikipedia.org/wiki/Casa_Valentina) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

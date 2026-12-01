@@ -292,7 +292,22 @@ wikipedia:
   summary: "Red Roses for Me is a four-act play written by Irish playwright Seán O'Casey which premiered at the Olympia Theatre in Dublin in 1943. The story is set against the backdrop of the Dublin Lockout of 1913, events in which O'Casey himself had participated."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-choreographer-03"
+    award: "tony"
+    year: 1956
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Anna Sokolow"
+    recipient_type: "person"
+    person_id: "5696"
+    productions:
+      - "Red Roses for Me"
+    production_ids:
+      - "bway-321247"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -308,7 +323,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -322,6 +337,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Red Roses for Me
@@ -438,7 +456,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Choreographer | Anna Sokolow | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -456,7 +480,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -464,3 +488,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Red Roses for Me (play)](https://en.wikipedia.org/wiki/Red_Roses_for_Me_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -216,7 +216,142 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-play-00"
+    award: "tony"
+    year: 1993
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Ron Leibman"
+    recipient_type: "person"
+    person_id: "95642"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actor-featured-role-play-00"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Stephen Spinella"
+    recipient_type: "person"
+    person_id: "101406"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actor-featured-role-play-02"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-featured-role-play-01"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Kathleen Chalfant"
+    recipient_type: "person"
+    person_id: "62449"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-featured-role-play-02"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-play-00"
+    award: "tony"
+    year: 1993
+    category: "Director (Play)"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-lighting-designer-02"
+    award: "tony"
+    year: 1993
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-play-00"
+    award: "tony"
+    year: 1993
+    category: "Play"
+    result: "won"
+    recipient: "Angels in America: Millennium Approaches"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: "by Tony Kushner. Produced by Jujamcyn Theaters, Mark Taper Forum/Gordon Davidson, Margo Lion, Susan Quint Gallin, Jon B. Platt, The Baruch-Frankel-Viertel Group, Frederick Zollo, and Herb Alpert"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-scenic-designer-03"
+    award: "tony"
+    year: 1993
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -233,7 +368,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -242,6 +377,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Angels in America: Millennium Approaches
@@ -356,7 +494,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Play) | Ron Leibman | won |
+| 1993 | Actor (Featured Role – Play) | Stephen Spinella | won |
+| 1993 | Actor (Featured Role – Play) | Joe Mantello | nominated |
+| 1993 | Actress (Featured Role – Play) | Kathleen Chalfant | nominated |
+| 1993 | Actress (Featured Role – Play) | Marcia Gay Harden | nominated |
+| 1993 | Director (Play) | George C. Wolfe | won |
+| 1993 | Lighting Designer | Jules Fisher | nominated |
+| 1993 | Play | Angels in America: Millennium Approaches | won |
+| 1993 | Scenic Designer | Robin Wagner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -374,10 +526,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

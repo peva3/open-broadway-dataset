@@ -453,7 +453,37 @@ wikipedia:
   summary: "Shōgun: The Musical is a musical with a book and lyrics by John Driver and music by Paul Chihara.\nBased on James Clavell's 1975 novel and the 1980 television mini-series of the same name, the musical centers on shipwrecked English sea captain John Blackthorne, who finds himself drawn into a political power play while involved in an illicit affair with a married noblewoman in 17th-century Japan. Clavell's novel was itself originally inspired by the true story of English navigator William Adams."
   plot: null
   awards_text: "Tony Award for Best Actress in a Musical (June Angela, nominee)\nTony Award for Best Costume Design (Patricia Zipprodt, nominee)\nDrama Desk Award for Outstanding Actress in a Musical (June Angela, nominee)\nDrama Desk Award for Outstanding Costumes (Patricia Zipprodt, winner)\nTheatre World Award (Francis Ruivivar, winner)"
-awards: []
+awards:
+  - id: "tony-1991-actress-musical-01"
+    award: "tony"
+    year: 1991
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "June Angela"
+    recipient_type: "person"
+    person_id: "61376"
+    productions:
+      - "Shogun: The Musical"
+    production_ids:
+      - "bway-7125"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-costume-designer-03"
+    award: "tony"
+    year: 1991
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Patricia Zipprodt"
+    recipient_type: "person"
+    person_id: "87134"
+    productions:
+      - "Shogun: The Musical"
+    production_ids:
+      - "bway-7125"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -467,7 +497,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -484,6 +514,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Shogun: The Musical
@@ -645,7 +678,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actress (Musical) | June Angela | nominated |
+| 1991 | Costume Designer | Patricia Zipprodt | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -662,7 +702,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -671,3 +711,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shōgun: The Musical](https://en.wikipedia.org/wiki/Sh%C5%8Dgun%3A_The_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

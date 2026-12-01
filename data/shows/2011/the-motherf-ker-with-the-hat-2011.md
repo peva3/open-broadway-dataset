@@ -208,7 +208,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-play-02"
+    award: "tony"
+    year: 2011
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Bobby Cannavale"
+    recipient_type: "person"
+    person_id: "12256"
+    productions:
+      - "The Motherf**ker with the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-play-04"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Yul Vázquez"
+    recipient_type: "person"
+    person_id: "112344"
+    productions:
+      - "The Motherf**ker with the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actress-featured-role-play-04"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Elizabeth Rodriguez"
+    recipient_type: "person"
+    person_id: "29735"
+    productions:
+      - "The Motherf**ker with the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-director-play-02"
+    award: "tony"
+    year: 2011
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Anna D. Shapiro"
+    recipient_type: "person"
+    person_id: "5528"
+    productions:
+      - "The Motherf**ker with the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-play-03"
+    award: "tony"
+    year: 2011
+    category: "Play"
+    result: "nominated"
+    recipient: "The Motherf**ker with the Hat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Motherf**ker with the Hat"
+    production_ids:
+      - "bway-329874"
+    note: "Author: Stephen Adly Guirgis; Producers: Scott Rudin, Stuart Thompson, Public Theater Productions, Oskar Eustis, Joey Parnes, Labyrinth Theater Company, Stephen Adly Guirgis, Mimi O'Donnell, Yul Vázquez, Danny Feldman, Fabula Media Partners LLC, Jean Doumanian, Ruth Hendel, Carl Moellenberg, Jon B. Platt, Tulchin Bartner/Jamie deRoy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-scenic-design-play-01"
+    award: "tony"
+    year: 2011
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Todd Rosenthal"
+    recipient_type: "person"
+    person_id: "105249"
+    productions:
+      - "The Motherf**ker with the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -223,7 +313,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -235,6 +325,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Motherf**ker With the Hat
@@ -333,7 +426,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Play) | Bobby Cannavale | nominated |
+| 2011 | Actor (Featured Role – Play) | Yul Vázquez | nominated |
+| 2011 | Actress (Featured Role – Play) | Elizabeth Rodriguez | nominated |
+| 2011 | Director (Play) | Anna D. Shapiro | nominated |
+| 2011 | Play | The Motherf**ker with the Hat | nominated |
+| 2011 | Scenic Design (Play) | Todd Rosenthal | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -350,7 +454,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -358,3 +462,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

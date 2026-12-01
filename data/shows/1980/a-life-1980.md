@@ -168,7 +168,67 @@ wikipedia:
   summary: "A Life is a bittersweet comedy by Irish playwright Hugh Leonard. The primary character is Desmond Drumm, a highly intelligent but bitterly cynical civil servant who must try to make sense of his life after learning that he has a terminal illness.\nA major subplot involves Drumm's feeling for Mary (once known as Mibs), the only woman he ever truly loved. Drumm alienated Mary years earlier, and she married a lazy, callow, layabout who represents everything Drumm dislikes in lower-class Irish culture. Drumm was a secondary character in Leonard's earlier Tony Award-winning play Da."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-actor-play-02"
+    award: "tony"
+    year: 1981
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Roy Dotrice"
+    recipient_type: "person"
+    person_id: "96517"
+    productions:
+      - "A Life"
+    production_ids:
+      - "bway-323720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actor-featured-role-play-02"
+    award: "tony"
+    year: 1981
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Adam Redfield"
+    recipient_type: "person"
+    person_id: "818"
+    productions:
+      - "A Life"
+    production_ids:
+      - "bway-323720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-director-play-01"
+    award: "tony"
+    year: 1981
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Peter Coe"
+    recipient_type: "person"
+    person_id: "89070"
+    productions:
+      - "A Life"
+    production_ids:
+      - "bway-323720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-play-02"
+    award: "tony"
+    year: 1981
+    category: "Play"
+    result: "nominated"
+    recipient: "A Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Life"
+    production_ids:
+      - "bway-323720"
+    note: "by Hugh Leonard. Produced by Lester Osterman, Richard Horner, Hinks Shimberg, and Freydberg-Cutler-Diamond Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -184,7 +244,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -198,6 +258,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Life
@@ -302,7 +365,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actor (Play) | Roy Dotrice | nominated |
+| 1981 | Actor (Featured Role – Play) | Adam Redfield | nominated |
+| 1981 | Director (Play) | Peter Coe | nominated |
+| 1981 | Play | A Life | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -320,7 +392,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -328,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Life (play)](https://en.wikipedia.org/wiki/A_Life_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

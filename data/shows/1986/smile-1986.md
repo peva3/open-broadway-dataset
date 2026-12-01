@@ -394,7 +394,22 @@ wikipedia:
   summary: "Smile is a musical about a fictitious beauty pageant in California, with music by Marvin Hamlisch and book and lyrics by Howard Ashman. It was originally produced on Broadway in 1986. The musical is based loosely on the 1975 comedy film of the same title, from a screenplay by Jerry Belson."
   plot: "Synopsis follows the plot of the revised licensed version."
   awards_text: "Tony Award for Best Book of a Musical - nominated\nDrama Desk Award for Outstanding Featured Actor in a Musical (O'Gorman) and Drama Desk Award for Outstanding Costume Design (William Ivey Long) - nominated"
-awards: []
+awards:
+  - id: "tony-1987-book-musical-03"
+    award: "tony"
+    year: 1987
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Smile"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Smile"
+    production_ids:
+      - "bway-7210"
+    note: "by Howard Ashman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -407,7 +422,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -424,6 +439,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Smile
@@ -576,7 +594,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Book (Musical) | Smile | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -592,7 +616,7 @@ Synopsis follows the plot of the revised licensed version.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -601,3 +625,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Smile (musical)](https://en.wikipedia.org/wiki/Smile_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

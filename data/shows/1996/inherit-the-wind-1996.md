@@ -509,7 +509,37 @@ wikipedia:
   summary: "Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-play-02"
+    award: "tony"
+    year: 1996
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "George C. Scott"
+    recipient_type: "person"
+    person_id: "38473"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-311726"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-revival-play-03"
+    award: "tony"
+    year: 1996
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Inherit the Wind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-311726"
+    note: "National Actors Theatre, Tony Randall"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -523,7 +553,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -540,6 +570,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Inherit the Wind
@@ -700,7 +733,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Play) | George C. Scott | nominated |
+| 1996 | Revival (Play) | Inherit the Wind | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -717,7 +757,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -726,3 +766,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

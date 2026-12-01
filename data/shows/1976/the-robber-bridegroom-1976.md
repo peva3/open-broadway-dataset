@@ -250,7 +250,52 @@ wikipedia:
   summary: "The Robber Bridegroom is a musical with a book and lyrics by Alfred Uhry and music by Robert Waldman. The story is based on the 1942 novella by Eudora Welty of the same name, with a Robin Hood-like hero; the adaptation placed it in a late 18th-century American setting. The musical ran on Broadway in 1975 and again in 1976."
   plot: "In modern times, Jamie Lockhart and the other people involved tell of their ancestors, and the time dissolves to 18th-century Mississippi (\"Once Upon The Natchez Trace\").\nClemment Musgrove, the wealthiest planter on the Natchez Trace arrives in town only to have all of the townsfolk trying to steal his money. He finally makes it to a hotel, trying to escape the greedy townsfolk with  a little rest. Little Harp, a largely unsuccessful robber, plots with his brother, Big Harp, who is only a head that he keeps in a briefcase, about how they can steal Musgrove's money, eventually devising a plan in which they kill him in his sleep (\"Two Heads\"). Robin Hood-like Jamie Lockhart, a legendary character in Mississippi folklore, rescues Musgrove from the Harp gang by tricking Little Harp into thinking that he killed them and their ghosts attack him. Grateful, Musgrove invites Jamie to his home for dinner and for the chance to meet and woo his greatest treasure, his daughter, Rosamund. Jamie reveals to the presumably curious audience why he did not steal Musgrove's money right there, claiming that he steals with more finesse than that of a lowly crook, covering his face with berry juice and calling himself The Bandit Of The Woods (\"Steal With Style\")\nMeanwhile, we meet Musgrove's bitter second wife, Salome, who is making food for her husband's return from his two-week trip. She calls for Rosamund, the bane of her existence, to get herbs from out in the Indigo field. Rosamund, meanwhile, is in her own little world, dreaming of a man who will love her and call her name (\"Rosamund's Dream\"). Rosamund eventually goes out to get the herbs and Musgrove returns home, bringing gifts for his wife such as a feather duster and sewing needles, while he brings for Rosamund a dress sewn with gold. Rosamund returns home without the herbs but rather with a story of a panther causing her to lose all of them. Despite Salome's wishes that Musgrove stops babying Rosamund, he forgives her instantly and gives her the dress. In her bitterness, Salome sings of how everyone prefers the lily bud to (\"The Pricklepear Bloom\"). Salome goes out into town where everyone hates her and hires a boy named Goat to follow Rosamund back into the indigo field and kill her, taking a scrap of her new dress as proof.\nRosamund, donning her new dress, goes back to the woods to look for herbs, per Salome's request, and woes her empty, loveless life as Goat follows her (\"Nothin' Up\"). There, she meets The Bandit Of The Woods who requests that she completely undress and give him her dress. Rosemund does so willingly, asking if he wishes for anything else, but he leaves her there to return home naked. She does so and Musgrove is shocked but Salome is only upset that her plan was unsuccessful. Rosamund returns again to the woods later and follows The Bandit Of The Woods, intrigued by him (\"Deeper In The Woods\").\nIn preparations for Jamie Lockhart coming, Salome tells Rosamund to take care of the house, which she does willingly (\"Company's Comin'\"), hoping that she will look a mess by the end of it and Jamie won't be interested, leaving her to be with her Bandit Of The Woods. Finally, Jamie comes to the Musgrove estate and is greeted by Salome, dressed to the nines who immediately is entranced by his looks and pursues him sexually. Rosamund then tries to make herself out to be crazy to him and Musgrove tries to make the best of the situation and set up Jamie and Rosamund for marriage (\"Riches\"). Jamie agrees to think about it and give Musgrove his answer on Wednesday. Rosamund returns to the woods and goes to The Bandit's home—which Jamie encourages (\"Little Piece Of Sugar Cane\")--finds her dress, puts it on, and fixes the place up. Jamie sings of how girls giving themselves to him takes all the fun out of it and how he prefers to steal it (\"Love Stolen\"). He knocks her out and the two of them end up in bed together.\n\nJamie and Rosamund wake up together and she wishes to him that he …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1976
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-book-musical-03"
+    award: "tony"
+    year: 1976
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Robber Bridegroom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: "by Alfred Uhry"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1977-actor-musical-00"
+    award: "tony"
+    year: 1977
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Barry Bostwick"
+    recipient_type: "person"
+    person_id: "8512"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -264,7 +309,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -278,6 +323,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Robber Bridegroom
@@ -401,7 +449,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actress (Featured Role – Musical) | Patti LuPone | nominated |
+| 1976 | Book (Musical) | The Robber Bridegroom | nominated |
+| 1977 | Actor (Musical) | Barry Bostwick | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -423,7 +479,7 @@ Jamie and Rosamund wake up together and she wishes to him that he …
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -431,3 +487,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Robber Bridegroom (musical)](https://en.wikipedia.org/wiki/The_Robber_Bridegroom_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

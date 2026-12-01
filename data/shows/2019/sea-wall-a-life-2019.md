@@ -144,7 +144,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Sea Wall/A Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: "Author: Simon Stephens & Nick Payne"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Jake Gyllenhaal"
+    recipient_type: "person"
+    person_id: "51092"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Tom Sturridge"
+    recipient_type: "person"
+    person_id: "105631"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Daniel Kluger"
+    recipient_type: "person"
+    person_id: "20970"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -159,7 +219,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -171,6 +231,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sea Wall / A Life
@@ -263,7 +326,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Play | Sea Wall/A Life | nominated |
+| 2020 | Best Performance by an Actor in a Leading Role in a Play | Jake Gyllenhaal | nominated |
+| 2020 | Best Performance by an Actor in a Leading Role in a Play | Tom Sturridge | nominated |
+| 2020 | Best Sound Design of a Play | Daniel Kluger | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -280,7 +352,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -288,3 +360,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

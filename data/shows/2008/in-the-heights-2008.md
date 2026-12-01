@@ -1157,7 +1157,202 @@ wikipedia:
   summary: "In the Heights is a musical with concept, music, and lyrics by Lin-Manuel Miranda and a book by Quiara Alegría Hudes. The story is a romance as well as a celebration of community, culture, and aspirations. It is set over the course of three days, involving characters in the largely Hispanic and Latino neighborhood of Washington Heights in Upper Manhattan, New York City. The score blends hip-hop, salsa, merengue, and soul.\nAfter a 2005 tryout in Waterford, Connecticut and a 2007 Off-Broadway run, the show opened on Broadway in March 2008. It was nominated for thirteen Tony Awards and won four, including Best Musical. A film adaptation of the musical was released in June 2021."
   plot: "As the sun rises on the hottest day of the summer, Usnavi de la Vega, the owner of a small bodega in Washington Heights, chases away a small-time vandal, Graffiti Pete, before introducing the audience to the corner he lives on and some of its many residents: Abuela Claudia, an elderly Cuban immigrant who raised Usnavi after the death of his parents; Sonny, Usnavi's younger cousin who works in the bodega; Daniela and Carla, who own the local salon; Kevin and Camila Rosario, a married couple who own the cab company; Benny, Usnavi's longtime best friend and an employee at the cab company; and Vanessa, an employee at the salon and aspiring fashion designer (\"In the Heights\").\nAs the day begins, the Rosarios' daughter, Nina, arrives home from her first year at Stanford University. Often considered the \"one who made it out\" and the pride of the corner, Nina dreads telling her parents and neighbors the truth of her return home: that she dropped out of Stanford because she had to work two jobs to maintain her tuition, leading to her getting poor grades and losing her scholarship (\"Breathe\"). As she tries to find her parents to tell them the news, she runs into Benny, who is running the cab company's dispatch for the first time with Kevin's reluctant approval. Clearly harboring latent romantic feelings for one another, Benny and Nina reconnect (\"Benny's Dispatch\").\nElsewhere, Vanessa dreams of one day leaving the corner and getting an apartment in the West Village (\"It Won't Be Long Now\"). While she is on a break at the salon, Sonny asks her out on a date on Usnavi's behalf, and she accepts; Usnavi rejoices at his success, as he has been in love with Vanessa for years. However, he worries that Vanessa may forget about him and the rest of the community when she moves.\nNina reunites with her parents and is ultimately forced to reveal that she dropped out. Her parents are stunned at this revelation, as well as her dishonesty. Kevin grows devastated that he has been unable to provide for his family, fearing that he has continued the cycle started by his father, a poor tenant farmer (\"Inútil\"). Nina goes to the salon to seek comfort from Vanessa, but Daniela and Carla insist on giving Nina a makeover and subjecting her to their gossip about the happenings in the neighborhood, specifically regarding Benny and Usnavi. Daniela, Carla, and Vanessa then praise Nina and her successes. Nina reluctantly reveals to them that she dropped out, then leaves exasperatedly. (\"No Me Diga\").\nAs Usnavi closes up shop, he, Benny, Sonny, and Graffiti Pete discover that the bodega has sold a winning lottery ticket worth $96,000. The news gets out and the entire block begins to fantasize about what they would do if they had that much money (\"96,000\"). After the excitement dissipates, Abuela Claudia sits down to feed the birds and reminisces about her childhood in Cuba and her life in relative poverty, and the events that have led her to where she is today. She reveals that she holds the winning lottery ticket, and expresses gratitude for her patience and faith (\"Paciencia y Fe\").\nBenny comforts Nina by walking with her and discussing their memories of growing up in the neighborhood. Nina expresses her doubts about her own self-worth to Benny, but he reassures her that she is destined for greatness (\"When You're Home\"). As they head to Nina's house for dinner, the local piragua merchant (referred to in the script as \"Piragua Guy\") pushes his food cart through the neighborhood, but all of his prospective customers would rather buy frozen treats from a nearby Mister Softee truck (\"Piragua\").\nKevin and Camila host Nina, Benny, Usnavi, Vanessa, and Abuela Claudia for dinner, where Kevin announces that he has sold the car service to pay for Nina's tuition. Nina and Camila are shocked. Benny, who had been dreaming of eventually managing the car service, is outraged and confronts Kevin over his decision. Kevin insists that Rosario's is a family business, and he does …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-musical-02"
+    award: "tony"
+    year: 2008
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Lin-Manuel Miranda"
+    recipient_type: "person"
+    person_id: "67693"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2008
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Robin De Jesus"
+    recipient_type: "person"
+    person_id: "95199"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2008
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Olga Merediz"
+    recipient_type: "person"
+    person_id: "85775"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-book-musical-02"
+    award: "tony"
+    year: 2008
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Quiara Alegria Hudes"
+    recipient_type: "person"
+    person_id: "90596"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-choreographer-00"
+    award: "tony"
+    year: 2008
+    category: "Choreographer"
+    result: "won"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-costume-design-musical-03"
+    award: "tony"
+    year: 2008
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-director-musical-02"
+    award: "tony"
+    year: 2008
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Thomas Kail"
+    recipient_type: "person"
+    person_id: "104579"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-lighting-design-musical-02"
+    award: "tony"
+    year: 2008
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-musical-00"
+    award: "tony"
+    year: 2008
+    category: "Musical"
+    result: "won"
+    recipient: "In The Heights"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: "Producers: Kevin McCollum, Jeffrey Seller, Jill Furman, Sander Jacobs, Goodman/Grossman, Peter Fine, Everett/Skipper"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-orchestrations-00"
+    award: "tony"
+    year: 2008
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Alex Lacamoire & Bill Sherman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-original-musical-score-00"
+    award: "tony"
+    year: 2008
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "In The Heights"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: "Music & Lyrics: Lin-Manuel Miranda"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-scenic-design-musical-02"
+    award: "tony"
+    year: 2008
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Anna Louizos"
+    recipient_type: "person"
+    person_id: "5609"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-sound-design-musical-01"
+    award: "tony"
+    year: 2008
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "In The Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1169,7 +1364,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1186,6 +1381,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # In the Heights
@@ -1358,7 +1556,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Musical) | Lin-Manuel Miranda | nominated |
+| 2008 | Actor (Featured Role – Musical) | Robin De Jesus | nominated |
+| 2008 | Actress (Featured Role – Musical) | Olga Merediz | nominated |
+| 2008 | Book (Musical) | Quiara Alegria Hudes | nominated |
+| 2008 | Choreographer | Andy Blankenbuehler | won |
+| 2008 | Costume Design (Musical) | Paul Tazewell | nominated |
+| 2008 | Director (Musical) | Thomas Kail | nominated |
+| 2008 | Lighting Design (Musical) | Howell Binkley | nominated |
+| 2008 | Musical | In The Heights | won |
+| 2008 | Orchestrations | Alex Lacamoire & Bill Sherman | won |
+| 2008 | Original Musical Score | In The Heights | won |
+| 2008 | Scenic Design (Musical) | Anna Louizos | nominated |
+| 2008 | Sound Design (Musical) | Acme Sound Partners | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1379,7 +1595,7 @@ Kevin and Camila host Nina, Benny, Usnavi, Vanessa, and Abuela Claudia for dinne
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1388,3 +1604,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In the Heights](https://en.wikipedia.org/wiki/In_the_Heights) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

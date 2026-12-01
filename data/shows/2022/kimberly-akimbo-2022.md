@@ -465,7 +465,127 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2023-best-musical-00"
+    award: "tony"
+    year: 2023
+    category: "Best Musical"
+    result: "won"
+    recipient: "Kimberly Akimbo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-book-of-a-musical-00"
+    award: "tony"
+    year: 2023
+    category: "Best Book of a Musical"
+    result: "won"
+    recipient: "Kimberly Akimbo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-original-score-music-and-or-lyrics-written-for-the-theatre-00"
+    award: "tony"
+    year: 2023
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "won"
+    recipient: "Kimberly Akimbo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: "Lyrics: David Lindsay-Abaire; Music: Jeanine Tesori"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actress-in-a-leading-role-in-a-musical-00"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "won"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actor-in-a-featured-role-in-a-musical-03"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Justin Cooley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actress-in-a-featured-role-in-a-musical-00"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "won"
+    recipient: "Bonnie Milligan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-direction-of-a-musical-04"
+    award: "tony"
+    year: 2023
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Jessica Stone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-orchestrations-01"
+    award: "tony"
+    year: 2023
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "John Clancy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kimberly Akimbo"
+    production_ids:
+      - "pb-kimberlyakimbo-2022-10-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -485,7 +605,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -497,6 +617,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Kimberly Akimbo
@@ -575,7 +698,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Best Musical | Kimberly Akimbo | won |
+| 2023 | Best Book of a Musical | Kimberly Akimbo | won |
+| 2023 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Kimberly Akimbo | won |
+| 2023 | Best Performance by an Actress in a Leading Role in a Musical | Victoria Clark | won |
+| 2023 | Best Performance by an Actor in a Featured Role in a Musical | Justin Cooley | nominated |
+| 2023 | Best Performance by an Actress in a Featured Role in a Musical | Bonnie Milligan | won |
+| 2023 | Best Direction of a Musical | Jessica Stone | nominated |
+| 2023 | Best Orchestrations | John Clancy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -594,7 +730,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -604,3 +740,4 @@ Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discov
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

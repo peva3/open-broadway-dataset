@@ -137,7 +137,77 @@ wikipedia:
   summary: "Bus Stop  is a 1955 play by American playwright William Inge. Produced on Broadway, it was nominated for four Tony Awards in 1956. It received major revivals in the United States and United Kingdom in 2010 and 2011.\nBus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan and starring Marilyn Monroe and Don Murray; none of the original Broadway cast repeated their roles for the film. The play was also adapted as a 26-episode TV series which aired on ABC from 1961–1962. A special theater production broadcast from the Claremont Theater in California was aired in 1982 on HBO."
   plot: "The play is set in a diner about 25 miles west of Kansas City in early March 1955. A freak snowstorm has halted the bus, and the eight characters (five on the bus) have a weather-enforced layover in the diner from approximately 1 am to 5 am. Romantic or quasi-romantic relationships include Grace and Carl, Professor Lyman and Elma, and Cherie and Bo. Virgil and Will are the older authority figures outside the relationships."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actress-featured-role-play-03"
+    award: "tony"
+    year: 1956
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Bus Stop"
+    production_ids:
+      - "bway-322901"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-director-play-or-musical-02"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Harold Clurman"
+    recipient_type: "person"
+    person_id: "43235"
+    productions:
+      - "Bus Stop"
+      - "Pipe Dream"
+      - "Tiger at the Gates"
+    production_ids:
+      - "bway-322901"
+      - "bway-6650"
+      - "bway-322908"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-play-01"
+    award: "tony"
+    year: 1956
+    category: "Play"
+    result: "nominated"
+    recipient: "Bus Stop"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bus Stop"
+    production_ids:
+      - "bway-322901"
+    note: "by William Inge. Produced by Robert Whitehead and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-01"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "The Diary of Anne Frank"
+      - "Bus Stop"
+      - "Once Upon a Tailor"
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-11345"
+      - "bway-322901"
+      - "bway-321233"
+      - "bway-331509"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -152,7 +222,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -166,6 +236,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bus Stop
@@ -266,7 +339,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actress (Featured Role – Play) | Elaine Stritch | nominated |
+| 1956 | Director [Play or Musical] | Harold Clurman | nominated |
+| 1956 | Play | Bus Stop | nominated |
+| 1956 | Scenic Designer | Boris Aronson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -283,7 +365,7 @@ The play is set in a diner about 25 miles west of Kansas City in early March 195
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -291,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

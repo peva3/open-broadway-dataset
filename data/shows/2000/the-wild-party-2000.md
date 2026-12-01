@@ -436,7 +436,112 @@ wikipedia:
   summary: "The Wild Party may refer to:\n\nThe Wild Party (poem), a 1928 epic poem by Joseph Moncure March\nThe Wild Party (1923 film), a film with cinematography by Clyde De Vinna\nThe Wild Party (1929 film), a film based on the novel Unforbidden Fruit by Samuel Hopkins Adams\nThe Wild Party (1956 film), a film starring Anthony Quinn\nThe Wild Party (1975 film), a Merchant-Ivory film starring James Coco and Raquel Welch, based on March's poem\nThe Wild Party (LaChiusa musical), a 2000 Broadway musical based on March's poem\nThe Wild Party (Lippa musical), a 2000 off-Broadway musical based on March's poem"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-actor-musical-03"
+    award: "tony"
+    year: 2000
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-actress-musical-01"
+    award: "tony"
+    year: 2000
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Toni Collette"
+    recipient_type: "person"
+    person_id: "105789"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2000
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Eartha Kitt"
+    recipient_type: "person"
+    person_id: "26495"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-book-musical-03"
+    award: "tony"
+    year: 2000
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Michael John LaChiusa & George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-lighting-designer-01"
+    award: "tony"
+    year: 2000
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher & Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-musical-03"
+    award: "tony"
+    year: 2000
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Wild Party"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: "Produced by The Joseph Papp Public Theater/New York Shakespeare Festival, George C. Wolfe, Scott Rudin/Paramount Pictures, Roger Berlind, Williams/Waxman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-original-musical-score-03"
+    award: "tony"
+    year: 2000
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Wild Party"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: "Music and lyrics by Michael John LaChiusa"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -449,7 +554,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -466,6 +571,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Wild Party
@@ -643,7 +751,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actor (Musical) | Mandy Patinkin | nominated |
+| 2000 | Actress (Musical) | Toni Collette | nominated |
+| 2000 | Actress (Featured Role – Musical) | Eartha Kitt | nominated |
+| 2000 | Book (Musical) | Michael John LaChiusa & George C. Wolfe | nominated |
+| 2000 | Lighting Designer | Jules Fisher & Peggy Eisenhauer | nominated |
+| 2000 | Musical | The Wild Party | nominated |
+| 2000 | Original Musical Score | The Wild Party | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -659,7 +779,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -668,3 +788,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Party](https://en.wikipedia.org/wiki/The_Wild_Party) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

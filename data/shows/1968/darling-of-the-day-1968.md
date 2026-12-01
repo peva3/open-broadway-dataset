@@ -380,7 +380,22 @@ wikipedia:
   summary: "Darling of the Day is a musical with a book by Nunnally Johnson, lyrics by E. Y. Harburg, and music by Jule Styne. Based on the Arnold Bennett novel Buried Alive and his play The Great Adventure, the original 1968 Broadway production starred Vincent Price and Patricia Routledge, who won the Tony Award for Best Actress in a Musical."
   plot: "In 1905 London, Priam Farll is an artist, brilliant, unconventional and shy, although he can be violently outspoken. He once offended Queen Victoria and was exiled to the South Pacific (shades of Gauguin), but Edward VII has succeeded to the throne, and Farll has been recalled to London to receive a knighthood.\nAppalled by \"society's\" expectations of its \"darling of the day\" (a common Victorian/Edwardian term meaning something like \"fashionable celebrity\") Farll seizes the chance to \"get out of the world alive\" when his faithful butler Henry Leek suddenly dies, and their identities are confused by an official.  Instead of correcting the error, Farll quietly assumes the identity of the deceased, and Leek's corpse is officially buried in Westminster Abbey as the famous artist.\nHe soon finds himself married to Alice Challice, a bright, well-to-do widow who had been corresponding with the real Henry Leek – and settles down to a happy \"upper working class\" existence. Farll continues to paint, and when his wife runs into financial difficulties he sells a few paintings. Complications naturally ensue, and his \"cover\" becomes increasingly flimsy. Just as it looks as if he will be compelled to resume his real identity, a piece of truly Gilbertian nonsense brings all to a satisfactory conclusion, and he is allowed to stay plain Henry Leek after all."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actress-musical-00"
+    award: "tony"
+    year: 1968
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Patricia Routledge"
+    recipient_type: "person"
+    person_id: "87108"
+    productions:
+      - "Darling of the Day"
+    production_ids:
+      - "bway-4188"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -395,7 +410,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -409,6 +424,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Darling of the Day
@@ -548,7 +566,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actress (Musical) | Patricia Routledge | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -567,7 +591,7 @@ He soon finds himself married to Alice Challice, a bright, well-to-do widow who 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -575,3 +599,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Darling of the Day](https://en.wikipedia.org/wiki/Darling_of_the_Day) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

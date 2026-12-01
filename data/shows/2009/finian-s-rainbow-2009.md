@@ -551,7 +551,52 @@ wikipedia:
   summary: "Finian's Rainbow is a musical with a book by E. Y. Harburg and Fred Saidy, lyrics by Harburg, and music by Burton Lane, produced by Lee Sabinson. The original 1947 Broadway production ran for 725 performances, while a film version was released in 1968 and several revivals have followed.\nAn elderly Irishman, Finian McLonergan, moves to the southern United States with his daughter Sharon, to bury a stolen pot of gold near Fort Knox, in the mistaken belief that it will make him prosperous, as he imagines that the gold which he thinks has been buried at Fort Knox has made America prosperous. Og, a leprechaun, follows them, desperate to recover his treasure before the loss of it turns him permanently human. Complications arise when a bigoted and corrupt U.S. senator gets involved, and when wishes are made inadvertently over the hidden crock. The Irish-tinged music score includes gospel and R&B influences."
   plot: "The play opens in Rainbow Valley, Missitucky (a fictitious blend of Mississippi and Kentucky), near Fort Knox, home of a mixture of Black and White tobacco sharecroppers. The local sheriff and Buzz Collins, front man for local senator Billboard Rawkins, demand the locals pay their taxes or else have their land auctioned off. The sharecroppers want to wait for Woody Mahoney, their union leader. Woody's mute sister Susan the Silent communicates through dancing that Woody will bring the money, while a boy named Henry translates her dance for Collins and the sheriff. The sheriff begins the auction, but the sharecroppers refuse to listen and drag him and Collins off to meet Woody (\"This Time of Year\").\nAs they leave, an elderly Irishman called Finian McLonergan arrives with his daughter Sharon. They have come looking for Rainbow Valley, but Sharon misses their home in Ireland (\"How Are Things in Glocca Morra\"). Finian explains to Sharon that American millionaires convert their wealth into gold and bury it near Fort Knox. He concludes it is the soil in and around Fort Knox that makes the US rich, and reveals that he has a crock of gold stolen from a leprechaun, which he intends to bury. Woody and the sharecroppers reenter, and when Woody doesn't have enough money to pay the interest on the taxes, Finian pays the rest. Finian and Sharon are welcomed by the sharecroppers. Sharon explains her father's philosophy of following one's dream (\"Look to the Rainbow\").\nThat night, Finian buries the gold and marks the spot, only to be met by Og, the leprechaun he stole from. Without his gold, Og is slowly becoming mortal, and needs it back. Sharon and Woody come looking for Finian, but are soon distracted by the moonlight and each other (\"Old Devil Moon\").\nSenator Rawkins is buying up land to fight progressive developers. He is not upset with losing Rainbow Valley until two geologists arrive to tell him gold has been detected in it. He vows to drive Finian and the sharecroppers off.\nThe next morning, Og meets Sharon and shyly confesses his feelings for her (\"Something Sort of Grandish\"). Sharon is in love with Woody, however, and Finian slyly prevents Woody from leaving for New York by making him suspect that another man is pursuing Sharon. The sharecroppers celebrate the unofficial betrothal of Sharon and Woody (\"If This Isn't Love\"). Og arrives and tells Finian he loves Sharon. He also warns Finian not to make wishes near the gold - after three wishes, the gold will vanish forever. Og enlists the local children to help find his gold, promising to get them anything from a magical catalogue (\"Something Sort of Grandish [Reprise]\").\nAs the sharecroppers sort the tobacco leaves, Maude, one of their leaders, explains the general unfairness of life to them (\"Necessity\"). Senator Rawkins arrives informing Finian and the sharecroppers that, by living with black people, they are breaking the law and must leave.  Outraged at the Senator's bigotry, Sharon tells him 'I wish to God you were black!' while unknowingly standing over the gold. The Senator is transformed into a black man and chased off the property by the Sheriff, who is unaware of the transformation. Woody brings news to Rainbow Valley that there is gold on their land, and the Shears-Robust shipping company has offered them all a free charge account. Insisting that credit is better than wealth, Woody and Finian tell them to use their new free credit rather than dig the gold. The group celebrates \"That Great Come-and-get-it Day\".\n\nThe sharecroppers begin unpacking extravagant gifts to themselves from their new accounts. Sharon and Finian celebrate the end of class-distinction that comes with wealth (\"When the Idle Poor Become the Idle Rich\"). Shears and Robust show up wondering when the gold will be discovered that will pay for the credit. Woody and Finian explain that there is no need to dig the gold up, since the news has led to massive investment in their tobacco label. Buzz and the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-musical-01"
+    award: "tony"
+    year: 2010
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Kate Baldwin"
+    recipient_type: "person"
+    person_id: "61985"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2010
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-revival-musical-01"
+    award: "tony"
+    year: 2010
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Finian's Rainbow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: "Producers: David Richenthal, Jack Viertel, Alan D. Marks, Michael Speyer, Bernard Abrams, David M. Milch, Stephen Moore, Debbie Bisno/Myla Lerner, Jujamcyn Theaters, Melly Garcia, Jamie deRoy, Jon Bierman, Richard Driehaus, Kevin Spirtas, Jay Binder, StageVentures 2009 Limited Partnership"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -562,7 +607,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -579,6 +624,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Finian's Rainbow
@@ -770,7 +818,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Musical) | Kate Baldwin | nominated |
+| 2010 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
+| 2010 | Revival (Musical) | Finian's Rainbow | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -791,7 +847,7 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -800,3 +856,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

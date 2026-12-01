@@ -445,7 +445,67 @@ wikipedia:
   summary: "Bells Are Ringing is a musical with a book and lyrics by Betty Comden and Adolph Green and music by Jule Styne. The story revolves around Ella, who works at an answering service, and the characters that she meets there. The main character was based on Mary Printz, who worked for Green's answering service. Three of the show's tunes, \"Long Before I Knew You\", \"Just in Time\", and \"The Party's Over\", became standards.\nJudy Holliday reprised her Broadway starring role in the 1960 film of the same name, also starring Dean Martin."
   plot: "Setting: New York City, late 1950s\nACT ONE\nElla Peterson works for \"Susanswerphone\", a telephone answering service owned by a woman named Sue. She listens in on others' lives and adds some interest to her own humdrum existence by adopting different identities – and voices – for her clients. They include Blake Barton, an out-of-work Method actor, Dr. Kitchell, a dentist with musical yearnings but lacking talent, and playwright Jeff Moss, who is suffering from writer's block and with whom Ella has fallen in love, although she has never met him. Ella considers the relationships with these clients \"perfect\" because she can't see them and they can't see her (\"It's a Perfect Relationship\").\nJeff is writing a play called \"The Midas Touch,\" the first play he's written since his writing partner left him (\"Independent (On My Own)\"). One day the producer of the play insists that he finish the play by the next morning and meet him at 9:00 am. While asking her to wake him up on time, he turns to Ella (who he only knows as the Susanswerphone lady) for help in writing the play. Meanwhile, Sandor, Sue's rich boyfriend, reveals plans to a group of gangsters to use Susanswerphone as a front for a gambling operation, by pretending to be a record seller and taking orders for \"symphonies\" as code. (\"It's a Simple Little System\").\nElla wants to visit Jeff's apartment to help him write the play, but she is intercepted by a policeman who is convinced that Susanswerphone is a front for an \"escort service\". Ella asks him \"Is it a Crime?\" to help someone in need? He agrees that it isn't, and lets her go. She arrives at Jeff's apartment and offers him help with his play, and a romance ensues (\"I Met a Girl,\" \"Long Before I Knew You\").\nACT TWO\nElla is preparing to go to a party at Jeff's apartment, feeling nervous about meeting his friends. Carl, a friend of hers, helps her regain her confidence with a cha-cha dance (\"Mu-Cha-Cha\"). The guests at the party are all very pretentious and rich and snobby (\"Drop That Name\") and they make Ella feel very out of place. She leaves Jeff (\"The Party's Over\").\nCarl, a music nerd, thwarts Sandor's operation when he receives an order for \"Beethoven's 10th symphony,\" because he knows that Beethoven only wrote 9 symphonies. The policeman arrests Sandor. Meanwhile, Jeff comes to Susanswerphone to confess his love for Ella. She quits Susanswerphone in order to make a life with herself and Jeff (\"I'm Going Back\")."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actress-musical-00"
+    award: "tony"
+    year: 1957
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Judy Holliday"
+    recipient_type: "person"
+    person_id: "60792"
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3465"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1957
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Sydney Chaplin"
+    recipient_type: "person"
+    person_id: "102528"
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3465"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-choreographer-03"
+    award: "tony"
+    year: 1957
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jerome Robbins and Bob Fosse"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3465"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-musical-01"
+    award: "tony"
+    year: 1957
+    category: "Musical"
+    result: "nominated"
+    recipient: "Bells Are Ringing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3465"
+    note: "Book and lyrics by Betty Comden and Adolph Green, music by Jule Styne. Produced by The Theatre Guild"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -460,7 +520,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -474,6 +534,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bells Are Ringing
@@ -622,7 +685,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actress (Musical) | Judy Holliday | won |
+| 1957 | Actor (Featured Role – Musical) | Sydney Chaplin | won |
+| 1957 | Choreographer | Jerome Robbins and Bob Fosse | nominated |
+| 1957 | Musical | Bells Are Ringing | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -646,7 +718,7 @@ Carl, a music nerd, thwarts Sandor's operation when he receives an order for "Be
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -654,3 +726,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bells Are Ringing (musical)](https://en.wikipedia.org/wiki/Bells_Are_Ringing_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

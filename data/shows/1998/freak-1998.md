@@ -220,7 +220,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-actor-play-02"
+    award: "tony"
+    year: 1998
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "John Leguizamo"
+    recipient_type: "person"
+    person_id: "57967"
+    productions:
+      - "Freak"
+    production_ids:
+      - "bway-324089"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-play-01"
+    award: "tony"
+    year: 1998
+    category: "Play"
+    result: "nominated"
+    recipient: "Freak"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Freak"
+    production_ids:
+      - "bway-324089"
+    note: "by John Leguizamo. Produced by Arielle Tepper, Bill Haber, Gregory Mosher"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -235,7 +265,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -247,6 +277,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Freak
@@ -351,7 +384,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actor (Play) | John Leguizamo | nominated |
+| 1998 | Play | Freak | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -368,7 +408,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -376,3 +416,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

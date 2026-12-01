@@ -246,7 +246,22 @@ wikipedia:
   summary: "Wild Honey is a 1984 adaptation by British playwright Michael Frayn of an earlier play by Anton Chekhov. The original work, a sprawling five-hour drama from Chekhov's earliest years as a writer, has no title, but is usually known in English as Platonov, after its principal character \"Mikhail Platonov\", a disillusioned provincial schoolmaster.\nFrayn's adaptation was given its first production at London's National Theatre in 1984 and won Olivier Awards in three categories: for Ian McKellen as Actor of the Year in a Revival, Christopher Morahan as Director of the Year and John Gunter as Designer of the Year. \"Anna Petrovna\" was played by Charlotte Cornwell.\nThe play opened at New York's Virginia Theatre in December 1986 presented by impresario Douglas Urbanski with McKellen repeating his title role, but otherwise with an American cast which included Kim Cattrall, Kathryn Walker and Kate Burton.\nThe play was broadcast as a radio play on the digital radio station, BBC7 on 31 January 2010 as part of a BBC radio season of documentaries, drama, short stories and essays to celebrate the 150th anniversary of Chekhov's birthday. Ian McKellen returned to play Platonov, while Anna Calder …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-lighting-designer-01"
+    award: "tony"
+    year: 1987
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Martin Aronstein"
+    recipient_type: "person"
+    person_id: "75210"
+    productions:
+      - "Wild Honey"
+    production_ids:
+      - "bway-323885"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -260,7 +275,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -277,6 +292,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Wild Honey
@@ -408,7 +426,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Lighting Designer | Martin Aronstein | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -425,7 +449,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -434,3 +458,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wild Honey (play)](https://en.wikipedia.org/wiki/Wild_Honey_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

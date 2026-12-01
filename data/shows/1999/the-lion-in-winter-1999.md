@@ -292,7 +292,22 @@ wikipedia:
   summary: "The Lion in Winter is a 1966 play by James Goldman, depicting the personal and political conflicts of Henry II of England, his wife Eleanor of Aquitaine, their children and their guests during Christmas 1183. It premiered on Broadway at the Ambassador Theatre on March 3, 1966, starring Robert Preston and Rosemary Harris, who won a Tony Award for her portrayal of Eleanor. It was adapted by Goldman into an Academy Award-winning 1968 film of the same name, starring Peter O'Toole and Katharine Hepburn. The play has been produced numerous times, including Broadway and West End revivals."
   plot: "Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Angevin Empire, the play opens with the arrival of Henry's wife Eleanor of Aquitaine, whom he has had imprisoned since 1173. The story concerns the gamesmanship between Henry, Eleanor, their three surviving sons Richard, Geoffrey, and John, and their Christmas Court guest, the King of France, Philip II Augustus (French: Philippe Auguste), who was the son of Eleanor's ex-husband, Louis VII of France (by his third wife, Adelaide). Also involved is Philip's half-sister Alais (by Louis VII's second wife Constance), who has been at court since she was betrothed to Richard at age eight, but has since become Henry's mistress."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actress-play-01"
+    award: "tony"
+    year: 1999
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Stockard Channing"
+    recipient_type: "person"
+    person_id: "101777"
+    productions:
+      - "The Lion in Winter"
+    production_ids:
+      - "bway-311875"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -305,7 +320,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -322,6 +337,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Lion in Winter
@@ -446,7 +464,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actress (Play) | Stockard Channing | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -462,7 +486,7 @@ Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Ange
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -471,3 +495,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lion in Winter](https://en.wikipedia.org/wiki/The_Lion_in_Winter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

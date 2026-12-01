@@ -303,7 +303,22 @@ wikipedia:
   summary: "Tango Argentino is a musical stage production about the history and many varieties of Argentine tango.  It was created and directed by Hector Orezzoli and Claudio Segovia, and premiered at the Festival d'Automne in Paris in 1983 and on Broadway in New York in 1985. The Mel Howard production became a world-wide success with numerous tours culminating with a Broadway revival in 1999–2000.  It set off a world-wide resurgence of tango, both as a social dance and as a musical genre.  Tango Argentino recreates on stage the history of tango from its beginnings in 19th-century Buenos Aires through the tango's golden age of the 1940s and 50s up to Piazzolla's tangos.  Most of the dancers in the show did their own choreography.\n\nTango Argentino was a totally unexpected hit.  It violated all the rules— It was low budget, used a single set, and showcased slim, athletic professional dancers, such as Nelson Avila, along with middle-aged dancers, such as Verulazo and Elvira Santamaría, all on the same stage. The average age of the cast was 42 years.All this glamour attends a show that even Argentines wouldn't invest in at the outset, a show that made it to Broadway largely by accident, a show …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-revival-musical-03"
+    award: "tony"
+    year: 2000
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Tango Argentino"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tango Argentino"
+    production_ids:
+      - "bway-7476"
+    note: "Produced by DG Producciones"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -316,7 +331,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -333,6 +348,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Tango Argentino
@@ -466,7 +484,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Revival (Musical) | Tango Argentino | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -482,7 +506,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -491,3 +515,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

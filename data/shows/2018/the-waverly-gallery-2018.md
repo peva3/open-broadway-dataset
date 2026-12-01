@@ -222,7 +222,37 @@ wikipedia:
   summary: "The Waverly Gallery is a play by Kenneth Lonergan. It is considered a \"memory play\". The show, first produced Off-Broadway in 2000, follows a grandson watching his grandmother slowly die from Alzheimer's disease. The play was a finalist for the Pulitzer Prize for Drama in 2001."
   plot: null
   awards_text: "The Waverly Gallery was a finalist for the Pulitzer Prize for Drama in 2001.\nAwards and Nominations: \n\nThe 2000 Drama Desk Awards - Outstanding Actress (Heckart) - Winner\nThe 1999–2000 Obie Award - Performance (Heckart) - Winner\nThe 2000 Lucille Lortel Award - Outstanding Actress (Heckart) - Winner\nThe 2000 Drama League Award - Distinguished Performance (Heckart) - Winner\nThe 2000 Outer Critics Circle Award, John Glassner Award (Lonergan) - Nominated\n\n2019 Drama Desk Awards\n\nOutstanding Revival of a Play - Winner\nOutstanding Actress in a Play (Elaine May) - Winner\n2019 Tony Awards\n\nTony Award for Best Revival of a Play - Nominated\nTony Award for Best Actress in a Play (Elaine May) - Winner\nOn June 9, 2019, May won the Tony Award for Best Actress in a Play for her performance as Gladys in the Broadway revival of Kenneth Lonergan's The Waverly Gallery. She also received a Drama League Award nomination and won a Drama Desk Award and an Outer Critics Circle Award for Outstanding Actress in a Play.[66] That same year, May's film A New Leaf was selected by the Library of Congress for preservation in the National Film Registry for being \"culturally, historically, or aesthetically significant\".[67]"
-awards: []
+awards:
+  - id: "tony-2019-best-revival-of-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Revival of a Play"
+    result: "nominated"
+    recipient: "The Waverly Gallery"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Waverly Gallery"
+    production_ids:
+      - "bway-332660"
+    note: "Author: Kenneth Lonergan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "won"
+    recipient: "Elaine May"
+    recipient_type: "person"
+    person_id: "28908"
+    productions:
+      - "The Waverly Gallery"
+    production_ids:
+      - "bway-332660"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -236,7 +266,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -253,6 +283,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Waverly Gallery
@@ -360,7 +393,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Revival of a Play | The Waverly Gallery | nominated |
+| 2019 | Best Performance by an Actress in a Leading Role in a Play | Elaine May | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -377,7 +417,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -386,3 +426,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waverly Gallery](https://en.wikipedia.org/wiki/The_Waverly_Gallery) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

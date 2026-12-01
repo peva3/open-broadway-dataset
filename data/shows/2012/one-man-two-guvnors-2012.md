@@ -319,7 +319,112 @@ wikipedia:
   summary: "one man two guvnors is a play\n\nOne Man, Two Guvnors is a play by Richard Bean, an English adaptation of The Servant of Two Masters (Italian: Il servitore di due padroni), a 1743 commedia dell'arte-style comedy play by the Italian playwright, Carlo Goldoni. The play replaces the Italian period setting of the original with Brighton in 1963. The play opened at the National Theatre in 2011, toured in the UK, and then opened in the West End in November 2011, with a subsequent Broadway opening in April 2012. The second tour was launched six months later, playing the UK, Hong Kong, Australia, and New Zealand. The second UK production in London closed in March 2014, before a fourth tour of the UK began in May 2014."
   plot: "In 1963 Brighton, out-of-work skiffle player Francis Henshall becomes separately employed by two men – Roscoe Crabbe, a gangster, and Stanley Stubbers, an upper class twit. Francis tries to keep the two from meeting, in order to avoid each of them learning that Francis is also working for someone else. Complicating events, Roscoe is really Rachel Crabbe in disguise, Roscoe's twin sister. Roscoe had been killed by Rachel's boyfriend, who is none other than Stanley. Complicating it further still is local mobster Charlie the Duck, who has arranged his daughter Pauline's engagement to Roscoe despite her preference for over-the-top amateur actor Alan Dangle. Even further complications are prompted by several letters, a very heavy trunk, several unlucky audience volunteers, an extremely elderly waiter and Francis' pursuit of his two passions: Charlie's feminist bookkeeper Dolly and a full stomach."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-play-00"
+    award: "tony"
+    year: 2012
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "James Corden"
+    recipient_type: "person"
+    person_id: "51360"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-featured-role-play-02"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tom Edden"
+    recipient_type: "person"
+    person_id: "105373"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-costume-design-play-03"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-play-01"
+    award: "tony"
+    year: 2012
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-original-musical-score-02"
+    award: "tony"
+    year: 2012
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "One Man, Two Guvnors"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: "Music & Lyrics: Grant Olding"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-scenic-design-play-03"
+    award: "tony"
+    year: 2012
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-play-01"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -332,7 +437,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -349,6 +454,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # One Man, Two Guvnors
@@ -468,7 +576,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Play) | James Corden | won |
+| 2012 | Actor (Featured Role – Play) | Tom Edden | nominated |
+| 2012 | Costume Design (Play) | Mark Thompson | nominated |
+| 2012 | Director (Play) | Nicholas Hytner | nominated |
+| 2012 | Original Musical Score | One Man, Two Guvnors | nominated |
+| 2012 | Scenic Design (Play) | Mark Thompson | nominated |
+| 2012 | Sound Design (Play) | Paul Arditti | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -484,7 +604,7 @@ In 1963 Brighton, out-of-work skiffle player Francis Henshall becomes separately
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -493,3 +613,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Man, Two Guvnors](https://en.wikipedia.org/wiki/One_Man%2C_Two_Guvnors) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

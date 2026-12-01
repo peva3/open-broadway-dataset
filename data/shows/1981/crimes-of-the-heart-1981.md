@@ -159,7 +159,67 @@ wikipedia:
   summary: "Crimes of the Heart is a play by American playwright Beth Henley. It is set in Hazlehurst, Mississippi in the mid-20th century. The play won the 1981 Pulitzer Prize for Drama and was nominated for the Tony Award for Best Play. In 1986, the play was novelized and released as a book, written by Claudia Reilly."
   plot: "The tragicomedy relates the story of the three Magrath sisters, Meg, Babe, and Lenny, who reunite at Old Granddaddy's home in Hazlehurst, Mississippi, after Babe shoots her abusive husband. The sisters were raised in a dysfunctional family with a penchant for ugly predicaments. Each has endured her share of hardship and misery. Past resentments bubble to the surface as the sisters are forced to deal with assorted relatives and past relationships while coping with Babe's latest incident. Each sister is forced to face the consequences of the \"crimes of the heart\" she has committed."
   awards_text: "Awards\n1981 New York Drama Critics' Circle Award for Best American Play\n1981 Pulitzer Prize for Drama\n1982 Theatre World Award\nLizbeth MacKay\nPeter MacNicol\nNominations\n1982 Tony Award for Best Play\n1982 Tony Award, Best Featured Actress in a Play\nMia Dillon\nMary Beth Hurt\n1982 Tony Award, Best Direction of a Play (Melvin Bernhardt)\n1981 Drama Desk Award for Outstanding New Play\n1981 Drama Desk Award Outstanding Actress in a Play (Mary Beth Hurt)\n1981 Drama Desk Award Outstanding Director of a Play\n2002 Lucille Lortel Award, Outstanding Revival"
-awards: []
+awards:
+  - id: "tony-1982-actress-featured-role-play-02"
+    award: "tony"
+    year: 1982
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mia Dillon"
+    recipient_type: "person"
+    person_id: "78374"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actress-featured-role-play-03"
+    award: "tony"
+    year: 1982
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mary Beth Hurt"
+    recipient_type: "person"
+    person_id: "75596"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-director-play-01"
+    award: "tony"
+    year: 1982
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Melvin Bernhardt"
+    recipient_type: "person"
+    person_id: "78163"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-play-01"
+    award: "tony"
+    year: 1982
+    category: "Play"
+    result: "nominated"
+    recipient: "Crimes of the Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: "by Beth Henley. Produced by Warner Theater Productions, Inc., Claire Nichtern, Mary Lea Johnson, Martin Richards, and Francine Le Frak"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -174,7 +234,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -188,6 +248,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Crimes of the Heart
@@ -294,7 +357,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actress (Featured Role – Play) | Mia Dillon | nominated |
+| 1982 | Actress (Featured Role – Play) | Mary Beth Hurt | nominated |
+| 1982 | Director (Play) | Melvin Bernhardt | nominated |
+| 1982 | Play | Crimes of the Heart | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -311,7 +383,7 @@ The tragicomedy relates the story of the three Magrath sisters, Meg, Babe, and L
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -319,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crimes of the Heart](https://en.wikipedia.org/wiki/Crimes_of_the_Heart) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

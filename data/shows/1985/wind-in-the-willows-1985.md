@@ -288,7 +288,37 @@ wikipedia:
   summary: "Wind in the Willows is a musical based on the novel of the same name, with music by William P. Perry, lyrics by Roger McGough and Perry, and a book by Jane Iredale.\nThe musical premiered in August 1983, at the Folger Theatre in Washington, D.C.\nThe Broadway production opened at the Nederlander Theatre on December 19, 1985, and closed after only four performances. Directed by Tony Stevens and choreographed by Margery Beddow, the cast featured Nathan Lane as Toad, David Carroll as Rat, Vicki Lewis as Mole, and P. J. Benjamin as Chief Weasel.\nWind in the Willows was nominated for two Tony Awards: Best Book of a Musical and Best Original Score."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-book-musical-03"
+    award: "tony"
+    year: 1986
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Wind in the Willows"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wind in the Willows"
+    production_ids:
+      - "bway-2915"
+    note: "by Jane Iredale"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-original-musical-score-03"
+    award: "tony"
+    year: 1986
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Wind in the Willows"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wind in the Willows"
+    production_ids:
+      - "bway-2915"
+    note: "William Perry and Roger McGough"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -302,7 +332,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -319,6 +349,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Wind in the Willows
@@ -465,7 +498,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Book (Musical) | Wind in the Willows | nominated |
+| 1986 | Original Musical Score | Wind in the Willows | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -482,7 +522,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -491,3 +531,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wind in the Willows (1985 musical)](https://en.wikipedia.org/wiki/Wind_in_the_Willows_%281985_musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

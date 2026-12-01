@@ -155,7 +155,22 @@ wikipedia:
   summary: "The West Side Waltz is a play by Ernest Thompson.\nThe play focuses on Margaret Mary Elderdice, an aging, widowed pianist living in a dreary Upper West Side apartment, and her relationships with a prim, virginal violinist neighbor and the young companion who moves in for an extended stay. Thompson was prompted to write the piece when screenwriter George Seaton offered him a grant to write a new play following the success of his previous work, On Golden Pond.\nThe play originally was presented off-Broadway in 1978. After three previews, the Broadway production, directed by Noel William, opened on November 19, 1981, at the Ethel Barrymore Theatre. Despite the presence of screen legend Katharine Hepburn, supported by Dorothy Loudon, Regina Baff, and David Margulies, it ran for only 126 performances. Hepburn was nominated for a Tony Award for Best Actress in a Play, but lost to Zoe Caldwell (Medea). The production then went on tour, running at the Shubert Theatre (Boston) from April 13 to May 1, 1982.\nThompson wrote the teleplay for and directed a CBS production that originally aired on Thanksgiving night in 1995. The cast included Shirley MacLaine, Liza Minnelli, Kathy Bates, Jennifer …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-actress-play-01"
+    award: "tony"
+    year: 1982
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Katharine Hepburn"
+    recipient_type: "person"
+    person_id: "62164"
+    productions:
+      - "The West Side Waltz"
+    production_ids:
+      - "bway-323764"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -170,7 +185,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -184,6 +199,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The West Side Waltz
@@ -297,7 +315,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actress (Play) | Katharine Hepburn | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -314,7 +338,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -322,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The West Side Waltz](https://en.wikipedia.org/wiki/The_West_Side_Waltz) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

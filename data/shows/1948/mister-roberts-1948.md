@@ -290,7 +290,82 @@ wikipedia:
   summary: "Mister Roberts is a 1948 play based on the 1946 Thomas Heggen novel of the same name."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1948-actor-play-00"
+    award: "tony"
+    year: 1948
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Henry Fonda"
+    recipient_type: "person"
+    person_id: "46122"
+    productions:
+      - "Mister Roberts"
+    production_ids:
+      - "bway-322732"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "tony-1948-author-play-00"
+    award: "tony"
+    year: 1948
+    category: "Author (Play)"
+    result: "won"
+    recipient: "Thomas Heggen and Joshua Logan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Mister Roberts"
+    production_ids:
+      - "bway-322732"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "tony-1948-director-play-or-musical-00"
+    award: "tony"
+    year: 1948
+    category: "Director [Play or Musical]"
+    result: "won"
+    recipient: "Joshua Logan"
+    recipient_type: "person"
+    person_id: "60363"
+    productions:
+      - "Mister Roberts"
+    production_ids:
+      - "bway-322732"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "tony-1948-play-00"
+    award: "tony"
+    year: 1948
+    category: "Play"
+    result: "won"
+    recipient: "Mister Roberts"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mister Roberts"
+    production_ids:
+      - "bway-322732"
+    note: "by Thomas Heggen and Joshua Logan/based on the Thomas Heggen novel"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "tony-1948-producer-play-00"
+    award: "tony"
+    year: 1948
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Leland Hayward"
+    recipient_type: "person"
+    person_id: "65886"
+    productions:
+      - "Mister Roberts"
+    production_ids:
+      - "bway-322732"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -306,7 +381,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -320,6 +395,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mister Roberts
@@ -440,7 +518,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1948 | Actor (Play) | Henry Fonda | won |
+| 1948 | Author (Play) | Thomas Heggen and Joshua Logan | won |
+| 1948 | Director [Play or Musical] | Joshua Logan | won |
+| 1948 | Play | Mister Roberts | won |
+| 1948 | Producer (Play) | Leland Hayward | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -458,7 +546,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -466,3 +554,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mister Roberts (play)](https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

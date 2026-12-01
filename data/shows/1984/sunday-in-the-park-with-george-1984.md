@@ -390,7 +390,157 @@ wikipedia:
   summary: "Sunday in the Park with George is a 1984 musical with music and lyrics by Stephen Sondheim and book by James Lapine. It was inspired by the French pointillist painter Georges Seurat's painting A Sunday Afternoon on the Island of La Grande Jatte (painted 1884–1886). The plot revolves around George, a fictionalized version of Seurat, who immerses himself deeply in painting his masterpiece, and his great-grandson (also named George), a conflicted and cynical contemporary artist. The Broadway production opened in 1984.\nThe musical won the 1985 Pulitzer Prize for Drama, two Tony Awards for design (and a nomination for Best Musical), numerous Drama Desk Awards, the 1991 Olivier Award for Best Musical, and the 2007 Olivier Award for Outstanding Musical Production. It has enjoyed several major revivals, including the 2005–2006 UK production first presented at the Menier Chocolate Factory, its subsequent 2008 Broadway transfer, and a 2017 Broadway revival."
   plot: "In 1884, Georges Seurat, known as George in the musical, is sketching studies for his painting A Sunday Afternoon on the Island of La Grande Jatte. He announces to the audience, \"White, a blank page or canvas. The challenge: bring order to the whole, through design, composition, tension, balance, light and harmony.\" He conjures up the painting's setting, a small suburban park on an island, and retains some control of his surroundings as he draws them. His longtime mistress, Dot, models for him, despite her frustration at having to get up early on a Sunday (\"Sunday in the Park with George\").\nMore park regulars begin to arrive: a quarrelsome Old Lady and her Nurse discuss how Paris is changing to accommodate a tower for the International Exposition, but the Nurse is more interested in a German coachman, Franz. The quiet of the park is interrupted by a group of rude bathers. George freezes them with a gesture, making them the subjects of his first painting, Bathers at Asnières.\nThe setting abruptly changes to a gallery where the painting is on display. Jules (a more successful artist friend of George's) and his wife Yvonne think George's work has \"No Life\". Back on the island, Jules and Yvonne have a short discussion with George and depart. They take their coachman Franz with them, interrupting his rendezvous with the Nurse. Dot, who has grown tired of standing still in the early morning sunlight, leaves the park mollified after George promises to take her to the Follies. George approaches the Old Lady, revealed to be his mother, and asks to draw her, but she bluntly refuses.\nIn his studio, George works on his painting obsessively while Dot prepares for their date and fantasizes about being a Follies girl (\"Color and Light\"). When George briefly stops painting to clean his brushes, he and Dot reflect on how fascinated they are by each other. Dot is ready to leave, but George chooses to continue painting instead, greatly upsetting her.\nIn the park on a Sunday some time later, George sketches a disgruntled Boatman to the disapproval of an observing Jules. Dot enters on the arm of Louis, a baker. Two chatting shopgirls, both named Celeste, notice Dot with a new man (\"Gossip\"). When Jules and Yvonne's daughter Louise attempts to pet the Boatman's dog, he shouts at her, then lashes out at George and storms off. George and Dot have a strained conversation as she works on the grammar book she is using to teach herself how to read and write.\nAs Jules and Yvonne mock the unconventional nature of George's art, they discuss an initiative to have his work included in the next group show, which they both protest. George sketches two dogs while whimsically trying to imagine the world from their perspective, describing their relief to be free of their routines on Sunday (\"The Dog Song\").\nAs the day goes on, George quietly sketches denizens of the park (\"The Day Off\"): The two Celestes try to attract the attention of a pair of Soldiers, fighting over which will get the more handsome of the two; the Nurse hides from the Old Lady and attempts to attract Franz's attention; Franz and his wife Frieda argue with Louise and each other; a pair of wealthy American tourists pass by, hating everything about Paris but the pastries, and plan to return home with a baker in tow; Jules returns to further lecture George on his shortcomings as an artist, receiving in response an invitation to see his new painting; the Boatman reappears to rebuke the artists' condescending attitude.\nDot sees George, but he slips away before she can speak to him, and in retaliation, she describes her satisfying new life with Louis. She clearly misses and loves George, but Louis loves, respects and needs her in a way George cannot, and she has made her choice (\"Everybody Loves Louis\").\nAs the park empties for the evening, George returns. He misses Dot and laments that his art has alienated him from those important to him, but resigns himself to the likelihood that creative …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actor-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Dana Ivey"
+    recipient_type: "person"
+    person_id: "20792"
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-book-musical-02"
+    award: "tony"
+    year: 1984
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Sunday in the Park with George"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: "by James Lapine"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-costume-designer-03"
+    award: "tony"
+    year: 1984
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Patricia Zipprodt and Ann Hould-Ward"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-director-musical-01"
+    award: "tony"
+    year: 1984
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-lighting-designer-00"
+    award: "tony"
+    year: 1984
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Richard Nelson"
+    recipient_type: "person"
+    person_id: "93005"
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-musical-02"
+    award: "tony"
+    year: 1984
+    category: "Musical"
+    result: "nominated"
+    recipient: "Sunday in the Park with George"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: "Produced by the Shubert Organization and Emanuel Azenberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-original-musical-score-03"
+    award: "tony"
+    year: 1984
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Sunday in the Park with George"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-scenic-designer-00"
+    award: "tony"
+    year: 1984
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Tony Straiges"
+    recipient_type: "person"
+    person_id: "105972"
+    productions:
+      - "Sunday in the Park with George"
+    production_ids:
+      - "bway-7373"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -402,7 +552,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -419,6 +569,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sunday in the Park with George
@@ -568,7 +721,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Musical) | Mandy Patinkin | nominated |
+| 1984 | Actress (Musical) | Bernadette Peters | nominated |
+| 1984 | Actress (Featured Role – Musical) | Dana Ivey | nominated |
+| 1984 | Book (Musical) | Sunday in the Park with George | nominated |
+| 1984 | Costume Designer | Patricia Zipprodt and Ann Hould-Ward | nominated |
+| 1984 | Director (Musical) | James Lapine | nominated |
+| 1984 | Lighting Designer | Richard Nelson | won |
+| 1984 | Musical | Sunday in the Park with George | nominated |
+| 1984 | Original Musical Score | Sunday in the Park with George | nominated |
+| 1984 | Scenic Designer | Tony Straiges | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -591,7 +759,7 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -600,3 +768,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

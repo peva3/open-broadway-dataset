@@ -283,7 +283,37 @@ wikipedia:
   summary: "The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, \"Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes.\"  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens."
   plot: "The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.\nHer brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.\nHorace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be \"one who eats the earth,\" and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone."
   awards_text: "Tallulah Bankhead won Variety magazine's citation as best actress of the 1938–39 Broadway season."
-awards: []
+awards:
+  - id: "tony-1997-actor-featured-role-play-02"
+    award: "tony"
+    year: 1997
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-scenic-designer-01"
+    award: "tony"
+    year: 1997
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -296,7 +326,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -313,6 +343,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Little Foxes
@@ -443,7 +476,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actor (Featured Role – Play) | Brian Murray | nominated |
+| 1997 | Scenic Designer | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -461,7 +501,7 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -470,3 +510,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

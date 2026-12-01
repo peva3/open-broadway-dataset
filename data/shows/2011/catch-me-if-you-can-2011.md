@@ -544,7 +544,67 @@ wikipedia:
   summary: "Catch Me If You Can is a musical drama with a libretto by Terrence McNally and a theatrical score by Marc Shaiman and Scott Wittman. It follows the story of a con artist named Frank Abagnale. A majority of the plot is borrowed from the 2002 film of the same name, which in turn was based on the 1980 autobiography of the same name by Abagnale and Stan Redding.\nAfter a tryout musical performance in Seattle in 2009, Catch Me If You Can opened at Broadway's Neil Simon Theatre in April 2011. The production received four Tony Awards nominations, including one for Best Musical, winning Best Actor in a Musical for Norbert Leo Butz."
   plot: "In the 1960s, Frank Abagnale Jr., a young con man, is cornered at the Miami International Airport by FBI Agent Carl Hanratty and his team. Hanratty asserts that there's no use in running, as his men are trained to shoot. Before his arrest, Frank pleads with Hanratty to allow him to inform the people in the airport why they're beating at him, though Hanratty only wants to know how he passed the bar exam in New Orleans to pose as a lawyer. Frank promises to tell him all his secrets if they allow him to tell his story (\"Live in Living Color\"). A reluctant Hanratty agrees.\nIn a home in New Rochelle, New York, Frank lives with his parents Frank Abagnale Sr. and Paula Abagnale. His parents met in Montrichard, France, during World War II. Paula was performing at a diner and noticed Frank Sr. among the soldiers in the audience (\"The Pinstripes Are All That They See\"), marrying him soon after. Due to money shortages, Frank is unable to attend private school, nonetheless wearing his school jacket to public school. He is taunted there as looking like a substitute teacher, which gives Frank an idea; a few days later, the principal informs his parents that Frank has been teaching French class at the school while their teacher is absent.\nOne day, Frank walks home from school to find his mother dancing with one of Frank Sr.'s friends. She pleads with him not to tell Frank Sr., but a distraught Frank is soon in court, with Paula and Frank Sr. fighting over custody of him. Frank decides to run away (\"Someone Else's Skin\"). He soon learns to create fake checks, cashing them at banks across the country and successfully conning millions of dollars.\nWhile entering a New York City hotel, Frank notices several attractive women, all of them stewardesses; he decides to become a pilot. After creating a fake ID card, he finds a co-pilot job at Pan American World Airways. The workers express the joys of a life in the skies (\"Jet Set\"). Hanratty finds several fake checks on his desk in Washington, D. C. He and Agents Branton, Dollar, and Cod are assigned to track down the writer of these fake checks (\"Live in Living Color [Reprise]\"). Hanratty gives a word of wisdom to whoever wrote the checks: \"Don't Break the Rules.\"\nFrank enjoys his pilot job, remembering how his dad always said that \"women love a man in uniform,\" as \"The Pinstripes Are All That They See.\" Feeling homesick, he visits Frank Sr., upset to find out that he had to close his store to save money. Frank offers him several checks to improve his financial situation, but Frank Sr. declines, believing that Frank should be happy with his success and not worry about him (\"Butter Outta Cream\"). Meanwhile, Hanratty sorts through leftover items from the hotel Frank had just stayed at, looking for (\"The Man Inside the Clues.\") Hanratty tracks Frank to a hotel room in Los Angeles, but Frank escapes after tricking Hanratty into believing that Frank is a Secret Service agent named Barry Allen.\nFrank attends a holiday party for the airport staff (\"Christmas Is My Favorite Time of Year\") but ultimately feels lonely, calling Hanratty on a pay phone for comfort. Hanratty, realizing the culprit is just a kid, reveals that he, too, has no one to spend Christmas with (\"My Favorite Time of Year\").\n\nFrank comes across another staff party, this time for a hospital. When asked what his job is by one of the doctors, Frank lies that he is a pediatrician at the Death Valley Children's Hospital, working with \"snot-nosed kids\" and calling himself \"Dr. Connors.\" Feeling sorry for him, the doctor finds him a job at the Atlanta General Hospital, surrounded by nurses who are ready to take the (\"Doctor's Orders\").\nHanratty is still searching for Frank, going through missing person reports (\"Live in Living Color (reprise)\"). He eventually finds the house of Paula and her new husband, questioning her on the whereabouts of Frank. She tells him not to worry, as does Frank Sr.  Both plead with Frank: (\"Don't Be a Stranger\"). …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "Catch Me If You Can"
+    production_ids:
+      - "bway-324661"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Musical"
+    result: "nominated"
+    recipient: "Catch Me If You Can"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Catch Me If You Can"
+    production_ids:
+      - "bway-324661"
+    note: "Producers: Margo Lion, Hal Luftig, Stacey Mindich, Yasuhiro Kawana, Scott & Brian Zeilinger, The Rialto Group, The Araca Group, Michael Watt, Barbara & Buddy Freitag, Jay & Cindy Gutterman/Pittsburgh CLO, Elizabeth Williams, Johnny Roscoe Productions/Van Dean, Fakston Productions/Solshay Productions, Patty Baker/Richard Winkler, Nederlander Presentations, Inc., Warren Trepp, Remmel T. Dickinson,…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-orchestrations-03"
+    award: "tony"
+    year: 2011
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Marc Shaiman & Larry Blank"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Catch Me If You Can"
+    production_ids:
+      - "bway-324661"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Steve Canyon Kennedy"
+    recipient_type: "person"
+    person_id: "101493"
+    productions:
+      - "Catch Me If You Can"
+    production_ids:
+      - "bway-324661"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -555,7 +615,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -572,6 +632,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Catch Me If You Can
@@ -744,7 +807,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Musical) | Norbert Leo Butz | won |
+| 2011 | Musical | Catch Me If You Can | nominated |
+| 2011 | Orchestrations | Marc Shaiman & Larry Blank | nominated |
+| 2011 | Sound Design (Musical) | Steve Canyon Kennedy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -766,7 +838,7 @@ Hanratty is still searching for Frank, going through missing person reports ("Li
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -775,3 +847,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Catch Me If You Can (musical)](https://en.wikipedia.org/wiki/Catch_Me_If_You_Can_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

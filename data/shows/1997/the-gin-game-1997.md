@@ -229,7 +229,52 @@ wikipedia:
   summary: "The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at American Theater Arts in Hollywood in September 1976, directed by Kip Niven. It was Coburn's first play, and the theater's first production. The play won the 1978 Pulitzer Prize for Drama."
   plot: "Weller Martin and Fonsia Dorsey, two elderly residents at a nursing home for senior citizens, strike up an acquaintance. Neither seems to have any other friends, and they start to enjoy each other's company. Weller offers to teach Fonsia how to play gin rummy, and they begin playing a series of games that Fonsia always wins. Weller's inability to win a single hand becomes increasingly frustrating to him, while Fonsia becomes increasingly confident.\nWhile playing their games of gin, they engage in lengthy conversations about their families and their lives in the outside world. Gradually, each conversation becomes a battle, much like the ongoing gin games, as each player tries to expose the other's weaknesses, to belittle the other's life, and to humiliate the other thoroughly."
   awards_text: "The Gin Game won the Pulitzer Prize for Drama for 1978. The Pulitzer jury, in awarding the prize, said: \"The one new play...of sufficient originality, invention and staying power was 'The Gin Game'\".\n\nAwards\n1978 Pulitzer Prize for Drama\n1978 Tony Award, Best Actress in a Play (Jessica Tandy)\nNominations\n1978 Drama Desk Award Outstanding New Play\n1978 Tony Award for Best Play\n1978 Tony Award, Actor in a Play (Hume Cronyn)\n1978 Tony Award for Best Direction of a Play\n1997 Drama Desk Award Outstanding Revival of a Play\n1997 Tony Award for Best Revival of a Play\n1997 Tony Award, Actress in a Play (Julie Harris)\n1997 Tony Award, Direction of a Play"
-awards: []
+awards:
+  - id: "tony-1997-actress-play-01"
+    award: "tony"
+    year: 1997
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-director-play-03"
+    award: "tony"
+    year: 1997
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Charles Nelson Reilly"
+    recipient_type: "person"
+    person_id: "16781"
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-revival-play-03"
+    award: "tony"
+    year: 1997
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Gin Game"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: "Produced by National Actors Theatre, Tony Randall"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -242,7 +287,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -259,6 +304,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Gin Game
@@ -370,7 +418,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actress (Play) | Julie Harris | nominated |
+| 1997 | Director (Play) | Charles Nelson Reilly | nominated |
+| 1997 | Revival (Play) | The Gin Game | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -387,7 +443,7 @@ While playing their games of gin, they engage in lengthy conversations about the
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -396,3 +452,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

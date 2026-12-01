@@ -200,7 +200,37 @@ wikipedia:
   summary: "Three Days of Rain is a play by Richard Greenberg that was commissioned and produced by South Coast Repertory in 1997. The title comes from a line from W. S. Merwin's poem, \"For the Anniversary of My Death\" (1967). The play has often been called Stoppardian but Greenberg says he wasn't aware of Stoppard's work before he wrote the play and instead claims 1967 BBC series The Forsyte Saga was a much greater influence. Three Days of Rain was nominated for the 1998 Pulitzer Prize for Drama."
   plot: "Walker and his sister Nan met in an unoccupied studio in lower Manhattan in 1995. Walker, who had disappeared the day after his father's funeral, now months later is living in this apartment where his father, Ned Janeway and business partner, Theo Wexler, once lived and worked designing the famous \"Janeway House\". Walker has found their father's journal and attempts to use it to understand the relationship between Ned and Theo.  Nan and Walker's childhood friend Pip (Theo's son) meets with them after the reading of Ned's Will, where the three have learned that Janeway House was left to Pip rather than Ned's children. Walker is furious and accuses Pip of \"working on\" Ned to bequeath him the house. Pip denies this and protests that he does not understand why the house was not left to Nan and Walker as next of kin. Pip reveals that he doesn't even like the house, which prompts another tirade in Walker. Fed up with Walker's ranting, Pip fights back at Walker verbally.  Pip accuses Walker of secretly being in love with him for 18 years and reveals that he (Pip) and Nan were secretly sleeping with one another (behind Walker's back) when they were young. Walker runs off into the night. Pip says he may have gone too far and agrees with Nan to sell Walker the house. Nan tries to find Walker to tell him.  Distraught when unable to find him, Nan decides to stay at the studio until he returns. After Walker returns, Nan apologizes and the two of them continue to parse Ned's concise and mysterious journal which opens with the entry: \"1960, April 3–5. Three days of rain\". Walker believes he's found a confession from Ned, hidden within the pages of the book, to the effect that Ned took credit for Theo's work on the house after Theo's death in 1966. Nan does not accept this interpretation but acquiesces to calm her brother. She tells Walker that Pip would sell him the house, but Walker's new-found \"revelation\" changes his mind about wanting it.  Walker burns the diary, much to Nan's chagrin.\n\nAct two is set in April 1960, when Janeway House was designed. The same three actors portray members of the previous generation in the same apartment: the actor portraying Walker plays Ned; the actor portraying Pip plays Theo; and the actor portraying Nan plays Lina, Nan and Walker's mother. The assumptions their children made in the first half are shown to be wildly inaccurate. Rather than a callous, silent patriarch, Ned is a shy stutterer, who, while an immensely talented architect, has trouble making eye contact or holding a conversation with anyone. Theo is revealed to be charismatic, more concerned with fame and the idea of art, than the creation of any original art itself. Lina, a bohemian southern belle, is dating Theo and their arguments are loud enough for the entire neighborhood to hear. Theo and Ned attempt to design a house commissioned by Ned's parents, but Ned recognizes Theo's design as plagiarizing an existing house. Ned and Theo fight, and Theo leaves for a few days to try to work in solitude.\nA few days later, Ned runs into Lina during a rainstorm, and they return to the apartment to escape the downpour. Ned invites Lina to stay for dinner, which leads each to reveal issues plaguing them. Lina resolves to leave before succumbing to Ned's unintentional shy sweetness, only to overhear Ned practicing telling Lina that he secretly loves her. Lina confronts Ned, and they spend three days in bed. Theo returns earlier than expected from his work retreat, finding Ned and Lina together in the apartment. He is embarrassed and leaves, with Ned trailing him. Ned attempts to apologize, but learns Theo is upset not about Lina but about failing to return with an original design.  Lina persuades Ned that Theo will be okay, and that Ned should apply his emotions to draw the house she knows he imagines. He sits down to draw, suggesting that it was he who designed Janeway House and not Theo, as Walker had concluded."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-lighting-design-play-02"
+    award: "tony"
+    year: 2006
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Three Days of Rain"
+    production_ids:
+      - "bway-11429"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-play-02"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Three Days of Rain"
+    production_ids:
+      - "bway-11429"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -213,7 +243,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -230,6 +260,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Three Days of Rain
@@ -346,7 +379,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Lighting Design (Play) | Paul Gallo | nominated |
+| 2006 | Scenic Design (Play) | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -365,7 +405,7 @@ A few days later, Ned runs into Lina during a rainstorm, and they return to the 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -374,3 +414,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Days of Rain](https://en.wikipedia.org/wiki/Three_Days_of_Rain) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

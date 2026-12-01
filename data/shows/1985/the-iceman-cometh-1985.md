@@ -270,7 +270,67 @@ wikipedia:
   summary: "The Iceman Cometh is a play written by American playwright Eugene O'Neill in 1939. First published in 1946, the play premiered on Broadway at the Martin Beck Theatre on October 9, 1946, directed by Eddie Dowling, where it ran for 136 performances before closing on March 15, 1947. It has subsequently been adapted for the screen multiple times. The work tells the story of a number of alcoholic dead-enders who live together in a flop house above a saloon and what happens to them when the most outwardly \"successful\" of them embraces sobriety.\nNew York Times theater critic Brooks Atkinson, at the beginning of the telecast of Sidney Lumet's 1960 television adaptation of The Iceman Cometh, called it \"a harsh and ruthless drama.... It is one of America's greatest plays\" 14 years after it opened to mixed reviews on Broadway. Many years later, the 1999 Broadway revival, based on a 1998 London production starring Kevin Spacey as Hickey, was staged at the Brooks Atkinson Theatre.\nDuring a press conference before the 1946 opening of the stage play, O'Neill said that he believed the secret to happiness was contained within one sentence, quoted from Mark 8:36: \"What shall it profit a man if he …"
   plot: "The Iceman Cometh is set in New York in 1912 in Harry Hope's downmarket Greenwich Village saloon and rooming house. The patrons, twelve men and three prostitutes, are dead-end alcoholics who spend every possible moment seeking oblivion in one another's company and trying to con or wheedle free drinks from Harry and the bartenders. They drift purposelessly from day to day, coming fully alive only during the semi-annual visits of salesman Theodore \"Hickey\" Hickman. When Hickey finishes a tour of his business territory, which is apparently a wide expanse of the East Coast, he typically turns up at the saloon and starts the party. As the play opens, the regulars are expecting Hickey to arrive in time for Harry's birthday party. The first act introduces the various characters as they bicker among themselves, showing how drunk and delusional they are, all the while awaiting Hickey.\nJoe Mott insists that he will soon re-open his gambling casino. The English Cecil \"The Captain\" Lewis and South African Boer Piet \"The General\" Wetjoen, who fought each other during the Boer War, are now good friends, and both insist that they'll soon return to their nations of origin. Harry Hope has not left the bar since his wife Bess's death 20 years ago. He promises that he'll walk around the neighborhood on his birthday, which is the next day. Pat McGloin says he hopes to be reinstated into the police force, but is waiting for the right moment. Ed Mosher prides himself on his ability to give incorrect change, but he kept too much of his illegitimate profits to himself and was fired from the circus; he says he will get his job back someday. Hugo Kalmar, a former anarchist,  is drunk and passed out for most of the play; when he is conscious, he pesters the other patrons to buy him a drink. Chuck Morello says that he will marry Cora tomorrow.  Larry Slade is a former syndicalist-anarchist who looks pityingly on the rest. Don Parritt is the son of a former anarchist who shows up early in the play to talk about his mother (Larry's ex-girlfriend) to Larry; specifically her arrest due to her involvement in the anarchist movement.\nWhen Hickey finally arrives, his changed behavior throws the characters into turmoil. With as much charisma as ever, he insists that he sees life clearly now as never before because he no longer drinks. Hickey wants the characters to cast away their delusions and accept that their heavy drinking and inaction mean that their hopes will never be fulfilled. He takes on this task with a near-maniacal fervor. How he goes about his mission, how the other characters respond, and their efforts to find out what has wrought this change in him, take over four hours to resolve. During and after Harry's birthday party, most seem to have been affected by Hickey's ramblings. Larry who says he's done with active participation in life and is content to be a spectator \"in the grandstand\" pretends to be unaffected, but when Don reveals he was the informant responsible for the arrest of his own mother (Larry's former girlfriend), Larry angrily insists he doesn't want to hear it. Willie the former lawyer proposes that he'll represent McGloin in his appeal to get his old police job back as a way to brush up his own lawyering skills before he tries to get back his old job with the district attorney, and Rocky admits he is a pimp, not a bartender.\nMost of the men Hickey talked with do go out into the world—dressed up, hopeful of turning their lives around—but they fail to make any progress. Eventually, they return and are jolted by a sudden revelation. Hickey, who had earlier told the other characters first that his wife had died and then that she was shot and then that she was murdered, admits that he is the one who killed her. The police arrive, called by Hickey himself, to arrest Hickey. Hickey tries to explain his murder of the woman he loved so deeply in a long dramatic monologue, saying that he did it out of love for her. He relates that his father …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-director-play-02"
+    award: "tony"
+    year: 1986
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "José Quintero"
+    recipient_type: "person"
+    person_id: "60421"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-lighting-designer-03"
+    award: "tony"
+    year: 1986
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Thomas R. Skelton"
+    recipient_type: "person"
+    person_id: "104719"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-revival-02"
+    award: "tony"
+    year: 1986
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Iceman Cometh"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: "Produced by Lewis Allen, James M. Nederlander, Stephen Graham and Ben Edwards"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-scenic-designer-01"
+    award: "tony"
+    year: 1986
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -283,7 +343,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -300,6 +360,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Iceman Cometh
@@ -431,7 +494,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Director (Play) | José Quintero | nominated |
+| 1986 | Lighting Designer | Thomas R. Skelton | nominated |
+| 1986 | Revival | The Iceman Cometh | nominated |
+| 1986 | Scenic Designer | Ben Edwards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -450,7 +522,7 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -459,3 +531,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

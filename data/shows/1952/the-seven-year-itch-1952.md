@@ -151,7 +151,22 @@ wikipedia:
   summary: "The Seven Year Itch is a 1952 three-act play written by George Axelrod. The original Broadway production starred Tom Ewell and Vanessa Brown.\nThe titular phrase, which refers to declining interest in a monogamous relationship after seven years of marriage, has been used by psychologists.\nThe play was filmed in 1955 as The Seven Year Itch, directed and co-written by Billy Wilder and starring Marilyn Monroe and Ewell, reprising his Broadway role."
   plot: "An American husband, married for seven years, fantasises about his adventurous past, and future, particularly with \"the girl\" who moves into his building."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1953-actor-play-00"
+    award: "tony"
+    year: 1953
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Tom Ewell"
+    recipient_type: "person"
+    person_id: "105380"
+    productions:
+      - "The Seven Year Itch"
+    production_ids:
+      - "bway-321174"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -166,7 +181,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -180,6 +195,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Seven Year Itch
@@ -281,7 +299,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1953 | Actor (Play) | Tom Ewell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -298,7 +322,7 @@ An American husband, married for seven years, fantasises about his adventurous p
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -306,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seven Year Itch (play)](https://en.wikipedia.org/wiki/The_Seven_Year_Itch_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -311,7 +311,52 @@ wikipedia:
   summary: "La Plume de Ma Tante is a 1955 musical comedy, written, devised, and directed by Robert Dhéry, with music by Gérard Calvi, and English lyrics by Ross Parker. The play consisted of a number of short sketches in English, French, and pantomime, satirizing French society. \nIt first opened in 1955 at the Garrick Theatre, London, and closed after a run of two and a half years. It then transferred to the USA.\nOn Broadway, it was nominated for the Tony Award for Best Musical, and in three other categories, winning the 1959 Special Tony Award. Pierre Olaf was one of the show's leading actors.\nIt opened on Broadway at the Royale Theater on November 11, 1958 and closed on December 17, 1960 after a total of 835 performances.  Subsequently, the show toured to Las Vegas, Los Angeles and San Francisco during 1961."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1959-conductor-and-musical-director-03"
+    award: "tony"
+    year: 1959
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Gershon Kingsley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-director-play-or-musical-02"
+    award: "tony"
+    year: 1959
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Robert Dhery"
+    recipient_type: "person"
+    person_id: "93983"
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-musical-02"
+    award: "tony"
+    year: 1959
+    category: "Musical"
+    result: "nominated"
+    recipient: "La Plume de Ma Tante"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: "Written, devised, and directed by Robert Dhery, music by Gerard Calvi, English lyrics by Ross Parker. David Merrick and Joseph Kipness, present the Jack Hylton Production"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -326,7 +371,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -340,6 +385,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # La Plume de Ma Tante
@@ -472,7 +520,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Conductor and Musical Director | Gershon Kingsley | nominated |
+| 1959 | Director [Play or Musical] | Robert Dhery | nominated |
+| 1959 | Musical | La Plume de Ma Tante | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -489,7 +545,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -497,3 +553,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Plume de Ma Tante](https://en.wikipedia.org/wiki/La_Plume_de_Ma_Tante) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

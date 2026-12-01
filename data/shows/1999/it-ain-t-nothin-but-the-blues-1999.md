@@ -367,7 +367,67 @@ wikipedia:
   summary: "It Ain't Nothin' But the Blues is a musical written by Charles Bevel, Lita Gaithers, Randal Myler, Ron Taylor, and Dan Wheetman. It was originally produced at The Denver Center for the Performing Arts and later presented by the Crossroads Theatre, in association with San Diego Repertory Theatre and Alabama Shakespeare Festival in New York City at the New Victory Theatre, Lincoln Center, and Broadway's Ambassador Theatre, where it garnered five Tony Award nominations, including Best Musical.\nThe musical traces the history of \"blues\" music with more than three dozen songs. Ron Taylor acted as singing narrator. It was directed by Randal Myler with movement by Donald McKayle.\nIt Ain't Nothin' But the Blues started as a Denver Center Theater Company school touring show in circa 1994. The Denver Center production played at the Arena Stage (Washington, D.C.), in November 1996. It subsequently opened in New York City at the New Victory Theater in March 1999 for a limited run, and then transferred to Broadway. It opened at the Vivian Beaumont Theater on April 26, 1999, transferred to the Ambassador Theatre on 9/7/1999, and ran until January 9, 2000, with 284 performances. It was nominated …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1999
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ron Taylor"
+    recipient_type: "person"
+    person_id: "95698"
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gretha Boston"
+    recipient_type: "person"
+    person_id: "42098"
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-book-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Charles Bevel, Lita Gaithers, Randal Myler, Ron Taylor and Dan Wheetman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-musical-02"
+    award: "tony"
+    year: 1999
+    category: "Musical"
+    result: "nominated"
+    recipient: "It Ain't Nothin' But the Blues."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Ain't Nothin' But the Blues."
+    production_ids:
+      - "bway-5258"
+    note: "Produced by Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Anita Waxman, Elizabeth Williams, CTM Productions, Anne Squadron, Lincoln Center Theater, Crossroads Theatre Company, San Diego Repertory Theatre, Alabama Shakespeare Festival"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -380,7 +440,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -397,6 +457,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # It Ain't Nothin' But the Blues
@@ -526,7 +589,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actor (Featured Role – Musical) | Ron Taylor | nominated |
+| 1999 | Actress (Featured Role – Musical) | Gretha Boston | nominated |
+| 1999 | Book (Musical) | Charles Bevel, Lita Gaithers, Randal Myler, Ron Taylor and Dan Wheetman | nominated |
+| 1999 | Musical | It Ain't Nothin' But the Blues. | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -542,7 +614,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -551,3 +623,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Ain't Nothin' but the Blues](https://en.wikipedia.org/wiki/It_Ain%27t_Nothin%27_but_the_Blues) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

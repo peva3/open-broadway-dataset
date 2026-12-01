@@ -352,7 +352,22 @@ wikipedia:
   summary: "Bring Back Birdie is a 1981 musical with music by Charles Strouse, lyrics by Lee Adams, and a book by Michael Stewart. It is a sequel to the 1960 musical Bye Bye Birdie, which was written by the same team.\nTaking place twenty years after Bye Bye Birdie, it focuses on a scheme for rock 'n' roller Conrad Birdie, who had disappeared after being discharged from the U. S. Army, to make a comeback on a Grammy Awards broadcast."
   plot: "A story teller begins: \"Once upon a time, so long ago that New York City hadn't even been bankrupt once, there lived a young man in the music business named Albert Peterson, who loved his secretary, Rose. His only client, a rock-n-roll idol known as Conrad Birdie, was being drafted into the army, and Rose wanted Albert to give up the music business, marry her, and become...an English teacher! Alas, Albert's mother--a frail and gentle old lady with many of the same endearing qualities as Snow White's stepmother--opposed the match. But love triumphed, Conrad vanished, the mother was banished, Albert married his Rose and became an English teacher and they all lived happily ever after. (Ominous chord.) Till now.\"\nAlbert and Rose are burglarizing their old office, looking for the contract that will put them on the trail of Conrad Birdie. Birdie disappeared 18 years ago, and Albert has been offered $20,000 if he can get him to perform on a TV Grammy Award special, along with other giant recording stars of yesterday. Albert is eager to return to the music business, but Rose is unhappy about it (\"Twenty Happy Years\"). Albert is almost convinced to give up. Then Mtobe, the fly-by-night detective appears, and to Rose's disgust finds the old contract. Albert notes that Birdie is at the El Coyote Club, Bent River Junction, Arizona, and tells Rosie that they will head for Arizona immediately.\nIn Forest Hills, Jenny, the Petersons' 16-year-old daughter, has her own plan for leaving home (\"Movin' Out\" and \"Half of a Couple\".) Albert Jr., 14, is a budding guitarist. Rose is in the kitchen, contentedly doing her housewifely chores laden with boxes of \"Cheer,\" \"Joy,\" and \"Yes\" (\"I Like What I Do\").\nRose reluctantly agrees to help Albert find Conrad, but for ten days, and tells the children that they will stay in New Jersey while they are away.\nIn the bus terminal Albert has arranged \"a spontaneous demonstration by the youth of America demanding the return of Conrad Birdie.\" Mtobe, who will do anything for a fee, appears to sing \"Bring Back Birdie\", the song Albert has written for the occasion. Rose and Albert board their bus to Tucson, believing that Jenny and Albert Jr. are on their bus to Cousin Alice's. Instead, Jenny, angry that her mother has vetoed her plan to live with her boyfriend, is intrigued by a saffron-robed lady, who says, \"Come march with the Reverend Sun, sister, and find fulfillment.\" Jenny does. And her brother joins a punk rock band and takes off to fulfill his destiny.\nIn the black desert rear Bent River Junction, Arizona, while Rose struggles with their luggage, Albert assures her (\"Baby, You Can Count on Me\").\nThey find the El Coyote Club, a noisy Western saloon, site of Conrad's last gig, and the bartender turns out to be Mae Peterson, Albert's long-lost mother, who, true to form, insults Rose at every opportunity. Mae seems to know something about Conrad's whereabouts, so Albert leaves with her to consult \"her files.\" Rose has a drink with the resident cowboys and explains why she puts up with Albert in \"A Man Worth Fightin' For\". After Rose does a rousing dance with the boys, Albert returns to report that Mayor C. B. Townsend might be able to help in the search.\nThe Mayor, a dignified, paunchy Western politician can't recall Mr. Birdie. He is sorry to cut the interview short, but he must meet with the Citizen's Committee to draft him for the Senate. As Albert and Rose turn to leave, the Mayor burps. Albert rushes back into the office. It is revealed that Conrad is the Mayor as he sings \"You Can Never Go Back\".\nAlbert manages to convince Conrad to try a comeback. They book him to appear at a rock concert the following night at University Stadium, and manage to cram the corpulent Conrad into the old gold suit and shove him on-stage, where he begins one of his old numbers. But the 1981 kids boo him off the stage - they've come to hear the new punk rock group Filth and don't want a 1962 retread like Birdie. Conrad, hurt, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-actress-musical-02"
+    award: "tony"
+    year: 1981
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Bring Back Birdie"
+    production_ids:
+      - "bway-3711"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -367,7 +382,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -381,6 +396,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bring Back Birdie
@@ -523,7 +541,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actress (Musical) | Chita Rivera | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -548,7 +572,7 @@ Albert manages to convince Conrad to try a comeback. They book him to appear at 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -556,3 +580,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring Back Birdie](https://en.wikipedia.org/wiki/Bring_Back_Birdie) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

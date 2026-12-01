@@ -690,7 +690,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-play-04"
+    award: "tony"
+    year: 2025
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Oh, Mary!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oh, Mary!"
+    production_ids:
+      - "pb-ohmary-2024-06-30"
+    note: "Author: Cole Escola"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actor-in-a-leading-role-in-a-play-00"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "won"
+    recipient: "Cole Escola"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Oh, Mary!"
+    production_ids:
+      - "pb-ohmary-2024-06-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actor-in-a-featured-role-in-a-play-04"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Conrad Ricamora"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Oh, Mary!"
+    production_ids:
+      - "pb-ohmary-2024-06-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-costume-design-of-a-play-03"
+    award: "tony"
+    year: 2025
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Holly Pierson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Oh, Mary!"
+    production_ids:
+      - "pb-ohmary-2024-06-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-direction-of-a-play-00"
+    award: "tony"
+    year: 2025
+    category: "Best Direction of a Play"
+    result: "won"
+    recipient: "Sam Pinkleton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Oh, Mary!"
+    production_ids:
+      - "pb-ohmary-2024-06-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -713,7 +788,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
@@ -725,6 +800,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Oh, Mary!
@@ -806,7 +884,17 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Play | Oh, Mary! | nominated |
+| 2025 | Best Performance by an Actor in a Leading Role in a Play | Cole Escola | won |
+| 2025 | Best Performance by an Actor in a Featured Role in a Play | Conrad Ricamora | nominated |
+| 2025 | Best Costume Design of a Play | Holly Pierson | nominated |
+| 2025 | Best Direction of a Play | Sam Pinkleton | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -827,7 +915,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
@@ -837,3 +925,4 @@ Flags: `non-new-york-venue`, `no-cast`, `no-credits`, `no-understudies`, `no-wik
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -453,7 +453,22 @@ wikipedia:
   summary: "Love Life is a musical written by Kurt Weill (music) and Alan Jay Lerner (book and lyrics). \nThe musical opened at the 46th Street Theatre on Broadway (now the Richard Rodgers) on October 7, 1948, and closed on May 14, 1949, after having played 252 performances. The original production starred Ray Middleton and Nanette Fabray, was directed by Elia Kazan, and choreographed by Michael Kidd. Fabray won the Tony Award for Best Leading Actress in a Musical for her performance."
   plot: "The show told the story of a married couple, Sam and Susan Cooper, who never age as they progress from 1791 to 1948, encountering difficulties in their marriage (and thus the very fabric of marriage) as they struggle to cope with changing social mores. One of the earliest examples of the concept musical, the action of Love Life was interspersed with vaudeville-style numbers that commented on the story, in a way very similar to Cabaret (which opened in 1966)."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1949-actress-musical-00"
+    award: "tony"
+    year: 1949
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Nanette Fabray"
+    recipient_type: "person"
+    person_id: "83635"
+    productions:
+      - "Love Life"
+    production_ids:
+      - "bway-5738"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -468,7 +483,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -482,6 +497,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Love Life
@@ -622,7 +640,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Actress (Musical) | Nanette Fabray | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -639,7 +663,7 @@ The show told the story of a married couple, Sam and Susan Cooper, who never age
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -647,3 +671,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love Life (musical)](https://en.wikipedia.org/wiki/Love_Life_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

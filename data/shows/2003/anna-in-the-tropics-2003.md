@@ -259,7 +259,37 @@ wikipedia:
   summary: "Anna in the Tropics is a play by Nilo Cruz. It won the 2003 Pulitzer Prize for Drama."
   plot: "The play is set in Ybor City, a section of Tampa and the center of the cigar industry. When Cuban immigrants brought the cigar-making industry to Florida in the 20th century, they carried with them another tradition. As the workers toiled away in the factory hand rolling each cigar, the lector, historically well-dressed and well-spoken, would read to them. It was the lector who informed, organized and entertained the workers until the 1930s, when the rollers and the readers were replaced by mechanization.\nIn the play, the lector reads Anna Karenina, sparking the characters' lives and relationships to spin out of control."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actress-featured-role-play-04"
+    award: "tony"
+    year: 2004
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Daphne Rubin-Vega"
+    recipient_type: "person"
+    person_id: "21244"
+    productions:
+      - "Anna in the Tropics"
+    production_ids:
+      - "bway-11477"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-play-02"
+    award: "tony"
+    year: 2004
+    category: "Play"
+    result: "nominated"
+    recipient: "Anna in the Tropics"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna in the Tropics"
+    production_ids:
+      - "bway-11477"
+    note: "Author: Nilo Cruz; Producers: Roger Berlind, Daryl Roth, Ray Larsen, Robert G. Bartner, The McCarter Theatre Center"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -272,7 +302,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +319,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Anna in the Tropics
@@ -415,7 +448,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actress (Featured Role – Play) | Daphne Rubin-Vega | nominated |
+| 2004 | Play | Anna in the Tropics | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -432,7 +472,7 @@ In the play, the lector reads Anna Karenina, sparking the characters' lives and 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -441,3 +481,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna in the Tropics](https://en.wikipedia.org/wiki/Anna_in_the_Tropics) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -217,7 +217,82 @@ wikipedia:
   summary: "Stop the World – I Want to Get Off is a 1961 musical with a book, music, and lyrics by Leslie Bricusse and Anthony Newley. In 1966 Warner Bros. released a film adaptation of the play. In 1996, a film version was produced for TV, made for the A&E Network.\nAccording to Oscar Levant, the play's title was derived from a graffito."
   plot: "The show, set against a circus backdrop, focuses on Littlechap from the moment of his birth until his death. Each time something unsatisfactory happens, he calls out \"Stop the world!\" and addresses the audience. His progress through school, like his birth, having been briefly portrayed, he first finds work as an office helper performing menial tasks, or tea boy. A little later, his first major step toward improving his lot is to marry his boss' daughter Evie after getting her pregnant out of wedlock; now saddled with the responsibilities of a family, he is given a job in his father-in-law's factory. He has two daughters, Susan and Jane, but truly longs for a son. He allows his growing dissatisfaction with his existence to lead him into the arms of various women in his business travels—Russian official Anya, German domestic Ilse, and American cabaret singer Ginnie—as he searches for something better than he has.  He becomes rich and successful and is elected to public office. Only in his old age does he realize that what he has had all along, the love of his wife, was more than enough to sustain him. But Evie dies. Littlechap comes to terms with his own selfishness while writing his memoirs. As death approaches, he watches his second daughter give birth to a son. When the boy nearly dies, Littlechap intervenes and allows Death to take him instead. In that final moment, Littlechap mimes his own birth, beginning the cycle once again."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-actor-musical-02"
+    award: "tony"
+    year: 1963
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Anthony Newley"
+    recipient_type: "person"
+    person_id: "6222"
+    productions:
+      - "Stop the World - I Want to Get Off"
+    production_ids:
+      - "bway-7319"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1963
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Anna Quayle"
+    recipient_type: "person"
+    person_id: "5676"
+    productions:
+      - "Stop the World - I Want to Get Off"
+    production_ids:
+      - "bway-7319"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-book-musical-02"
+    award: "tony"
+    year: 1963
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Leslie Bricusse and Anthony Newley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stop the World - I Want to Get Off"
+    production_ids:
+      - "bway-7319"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-musical-03"
+    award: "tony"
+    year: 1963
+    category: "Musical"
+    result: "nominated"
+    recipient: "Stop the World - I Want to Get off"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stop the World - I Want to Get off"
+    production_ids:
+      - "bway-7319"
+    note: "Book, music, and lyrics by Leslie Bricusse and Anthony Newley. Produced by David Merrick in association with Bernard Delfont"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-original-musical-score-01"
+    award: "tony"
+    year: 1963
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Leslie Bricusse and Anthony Newley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Stop the World - I Want to Get Off"
+    production_ids:
+      - "bway-7319"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -232,7 +307,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -246,6 +321,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Stop the World - I Want to Get Off
@@ -358,7 +436,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Actor (Musical) | Anthony Newley | nominated |
+| 1963 | Actress (Featured Role – Musical) | Anna Quayle | won |
+| 1963 | Book (Musical) | Leslie Bricusse and Anthony Newley | nominated |
+| 1963 | Musical | Stop the World - I Want to Get off | nominated |
+| 1963 | Original Musical Score | Leslie Bricusse and Anthony Newley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -375,7 +463,7 @@ The show, set against a circus backdrop, focuses on Littlechap from the moment o
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -383,3 +471,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stop the World – I Want to Get Off](https://en.wikipedia.org/wiki/Stop_the_World_%E2%80%93_I_Want_to_Get_Off) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

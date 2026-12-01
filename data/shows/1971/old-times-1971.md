@@ -108,7 +108,82 @@ wikipedia:
   summary: "Old Times is a play by Harold Pinter. It was first performed by the Royal Shakespeare Company at the Aldwych Theatre in London on 1 June 1971. It starred Colin Blakely, Dorothy Tutin, and Vivien Merchant, and was directed by Peter Hall. The play was dedicated to Hall to celebrate his 40th birthday.\nPeter Hall also directed the Broadway première, which opened at the Billy Rose Theater in New York City on 16 November 1971, starring Robert Shaw, Rosemary Harris and Mary Ure; and a year later, the German language première of the play at the Burgtheater in Vienna, with Maximilian Schell, Erika Pluhar and Annemarie Düringer. In February 2007 Hall returned again to the play directing a new production with his Theatre Royal, Bath company. Old Times was ranked among the 40 greatest plays ever written by Paul Taylor and Holly Williams of The Independent, and described as one of Pinter's \"most haunting and unnerving pieces\"."
   plot: "The play begins with married couple Kate and Deeley smoking cigarettes and discussing Kate's old friend Anna, who is coming to visit them. Kate says that Anna was her only friend, but Anna had many friends. Deeley says he's never met Anna, and is surprised to hear that Kate and Anna roomed together 20 years ago. Kate says that Anna occasionally stole her underwear.\nIn the next scene, Anna arrives, talking incessantly about the fun times she and Kate shared in their youth. Kate says very little. Deeley tells Anna that he first met Kate at a movie and asked her out for coffee afterward. Anna's rebuttal is a story about her time living with Kate, when she came home to find Kate sitting in silence while a young man sat in their arm chair crying. Anna couldn't see his face because his hand was covering it while he cried. Neither of them said anything to her, so she awkwardly went to bed. Kate went to bed as well, and the man continued to sob in the darkness for a while before getting up and walking over to Anna's bed. He stared at her for a while, but she ignored him. He then went to Kate's bed and lay across her lap, and then he left. Anna emphasizes to Deeley that she ignored the man because she would have nothing to do with him. Kate neither confirms nor denies either of their stories, and eventually takes a bath.\nWhile Kate is taking her bath, Deeley confronts Anna, telling her that he's met her before. He says she used to dress in black and get men to buy her drinks, and he fell for it, buying her a drink 20 years ago and going with her to party. They sat across the room from each other, and he looked up her skirt. A girl sat beside her and they talked, while Deeley was surrounded by men and lost track of the girls. When he got through the crowd to the couch where the girls had sat, they were gone. Anna pretends to have no idea what he's talking about, and he insists that she was trying to be Kate back then, mimicking her mannerisms and shy smile, but she wasn't as good at it. Deeley recounts first meeting Kate in a movie theater showing the film Odd Man Out.\nKate returns in her bathrobe, and the two compete for her attention, while she consistently says practically nothing. Eventually Anna admits that she once wore Kate's underwear to a party where a man unabashedly stared up her skirt. She goes on to tell Deeley that Kate always lent her underwear, asking her to wear it all the time. Kate says nothing, but when prompted to confirm or deny their stories, she says to Anna: \"I remember you dead.\" Kate then goes on to describe how Anna had been dead in bed, covered in dirt, and how her body was gone when a man arrived. She told the man that no one slept in the extra bed, and he lay in it, thinking Kate would sleep with him. Instead, she nearly suffocated him with mud from the flower pot by the window, and his response was a proposal of marriage."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1972-actress-play-03"
+    award: "tony"
+    year: 1972
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-director-play-03"
+    award: "tony"
+    year: 1972
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-lighting-designer-02"
+    award: "tony"
+    year: 1972
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "John Bury"
+    recipient_type: "person"
+    person_id: "57003"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-play-01"
+    award: "tony"
+    year: 1972
+    category: "Play"
+    result: "nominated"
+    recipient: "Old Times"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: "by Harold Pinter. Produced by Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-scenic-designer-01"
+    award: "tony"
+    year: 1972
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Bury"
+    recipient_type: "person"
+    person_id: "57003"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -123,7 +198,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -137,6 +212,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Old Times
@@ -228,7 +306,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actress (Play) | Rosemary Harris | nominated |
+| 1972 | Director (Play) | Peter Hall | nominated |
+| 1972 | Lighting Designer | John Bury | nominated |
+| 1972 | Play | Old Times | nominated |
+| 1972 | Scenic Designer | John Bury | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -248,7 +336,7 @@ Kate returns in her bathrobe, and the two compete for her attention, while she c
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -256,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Old Times](https://en.wikipedia.org/wiki/Old_Times) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

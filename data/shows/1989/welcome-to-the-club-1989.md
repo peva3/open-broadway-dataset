@@ -245,7 +245,37 @@ wikipedia:
   summary: "Welcome to the Club is a 1989 Broadway musical with music and lyrics by Cy Coleman. Set in a New York City jail for alimony violators, the musical was directed by Peter Mark Schifter and opened at the Music Box Theatre on April 13, 1989. Poor reviews led the production to close on April 22, after only twelve performances. \nThe New York Times deemed the musical \"embarrassingly out of touch with the present-day realities of men, women, sex, marriage and divorce\", with limited praise given to Coleman's \"inconsistent\" score. \nDespite flopping at the box office, the musical garnered two Tony nominations: Best Featured Actor in a Musical (Scott Wentworth) and Best Direction of a Musical (Schifter). In her Broadway debut, actress Sally Mayes won a 1989 Theatre World award."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1989
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Scott Wentworth"
+    recipient_type: "person"
+    person_id: "99085"
+    productions:
+      - "Welcome to the Club"
+    production_ids:
+      - "bway-7784"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-director-musical-02"
+    award: "tony"
+    year: 1989
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Peter Mark Schifter"
+    recipient_type: "person"
+    person_id: "89317"
+    productions:
+      - "Welcome to the Club"
+    production_ids:
+      - "bway-7784"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -259,7 +289,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -276,6 +306,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Welcome to the Club
@@ -411,7 +444,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actor (Featured Role – Musical) | Scott Wentworth | nominated |
+| 1989 | Director (Musical) | Peter Mark Schifter | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -428,7 +468,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -437,3 +477,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Welcome to the Club (musical)](https://en.wikipedia.org/wiki/Welcome_to_the_Club_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -521,7 +521,22 @@ wikipedia:
   summary: "Brigadoon is a musical with book and lyrics by Alan Jay Lerner and score by Frederick Loewe. The plot features two American men who stumble upon Brigadoon, a mysterious Scottish village that appears for only one day every 100 years; one man soon falls in love with a young woman from Brigadoon. The show's song \"Almost Like Being in Love\" subsequently became a standard.\nThe original production opened at the Ziegfeld Theatre on Broadway in 1947 and ran for 581 performances, starring David Brooks,  Marion Bell, Pamela Britton, and Lee Sullivan. Brigadoon opened at Her Majesty's Theatre in the West End in 1949 and ran for 685 performances; many revivals have followed. The  1954 film adaptation starred Gene Kelly and Cyd Charisse, while the 1966 television version starred Robert Goulet, Sally Ann Howes, and Peter Falk."
   plot: "New Yorkers Tommy Albright and Jeff Douglas have travelled to the Scottish Highlands on a game-hunting vacation, but they get lost on their first night out. They begin to hear music (\"Brigadoon\") coming from a nearby village that does not appear on their map of the area. They head over there to get directions back to their inn and find a fair in progress (\"McConnachy Square\"), with villagers dressed in traditional Scottish tartan. Andrew MacLaren and his daughters arrive at the fair to purchase supplies for younger daughter Jean's wedding to Charlie Dalrymple. Archie Beaton's son Harry madly loves Jean and is depressed at the thought of her marrying another, unable to find comfort in Maggie Anderson's devotion to him. One of the girls asks Jean's older sister Fiona when she'll marry, and Fiona answers she's waiting for the right person (\"Waitin' for My Dearie\").\nTommy and Jeff wander into the village and ask where they are; Archie informs them that they are in \"Brigadoon\". Fiona invites the wanderers to have a meal and rest at the MacLaren home. Flirtatious dairymaid Meg Brockie immediately falls for Jeff and leads him off. Charlie Dalrymple appears, rejoicing in his impending nuptials. He shares a drink with Tommy, toasting to a Mr. Forsythe whom he thanks for \"postponing the miracle\". When Tommy asks what that means, Fiona shushes him and leads him away as Charlie celebrates the end of his bachelorhood (\"Go Home with Bonnie Jean\"). Tommy tells Fiona that he has a fiancée, Jane, in New York, but he's in no hurry to marry her, and Fiona reveals that she likes Tommy very much. Tommy insists on accompanying Fiona to gather heather for the wedding (\"The Heather on the Hill\"). Meanwhile, Meg takes Jeff to a place in the forest with a shack and a cot. She tells him she's \"highly attracted\" to him, but he spurns her advances, wanting only to sleep. She reflects on her \"eventful\" love life (\"The Love of My Life\").\nAt the MacLarens', Jean's friends help her pack her things to move into Charlie's home (\"Jeannie's Packin' Up\"). Charlie arrives to sign the MacLarens' family Bible. He wants to see Jean; told that it's bad luck to see her on the wedding day, he begs for her to come out anyway (\"Come to Me, Bend to Me\"). Tommy and Fiona return with a basket full of heather, and Fiona goes upstairs to help Jean dress for the wedding. Jeff arrives wearing a pair of Highland trews (trousers); apparently his own pants have been damaged on a \"thistle\". Jeff finds that Tommy is so happy that he can barely contain it (\"Almost Like Being in Love\"). Tommy notices that all the events listed in the family Bible, including Jean's wedding, are listed as if they had happened 200 years earlier. When he asks Fiona about this, she sends him to the schoolmaster, Mr. Lundie.\nFiona, Tommy, and Jeff arrive at Mr. Lundie's home, where he relates a story that the two New Yorkers can hardly believe: to protect Brigadoon from being changed by the outside world, 200 years ago the local minister prayed to God to have Brigadoon disappear, only to reappear for one day every 100 years. All citizens of Brigadoon are forbidden to leave the town, or it will disappear forever. Tommy asks hypothetically if an outsider could be permitted to stay. Mr. Lundie replies, \"A stranger can stay if he loves someone here – not jus' Brigadoon, mind ye, but someone in Brigadoon – enough to want to give up everythin' an' stay with that one person. Which is how it should be. 'Cause after all, lad, if ye love someone deeply, anythin' is possible.\"\nThe group leaves to go to the wedding, which opens with the clans coming in from the hills. Mr. Lundie marries Charlie and Jean, and they perform a traditional celebratory wedding dance. Sword dancers appear, led by Harry, and they perform an elaborate dance over their weapons. All the town joins in the dance, but it abruptly halts when Jean screams as Harry tries to kiss her. In anguish over Jean's wedding, he announces that he's leaving the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1947-choreographer-00"
+    award: "tony"
+    year: 1947
+    category: "Choreographer"
+    result: "won"
+    recipient: "Agnes de Mille"
+    recipient_type: "person"
+    person_id: "1295"
+    productions:
+      - "Brigadoon"
+    production_ids:
+      - "bway-3687"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -536,7 +551,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -550,6 +565,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Brigadoon
@@ -709,7 +727,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1947 | Choreographer | Agnes de Mille | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -730,7 +754,7 @@ The group leaves to go to the wedding, which opens with the clans coming in from
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -738,3 +762,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

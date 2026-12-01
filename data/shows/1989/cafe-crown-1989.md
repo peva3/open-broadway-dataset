@@ -272,7 +272,37 @@ wikipedia:
   summary: "Cafe Crown is a three-act play by Hy Kraft that premiered on Broadway on January 23, 1942, at the Cort Theatre. The cast included Sam Jaffe and Morris Carnovsky. Its action presented \"a motley group of amiable squatters found in a Second Avenue restaurant ... members of the Yiddish theatre\", 21 characters in all. Elia Kazan directed and Boris Aronson designed the set. Brooks Atkinson, writing in The New York Times, called it a \"hospitable comedy\", \"simple but warm-hearted\", set in the cafe where:\n\nEvery one knows every one else. Business is conducted with tremendous outbursts of temperament. No one has any secrets and no one stands on ceremony. They are not exactly one happy family, but they are clannish, emotional, self-contained, cultivated, and loyal to Second Avenue.\nIt ended its run on May 23 after 140 performances. It was revived at the Public Theatre in 1988 with Eli Wallach and Anne Jackson. It moved to Broadway, pared to two acts, in the spring of 1989 and ran for 45 performances.\nA musical version with the same name premiered in 1964. It had music by Albert Hague, lyrics by Marty Brill and a book by Kraft. It opened in previews on Broadway at the Martin Beck Theatre on …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-revival-03"
+    award: "tony"
+    year: 1989
+    category: "Revival"
+    result: "nominated"
+    recipient: "Cafe Crown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cafe Crown"
+    production_ids:
+      - "bway-324368"
+    note: "Produced by LeFrak Entertainment, James M. Nederlander, Francine LeFrak, James L. Nederlander, and Arthur Rubin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-scenic-designer-00"
+    award: "tony"
+    year: 1989
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Cafe Crown"
+    production_ids:
+      - "bway-324368"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -286,7 +316,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -303,6 +333,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cafe Crown
@@ -435,7 +468,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Revival | Cafe Crown | nominated |
+| 1989 | Scenic Designer | Santo Loquasto | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -452,7 +492,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -461,3 +501,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cafe Crown](https://en.wikipedia.org/wiki/Cafe_Crown) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

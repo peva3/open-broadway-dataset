@@ -179,7 +179,52 @@ wikipedia:
   summary: "The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actress-play-00"
+    award: "tony"
+    year: 1962
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Margaret Leighton"
+    recipient_type: "person"
+    person_id: "72521"
+    productions:
+      - "The Night of the Iguana"
+    production_ids:
+      - "bway-321413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-play-03"
+    award: "tony"
+    year: 1962
+    category: "Play"
+    result: "nominated"
+    recipient: "The Night of the Iguana"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Night of the Iguana"
+    production_ids:
+      - "bway-321413"
+    note: "by Tennessee Williams. Produced by Charles Bowden and Viola Rubber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-producer-play-01"
+    award: "tony"
+    year: 1962
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "Charles Bowden and Viola Rubber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Night of the Iguana"
+    production_ids:
+      - "bway-321413"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -195,7 +240,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -209,6 +254,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Night of the Iguana
@@ -311,7 +359,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actress (Play) | Margaret Leighton | won |
+| 1962 | Play | The Night of the Iguana | nominated |
+| 1962 | Producer (Play) | Charles Bowden and Viola Rubber | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -329,7 +385,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -337,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

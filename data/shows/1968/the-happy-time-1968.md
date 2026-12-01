@@ -472,7 +472,157 @@ wikipedia:
   summary: "The Happy Time is a musical with music by John Kander, lyrics by Fred Ebb, and a book by N. Richard Nash loosely based on a 1950 hit Broadway play, The Happy Time by Samuel A. Taylor, which was in turn based on stories by Robert Fontaine.  The story had also been made into a 1952 film version.\nThe original 1967 Los Angeles and 1968 Broadway productions were directed and choreographed by Gower Champion, who won Tony Awards in each category."
   plot: "Jacques Bonnard is a prize-winning photographer who travels the world. He returns to his 1920s French-Canadian village, after five years away, seeking the happy time of his childhood. His cantankerous but lovable father (Grandpere), two brothers and their wives, and their children all welcome him (\"He's Back\"). His stories of his travels have a profound effect on his nephew Bibi, who is having trouble at school and going through an especially rough puberty, inspiring the boy to want to live life to the fullest. Jacques goes to a nightclub and takes Grandpere and Bibi, where they are entertained by the dancers (Six Angels) (\"Catch My Garter\"). After their night on the town, Bibi begs Jacques to \"Please Stay\".\nWhen Bibi takes Grandpere's \"naughty\" pictures to school and is discovered, his stern father Philippe forces him to apologize to his school-mates. Bibi is embarrassed and upset and tries to cajole Jacques into taking him away when he leaves. Although Jacques at first agrees, thinking that Bibi will be a companion, he quickly realizes that this would not be good for Bibi.\nMeanwhile, Jacques finds it difficult to commit to his former sweetheart Laurie (\"I Don't Remember You\").  The couple finally realize that they have opposite ideas about life and the future (\"Seeing Things\"), with Laurie understanding that Jacques is emotionally a boy, like her students. Grandpere, Jacques and Bibi playfully sing an ode to \"A Certain Girl\". Jacques finally realizes that he returned home searching for family and love (\"Running\"), and understands that he must set out alone again."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actor-musical-00"
+    award: "tony"
+    year: 1968
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Robert Goulet"
+    recipient_type: "person"
+    person_id: "94168"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actor-musical-03"
+    award: "tony"
+    year: 1968
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "David Wayne"
+    recipient_type: "person"
+    person_id: "22407"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1968
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Mike Rupert"
+    recipient_type: "person"
+    person_id: "79638"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1968
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Julie Gregg"
+    recipient_type: "person"
+    person_id: "61179"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-choreographer-00"
+    award: "tony"
+    year: 1968
+    category: "Choreographer"
+    result: "won"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-costume-designer-03"
+    award: "tony"
+    year: 1968
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Freddy Wittop"
+    recipient_type: "person"
+    person_id: "36774"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-director-musical-00"
+    award: "tony"
+    year: 1968
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-musical-01"
+    award: "tony"
+    year: 1968
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Happy Time"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: "Book by N. Richard Nash, music by John Kander, lyrics by Fred Ebb. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-original-musical-score-03"
+    award: "tony"
+    year: 1968
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "John Kander and Fred Ebb"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-scenic-designer-03"
+    award: "tony"
+    year: 1968
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Peter Wexler"
+    recipient_type: "person"
+    person_id: "89474"
+    productions:
+      - "The Happy Time"
+    production_ids:
+      - "bway-5014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -487,7 +637,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -501,6 +651,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Happy Time
@@ -660,7 +813,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actor (Musical) | Robert Goulet | won |
+| 1968 | Actor (Musical) | David Wayne | nominated |
+| 1968 | Actor (Featured Role – Musical) | Mike Rupert | nominated |
+| 1968 | Actress (Featured Role – Musical) | Julie Gregg | nominated |
+| 1968 | Choreographer | Gower Champion | won |
+| 1968 | Costume Designer | Freddy Wittop | nominated |
+| 1968 | Director (Musical) | Gower Champion | won |
+| 1968 | Musical | The Happy Time | nominated |
+| 1968 | Original Musical Score | John Kander and Fred Ebb | nominated |
+| 1968 | Scenic Designer | Peter Wexler | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -679,7 +847,7 @@ Meanwhile, Jacques finds it difficult to commit to his former sweetheart Laurie 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -687,3 +855,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happy Time (musical)](https://en.wikipedia.org/wiki/The_Happy_Time_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

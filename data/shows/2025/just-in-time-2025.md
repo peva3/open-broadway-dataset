@@ -490,7 +490,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-performance-by-an-actor-in-a-leading-role-in-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Jonathan Groff"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Just In Time"
+    production_ids:
+      - "pb-justintime-2025-04-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actress-in-a-featured-role-in-a-musical-02"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Gracie Lawrence"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Just In Time"
+    production_ids:
+      - "pb-justintime-2025-04-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-scenic-design-of-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Just In Time"
+    production_ids:
+      - "pb-justintime-2025-04-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-costume-design-of-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Just In Time"
+    production_ids:
+      - "pb-justintime-2025-04-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-sound-design-of-a-musical-02"
+    award: "tony"
+    year: 2025
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Just In Time"
+    production_ids:
+      - "pb-justintime-2025-04-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-orchestrations-03"
+    award: "tony"
+    year: 2025
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Andrew Resnick and Michael Thurber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Just In Time"
+    production_ids:
+      - "pb-justintime-2025-04-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -511,7 +601,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
   - id: "playbill-weekly"
@@ -522,6 +612,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Just in Time
@@ -599,7 +692,18 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Performance by an Actor in a Leading Role in a Musical | Jonathan Groff | nominated |
+| 2025 | Best Performance by an Actress in a Featured Role in a Musical | Gracie Lawrence | nominated |
+| 2025 | Best Scenic Design of a Musical | Derek McLane | nominated |
+| 2025 | Best Costume Design of a Musical | Catherine Zuber | nominated |
+| 2025 | Best Sound Design of a Musical | Peter Hylenski | nominated |
+| 2025 | Best Orchestrations | Andrew Resnick and Michael Thurber | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -619,7 +723,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
 Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
@@ -628,3 +732,4 @@ Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discov
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

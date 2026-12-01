@@ -133,7 +133,22 @@ wikipedia:
   summary: "A Lesson from Aloes is a 1978 play by South African playwright Athol Fugard.  It is the story of Piet Bezuidenhout, a red-faced, big-hearted Afrikaner, who is suspected of being an informer; Gladys, his fragile embittered wife, whose tenuous hold on sanity has been broken by a routine police raid during which her diaries were ransacked; and Steve Daniels, a Colored activist just out of jail and about to leave South Africa for England on an Exit visa (which means he can never return).\nThe play was first performed in the U.S. at Yale University in 1980, in a production starring James Earl Jones, Harris Yulin, and Maria Tucci."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-play-01"
+    award: "tony"
+    year: 1981
+    category: "Play"
+    result: "nominated"
+    recipient: "A Lesson From Aloes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Lesson From Aloes"
+    production_ids:
+      - "bway-311818"
+    note: "by Athol Fugard. Produced by Jay J. Cohen, Richard Press, Louis Bush Hager Associates, and Yale Repertory Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -149,7 +164,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -163,6 +178,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Lesson From Aloes
@@ -265,7 +283,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Play | A Lesson From Aloes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -283,7 +307,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -291,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Lesson from Aloes](https://en.wikipedia.org/wiki/A_Lesson_from_Aloes) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

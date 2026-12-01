@@ -350,7 +350,112 @@ wikipedia:
   summary: "The Best Little Whorehouse in Texas is a musical with a book by Texas author Larry L. King and Peter Masterson and music and lyrics by Carol Hall. It is based on King’s 1974 Playboy article “The Best Little Whorehouse in Texas”, on the closure of the Chicken Ranch in La Grange, Texas."
   plot: "It is the late 1970s, and a brothel has been operating outside of fictional Gilbert, Texas (based on La Grange) for more than a century. It is currently under the proprietorship of Miss Mona Stangley, who inherited it from original owner Miss Wulla Jean. While caring for her girls, she is also on good terms with local sheriff Ed Earl Dodd, and donates to the greater community. When crusading television reporter Melvin P. Thorpe (based on real-life Houston news personality Marvin Zindler) decides to publicize the illegal activity, the ensuing political ramifications eventually cause the business to be closed down."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Henderson Forsythe"
+    recipient_type: "person"
+    person_id: "45874"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Carlin Glynn"
+    recipient_type: "person"
+    person_id: "14465"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1979
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Joan Ellis"
+    recipient_type: "person"
+    person_id: "55895"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-book-musical-02"
+    award: "tony"
+    year: 1979
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Best Little Whorehouse in Texas"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: "by Larry L. King and Peter Masterson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-choreographer-03"
+    award: "tony"
+    year: 1979
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-director-musical-02"
+    award: "tony"
+    year: 1979
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Peter Masterson and Tommy Tune"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-musical-02"
+    award: "tony"
+    year: 1979
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Best Little Whorehouse in Texas"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: "Produced by Universal Pictures"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -364,7 +469,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -378,6 +483,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Best Little Whorehouse in Texas
@@ -519,7 +627,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Featured Role – Musical) | Henderson Forsythe | won |
+| 1979 | Actress (Featured Role – Musical) | Carlin Glynn | won |
+| 1979 | Actress (Featured Role – Musical) | Joan Ellis | nominated |
+| 1979 | Book (Musical) | The Best Little Whorehouse in Texas | nominated |
+| 1979 | Choreographer | Tommy Tune | nominated |
+| 1979 | Director (Musical) | Peter Masterson and Tommy Tune | nominated |
+| 1979 | Musical | The Best Little Whorehouse in Texas | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -535,7 +655,7 @@ It is the late 1970s, and a brothel has been operating outside of fictional Gilb
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -543,3 +663,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

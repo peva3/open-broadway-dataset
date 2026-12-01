@@ -320,7 +320,22 @@ wikipedia:
   summary: "Is He Dead? is a play by Mark Twain based on his earlier 1893 short story. The play, written by Twain in 1898, was first published in print in 2003 after Mark Twain scholar Shelley Fisher Fishkin read the manuscript in the archives of the Mark Twain Papers at the University of California at Berkeley. The play was long known to scholars but never attracted much attention until Fishkin arranged to have it published in book form. She later played a primary role in getting the play produced on Broadway. Contemporary American playwright David Ives adapted the play for the modern stage before its inaugural performance in 2007. Is He Dead? is now published and licensed for theatrical use by Playscripts, Inc."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-featured-role-play-04"
+    award: "tony"
+    year: 2008
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "David Pittu"
+    recipient_type: "person"
+    person_id: "22143"
+    productions:
+      - "Is He Dead?"
+    production_ids:
+      - "bway-11351"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -334,7 +349,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -351,6 +366,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Is He Dead?
@@ -485,7 +503,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Featured Role – Play) | David Pittu | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -502,7 +526,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -511,3 +535,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Is He Dead?](https://en.wikipedia.org/wiki/Is_He_Dead%3F) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

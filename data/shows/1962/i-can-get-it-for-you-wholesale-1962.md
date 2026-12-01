@@ -315,7 +315,22 @@ wikipedia:
   summary: "I Can Get It for You Wholesale is a musical originally produced by David Merrick, with music and lyrics by Harold Rome, and book by Jerome Weidman, based on his 1937 novel of the same title.  Its 1962 production marked the Broadway debut of 19-year-old Barbra Streisand, who was nominated for the Tony Award for Best Featured Actress in a Musical. The story is set in the New York City Garment District in 1937, during the Great Depression, and the songs utilize traditional Jewish harmonies evocative of the setting and the period of the show."
   plot: "Harry Bogen is an ambitious, unscrupulous young businessman in the 1930s New York City garment industry. He will stop at nothing to get to the top; he lies to his mother and his long-suffering girlfriend, Ruthie Rivkin. They try to help him become a better person, but Harry embezzles company funds and betrays his friends and partners. Harry leaves Ruthie for Martha Mills, a gold-digging dancer as tough and hard as the diamonds Harry rewards her with. But Harry goes bankrupt and loses his fair-weather friends. Only his mother and Ruthie stand by him, but a surprising ally re-emerges from the past."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1962
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Barbra Streisand"
+    recipient_type: "person"
+    person_id: "8436"
+    productions:
+      - "I Can Get It for You Wholesale"
+    production_ids:
+      - "bway-2626"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -330,7 +345,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -344,6 +359,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # I Can Get It for You Wholesale
@@ -476,7 +494,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actress (Featured Role – Musical) | Barbra Streisand | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -493,7 +517,7 @@ Harry Bogen is an ambitious, unscrupulous young businessman in the 1930s New Yor
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -501,3 +525,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Can Get It for You Wholesale](https://en.wikipedia.org/wiki/I_Can_Get_It_for_You_Wholesale) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

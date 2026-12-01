@@ -227,7 +227,52 @@ wikipedia:
   summary: "The Young Man from Atlanta is a drama written by American dramatist Horton Foote first produced Off-Broadway by the Signature Theatre in January 1995. Foote received the 1995 Pulitzer Prize for Drama. This was one of four Foote plays the group produced during its 1994/1995 season."
   plot: "In 1950, Will Kidder, age 64, is at his office at the Sunshine Southern Wholesale Grocery, where he has worked since his early 20s. He and his wife Lily Dale have just moved into their new house in Houston and, in Will's words, \"There's no finer house in Houston.\" He was poor as a child and had a successful career. However, Will is fired.\nWill talks about his only son, Bill, who had moved to Atlanta. Bill drowned six months ago, and Will suspects Bill actually committed suicide. Lily Dale refuses to consider that he committed suicide, instead believing that his death was an accident. Bill's roommate, Randy Carter, the \"Young Man from Atlanta\", had been trying to see Will, who believes that all he wants is money. Will learns that Bill had given Randy money, but eventually accepts that he knew Bill and \"that's the only Bill I care to know about.\" A review in The New York Times titled \"Nameless Menace in Latest by Foote\" points out: \"This being 1950, nobody in the play mentions the word 'gay,' or refers even euphemistically to the truth of the relationship between Bill and Randy.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1997-actress-play-02"
+    award: "tony"
+    year: 1997
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Shirley Knight"
+    recipient_type: "person"
+    person_id: "99925"
+    productions:
+      - "The Young Man From Atlanta"
+    production_ids:
+      - "bway-324071"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-actor-featured-role-play-03"
+    award: "tony"
+    year: 1997
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "William Biff McGuire"
+    recipient_type: "person"
+    person_id: "110256"
+    productions:
+      - "The Young Man From Atlanta"
+    production_ids:
+      - "bway-324071"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-play-03"
+    award: "tony"
+    year: 1997
+    category: "Play"
+    result: "nominated"
+    recipient: "The Young Man From Atlanta"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Young Man From Atlanta"
+    production_ids:
+      - "bway-324071"
+    note: "by Horton Foote. Produced by David Richenthal, Anita Waxman, Jujamcyn Theaters, man Theatre, Robert Cole"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -240,7 +285,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -257,6 +302,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Young Man from Atlanta
@@ -376,7 +424,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actress (Play) | Shirley Knight | nominated |
+| 1997 | Actor (Featured Role – Play) | William Biff McGuire | nominated |
+| 1997 | Play | The Young Man From Atlanta | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -393,7 +449,7 @@ Will talks about his only son, Bill, who had moved to Atlanta. Bill drowned six 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -402,3 +458,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Young Man from Atlanta](https://en.wikipedia.org/wiki/The_Young_Man_from_Atlanta) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

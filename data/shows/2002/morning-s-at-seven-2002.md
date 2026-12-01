@@ -316,7 +316,142 @@ wikipedia:
   summary: "Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.\nThe original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.\nForty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.\nAfter 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actor-featured-role-play-02"
+    award: "tony"
+    year: 2002
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "William Biff McGuire"
+    recipient_type: "person"
+    person_id: "110256"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actor-featured-role-play-04"
+    award: "tony"
+    year: 2002
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Stephen Tobolowsky"
+    recipient_type: "person"
+    person_id: "101418"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-featured-role-play-02"
+    award: "tony"
+    year: 2002
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Elizabeth Franz"
+    recipient_type: "person"
+    person_id: "29570"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-featured-role-play-03"
+    award: "tony"
+    year: 2002
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Estelle Parsons"
+    recipient_type: "person"
+    person_id: "31796"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-featured-role-play-04"
+    award: "tony"
+    year: 2002
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Frances Sternhagen"
+    recipient_type: "person"
+    person_id: "34832"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-costume-designer-03"
+    award: "tony"
+    year: 2002
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-director-play-03"
+    award: "tony"
+    year: 2002
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-revival-play-02"
+    award: "tony"
+    year: 2002
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Morning's at Seven"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-scenic-designer-03"
+    award: "tony"
+    year: 2002
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -330,7 +465,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -347,6 +482,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Morning's at Seven
@@ -480,7 +618,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Featured Role – Play) | William Biff McGuire | nominated |
+| 2002 | Actor (Featured Role – Play) | Stephen Tobolowsky | nominated |
+| 2002 | Actress (Featured Role – Play) | Elizabeth Franz | nominated |
+| 2002 | Actress (Featured Role – Play) | Estelle Parsons | nominated |
+| 2002 | Actress (Featured Role – Play) | Frances Sternhagen | nominated |
+| 2002 | Costume Designer | Jane Greenwood | nominated |
+| 2002 | Director (Play) | Daniel Sullivan | nominated |
+| 2002 | Revival (Play) | Morning's at Seven | nominated |
+| 2002 | Scenic Designer | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -497,7 +649,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -506,3 +658,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

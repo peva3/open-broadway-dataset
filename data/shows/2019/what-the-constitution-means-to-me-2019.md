@@ -241,7 +241,37 @@ wikipedia:
   summary: "What the Constitution Means to Me is a 2017 American play by Heidi Schreck. The play premiered on Broadway on March 31, 2019 at the Hayes Theater, with Schreck herself in the leading role. Over the course of the play, Schreck addresses themes such as women's rights, immigration, domestic abuse, and the history of the United States. Schreck varies the time period in which the play takes place, performing some scenes as her modern self and others as her fifteen-year-old self participating in Constitutional debate contests. What the Constitution Means to Me has received accolades such as a nomination for Best Play in the 73rd Tony Awards and a finalist spot for the 2019 Pulitzer Prize for Drama."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Play"
+    result: "nominated"
+    recipient: "What the Constitution Means to Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: "Author: Heidi Schreck"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-play-05"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -255,7 +285,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -272,6 +302,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # What the Constitution Means to Me
@@ -372,7 +405,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Play | What the Constitution Means to Me | nominated |
+| 2019 | Best Performance by an Actress in a Leading Role in a Play | Heidi Schreck | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -389,7 +429,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -398,3 +438,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What the Constitution Means to Me](https://en.wikipedia.org/wiki/What_the_Constitution_Means_to_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

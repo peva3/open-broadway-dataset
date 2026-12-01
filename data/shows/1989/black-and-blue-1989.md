@@ -609,7 +609,157 @@ wikipedia:
   summary: "Black and Blue is a musical revue celebrating the black culture of dance and music in Paris between World War I and World War II.\nBased on an idea by Mel Howard and conceived by Hector Orezzoli and Claudio Segovia, it consists of songs by artists such as W. C. Handy, Louis Armstrong, Duke Ellington, Fats Waller, Eubie Blake, and Big Maybelle and skits peppered with bits of bawdy humor."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actress-musical-00"
+    award: "tony"
+    year: 1989
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Ruth Brown"
+    recipient_type: "person"
+    person_id: "97074"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actress-musical-02"
+    award: "tony"
+    year: 1989
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Linda Hopkins"
+    recipient_type: "person"
+    person_id: "67764"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1989
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Bunny Briggs"
+    recipient_type: "person"
+    person_id: "13465"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1989
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-choreographer-00"
+    award: "tony"
+    year: 1989
+    category: "Choreographer"
+    result: "won"
+    recipient: "Cholly Atkins, Henry LeTang, Frankie Manning, and Fayard Nicholas"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-costume-designer-00"
+    award: "tony"
+    year: 1989
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Claudio Segovio and Hector Orezzoli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-director-musical-03"
+    award: "tony"
+    year: 1989
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Claudio Segovia and Hector Orezzoli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-lighting-designer-01"
+    award: "tony"
+    year: 1989
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Neil Peter Jampolis and Jane Reisman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-musical-01"
+    award: "tony"
+    year: 1989
+    category: "Musical"
+    result: "nominated"
+    recipient: "Black and Blue"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: "Produced by Mel Howard and Donald K. Donald"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-scenic-designer-02"
+    award: "tony"
+    year: 1989
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Claudio Segovio and Hector Orezzoli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -622,7 +772,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -639,6 +789,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Black and Blue
@@ -796,7 +949,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actress (Musical) | Ruth Brown | won |
+| 1989 | Actress (Musical) | Linda Hopkins | nominated |
+| 1989 | Actor (Featured Role – Musical) | Bunny Briggs | nominated |
+| 1989 | Actor (Featured Role – Musical) | Savion Glover | nominated |
+| 1989 | Choreographer | Cholly Atkins, Henry LeTang, Frankie Manning, and Fayard Nicholas | won |
+| 1989 | Costume Designer | Claudio Segovio and Hector Orezzoli | won |
+| 1989 | Director (Musical) | Claudio Segovia and Hector Orezzoli | nominated |
+| 1989 | Lighting Designer | Neil Peter Jampolis and Jane Reisman | nominated |
+| 1989 | Musical | Black and Blue | nominated |
+| 1989 | Scenic Designer | Claudio Segovio and Hector Orezzoli | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -812,7 +980,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -821,3 +989,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black and Blue (musical)](https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -336,7 +336,22 @@ wikipedia:
   summary: "Zorba is a musical with a book by Joseph Stein, lyrics by Fred Ebb, and music by John Kander.  Adapted from the 1946 novel Zorba the Greek by Nikos Kazantzakis and the subsequent 1964 film of the same name, it focuses on the friendship that evolves between Zorba and Nikos, a young American who has inherited an abandoned mine on Crete, and their romantic relationships with a French woman and a local widow, respectively.\nThe musical premiered on Broadway in 1968 in a production directed by Harold Prince.  It was nominated for the Tony Award for Best Musical in a season that included Hair, Promises, Promises and 1776.  The last of these won the award. The original production ran for 305 performances, and a 1983 Broadway revival ran for 362 performances with a cast starring Anthony Quinn."
   plot: "The musical follows Nikos, an unworldly young American who travels to Greece after inheriting a mine on Crete. He befriends the carefree and charismatic Zorba, who accompanies him and becomes his guide to the local community. As the two attempt to reopen the mine, Zorba begins a romance with the aging French courtesan Madame Hortense, while Nikos is drawn to a withdrawn young widow.\nTheir plans and relationships are overtaken by a series of tragedies. The community's hostility toward the Widow leads to suicide, murder, and a blood feud, while an accident destroys the partners' hopes for the mine. Despite their losses, Zorba urges Nikos to accept both the joy and suffering of life."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Lila Kedrova"
+    recipient_type: "person"
+    person_id: "67200"
+    productions:
+      - "Zorba"
+    production_ids:
+      - "bway-8005"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -351,7 +366,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -365,6 +380,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Zorba
@@ -506,7 +524,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actress (Featured Role – Musical) | Lila Kedrova | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -524,7 +548,7 @@ Their plans and relationships are overtaken by a series of tragedies. The commun
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -532,3 +556,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

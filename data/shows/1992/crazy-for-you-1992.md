@@ -1437,7 +1437,142 @@ wikipedia:
   summary: "Crazy for You is a romantic comedy musical with a book by Ken Ludwig, lyrics by Ira Gershwin, and music by George Gershwin. Billed as \"The New Gershwin Musical Comedy\", it is largely based on the songwriting team's 1930 musical Girl Crazy, but also incorporates songs from several other productions. It won the 1992 Tony Award (Broadway), the 1993 Olivier Award (London), and the 1994 Dora Award (Toronto) for Best Musical."
   plot: "Act 1\nBackstage at the Zangler Theater in New York in the 1930s, the last performance of the Zangler Follies is wrapping up for the season, and Tess, the Dance Director, is dodging the advances of the married Bela Zangler.  Bobby Child, the rich son of a banking family, is backstage hoping for an audition with Mr. Zangler.  Bobby performs \"K-ra-zy for You,\" but fails to impress Zangler, having landed on Zangler's foot during the final flourish of his dance routine.  Dejected, Bobby heads outside.\nBobby is met by Irene, the wealthy woman to whom he has been engaged for five years, and then by his mother, who demands that Bobby take over her piece of the banking business.  Bobby is told to go to Deadrock, Nevada, to foreclose on a rundown theater.  As the women argue over him, Bobby imagines himself dancing with the Follies Girls and joins them in a rousing rendition of \"I Can't Be Bothered Now.\"   Brought back to reality, Bobby decides to escape to Nevada.\nWhen Bobby arrives in Deadrock, it's clear that the gold mining town has seen better days.  The men, who are cowboys, sing \"Bidin' My Time\" in a long, slow drawl.  Everett Baker receives a letter from New York warning of the bank foreclosing on the Gaiety Theater.  The only woman left in this forlorn town is Everett's daughter, the spunky Polly Baker, who vows to get even with Bobby Child if she ever meets him.\nLank Hawkins, proprietor of the town's saloon, argues with Everett, trying to convince Everett to let him buy the theater before the bank takes it. The stubborn old man refuses to give up the theater due to his memories of Polly's mother being the star of all the theater's old shows.\nBobby enters the town almost dying of thirst, and falls in love with Polly at first sight, not realizing who she is, and expresses his excitement in \"Things Are Looking Up.\"  Lank isn't pleased to see a rival for Polly's affections.\nBobby finds himself in quite a bind.  If he forecloses on the theater he will lose the girl of his dreams.  Inspired, he comes up with the idea of putting on a show to pay off the mortgage. Polly agrees to this plan until she finds out who he is and suspects a trick. Bobby and Polly are both heartbroken, but Bobby decides to put on the show anyway... disguised as Mr. Zangler. Polly, deeply hurt, expresses her loneliness in \"Someone to Watch Over Me.\"\nA few days later, ten Follies Girls on vacation from The Zangler Follies appear like a mirage in the desert.  Bobby has asked them to help stage a spectacular show in Deadrock.  When the men of Deadrock see the girls, the sleepy town becomes very lively. Lank Hawkins continues to express extreme dislike for the show, threatening to shoot Bobby. Rehearsals for the show aren't going well and the cowboys in particular are terrible dancers. Bobby changes all that in the course of one rehearsal with the song \"Slap That Bass.\" Spirits are now at a high point. Meanwhile, to Bobby's dismay, Irene arrives, threatening to expose Bobby's charade, and Polly has fallen in love with Bobby's impersonation of Zangler.  She expresses her love for Zangler with the song \"Embraceable You.\"\nOpening night arrives, with everyone's hopes high (\"Tonight's the Night!\"). Sadly, everyone is disappointed to find that the only people to arrive at the show are Eugene and Patricia Fodor, British tourists writing a guidebook on the American West.  What starts out as a disappointment changes into the realization that the show has galvanized the once sleepy town.  They celebrate with a spirited rendition of \"I Got Rhythm\" while the real Zangler stumbles unnoticed into the town, almost dehydrated, and collapses just as the scene ends.\n\nAct 2\nIn Lank's saloon Bobby is professing his love to Polly.  Unfortunately, she is still in love with the man who she thinks is Zangler.  Bobby is about to convince Polly that he has been impersonating \"Zangler\" when the real Zangler stumbles into the saloon looking for Tess.\nZangler finds Tess, but refuses her …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1992-actor-musical-01"
+    award: "tony"
+    year: 1992
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Harry Groener"
+    recipient_type: "person"
+    person_id: "44009"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actress-musical-01"
+    award: "tony"
+    year: 1992
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Jodi Benson"
+    recipient_type: "person"
+    person_id: "56183"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1992
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Bruce Adler"
+    recipient_type: "person"
+    person_id: "13115"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-book-musical-01"
+    award: "tony"
+    year: 1992
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Crazy for You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: "by Ken Ludwig"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-choreographer-00"
+    award: "tony"
+    year: 1992
+    category: "Choreographer"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-costume-designer-00"
+    award: "tony"
+    year: 1992
+    category: "Costume Designer"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-director-musical-02"
+    award: "tony"
+    year: 1992
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Mike Ockrent"
+    recipient_type: "person"
+    person_id: "79629"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-lighting-designer-01"
+    award: "tony"
+    year: 1992
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-musical-00"
+    award: "tony"
+    year: 1992
+    category: "Musical"
+    result: "won"
+    recipient: "Crazy for You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: "Produced by Roger Horchow and Elizabeth Williams"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1450,7 +1585,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1467,6 +1602,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Crazy for You
@@ -1636,7 +1774,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actor (Musical) | Harry Groener | nominated |
+| 1992 | Actress (Musical) | Jodi Benson | nominated |
+| 1992 | Actor (Featured Role – Musical) | Bruce Adler | nominated |
+| 1992 | Book (Musical) | Crazy for You | nominated |
+| 1992 | Choreographer | Susan Stroman | won |
+| 1992 | Costume Designer | William Ivey Long | won |
+| 1992 | Director (Musical) | Mike Ockrent | nominated |
+| 1992 | Lighting Designer | Paul Gallo | nominated |
+| 1992 | Musical | Crazy for You | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1664,7 +1816,7 @@ Zangler finds Tess, but refuses her …
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1673,3 +1825,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crazy for You (musical)](https://en.wikipedia.org/wiki/Crazy_for_You_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -295,7 +295,82 @@ wikipedia:
   summary: "Les Liaisons Dangereuses (French: [le ljɛzɔ̃ dɑ̃ʒ(ə)ʁøz]) is a 1985 play by Christopher Hampton adapted from the 1782 novel of the same name by Pierre Choderlos de Laclos. The play was first staged by the Royal Shakespeare Company and opened at The Other Place in Stratford-upon-Avon on 24 September 1985 starring Lindsay Duncan, Alan Rickman, Juliet Stevenson, Lesley Manville, and Fiona Shaw. It made its Broadway debut in 1987, with Duncan and Rickman reprising their roles. The play has since been revived several times on Broadway and the West End.\nThe play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen Frears and starring Glenn Close, John Malkovich, and Michelle Pfeiffer."
   plot: "The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals who use sex as a weapon of humiliation and degradation, all the while enjoying their cruel games. Their targets are the virtuous (and married) Madame de Tourvel and Cécile de Volanges, a young girl who has fallen in love with her music tutor, the Chevalier Danceny. In order to gain their trust, Merteuil and Valmont pretend to help the secret lovers so they can use them later in their own treacherous schemes."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-play-01"
+    award: "tony"
+    year: 2008
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Ben Daniels"
+    recipient_type: "person"
+    person_id: "9163"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-11386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-costume-design-play-00"
+    award: "tony"
+    year: 2008
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Katrina Lindsay"
+    recipient_type: "person"
+    person_id: "62786"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-11386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-lighting-design-play-02"
+    award: "tony"
+    year: 2008
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-11386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-revival-play-02"
+    award: "tony"
+    year: 2008
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Les Liaisons Dangereuses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-11386"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-scenic-design-play-02"
+    award: "tony"
+    year: 2008
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Scott Pask, Les"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Liaisons Dangereuses"
+    production_ids:
+      - "bway-11386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -308,7 +383,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -325,6 +400,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Les Liaisons Dangereuses
@@ -459,7 +537,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Play) | Ben Daniels | nominated |
+| 2008 | Costume Design (Play) | Katrina Lindsay | won |
+| 2008 | Lighting Design (Play) | Donald Holder | nominated |
+| 2008 | Revival (Play) | Les Liaisons Dangereuses | nominated |
+| 2008 | Scenic Design (Play) | Scott Pask, Les | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -475,7 +563,7 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -484,3 +572,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

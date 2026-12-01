@@ -503,7 +503,37 @@ wikipedia:
   summary: "Hazel Flagg is a 1953 musical, book by Ben Hecht, based on a story by James H. Street. The lyrics are by Bob Hilliard, and music by Jule Styne. The musical is based on the 1937 screwball comedy film Nothing Sacred, the primary screenwriter of which was Ben Hecht."
   plot: null
   awards_text: "1953 Tony Award for Best Actor in a Musical (Thomas Mitchell)\n1953 Tony Award for Best Costume Design (Play or Musical) (Miles White)\n1953 Theatre World Award (Sheree North)"
-awards: []
+awards:
+  - id: "tony-1953-actor-musical-00"
+    award: "tony"
+    year: 1953
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Thomas Mitchell"
+    recipient_type: "person"
+    person_id: "104661"
+    productions:
+      - "Hazel Flagg"
+    production_ids:
+      - "bway-5033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
+  - id: "tony-1953-costume-designer-00"
+    award: "tony"
+    year: 1953
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Miles White"
+    recipient_type: "person"
+    person_id: "79944"
+    productions:
+      - "Hazel Flagg"
+    production_ids:
+      - "bway-5033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -519,7 +549,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -533,6 +563,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hazel Flagg
@@ -696,7 +729,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1953 | Actor (Musical) | Thomas Mitchell | won |
+| 1953 | Costume Designer | Miles White | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -714,7 +754,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -722,3 +762,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hazel Flagg](https://en.wikipedia.org/wiki/Hazel_Flagg) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

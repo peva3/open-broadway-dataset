@@ -438,7 +438,37 @@ wikipedia:
   summary: "All American is a musical with a book by Mel Brooks, lyrics by Lee Adams, and music by Charles Strouse. Based on the Robert Lewis Taylor 1950 novel Professor Fodorski, it is set on the campus of the fictional Southern Baptist Institute of Technology: the worlds of science and sports collide when the principles of engineering are applied to football strategies, and football strategies are used to teach the principles of engineering. The techniques of a Hungarian immigrant, Professor Fodorski, prove to be successful, resulting in a winning team, and he finds himself the target of a Madison Avenue ad man who wants to exploit his new-found fame.\nThe Broadway production, in 1962, starred Ray Bolger. It drew mostly unfavorable reviews and ran for 80 performances, though the song \"Once Upon a Time\" became popular."
   plot: "Act 1\nA group of immigrants arrives via plane in New York (\"Melt Us\").  Among them is Professor Stanislaus Fodorski, who has accepted a position as professor of engineering at a small college. Taking a bus to the campus, he marvels at the panorama passing by (\"What a Country!\"). He is greeted by the school's dean, Elizabeth Hawkes-Bullock. Surprised that the dean is a woman, he is even more surprised to learn he will be boarding in a room in her house. An accomplished author, he confesses doubt about his teaching skills, and she admits the school may not be strong academically, but needs more teachers who think of their students as \"Our Children\". Two of those students are confined to their respective dorm rooms after Doctor Snoops, professor of comparative religion, catches Ed Bricker climbing the ivy to visit Susan Thompson's room (\"Animal Attraction\").\nFodorski's first engineering class does not go over well with any of the students except Ed, who has always been interested in bridges (\"We Speak the Same Language\"). The professor's fears about his teaching skills vanish when he watches his first football game, which he sees as an example of applied engineering (\"I Can Teach Them!\"). He starts incorporating football strategy into his lessons, and soon all his students are engaged and learning (\"It's Fun to Think\"). The admiration between the dean and the professor grows, and one evening, they reminisce about past romances (\"Once Upon a Time\"). Less happy is Susan, still confined to her dorm room and unable to join in the \"Nightlife\" fun on campus, but her mood changes when Ed appears on her balcony trellis. After a short visit, he climbs down the ivy, ecstatic about their growing affection for each other (\"I've Just Seen Her\"), and is almost caught again by Dr. Snoops, but Dean Hawkes-Booth's sudden arrival allows Ed to slip away unnoticed.\nFodorski visits the gym to give a pep talk to Ed and the rest of the football team (\"Physical Fitness\"). The team's spirits are high on the day of the game against the school's rivals (\"The Fight Song\"), but their performance on the field is terrible. Coach \"Hulk\" Stockworth is knocked out by a charging player from the other side, and the only one who can take over is Fodorski. Following his advice to think of his legs as a giant lever, Ed kicks a 98-yard field goal, winning the game.\nAct 2\nProfessor Fodorski's sudden rise to fame has been noticed by Henderson, the owner of an advertising company called Exploiters Unlimited. Henderson plots to exploit the professor, make much money, then get him deported. Back on campus, the big hero at the Homecoming Ball is Ed \"Bricker-the-Kicker\", who accepts an award for his game-winning kick, claiming that \"I Couldn't Have Done It Alone.\"  Outside the ball, Fodorski proposes to the dean, who happily accepts (\"If I Were You\"). Suddenly, Henderson appears with a different kind of proposal, to form a Fodorski Foundation, and after a little persuasion, the professor agrees (\"Have a Dream\").\nThe football team has been winning game after game, and they are soon heading for the Cotton Bowl. As their successes continue, Fodorski's name is being used to endorse hundreds of products, and his face is on the cover of many magazines (\"I'm Fascinating\"). Ed Bricker's ego has also grown with each win, and he has given up interest in engineering in favor of professional football.\nEd has also lost interest in Susan, who pleads for help from the dean. Feeling ignored by Fodorski, the dean shows up in Ed's dormitory with martinis and dressed seductively, planning to get him disqualified from the football team (\"The Real Me\"). Dr. Snoops arrives with the school president, who fires the dean. Hearing the news, Fodorski is shocked, and realizes he needs to make things right (\"Which Way?\"). He benches Ed so the school will lose the Cotton Bowl, thwarting Ed's hopes for a football career, and ruining Henderson as the Fodorski Foundation collapses. The two pairs of lovers …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Ray Bolger"
+    recipient_type: "person"
+    person_id: "91473"
+    productions:
+      - "All American"
+    production_ids:
+      - "bway-3125"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-director-musical-03"
+    award: "tony"
+    year: 1962
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Joshua Logan"
+    recipient_type: "person"
+    person_id: "60363"
+    productions:
+      - "All American"
+    production_ids:
+      - "bway-3125"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -455,7 +485,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -470,6 +500,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # All American
@@ -631,7 +664,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Musical) | Ray Bolger | nominated |
+| 1962 | Director (Musical) | Joshua Logan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -656,7 +696,7 @@ Ed has also lost interest in Susan, who pleads for help from the dean. Feeling i
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -665,3 +705,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All American (musical)](https://en.wikipedia.org/wiki/All_American_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

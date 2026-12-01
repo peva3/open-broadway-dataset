@@ -136,7 +136,37 @@ wikipedia:
   summary: "The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.\nMiller stated that he wrote the play as a response to the Vietnam War and the \"avant-garde plays that to one or another degree fit the absurd styles.\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-play-03"
+    award: "tony"
+    year: 1968
+    category: "Play"
+    result: "nominated"
+    recipient: "The Price"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-323184"
+    note: "by Arthur Miller. Produced by Robert Whitehead"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-scenic-designer-01"
+    award: "tony"
+    year: 1968
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-323184"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -152,7 +182,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -166,6 +196,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Price
@@ -268,7 +301,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Play | The Price | nominated |
+| 1968 | Scenic Designer | Boris Aronson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -286,7 +326,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -294,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

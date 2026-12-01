@@ -439,7 +439,97 @@ wikipedia:
   summary: "Caroline, or Change is a musical with music by Jeanine Tesori and lyrics and book by Tony Kushner. The score combines spirituals, blues, Motown, classical music, and Jewish klezmer and folk music.\nThe show ran both Off-Broadway and on Broadway as well as in London."
   plot: "On a hot day in 1963 in Lake Charles, Louisiana, Caroline, a Black maid who works for the Gellman family for $30 a week, launders clothes in the basement (\"16 Feet Beneath The Sea\"). Caroline keeps herself sane in the basement by imagining the appliances in the basement as people (\"The Radio\"/\"Laundry Quintet\"). The Gellmans' 8-year-old son Noah, whose mother has recently died of cancer, is attracted to Caroline, a no-nonsense single parent (\"Noah Down The Stairs\"). Caroline allows Noah to light her one cigarette each day, a secret they can share (\"The Cigarette\"). Caroline puts the laundry in the dryer and sings about her four kids and cleaning houses for 22 years (\"The Dryer\"/\"I Got Four Kids\").\nNoah's new stepmother Rose cannot give Caroline a raise, but tells her to take some extra food home to her kids (\"Caroline, There's Extra Food\"); Caroline declines.  Noah's father Stuart, despondent since his wife's death, tells Noah he has lost his faith (\"There is No God, Noah\"). Noah confesses that he hates Rose (\"Rose Stopnick Can Cook\"). Rose confesses to her father, Mr. Stopnick, that she is unhappy as well, after uprooting her cushy New York lifestyle to move to the bayou with Stuart (\"Long Distance\").\nAfter work, Caroline argues with her friend Dotty about each other's lifestyles (\"Dotty and Caroline\"). The moon rises as they wait for a bus (\"Moon Change\"). They discuss the recent mysterious destruction of a statue of a Confederate soldier at the courthouse (\"Moon Trio\"). The bus arrives with devastating news: President Kennedy has been assassinated (\"The Bus\"/\"That Can't Be\").\nRose tells Noah to stop leaving money in his pants pockets, and that any money Caroline finds in his laundry will be hers to keep (\"Noah and Rose\"). The Gellman family reminisces about the good President Kennedy did for the Jews and Dotty reminisces about the good he intended to do for African Americans (\"Inside/Outside\"/\"JFK\"). On the front porch of her house, Caroline tells her teenage daughter Emmie that the president is dead.  Emmie says she does not care, because JFK never fulfilled his promises to the Black community (\"No One Waiting\"/\"Night Mama\").  Noah, awake in his bedroom, asks Caroline what laws she would pass if she were president (\"Gonna Pass Me a Law\"/\"Noah Goes To Sleep\").\nRose tells Caroline she is allowed to keep any money she finds in Noah's pants, to supplement her salary and teach Noah a lesson (\"Noah Has a Problem\"). Noah and his father, Stuart, have trouble bonding (\"Stuart and Noah\"). Noah, aware of Caroline's situation, purposefully leaves his candy and comic book money in his pockets, as well as 75 cents (\"Quarter in the Bleach Cup\"). Caroline feels bad about keeping it, but does so, out of necessity. Caroline brings the money to Emmie, Jackie, and the adorable little Joe who discuss all the things they can do and things they can buy with it (\"Caroline Takes My Money Home\"/\"Roosevelt Petrucius Coleslaw\").\n\nAs Christmas approaches Caroline, ironing clothes in the basement, remembers her ex-husband, who was kind and thoughtful until he became abusive (\"Santa Comin' Caroline\"/\"Little Reward\"/\"1943\"). Rose tells Caroline to keep any money Stuart leaves in his clothes as well but Caroline snaps at Rose saying she does not need her pity or money and threatens her with the iron (\"Mr. Gellman's Shirt\"/\"Ooh Child\"). Rose then asks if she, Dotty, and Emmie will work at her upcoming Chanukah party (\"Rose Recovers\"). Emmie, Jackie, and Joe encourage her to keep taking the laundry money, because the family needs it (\"I Saw Three Ships\").\nAt the Chanukah party, Noah educates Emmie about the holiday (\"The Chanukah Party\"). Rose shoos Noah out of the kitchen (\"Noah, Out! It's Very Rude\") and Dotty tells Emmie about the courthouse statue (\"Dotty and Emmie\"). When Mr. Stopnick belittles Martin Luther King Jr.'s nonviolent civil disobedience, Emmie tells him white people have no right to be critical (\"I Don't Want My Child To Hear That\"/\"Mr. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actress-musical-04"
+    award: "tony"
+    year: 2004
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Anika Noni Rose"
+    recipient_type: "person"
+    person_id: "5067"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-book-musical-01"
+    award: "tony"
+    year: 2004
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-musical-03"
+    award: "tony"
+    year: 2004
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-musical-01"
+    award: "tony"
+    year: 2004
+    category: "Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: "Producers: Carole Shorenstein Hays, HBO Films, Jujamcyn Theaters, Freddy DeMann, Scott Rudin, Hendel/Morten/Wiesenfeld, Fox Theatricals/Manocherian/Berg?re, Roger Berlind, Clear Channel Entertainment, Joan Cullman, Greg Holland/Scott Nederlander, Margo Lion, Daryl Roth, Zollo/Sine, The Public Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-original-musical-score-01"
+    award: "tony"
+    year: 2004
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: "Music: Jeanine Tesori Lyrics: Tony Kushner"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -452,7 +542,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -469,6 +559,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Caroline, or Change
@@ -623,7 +716,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actress (Musical) | Tonya Pinkins | nominated |
+| 2004 | Actress (Featured Role – Musical) | Anika Noni Rose | won |
+| 2004 | Book (Musical) | Tony Kushner | nominated |
+| 2004 | Director (Musical) | George C. Wolfe | nominated |
+| 2004 | Musical | Caroline, or Change | nominated |
+| 2004 | Original Musical Score | Caroline, or Change | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -646,7 +750,7 @@ At the Chanukah party, Noah educates Emmie about the holiday ("The Chanukah Part
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -655,3 +759,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caroline, or Change](https://en.wikipedia.org/wiki/Caroline%2C_or_Change) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

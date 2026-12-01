@@ -162,7 +162,37 @@ wikipedia:
   summary: "They Knew What They Wanted is a 1924 play written by Sidney Howard. The play premiered on Broadway in 1924 and had three Broadway revivals as well as a London production."
   plot: null
   awards_text: "The play was awarded the 1925 Pulitzer Prize for Drama. The Pulitzer committee noted: \"We have chosen it positively, because we believe that it would stand out in any season, as one of the best plays ever written by an American author. They Knew What They Wanted treats a difficult and delicate theme with rare human insight and even rarer philosophical profundity.\"\nThe 1976 Broadway revival received nominations:\n\nTony Award, Featured Actor in a Play (Barry Bostwick)\nTony Award, Featured Actress in a Play (Lois Nettleton)\nDrama Desk, Outstanding Actor in a Play (Louis Zorich)\nDrama Desk, Outstanding Actress in a Play (Lois Nettleton)\nDrama Desk, Outstanding Costume Design (Albert Wolsky)\nDrama Desk, Outstanding Director of a Play (Stephen Porter)\nDrama Desk, Outstanding Lighting Design (James Tilton)\nDrama Desk, Outstanding Revival\nDrama Desk, Outstanding Set Design (James Tilton)"
-awards: []
+awards:
+  - id: "tony-1976-actor-featured-role-play-01"
+    award: "tony"
+    year: 1976
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Barry Bostwick"
+    recipient_type: "person"
+    person_id: "8512"
+    productions:
+      - "They Knew What They Wanted"
+    production_ids:
+      - "bway-323565"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-actress-featured-role-play-02"
+    award: "tony"
+    year: 1976
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lois Nettleton"
+    recipient_type: "person"
+    person_id: "68366"
+    productions:
+      - "They Knew What They Wanted"
+    production_ids:
+      - "bway-323565"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -178,7 +208,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -192,6 +222,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # They Knew What They Wanted
@@ -293,7 +326,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actor (Featured Role – Play) | Barry Bostwick | nominated |
+| 1976 | Actress (Featured Role – Play) | Lois Nettleton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -311,7 +351,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -319,3 +359,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They Knew What They Wanted (play)](https://en.wikipedia.org/wiki/They_Knew_What_They_Wanted_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

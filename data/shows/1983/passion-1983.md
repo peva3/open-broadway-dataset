@@ -204,7 +204,22 @@ wikipedia:
   summary: "Passion Play is a 1981 play by British playwright Peter Nichols dealing with adultery and betrayal, unusual in that the two leading characters are each portrayed by two actors for public speech and private thoughts.\nIt was originally intended to open the Royal Shakespeare Company's new Barbican Theatre but was produced by them at the London's Aldwych Theatre in 1981.\nIt was revived at the Leicester Haymarket Theatre in 1984 before transferring to Wyndham's Theatre, at the Donmar Warehouse in 2000 before transferring to the Comedy Theatre, and at the Duke of York's Theatre in 2013."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-actress-featured-role-play-02"
+    award: "tony"
+    year: 1983
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Roxanne Hart"
+    recipient_type: "person"
+    person_id: "96464"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-323812"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -220,7 +235,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -234,6 +249,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Passion
@@ -349,7 +367,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actress (Featured Role – Play) | Roxanne Hart | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -367,7 +391,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -375,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passion Play (play)](https://en.wikipedia.org/wiki/Passion_Play_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

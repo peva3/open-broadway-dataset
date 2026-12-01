@@ -140,7 +140,97 @@ wikipedia:
   summary: "Tiny Alice is a three-act play written by Edward Albee that premiered on Broadway at the Billy Rose Theatre in 1964."
   plot: "Powerful widow Miss Alice and her lawyer offer a generous grant to the church on the condition that the cardinal's naïve secretary be used as a liaison. The play is Edward Albee's look at the corruption involved in mixing religion and money. Julian is the lay brother who is sent to live with \"Miss Alice\".\nMiss Alice, her lawyer, and her butler are \"representatives of the unseen Tiny Alice, who resides in an altar-like 18-foot model of Miss Alice's baronial mansion.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actor-play-01"
+    award: "tony"
+    year: 1965
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "John Gielgud"
+    recipient_type: "person"
+    person_id: "57551"
+    productions:
+      - "Tiny Alice"
+    production_ids:
+      - "bway-323127"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-actress-play-00"
+    award: "tony"
+    year: 1965
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "Tiny Alice"
+    production_ids:
+      - "bway-323127"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-author-play-01"
+    award: "tony"
+    year: 1965
+    category: "Author (Play)"
+    result: "nominated"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "Tiny Alice"
+    production_ids:
+      - "bway-323127"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-director-play-03"
+    award: "tony"
+    year: 1965
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Alan Schneider"
+    recipient_type: "person"
+    person_id: "1926"
+    productions:
+      - "Tiny Alice"
+    production_ids:
+      - "bway-323127"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-play-03"
+    award: "tony"
+    year: 1965
+    category: "Play"
+    result: "nominated"
+    recipient: "Tiny Alice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tiny Alice"
+    production_ids:
+      - "bway-323127"
+    note: "by Edward Albee. Produced by Theatre 1965, Richard Barr, and Clinton Wilder"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-producer-play-02"
+    award: "tony"
+    year: 1965
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "Theatre 1965, Richard Barr, and Clinton Wilder"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Tiny Alice"
+    production_ids:
+      - "bway-323127"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -155,7 +245,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -169,6 +259,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Tiny Alice
@@ -268,7 +361,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actor (Play) | John Gielgud | nominated |
+| 1965 | Actress (Play) | Irene Worth | won |
+| 1965 | Author (Play) | Edward Albee | nominated |
+| 1965 | Director (Play) | Alan Schneider | nominated |
+| 1965 | Play | Tiny Alice | nominated |
+| 1965 | Producer (Play) | Theatre 1965, Richard Barr, and Clinton Wilder | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -286,7 +390,7 @@ Miss Alice, her lawyer, and her butler are "representatives of the unseen Tiny A
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -294,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tiny Alice](https://en.wikipedia.org/wiki/Tiny_Alice) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

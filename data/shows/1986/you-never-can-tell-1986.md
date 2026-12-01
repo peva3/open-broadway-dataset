@@ -282,7 +282,22 @@ wikipedia:
   summary: "You Never Can Tell is an 1897 four-act play by Bernard Shaw that debuted at the Royalty Theatre.   It was published as part of a volume of Shaw's plays entitled Plays Pleasant."
   plot: "The play is set in a seaside town and tells the story of Mrs Clandon and her three children, Dolly, Phillip and Gloria, who have just returned to England after an eighteen-year stay in Madeira.\nThe children have no idea who their father is and, through a comedy of errors, end up inviting him to a family lunch. At the same time, a dentist named Valentine has fallen in love with the eldest daughter, Gloria, who considers herself a modern woman and claims to have no interest in love or marriage.\nThe play continues with a comedy of errors and confused identities, with the friendly and wise waiter, Walter (most commonly referred to by the characters as \"William,\" because Dolly thinks he resembles Shakespeare), dispensing his wisdom with the titular phrase \"You Never Can Tell.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-actor-play-01"
+    award: "tony"
+    year: 1987
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Philip Bosco"
+    recipient_type: "person"
+    person_id: "89670"
+    productions:
+      - "You Never Can Tell"
+    production_ids:
+      - "bway-324355"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -295,7 +310,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -312,6 +327,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # You Never Can Tell
@@ -431,7 +449,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actor (Play) | Philip Bosco | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -449,7 +473,7 @@ The play continues with a comedy of errors and confused identities, with the fri
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -458,3 +482,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Never Can Tell (play)](https://en.wikipedia.org/wiki/You_Never_Can_Tell_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

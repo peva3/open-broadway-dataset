@@ -247,7 +247,52 @@ wikipedia:
   summary: "Very Good Eddie is a musical with a book by Guy Bolton and Philip Bartholomae, music by Jerome Kern, and lyrics by Schuyler Greene, with additional lyrics by Elsie Janis, Herbert Reynolds, Harry B. Smith, John E. Hazzard, Ring Lardner and Jerome Kern, and additional music by Henry Kailimai. The story was based on the farce Over Night by Bartholomae. The farcical plot concerns three couples and a sex-crazed voice teacher who board a Hudson River Day Line boat in Poughkeepsie, New York. Chaos ensues when two of the couples cross paths and accidentally trade partners. The vaudeville-style adventure continues at a hotel, where guests pop in and out of rooms while an inebriated desk clerk tries to sort through the madness.\nThe show was the second of the series of \"Princess Theatre musicals\" and was a hit for Bolton and Kern, running for 341 performances and leading to revivals and further successful collaborations."
   plot: "Note: This is a synopsis of the original 1915 Libretto. Alterations were made and many songs were added for the 1975 revival version."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1976
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Charles Repole"
+    recipient_type: "person"
+    person_id: "16894"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1976
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Virginia Seidel"
+    recipient_type: "person"
+    person_id: "108021"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-director-musical-02"
+    award: "tony"
+    year: 1976
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Bill Gile"
+    recipient_type: "person"
+    person_id: "11133"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -262,7 +307,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -276,6 +321,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Very Good Eddie
@@ -398,7 +446,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actor (Featured Role – Musical) | Charles Repole | nominated |
+| 1976 | Actress (Featured Role – Musical) | Virginia Seidel | nominated |
+| 1976 | Director (Musical) | Bill Gile | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -415,7 +471,7 @@ Note: This is a synopsis of the original 1915 Libretto. Alterations were made an
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -423,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Very Good Eddie](https://en.wikipedia.org/wiki/Very_Good_Eddie) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

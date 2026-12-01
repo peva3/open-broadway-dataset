@@ -525,7 +525,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Operation Mincemeat: A New Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Operation Mincemeat: A New Musical"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-book-of-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Operation Mincemeat: A New Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Operation Mincemeat: A New Musical"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-original-score-music-and-or-lyrics-written-for-the-theatre-03"
+    award: "tony"
+    year: 2025
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "Operation Mincemeat: A New Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Operation Mincemeat: A New Musical"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: "Music & Lyrics: Natasha Hodgson and Zoë Roberts"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actor-in-a-featured-role-in-a-musical-00"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "won"
+    recipient: "Jak Malone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Operation Mincemeat: A New Musical"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -548,7 +608,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
   - id: "playbill-weekly"
@@ -559,6 +619,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Operation Mincemeat
@@ -636,7 +699,16 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Musical | Operation Mincemeat: A New Musical | nominated |
+| 2025 | Best Book of a Musical | Operation Mincemeat: A New Musical | nominated |
+| 2025 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Operation Mincemeat: A New Musical | nominated |
+| 2025 | Best Performance by an Actor in a Featured Role in a Musical | Jak Malone | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -657,7 +729,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
 Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
@@ -666,3 +738,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

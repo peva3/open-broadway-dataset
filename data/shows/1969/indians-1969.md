@@ -439,7 +439,52 @@ wikipedia:
   summary: "Indians is a 1968 play by Arthur Kopit.\nAt its core is Buffalo Bill Cody and his Buffalo Bill's Wild West Show. The play examines the contradictions of Cody's life and his work with Native Americans. Alvin Klein, writing in The New York Times, wrote that the play intended \"...to open up the real savage story of how the West was won, to demythologize that old game of cowboys and Indians...\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1970-actor-play-03"
+    award: "tony"
+    year: 1970
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Stacy Keach"
+    recipient_type: "person"
+    person_id: "100766"
+    productions:
+      - "Indians"
+    production_ids:
+      - "bway-323209"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-lighting-designer-02"
+    award: "tony"
+    year: 1970
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Thomas Skelton"
+    recipient_type: "person"
+    person_id: "104756"
+    productions:
+      - "Indians"
+    production_ids:
+      - "bway-323209"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-play-02"
+    award: "tony"
+    year: 1970
+    category: "Play"
+    result: "nominated"
+    recipient: "Indians"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Indians"
+    production_ids:
+      - "bway-323209"
+    note: "by Arthur Kopit. Produced by Lyn Austin, Oliver Smith, Joel Schenker, and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -455,7 +500,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -469,6 +514,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Indians
@@ -618,7 +666,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Actor (Play) | Stacy Keach | nominated |
+| 1970 | Lighting Designer | Thomas Skelton | nominated |
+| 1970 | Play | Indians | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -636,7 +692,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -644,3 +700,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Indians (play)](https://en.wikipedia.org/wiki/Indians_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

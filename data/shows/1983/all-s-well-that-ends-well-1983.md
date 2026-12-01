@@ -274,7 +274,112 @@ wikipedia:
   summary: "All's Well That Ends Well is a play by William Shakespeare, published in the First Folio in 1623, where it is listed among his comedies. There is a debate about the date of its composition, with possible dates ranging from 1598 to 1608.\nThe play is considered one of Shakespeare's \"problem plays\", those that pose ethical dilemmas that require more than typically simple solutions."
   plot: "Helena, the low-born ward of a French-Spanish countess and daughter of a recently deceased physician, is in love with the countess's son, Bertram, who is indifferent to her. Bertram goes to Paris to replace his late father as attendant to the ailing King of France. Helena follows Bertram, ostensibly to offer the King her services as a healer. The King is sceptical. She guarantees the cure with her life: if he dies, she will be put to death, but if he lives, she may choose a husband from the court.\nThe King is cured and Helena chooses Bertram, who rejects her, owing to her poverty and low status. The King forces him to marry her, but after the ceremony Bertram immediately goes to war in Italy without so much as a goodbye kiss. He says he will marry her only after she has carried his child and got his family ring from him. Helena returns home to the countess, who is horrified at what her son has done, and claims Helena as her child in Bertram's place.\nIn Italy, Bertram is a successful warrior and becomes infatuated with Diana, the virgin daughter of an impoverished local noblewoman. Helena follows Bertram to Italy, befriends Diana, and arranges to take Diana's place in bed with him. Diana obtains Bertram's ring in exchange for one of Helena's. In this way Helena, without Bertram's knowledge, consummates their marriage and is given his ring.\nHelena fakes her own death. Bertram, thinking he is free of her, comes home. He tries to marry a French lord's daughter with whom he had previously fallen in love, but Diana turns up and causes the engagement to be broken off. Helena appears and explains the ring swap, announcing that she has fulfilled Bertram's challenge; Bertram, impressed by all she has done to win him, swears his love to her. Thus all ends well."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-actor-featured-role-play-03"
+    award: "tony"
+    year: 1983
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Stephen Moore"
+    recipient_type: "person"
+    person_id: "101351"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-actress-featured-role-play-03"
+    award: "tony"
+    year: 1983
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Margaret Tyzack"
+    recipient_type: "person"
+    person_id: "72691"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-costume-designer-01"
+    award: "tony"
+    year: 1983
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Lindy Hemming"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-director-play-03"
+    award: "tony"
+    year: 1983
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-lighting-designer-02"
+    award: "tony"
+    year: 1983
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Robert Bryan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-revival-01"
+    award: "tony"
+    year: 1983
+    category: "Revival"
+    result: "nominated"
+    recipient: "All's Well That Ends Well"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: "Produced by the Royal Shakespeare Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-scenic-designer-01"
+    award: "tony"
+    year: 1983
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Gunter"
+    recipient_type: "person"
+    person_id: "57606"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -289,7 +394,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -303,6 +408,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # All's Well that Ends Well
@@ -427,7 +535,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actor (Featured Role – Play) | Stephen Moore | nominated |
+| 1983 | Actress (Featured Role – Play) | Margaret Tyzack | nominated |
+| 1983 | Costume Designer | Lindy Hemming | nominated |
+| 1983 | Director (Play) | Trevor Nunn | nominated |
+| 1983 | Lighting Designer | Robert Bryan | nominated |
+| 1983 | Revival | All's Well That Ends Well | nominated |
+| 1983 | Scenic Designer | John Gunter | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -447,7 +567,7 @@ Helena fakes her own death. Bertram, thinking he is free of her, comes home. He 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -455,3 +575,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All's Well That Ends Well](https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

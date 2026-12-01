@@ -392,7 +392,52 @@ wikipedia:
   summary: "The Life of Tymon of Athens, often shortened to Timon of Athens, is a play written by William Shakespeare and likely also Thomas Middleton in about 1606. It was published in the First Folio in 1623. Timon lavishes his wealth on parasitic companions until he is poor and rejected by them. He then denounces all of mankind, and isolates himself in a cave in the wilderness.\nThe earliest-known production of the play was in 1674, when Thomas Shadwell wrote an adaptation under the title The History of Timon of Athens, The Man-hater. Multiple other adaptations followed over the next century, by writers such as Thomas Hull, James Love and Richard Cumberland.\nThe straight Shakespearean text was performed at Smock Alley in Dublin in 1761, but adaptations continued to dominate the stage until well into the 20th century.\nTimon of Athens was originally grouped with the tragedies, but recently some scholars have started regarding it as one of the problem plays."
   plot: "Timon is a wealthy and generous Athenian gentleman. He hosts a large banquet, attended by nearly all of Athens. Timon gives away money wastefully, and everyone around him pleases him to receive more, except for Apemantus, a churlish philosopher (whose name means \"feeling no pain\") whose cynicism Timon cannot yet appreciate. He accepts art from a poet and a painter, and a jewel from a jeweler, only to later give his jewel away to another friend. Timon's servant, Lucilius, has been wooing the daughter of an old Athenian. The Athenian is furious with Lucilius's flirting, but Timon pays him three talents to fund the couple's marriage, because the happiness of his servant is worth the price. Timon is told that his friend, Ventidius, is in debtors' prison. He sends money to pay for Ventidius's debt, and Ventidius is released and attends Timon's banquet. Timon gives a speech on the value of friendship, and later, the guests are entertained by a masque, followed by dancing. As the party winds down, Timon continues to wastefully give away to his friends: his horses, as well as other possessions. The act is divided rather arbitrarily into two scenes, but the experimental or unfinished nature of the play is reflected in that it does not naturally break into a five-act structure.\nUnbeknownst to him, Timon has given away all his wealth, and is deep in debt. Flavius, Timon's steward, is upset by the way Timon is spending his wealth; overextending his munificence by showering patronage over parasitic writers and artists, and saving his dubious friends from their financial straits; Flavius confronts Timon when he returns from a hunt. Timon is upset that Flavius did not warn him of his debt before, and begins to direct his anger onto Flavius, who says that he has tried repeatedly in the past without success, and now he is at the end: all of Timon's land has been sold. Shadowing Timon is another guest at the banquet: Apemantus, who terrorises Timon's shallow companions with his caustic raillery. Along with a Fool, he attacks Timon's creditors when they show up to make their demands for immediate payment. Timon has no money to repay his debt, thus he sends out his servants to request money from those friends he considers closest.\nTimon's servants are turned down, one by one, by Timon's false friends. Elsewhere, one of Alcibiades's junior officers, in a rage, kills a man in \"hot blood\".  Alcibiades pleads with the Senate for mercy, arguing that a crime of passion should not carry as severe a sentence as premeditated murder. The senators disagree, and, when Alcibiades persists, banish him forever. Alcibiades vows revenge, with the support of his troops. The act finishes with Timon discussing with his servants the revenge he will carry out at his next banquet.\nTimon hosts a smaller party, intended only for those he feels have betrayed him. The serving trays are set before the diners, but contain only rocks and lukewarm water. Timon ambushes his false friends and flees Athens. The loyal Flavius vows to find him.\n\nCursing the city walls, Timon goes into the wilderness and makes his crude home in a cave, sustaining himself on roots. Here he discovers an underground trove of gold. The knowledge of his discovery spreads. Alcibiades, Apemantus, and three bandits are able to find Timon before Flavius does. Accompanying Alcibiades are two prostitutes, Phrynia and Timandra, who trade barbs with the bitter Timon on the subject of venereal disease. Timon offers most of the gold to the rebel Alcibiades to subsidise his assault on the city, which Timon now wants to see destroyed, as his experiences have reduced him to misanthropy. He gives the rest to his whores, to spread disease, and much of the remainder to the poet and the painter, who arrive soon after, leaving little for the senators who visit him. Apemantus appears and accuses Timon of copying his pessimistic ways, and there is a mutually misanthropic exchange of invective.\nFlavius arrives. Flavius asks …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-actor-play-01"
+    award: "tony"
+    year: 1994
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "Timon of Athens"
+    production_ids:
+      - "bway-324014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-director-play-02"
+    award: "tony"
+    year: 1994
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Langham"
+    recipient_type: "person"
+    person_id: "78877"
+    productions:
+      - "Timon of Athens"
+    production_ids:
+      - "bway-324014"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-revival-play-03"
+    award: "tony"
+    year: 1994
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Timon of Athens"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Timon of Athens"
+    production_ids:
+      - "bway-324014"
+    note: "Produced by National Actors Theatre and Tony Randall"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -405,7 +450,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -422,6 +467,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Timon of Athens
@@ -573,7 +621,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actor (Play) | Brian Bedford | nominated |
+| 1994 | Director (Play) | Michael Langham | nominated |
+| 1994 | Revival (Play) | Timon of Athens | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -595,7 +651,7 @@ Flavius arrives. Flavius asks …
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -604,3 +660,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Timon of Athens](https://en.wikipedia.org/wiki/Timon_of_Athens) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

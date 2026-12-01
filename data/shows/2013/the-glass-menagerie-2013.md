@@ -301,7 +301,112 @@ wikipedia:
   summary: "The Glass Menagerie is a memory play by Tennessee Williams that premiered in 1944 and made him famous. The play has strong autobiographical elements, featuring characters based on its author, his histrionic mother, and his mentally fragile sister. In writing the play, Williams drew on an earlier short story, as well as a screenplay he had written under the title of The Gentleman Caller.\nThe play premiered in Chicago on 26 December 1944. After a shaky start, it was championed by Chicago critics Ashton Stevens and Claudia Cassidy, whose enthusiasm helped build audiences so the producers could move the play to Broadway where it won the New York Drama Critics' Circle Award in 1945. The Glass Menagerie was Williams's first successful play; he went on to become one of America's most highly regarded playwrights."
   plot: "The play is introduced to the audience by Tom, the narrator and protagonist, as a memory play based on his recollection of his mother Amanda and his sister Laura. Because the play is based on memory, Tom cautions the audience that what they see may not be precisely what happened.\nAmanda Wingfield, a faded Southern belle of middle age, shares a dingy St. Louis apartment with her son Tom, in his early 20s, and his slightly older sister, Laura. Although she is a survivor and a pragmatist, Amanda yearns for the comforts and admiration she remembers from her days as a fêted debutante. She worries especially about the future of her daughter Laura, a young woman with a limp caused by a childhood illness, possibly polio, and a tremulous insecurity about the outside world. Tom works in a shoe warehouse doing his best to support the family. He chafes under the banality and boredom of everyday life and struggles to write, while spending much of his spare time going to the movies — or so he says — at all hours of the night.\nAmanda is obsessed with finding a suitor — or, as she puts it, a \"gentleman caller\" — for Laura, whose crippling shyness and anxiety led her to drop out of both high school and a subsequent secretarial course and who spends much of her time polishing and arranging her collection of little glass animals. Pressured by his mother to help find a caller for Laura, Tom invites Jim, an acquaintance from work, home for dinner.\nThe delighted Amanda spruces up the apartment, prepares a special dinner, and converses coquettishly with Jim, almost reliving her youth when she had an abundance of suitors calling on her. Laura discovers that Jim is the boy she was attracted to in high school and has often thought of since, though the relationship between the shy Laura and the \"most likely to succeed\" Jim was never more than a distant, teasing acquaintanceship. Initially, Laura is so overcome by shyness that she is unable to join the others at dinner, and she claims to be ill. After dinner, however, Jim and Laura are left alone by candlelight in the living room, waiting for the electricity to be restored. (Tom has not paid the power bill, which hints to the audience that he is banking the bill money and preparing to leave the household.) \nAs the evening progresses, Jim recognizes Laura's feelings of inferiority and encourages her to think better of herself. He and Laura share a quiet dance, in which he accidentally brushes against her glass menagerie, knocking a glass unicorn to the floor and breaking off its horn. Jim then compliments Laura and kisses her. After Jim tells Laura that he is engaged to be married, Laura asks him to take the broken unicorn as a gift, and he then leaves. When Amanda learns that Jim is to be married, she turns her anger upon Tom and cruelly lashes out at him, although Tom did not know that Jim was engaged. Tom seems quite surprised by this, and it is possible that Jim was only making up the story of the engagement, as he felt that the family was trying to set him up with Laura and he had no romantic interest in her.\nThe play concludes with Tom saying that he left home soon afterward and never returned. He then bids farewell to his mother and sister and asks Laura to blow out the candles."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actress-play-03"
+    award: "tony"
+    year: 2014
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Cherry Jones"
+    recipient_type: "person"
+    person_id: "17485"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actor-featured-role-play-04"
+    award: "tony"
+    year: 2014
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brian J. Smith"
+    recipient_type: "person"
+    person_id: "12880"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actress-featured-role-play-02"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: "15725"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-director-play-03"
+    award: "tony"
+    year: 2014
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "John Tiffany"
+    recipient_type: "person"
+    person_id: "58679"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-play-00"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-revival-play-02"
+    award: "tony"
+    year: 2014
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Glass Menagerie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: "Producers: Jeffrey Richards, John N. Hart Jr., Jerry Frankel, Lou Spisto/Lucky VIII, INFINITY Stages, Scott M. Delman, Jam Theatricals, Mauro Taylor, Rebecca Gold, Michael Palitz, Charles E. Stone, Will Trice, GFour Productions, American Repertory Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-play-01"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-330704"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -314,7 +419,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -331,6 +436,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Glass Menagerie
@@ -458,7 +566,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Play) | Cherry Jones | nominated |
+| 2014 | Actor (Featured Role – Play) | Brian J. Smith | nominated |
+| 2014 | Actress (Featured Role – Play) | Celia Keenan-Bolger | nominated |
+| 2014 | Director (Play) | John Tiffany | nominated |
+| 2014 | Lighting Design (Play) | Natasha Katz | won |
+| 2014 | Revival (Play) | The Glass Menagerie | nominated |
+| 2014 | Scenic Design (Play) | Bob Crowley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -479,7 +599,7 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -488,3 +608,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

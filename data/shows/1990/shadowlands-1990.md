@@ -283,7 +283,37 @@ wikipedia:
   summary: "Shadowlands is a play by William Nicholson adapted from his 1985 television film of the same name, directed by Norman Stone and produced by David M. Thompson for BBC Wales. It debuted at the Theatre Royal in Plymouth on 5 October 1989 before premiering at the Queen's Theatre in London on 23 October 1989. The play is about the relationship between Oxford don and author C. S. Lewis and the American writer Joy Gresham."
   plot: "The story follows Lewis as he meets an American fan, Joy Gresham, whom he befriends and eventually marries. The story also focuses on his relationship with his brother, Warren Lewis and deals with his personal struggle: Lewis preaches that one should endure suffering with patience, but finds that the simple answers he had preached no longer apply when Joy becomes afflicted with cancer and eventually dies."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actor-play-00"
+    award: "tony"
+    year: 1991
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Nigel Hawthorne"
+    recipient_type: "person"
+    person_id: "84815"
+    productions:
+      - "Shadowlands"
+    production_ids:
+      - "bway-323967"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-play-02"
+    award: "tony"
+    year: 1991
+    category: "Play"
+    result: "nominated"
+    recipient: "Shadowlands"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shadowlands"
+    production_ids:
+      - "bway-323967"
+    note: "by William Nicholson. Produced by Elliot Martin, James M. Nederlander, Brian Eastman, Terry Allen Kramer, and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -296,7 +326,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -313,6 +343,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Shadowlands
@@ -428,7 +461,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Play) | Nigel Hawthorne | won |
+| 1991 | Play | Shadowlands | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -444,7 +484,7 @@ The story follows Lewis as he meets an American fan, Joy Gresham, whom he befrie
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -453,3 +493,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shadowlands (play)](https://en.wikipedia.org/wiki/Shadowlands_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

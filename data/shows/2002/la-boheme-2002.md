@@ -698,7 +698,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-costume-designer-02"
+    award: "tony"
+    year: 2003
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Catherine Martin & Angus Strathie"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-director-musical-02"
+    award: "tony"
+    year: 2003
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Baz Luhrmann"
+    recipient_type: "person"
+    person_id: "8705"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-lighting-designer-00"
+    award: "tony"
+    year: 2003
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Nigel Levings"
+    recipient_type: "person"
+    person_id: "84818"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-orchestrations-01"
+    award: "tony"
+    year: 2003
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Nicholas Kitsopoulos"
+    recipient_type: "person"
+    person_id: "84586"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-revival-musical-02"
+    award: "tony"
+    year: 2003
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "La Bohème"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: "Producers: Jeffrey Seller, Kevin McCollum, Emanuel Azenberg, Bazmark Live, Bob and Harvey Weinstein, Korea Pictures/Doyun Seol, J. Sine/I. Pittelman/S. Nederlander, Fox Searchlight Pictures"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-scenic-designer-00"
+    award: "tony"
+    year: 2003
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Catherine Martin"
+    recipient_type: "person"
+    person_id: "15417"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -713,7 +803,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -725,6 +815,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # La Bohéme
@@ -888,7 +981,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Costume Designer | Catherine Martin & Angus Strathie | nominated |
+| 2003 | Director (Musical) | Baz Luhrmann | nominated |
+| 2003 | Lighting Designer | Nigel Levings | won |
+| 2003 | Orchestrations | Nicholas Kitsopoulos | nominated |
+| 2003 | Revival (Musical) | La Bohème | nominated |
+| 2003 | Scenic Designer | Catherine Martin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -905,7 +1009,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -913,3 +1017,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

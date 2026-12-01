@@ -6,11 +6,11 @@ a highly visual infographic site second. The reference point for the visual
 language is [usefulcharts.com](https://usefulcharts.com/) — dense, legible,
 chart-first, not a generic web app.
 
-**Status:** data build. 7,338 productions are indexed: 7,178 from the seed
-(including undated never-opened projects) plus 160 runs discovered in weekly
+**Status:** data build. 7,377 productions are indexed: 7,178 from the seed
+(including undated never-opened projects) plus 199 runs discovered in weekly
 box-office reports since 2021. 3,561 have a matched Wikipedia article (2,314
-with a plot section) and 1,530 have weekly box office. The front end comes after
-the dataset is populated.
+with a plot section), 1,569 have weekly box office and 1,645 have structured Tony
+Awards records. The front end comes after the dataset is populated.
 
 ## Quick start
 
@@ -20,6 +20,7 @@ python3 -m pytest                       # pipeline tests
 PYTHONPATH=src python3 -m broadway_charts stats
 PYTHONPATH=src python3 -m broadway_charts enrich     # resolve Wikipedia articles (cached)
 PYTHONPATH=src python3 -m broadway_charts boxoffice  # Playbill weekly grosses, 1985→present
+PYTHONPATH=src python3 -m broadway_charts awards     # Tony nominations and wins, 1947→present
 PYTHONPATH=src python3 -m broadway_charts generate --min-year 1927
 ```
 
@@ -42,11 +43,13 @@ fill gaps without changing the schema:
 - `box_office` totals plus the full weekly series (gross, attendance, capacity,
   performances)
 - Wikipedia summary, plot and awards text with article attribution
-- awards, source material, adaptations, recordings, flags, gaps and sources
+- Tony Awards records: ceremony year, category, result, recipient, linked
+  production and person ids
+- source material, adaptations, recordings, flags, gaps and sources
 
 The body repeats the same data as human-readable tables: run dates, cast by
 character, understudies/swings, music, direction, design, producing, crew,
-orchestra, box office, awards, adaptations, plot, data gaps and sources. A
+orchestra, box office, Tony Awards, adaptations, plot, data gaps and sources. A
 missing section always says so and is listed under **Data gaps** — a blank is
 never allowed to look like a zero.
 

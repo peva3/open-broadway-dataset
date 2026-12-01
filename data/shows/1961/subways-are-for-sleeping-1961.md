@@ -405,7 +405,52 @@ wikipedia:
   summary: "Subways Are for Sleeping is a musical produced by David Merrick with book and lyrics by Betty Comden and Adolph Green and music by Jule Styne.  The original Broadway production played in 1961–62.\nThe musical was inspired by an article about subway homelessness in the March 1956 issue of Harper's magazine and a subsequent 1957 book based on it, both by Edmund G. Love, who slept on subway trains throughout the 1950s and encountered many unique individuals. With the profits from his book, Love then embarked on an extraordinary hobby: over the course of several years, he ate dinner at every restaurant listed in the Manhattan yellow pages directory, visiting them in alphabetical order. A previous adaptation of the Harper's article was aired August 3, 1956 on CBS Radio Workshop."
   plot: "Angie McKay is a magazine writer assigned to write a story about a group of well-dressed homeless people sleeping in the New York subway system. Their leader is Tom Bailey, a one-man employment agency who finds other drifters odd jobs and sleeping quarters. To help research her story, Angie goes undercover and pretends to be a stranded girl from out-of-town. Trouble ensues when Tom discovers her real identity."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Orson Bean"
+    recipient_type: "person"
+    person_id: "86175"
+    productions:
+      - "Subways Are for Sleeping"
+    production_ids:
+      - "bway-7358"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1962
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Phyllis Newman"
+    recipient_type: "person"
+    person_id: "90088"
+    productions:
+      - "Subways Are for Sleeping"
+    production_ids:
+      - "bway-7358"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-choreographer-02"
+    award: "tony"
+    year: 1962
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Michael Kidd"
+    recipient_type: "person"
+    person_id: "78848"
+    productions:
+      - "Subways Are for Sleeping"
+    production_ids:
+      - "bway-7358"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -420,7 +465,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -434,6 +479,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Subways Are for Sleeping
@@ -581,7 +629,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Featured Role – Musical) | Orson Bean | nominated |
+| 1962 | Actress (Featured Role – Musical) | Phyllis Newman | won |
+| 1962 | Choreographer | Michael Kidd | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -598,7 +654,7 @@ Angie McKay is a magazine writer assigned to write a story about a group of well
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -606,3 +662,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Subways Are for Sleeping](https://en.wikipedia.org/wiki/Subways_Are_for_Sleeping) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

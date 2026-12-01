@@ -854,7 +854,67 @@ wikipedia:
   summary: "A Funny Thing Happened on the Way to the Forum is a musical with music and lyrics by Stephen Sondheim and book by Burt Shevelove and Larry Gelbart.\nInspired by the farces of the ancient Roman playwright Plautus (254–184 BC), specifically Poenulus, Curculio, Pseudolus, Miles Gloriosus, and Mostellaria, the musical tells the bawdy story of a slave named Pseudolus and his attempts to win his freedom by helping his young master woo the girl next door. The plot displays many classic elements of farce, including puns, the slamming of doors, comedy of mistaken identity (frequently involving characters disguising themselves as one another), and satirical comments on social class. The working title was A Roman Comedy but was later rewritten to include the standup comic's traditional ramp-up \"A funny thing happened on the way to\" to suggest the play's comedic nature without being too direct. Additionally, \"Forum\" was chosen to complete the title so audience members would immediately think of Rome.\nThe musical's original 1962 Broadway run won several Tony Awards, including Best Musical and Best Author (Musical). A Funny Thing has enjoyed several Broadway and West End revivals and was made …"
   plot: "In ancient Rome live three sets of neighbors in adjacent houses. In the center is the house of Senex, his wife Domina, son Hero, and several slaves, including head slave Hysterium and the musical's main character Pseudolus. A slave belonging to Hero, Pseudolus wishes to buy, win, or steal his freedom. One of their neighboring homes is the brothel of Marcus Lycus, a procurer of beautiful women; the other belongs to the ancient Erronius, who is abroad searching for his long-lost children, stolen in infancy by pirates.\nSenex and Domina go on a trip and leave Pseudolus in charge of Hero. Hero confides in Pseudolus that he is in love with the lovely Philia, one of the courtesans in the House of Lycus who is nevertheless still a virgin. Pseudolus promises to help him win Philia's love in exchange for his own freedom. Unfortunately, when they visit Lycus, they learn that Philia has been sold to the renowned warrior Captain Miles Gloriosus, who is expected to claim her very soon. Pseudolus, an excellent liar, uses Philia's cheery disposition to convince Lycus that she has picked up a plague from Crete, which causes its victims to smile endlessly in its terminal stages. By offering to isolate her in Senex's house, he is able to give Philia and Hero some time alone together, and the two fall in love. But Philia insists that, even though she is in love with Hero, she must honor her contract with the captain, for \"that is the way of a courtesan.\" To appease her, he tells her to wait (\"that's what virgins do best, isn't it?\") inside, and that he will have the captain knock three times when he arrives. Pseudolus comes up with a plan to slip Philia a sleeping potion. He will then tell Lycus that she has died of the Cretan plague and offer to remove the body. Hero will stow away with Philia on a ship headed for Greece. Pseudolus steals Hysterium's book of potions and has Hero read him the recipe for the sleeping potion; the only ingredient he lacks is a cup of mare's sweat, and Pseudolus goes to search for it.\nSenex returns home early from his trip, and knocks three times on his own door. Philia comes out of the house, and, thinking that Senex is the captain, offers herself up to him. Surprised but game, Senex instructs Philia to wait in the house for him, and she does. Hysterium arrives and nervously tells Senex that Philia is the new maid that he has hired. Pseudolus returns, having procured the mare's sweat; seeing that Senex has returned and grasping the need to keep him out of the way, Pseudolus discreetly sprinkles some of the horse sweat onto him, then suggests that the road trip has left Senex in dire need of a bath. Taking the bait, Senex instructs Hysterium to draw him a bath in the long-empty house of Erronius. But while this is happening, Erronius returns home, finally having given up the search for his long-lost children. Hysterium, desperate to keep him out of the house where his master is bathing, tells the old man that his house has become haunted – a story seemingly confirmed by the sound of Senex singing in his bath. Erronius immediately decides to have a soothsayer come and banish the spirit from his house, and Pseudolus obligingly poses as one, telling Erronius that, in order to banish the spirit, he must travel seven times around the seven hills of Rome, thus keeping him occupied and out of the way for quite a while.\nWhen Miles Gloriosus arrives to claim his courtesan-bride, Pseudolus hides Philia on the roof of Senex's house; told that she has escaped, Lycus is terrified to face the captain's wrath. Pseudolus offers to impersonate Lycus and talk his way out of the mess but, his ingenuity flagging, he ends up merely telling the captain that Philia has disappeared, and that he, \"Lycus\", will search for her. Displeased and suspicious, Miles insists that his soldiers accompany Pseudolus, who uses his wiles and loses them in Rome's winding streets.\nDomina also returns from her trip early, suspicious that Senex is \"up to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-musical-00"
+    award: "tony"
+    year: 1996
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1996
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lewis J. Stadlen"
+    recipient_type: "person"
+    person_id: "67033"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-director-musical-03"
+    award: "tony"
+    year: 1996
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-revival-musical-01"
+    award: "tony"
+    year: 1996
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "A Funny Thing Happened on the Way to the Forum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: "Produced by Jujamcyn Theaters, Scott Rudin/Paramount Pictures, The Viertel-Baruch-Frankel Group, Roger Berlind, Dodger Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -866,7 +926,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -883,6 +943,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Funny Thing Happened on the Way to the Forum
@@ -1053,7 +1116,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Musical) | Nathan Lane | won |
+| 1996 | Actor (Featured Role – Musical) | Lewis J. Stadlen | nominated |
+| 1996 | Director (Musical) | Jerry Zaks | nominated |
+| 1996 | Revival (Musical) | A Funny Thing Happened on the Way to the Forum | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1072,7 +1144,7 @@ Domina also returns from her trip early, suspicious that Senex is "up to …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1081,3 +1153,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

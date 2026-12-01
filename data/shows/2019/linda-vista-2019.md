@@ -182,7 +182,37 @@ wikipedia:
   summary: "Linda Vista may refer to:\n\nLinda Vista Community Hospital, Los Angeles, California, United States\nLinda Vista, Pasadena, California, United States\nLinda Vista, San Diego, California, United States\nLinda Vista, Tlacotalpan, Veracruz, Mexico\nThe original name of Palisades Park in Santa Monica, California\nLinda Vista (play), a 2017 play by Tracy Letts"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Ian Barford"
+    recipient_type: "person"
+    person_id: "47897"
+    productions:
+      - "Linda Vista"
+    production_ids:
+      - "bway-333231"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Cora Vander Broek"
+    recipient_type: "person"
+    person_id: "19705"
+    productions:
+      - "Linda Vista"
+    production_ids:
+      - "bway-333231"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -196,7 +226,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -213,6 +243,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Linda Vista
@@ -325,7 +358,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Performance by an Actor in a Leading Role in a Play | Ian Barford | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Play | Cora Vander Broek | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -342,7 +382,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -351,3 +391,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Linda Vista](https://en.wikipedia.org/wiki/Linda_Vista) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

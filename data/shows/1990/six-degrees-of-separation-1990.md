@@ -576,7 +576,67 @@ wikipedia:
   summary: "Six degrees of separation is the idea that all people are six or fewer social connections away from each other. As a result, a chain of \"friend of a friend\" statements can be made to connect any two people in a maximum of six steps. It is also known as the six handshakes rule. Mathematically it means that a person shaking hands with 30 people, and then those 30 shaking hands with 30 other people, would after repeating this six times allow every person in a population as large as the United States to have shaken hands (seven times for the whole world).\nThe concept was originally set out in a 1929 short story by Frigyes Karinthy, in which a group of people play a game of trying to connect any person in the world to themselves by a chain of five others. It was popularized in John Guare's 1990 play Six Degrees of Separation. The idea is sometimes generalized to the average social distance being logarithmic in the size of the population."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actor-play-03"
+    award: "tony"
+    year: 1991
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Courtney B. Vance"
+    recipient_type: "person"
+    person_id: "19898"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-play-01"
+    award: "tony"
+    year: 1991
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Stockard Channing"
+    recipient_type: "person"
+    person_id: "101777"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-play-00"
+    award: "tony"
+    year: 1991
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-play-03"
+    award: "tony"
+    year: 1991
+    category: "Play"
+    result: "nominated"
+    recipient: "Six Degrees of Separation"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: "by John Guare. Produced by Lincoln Center Theatre, Gregory Mosher, and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -590,7 +650,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -607,6 +667,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Six Degrees Of Separation
@@ -743,7 +806,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Play) | Courtney B. Vance | nominated |
+| 1991 | Actress (Play) | Stockard Channing | nominated |
+| 1991 | Director (Play) | Jerry Zaks | won |
+| 1991 | Play | Six Degrees of Separation | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -760,7 +832,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -769,3 +841,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six degrees of separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

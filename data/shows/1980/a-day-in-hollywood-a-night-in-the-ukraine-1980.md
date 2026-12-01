@@ -207,7 +207,142 @@ wikipedia:
   summary: "A Day in Hollywood / A Night in the Ukraine is a musical comedy consisting of two essentially independent one-act plays, with a book and lyrics by Dick Vosburgh and music by Frank Lazarus.  Additionally, songs by other composers are incorporated into the score. The musical premiered in the West End and then ran on Broadway."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1980-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1980
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "David Garrison"
+    recipient_type: "person"
+    person_id: "21761"
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Priscilla Lopez"
+    recipient_type: "person"
+    person_id: "90430"
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-book-musical-01"
+    award: "tony"
+    year: 1980
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "A Day in Hollywood/A Night in the Ukraine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: "by Dick Vosburgh"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-choreographer-00"
+    award: "tony"
+    year: 1980
+    category: "Choreographer"
+    result: "won"
+    recipient: "Tommy Tune and Thommie Walsh"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-director-musical-03"
+    award: "tony"
+    year: 1980
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-lighting-designer-01"
+    award: "tony"
+    year: 1980
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-musical-01"
+    award: "tony"
+    year: 1980
+    category: "Musical"
+    result: "nominated"
+    recipient: "A Day in Hollywood/A Night in the Ukraine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: "Produced by Alexander H. Cohen and Hildy Parks"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-original-musical-score-01"
+    award: "tony"
+    year: 1980
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "A Day in Hollywood/A Night in the Ukraine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: "Music by Frank Lazarus, lyrics by Dick Vosburgh"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-scenic-designer-03"
+    award: "tony"
+    year: 1980
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "A Day in Hollywood/A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -223,7 +358,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -237,6 +372,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Day in Hollywood / A Night in the Ukraine
@@ -362,7 +500,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actor (Featured Role – Musical) | David Garrison | nominated |
+| 1980 | Actress (Featured Role – Musical) | Priscilla Lopez | won |
+| 1980 | Book (Musical) | A Day in Hollywood/A Night in the Ukraine | nominated |
+| 1980 | Choreographer | Tommy Tune and Thommie Walsh | won |
+| 1980 | Director (Musical) | Tommy Tune | nominated |
+| 1980 | Lighting Designer | Beverly Emmons | nominated |
+| 1980 | Musical | A Day in Hollywood/A Night in the Ukraine | nominated |
+| 1980 | Original Musical Score | A Day in Hollywood/A Night in the Ukraine | nominated |
+| 1980 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -380,7 +532,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -388,3 +540,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in Hollywood / A Night in the Ukraine](https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

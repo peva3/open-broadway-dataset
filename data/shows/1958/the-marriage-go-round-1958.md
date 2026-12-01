@@ -105,7 +105,37 @@ wikipedia:
   summary: "The Marriage-Go-Round is a 1958 play written by Leslie Stevens. The 1961 film adaptation of the same name, written and produced by Stevens, stars Susan Hayward, James Mason and Julie Newmar, who reprised her role from the play. The play follows a happily married academic couple whose life is upended when a bold young Swedish visitor tries to persuade the husband to father her child.\nThe play was inspired by a suggestion that dancer Isadora Duncan supposedly made to playwright George Bernard Shaw: The two of them should have a child because \"with your mind and my body, think what a person it would be!\"  The play, a sex comedy, was a Broadway theatre success with a run of over 700 performances; it did poorly at the film box office ."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1959-actress-play-01"
+    award: "tony"
+    year: 1959
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Claudette Colbert"
+    recipient_type: "person"
+    person_id: "18818"
+    productions:
+      - "The Marriage-Go-Round"
+    production_ids:
+      - "bway-322970"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actress-featured-role-play-00"
+    award: "tony"
+    year: 1959
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Julie Newmar"
+    recipient_type: "person"
+    person_id: "61224"
+    productions:
+      - "The Marriage-Go-Round"
+    production_ids:
+      - "bway-322970"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -121,7 +151,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -135,6 +165,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Marriage-Go-Round
@@ -228,7 +261,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Actress (Play) | Claudette Colbert | nominated |
+| 1959 | Actress (Featured Role – Play) | Julie Newmar | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -246,7 +286,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -254,3 +294,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Marriage-Go-Round](https://en.wikipedia.org/wiki/The_Marriage-Go-Round) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

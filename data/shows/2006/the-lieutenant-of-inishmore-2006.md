@@ -283,7 +283,82 @@ wikipedia:
   summary: "The Lieutenant of Inishmore  is a black comedy by Martin McDonagh, in which the 'mad' leader of an Irish National Liberation Army splinter group discovers that his cat has been killed. It has been produced twice in the West End and on Broadway, where it received a Tony Award nomination for Best Play. In 2014, The Lieutenant of Inishmore was ranked in The Daily Telegraph as one of the 15 greatest plays ever written."
   plot: "In Ireland in 1993, the Northern Ireland peace process is taking its faltering first steps. On the island of Inishmore, a middle aged man named Donny berates foolish teenager Davey for allegedly killing his cat, Wee Thomas, with his bike - although Davey claims innocence. Donny explains that he was only caring for the cat on behalf of his son Padraic. Padraic is an insane (so much so that he was considered too mad for the Irish Republican Army) Irish National Liberation Army (INLA) member known commonly as 'Mad Padraic' and loves Wee Tommy more than life itself so will cause carnage when he hears of his death. Despite his dismay, Donny forgives Davey after forcing a confession from him and miserably phones Padraic. Padraic receives the call while torturing a Belfast drug dealer named James, ready to cut his nipples off having already pulled off his toenails. When he hears that his beloved cat, Wee Thomas, is poorly, Padraic breaks down on the phone in front of James. James gives some advice on ringworm medication for the cat and promises not to sell drugs to kids any more. Padraic briefly suspects James of hoodwinking him to escape but ultimately unties him and gives him money for the bus to the hospital to inspect his potentially infected toes. Padraic then heads back home to the island of Inishmore, where he learns that Wee Thomas is not sick but has been killed and so is intent on revenge. It is then revealed that the cat was not killed by Davey but by two INLA members who did it to attract Padraic over to Inishmore so they could kill him as his madness makes him a liability. Padraic kills four people including them and two other cats before Wee Thomas is found alive and well; the first cat was mistaken for him. At this point only Donny and Davey are still alive and although annoyed at Wee Thomas for creating all this trouble, feed him cereal."
   awards_text: "2006 Alfréd Radok Award for Best Play\n2006 Lucille Lortel Award for Outstanding Play (win)\n2006 Lucille Lortel Award for Outstanding Lead Actor – David Wilmot (win)\n2006 Obie Award for Playwriting – Martin McDonagh (win)\n2006 Tony Award Best Actor in a Play (Wilmot) (nomination)\n2006 Tony Award Best Direction of a Play (nomination)\n2006 Tony Award Best Featured Actor in a Play (Gleeson) (nomination)\n2006 Tony Award Best Featured Actress in a Play (Allison Pill) (nomination)\n2006 Tony Award Play (nomination)\n2009 Jeff Award for Outstanding Achievements in Special Effects – Steve Tolin\n2009 San Francisco Bay Area Critics Circle Award for Best Supporting Actor – Adam Farabee\n2009 San Francisco Bay Area Critics Circle Award for Fight Director – Dave Maier\n2009 San Francisco Bay Area Critics Circle Award for Best Ensemble\n2010 Los Angeles Drama Critics Circle Award for Lead Performance – Chris Pine"
-awards: []
+awards:
+  - id: "tony-2006-actor-play-04"
+    award: "tony"
+    year: 2006
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "David Wilmot"
+    recipient_type: "person"
+    person_id: "22423"
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actor-featured-role-play-02"
+    award: "tony"
+    year: 2006
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Domhnall Gleeson"
+    recipient_type: "person"
+    person_id: "23863"
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-play-03"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Alison Pill"
+    recipient_type: "person"
+    person_id: "3603"
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-director-play-01"
+    award: "tony"
+    year: 2006
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Wilson Milam"
+    recipient_type: "person"
+    person_id: "111890"
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-play-01"
+    award: "tony"
+    year: 2006
+    category: "Play"
+    result: "nominated"
+    recipient: "The Lieutenant of Inishmore"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: "Author: Martin McDonagh; Producers: Randall L. Wreghitt, Dede Harris, Atlantic Theater Company, David Lehrer, Harriet Newman Leve & Ron Nicynski, Zavelson Meyrelles Greiner Group, Mort Swinsky & Redfern Goldman Productions, Ruth Hendel"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -298,7 +373,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -316,6 +391,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Lieutenant of Inishmore
@@ -447,7 +525,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actor (Play) | David Wilmot | nominated |
+| 2006 | Actor (Featured Role – Play) | Domhnall Gleeson | nominated |
+| 2006 | Actress (Featured Role – Play) | Alison Pill | nominated |
+| 2006 | Director (Play) | Wilson Milam | nominated |
+| 2006 | Play | The Lieutenant of Inishmore | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -464,7 +552,7 @@ In Ireland in 1993, the Northern Ireland peace process is taking its faltering f
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -474,3 +562,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lieutenant of Inishmore](https://en.wikipedia.org/wiki/The_Lieutenant_of_Inishmore) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

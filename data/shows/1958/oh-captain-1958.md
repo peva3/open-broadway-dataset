@@ -401,7 +401,109 @@ wikipedia:
   summary: "Oh, Captain! is a musical comedy based on the 1953 film The Captain's Paradise with music and lyrics by Jay Livingston and Ray Evans and the book by Al Morgan and José Ferrer. The basis of the musical was the 1953 film The Captain's Paradise, which had been written by Alec Coppel and Nicholas Phipps.\nThe musical updated the film's Gibraltar and Algiers setting to London and Paris. The production was dismissed by the critics as a \"tired businessman's show\", but the cast and choreography were much praised.\nA 5-minute dance sequence between Tony Randall (in the title role) and prima ballerina Alexandra Danilova is called \"the best five minutes in the show\" by Ken Mandelbaum."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actor-musical-03"
+    award: "tony"
+    year: 1958
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Tony Randall"
+    recipient_type: "person"
+    person_id: "105952"
+    productions:
+      - "Oh, Captain!"
+    production_ids:
+      - "bway-6327"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1958
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Susan Johnson"
+    recipient_type: "person"
+    person_id: "102114"
+    productions:
+      - "Oh, Captain!"
+    production_ids:
+      - "bway-6327"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1958
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jacquelyn McKeever"
+    recipient_type: "person"
+    person_id: "50999"
+    productions:
+      - "Oh Captain!"
+    production_ids:
+      - "bway-6327"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-costume-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Miles White"
+    recipient_type: "person"
+    person_id: "79944"
+    productions:
+      - "Jamaica"
+      - "Time Remembered"
+      - "Oh, Captain!"
+    production_ids:
+      - "bway-5292"
+      - "bway-322949"
+      - "bway-6327"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-musical-03"
+    award: "tony"
+    year: 1958
+    category: "Musical"
+    result: "nominated"
+    recipient: "Oh, Captain!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oh, Captain!"
+    production_ids:
+      - "bway-6327"
+    note: "Book by Al Morgan and José Ferrer, music and lyrics by Jay Livingston and Ray Evans. Produced by Howard Merrill and Theatre Corporation of America"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-scenic-designer-03"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Look Homeward, Angel"
+      - "Miss Lonelyhearts"
+      - "The Square Root of Wonderful"
+      - "Oh, Captain!"
+      - "The Day the Money Stopped"
+    production_ids:
+      - "bway-322952"
+      - "bway-321300"
+      - "bway-322947"
+      - "bway-6327"
+      - "bway-321317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -417,7 +519,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -431,6 +533,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Oh, Captain!
@@ -578,7 +683,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actor (Musical) | Tony Randall | nominated |
+| 1958 | Actress (Featured Role – Musical) | Susan Johnson | nominated |
+| 1958 | Actress (Featured Role – Musical) | Jacquelyn McKeever | nominated |
+| 1958 | Costume Designer | Miles White | nominated |
+| 1958 | Musical | Oh, Captain! | nominated |
+| 1958 | Scenic Designer | Jo Mielziner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -596,7 +712,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -604,3 +720,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh, Captain!](https://en.wikipedia.org/wiki/Oh%2C_Captain%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

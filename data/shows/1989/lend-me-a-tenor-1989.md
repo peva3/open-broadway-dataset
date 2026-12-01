@@ -487,7 +487,112 @@ wikipedia:
   summary: "Lend Me a Tenor is a comedy by Ken Ludwig.  The play was produced on both the West End (1986) and Broadway (1989).  It received nine Tony Award nominations and won for Best Actor (Philip Bosco) and Best Director (Jerry Zaks).  A Broadway revival opened in 2010.  Lend Me a Tenor has been translated into sixteen languages and produced in twenty-five countries. The title is a pun on \"Lend me a tenner\" (i.e., a ten-dollar bill)."
   plot: "The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room set has a sitting room with a sofa and chairs at right and a bedroom at left. A center \"stage wall\" divides the two rooms, with a door leading from one room to the other. (Throughout the play, the audience can see what's happening in both rooms at the same time.)"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actor-play-00"
+    award: "tony"
+    year: 1989
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Philip Bosco"
+    recipient_type: "person"
+    person_id: "89670"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actor-play-02"
+    award: "tony"
+    year: 1989
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Victor Garber"
+    recipient_type: "person"
+    person_id: "107161"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actress-featured-role-play-02"
+    award: "tony"
+    year: 1989
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Tovah Feldshuh"
+    recipient_type: "person"
+    person_id: "106033"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-costume-designer-03"
+    award: "tony"
+    year: 1989
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-director-play-00"
+    award: "tony"
+    year: 1989
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-play-02"
+    award: "tony"
+    year: 1989
+    category: "Play"
+    result: "nominated"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: "by Ken Ludwig. Produced by Martin Stargar and The Really Useful Theatre Co., Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-scenic-designer-03"
+    award: "tony"
+    year: 1989
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -500,7 +605,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -517,6 +622,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lend Me a Tenor
@@ -638,7 +746,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actor (Play) | Philip Bosco | won |
+| 1989 | Actor (Play) | Victor Garber | nominated |
+| 1989 | Actress (Featured Role – Play) | Tovah Feldshuh | nominated |
+| 1989 | Costume Designer | William Ivey Long | nominated |
+| 1989 | Director (Play) | Jerry Zaks | won |
+| 1989 | Play | Lend Me a Tenor | nominated |
+| 1989 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -654,7 +774,7 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -663,3 +783,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lend Me a Tenor](https://en.wikipedia.org/wiki/Lend_Me_a_Tenor) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

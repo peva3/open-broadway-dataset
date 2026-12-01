@@ -284,7 +284,82 @@ wikipedia:
   summary: "The Real Thing is a play by Tom Stoppard that was first performed in 1982. The play focuses on the relationship between Henry and Annie, an actress and member of a group fighting to free Brodie, a Scottish soldier imprisoned for burning a memorial wreath during a protest.\nThe Real Thing examines the nature of honesty and uses various constructs, including a play within a play, to explore the theme of reality versus appearance. It has been described as one of Stoppard's \"most popular, enduring and autobiographical plays.\""
   plot: "Setting: London in 1982"
   awards_text: "Awards\n1982 Evening Standard Award for Best Play\n1984 Drama Desk Award for Outstanding New Play\n1984 New York Drama Critics' Circle Award for Best Play\n1984 Tony Award for Best Play\n2000 Drama Desk Award for Outstanding Revival of a Play\n2000 Tony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-2000-actor-play-00"
+    award: "tony"
+    year: 2000
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Stephen Dillane"
+    recipient_type: "person"
+    person_id: "101245"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-311861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-actress-play-00"
+    award: "tony"
+    year: 2000
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Jennifer Ehle"
+    recipient_type: "person"
+    person_id: "54517"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-311861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-actress-featured-role-play-04"
+    award: "tony"
+    year: 2000
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sarah Woodward"
+    recipient_type: "person"
+    person_id: "98827"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-311861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-director-play-02"
+    award: "tony"
+    year: 2000
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "David Leveaux"
+    recipient_type: "person"
+    person_id: "21986"
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-311861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-revival-play-00"
+    award: "tony"
+    year: 2000
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "The Real Thing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Real Thing"
+    production_ids:
+      - "bway-311861"
+    note: "Produced by Anita Waxman, Elizabeth Williams, Rob Kastner, Miramax Films, The Donmar Warehouse"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -297,7 +372,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -314,6 +389,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Real Thing
@@ -438,7 +516,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actor (Play) | Stephen Dillane | won |
+| 2000 | Actress (Play) | Jennifer Ehle | won |
+| 2000 | Actress (Featured Role – Play) | Sarah Woodward | nominated |
+| 2000 | Director (Play) | David Leveaux | nominated |
+| 2000 | Revival (Play) | The Real Thing | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -454,7 +542,7 @@ Setting: London in 1982
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -463,3 +551,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

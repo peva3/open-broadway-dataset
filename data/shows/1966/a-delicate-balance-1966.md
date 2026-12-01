@@ -138,7 +138,82 @@ wikipedia:
   summary: "A Delicate Balance is a three-act play by Edward Albee, written in 1965 and 1966. Premiered in 1966, it won the Pulitzer Prize for Drama in 1967, the first of three he received for his work.\nThe uneasy existence of upper-middle-class suburbanites Agnes and Tobias and their permanent houseguest, Agnes's witty and alcoholic sister Claire, is disrupted by the sudden appearance of lifelong family friends Harry and Edna, fellow empty nesters with free-floating anxiety, who ask to stay with them to escape an unnamed terror. They soon are followed by Agnes and Tobias's bitter 36-year-old daughter Julia, who returns home following the collapse of her fourth marriage."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1967-actor-play-01"
+    award: "tony"
+    year: 1967
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Hume Cronyn"
+    recipient_type: "person"
+    person_id: "47793"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-play-03"
+    award: "tony"
+    year: 1967
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosemary Murphy"
+    recipient_type: "person"
+    person_id: "96296"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-featured-role-play-00"
+    award: "tony"
+    year: 1967
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Marian Seldes"
+    recipient_type: "person"
+    person_id: "73238"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-director-play-03"
+    award: "tony"
+    year: 1967
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Alan Schneider"
+    recipient_type: "person"
+    person_id: "1926"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-play-01"
+    award: "tony"
+    year: 1967
+    category: "Play"
+    result: "nominated"
+    recipient: "A Delicate Balance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: "by Edward Albee. Produced by Theatre 1967, Richard Barr and Clinton Wilder"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -154,7 +229,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -168,6 +243,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Delicate Balance
@@ -270,7 +348,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Actor (Play) | Hume Cronyn | nominated |
+| 1967 | Actress (Play) | Rosemary Murphy | nominated |
+| 1967 | Actress (Featured Role – Play) | Marian Seldes | won |
+| 1967 | Director (Play) | Alan Schneider | nominated |
+| 1967 | Play | A Delicate Balance | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -288,7 +376,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -296,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

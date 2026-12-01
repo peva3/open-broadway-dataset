@@ -360,7 +360,37 @@ wikipedia:
   summary: "One Flew Over the Cuckoo's Nest may refer to:\n\nOne Flew Over the Cuckoo's Nest (novel), a 1962 novel by Ken Kesey\nOne Flew Over the Cuckoo's Nest (play), a 1963 stage adaptation of the novel starring Kirk Douglas\nOne Flew Over the Cuckoo's Nest (film), a 1975 film adaptation of the novel starring Jack Nicholson"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actor-play-04"
+    award: "tony"
+    year: 2001
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Gary Sinise"
+    recipient_type: "person"
+    person_id: "37768"
+    productions:
+      - "One Flew Over the Cuckoo's Nest"
+    production_ids:
+      - "bway-311853"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-revival-play-00"
+    award: "tony"
+    year: 2001
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "One Flew Over the Cuckoo's Nest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Flew Over the Cuckoo's Nest"
+    production_ids:
+      - "bway-311853"
+    note: "Producer: Michael Leavitt, Fox Theatricals, Anita Waxman, Elizabeth Williams, John York Noble, Randall L. Wreghitt, Dori Berinstein, The Steppenwolf Theatre Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -374,7 +404,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -391,6 +421,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # One Flew Over the Cuckoo's Nest
@@ -531,7 +564,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Play) | Gary Sinise | nominated |
+| 2001 | Revival (Play) | One Flew Over the Cuckoo's Nest | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -548,7 +588,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -557,3 +597,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Flew Over the Cuckoo's Nest](https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

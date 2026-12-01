@@ -422,7 +422,52 @@ wikipedia:
   summary: "Coastal Disturbances is a play by Tina Howe, which premiered Off-Broadway in 1986 and transferred to Broadway. It received a Tony Award nomination as Best Play. The play takes place on a beach in Massachusetts."
   plot: "Artist M.J. Adams, a senior, paints at a private beach on the north shore of Massachusetts. At the end of August, her niece, Holly Dancer, a photographer, has come for a visit to escape her troubled life—both private and work. The young attractive lifeguard Leo Hart is attracted to Holly, but he is just getting over a failed romance. Another visitor to the beach, Ariel Took, now divorced and bitter, brings her young son Winston to play on the beach, but she cannot get away from her own sadness.  Also visiting is Faith, Ariel's Wellesley College roommate, who is pregnant, and who has brought along her adopted daughter Miranda. After Holly and Leo start a romance, Andre Sor, Holly's real romantic interest, arrives. Holly leaves to return to her New York home, and, although she has told Leo that she cannot continue their romance, she gives him her phone number. Finally, M.J. Adams and her husband Dr. Hamilton “Hammy” Adams come to the beach together, comfortable in their long relationship."
   awards_text: "Tony Awards 1987\nBest Play (nominee)\nDirector (Play) - Carole Rothman (nominee)\nFeatured Actress (Play) - Annette Bening (nominee)\nTheatre World Award 1987\nAnnette Bening (winner)\nTimothy Daly (winner)\nDrama Desk Award 1987\nOutstanding Director of a Play (nominee)\nOutstanding Lighting Design, Dennis Parichy (nominee)"
-awards: []
+awards:
+  - id: "tony-1987-actress-featured-role-play-01"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Annette Bening"
+    recipient_type: "person"
+    person_id: "5964"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-director-play-03"
+    award: "tony"
+    year: 1987
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Carole Rothman"
+    recipient_type: "person"
+    person_id: "14878"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-play-02"
+    award: "tony"
+    year: 1987
+    category: "Play"
+    result: "nominated"
+    recipient: "Coastal Disturbances"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: "by Tina Howe. Produced by Circle in the Square, Theodore Mann, and Paul Libin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -435,7 +480,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -452,6 +497,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Coastal Disturbances
@@ -571,7 +619,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actress (Featured Role – Play) | Annette Bening | nominated |
+| 1987 | Director (Play) | Carole Rothman | nominated |
+| 1987 | Play | Coastal Disturbances | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -587,7 +643,7 @@ Artist M.J. Adams, a senior, paints at a private beach on the north shore of Mas
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -596,3 +652,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Coastal Disturbances](https://en.wikipedia.org/wiki/Coastal_Disturbances) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -144,7 +144,37 @@ wikipedia:
   summary: "Mass Appeal is a two-character play by Bill C. Davis. The comedy-drama focuses on the conflict between a complacent Roman Catholic pastor and an idealistic young deacon who is assigned to his affluent, suburban parish."
   plot: "Father Tim Farley is highly popular with his parishioners due to his charm, wit, easy-going manner, and entertaining (but unchallenging) sermons. One Sunday, seminarian Mark Dolson interrupts Farley's sermon to challenge his stance on the ordination of women. The pastor is outraged yet intrigued by the young man, and asks to have him assigned to work with him.\nDolson is a firebrand eager to change the Church. He enjoys attacking Farley's \"song and dance theology\" and questioning why he drinks so much. Dolson feels it is his job to shake parishioners out of their complacency. Farley likes Dolson, but sees that he will never succeed as a priest if all he does is irritate people and make enemies. Each man has something to teach the other about how to perform his priestly duties."
   awards_text: "Tony Award for Best Performance by a Leading Actor in a Play (Milo O'Shea, nominee)\nTony Award for Best Direction of a Play (Geraldine Fitzergald, nominee)\nTheatre World Award (Michael O'Keefe, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (O'Shea, nominee)\nDrama Desk Award for Outstanding Director of a Play (Fitzgerald, nominee)"
-awards: []
+awards:
+  - id: "tony-1982-actor-play-02"
+    award: "tony"
+    year: 1982
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Milo O'Shea"
+    recipient_type: "person"
+    person_id: "80035"
+    productions:
+      - "Mass Appeal"
+    production_ids:
+      - "bway-323771"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-director-play-02"
+    award: "tony"
+    year: 1982
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Geraldine Fitzgerald"
+    recipient_type: "person"
+    person_id: "39981"
+    productions:
+      - "Mass Appeal"
+    production_ids:
+      - "bway-323771"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -159,7 +189,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -173,6 +203,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mass Appeal
@@ -278,7 +311,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actor (Play) | Milo O'Shea | nominated |
+| 1982 | Director (Play) | Geraldine Fitzgerald | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -296,7 +336,7 @@ Dolson is a firebrand eager to change the Church. He enjoys attacking Farley's "
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -304,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mass Appeal (play)](https://en.wikipedia.org/wiki/Mass_Appeal_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -144,7 +144,26 @@ wikipedia:
   summary: "Someone Waiting is a 1953 thriller play by the British writer Emlyn Williams.\nIt premiered at the Royal Court Theatre, Liverpool before transferring to the Globe Theatre in London's West End where it ran for 156 performances between 25 November 1953 and 10 April 1954. The cast included Williams himself as well as Gabrielle Brune, Adrianne Allen, Gladys Henson, Campbell Cotts and John Stratton. It appeared at the John Golden Theatre on Broadway in February 1956 with Leo G. Carroll, Jessie Royce Landis and Norah Howard in the cast, but this lasted for only 15 shows.\nIn 1957 it was adapted into the film Time Without Pity directed by Joseph Losey.\nIn 1965 the play was staged by the Edinburgh Gateway Company, directed by Victor Carin."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-scenic-designer-02"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ben Edwards"
+    recipient_type: "person"
+    person_id: "9169"
+    productions:
+      - "The Ponder Heart"
+      - "Someone Waiting"
+      - "The Honeys"
+    production_ids:
+      - "bway-322922"
+      - "bway-321251"
+      - "bway-322905"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -160,7 +179,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -174,6 +193,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Someone Waiting
@@ -270,7 +292,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Scenic Designer | Ben Edwards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -288,7 +316,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -296,3 +324,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Someone Waiting](https://en.wikipedia.org/wiki/Someone_Waiting) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

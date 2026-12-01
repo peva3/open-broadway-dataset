@@ -102,7 +102,52 @@ wikipedia:
   summary: "The Caretaker is a drama in three acts by Harold Pinter. Although it was the sixth of his major works for stage and television, this psychological study of the confluence of power, allegiance, innocence, and corruption among two brothers and a tramp, became Pinter's first significant commercial success. It premiered at the Arts Theatre Club in London's West End on 27 April 1960 and transferred to the Duchess Theatre the following month, where it ran for 444 performances before departing London for Broadway. In 1963, a film version of the play based on Pinter's unpublished screenplay was directed by Clive Donner. The movie starred Alan Bates as Mick and Donald Pleasence as Davies in their original stage roles, while Robert Shaw replaced Peter Woodthorpe as Aston. First published by both Encore Publishing and Eyre Methuen in 1960, The Caretaker remains one of Pinter's most celebrated and oft-performed plays."
   plot: "A night in winter\n\n[Scene 1]\nAston has invited Davies, a homeless man, into his flat after rescuing him from a bar fight (7–9). Davies comments on the flat and criticises the fact that it is cluttered and badly kept. Aston attempts to find a pair of shoes for Davies but Davies rejects all the offers. He turns down a pair that doesn't fit well enough and another that has the wrong colour laces.  Early on, Davies reveals to Aston that his real name is not \"Bernard Jenkins\", his \"assumed name\", but really \"Mac Davies\" (19–20, 25). He claims that his papers validating this fact are in Sidcup and that he must and will return there to retrieve them just as soon as he has a good pair of shoes.  Aston and Davies discuss where he will sleep and the problem of the \"bucket\" attached to the ceiling to catch dripping rain water from the leaky roof (20–21) and Davies \"gets into bed\" while \"ASTON sits, poking his [electrical] plug (21).\n\n[Scene 2]\n\nThe LIGHTS FADE OUT.  Darkness.\nLIGHTS UP.  Morning.  (21)\nAs Aston dresses for the day, Davies awakes with a start, and Aston informs Davies that he was kept up all night by Davies muttering in his sleep. Davies denies that he made any noise and blames the racket on the neighbours, revealing his fear of foreigners: \"I tell you what, maybe it were them Blacks\" (23). Aston informs Davies that he is going out, but invites him to stay if he likes, indicating that he trusts him (23–24), something unexpected by Davies; for, as soon as Aston does leave the room (27), Davies begins rummaging through Aston's \"stuff\" (27–28) but he is interrupted when Mick, Aston's brother, unexpectedly arrives, \"moves upstage, silently\", \"slides across the room\" and then suddenly \"seizes Davies' \"arm and forces it up his back\", in response to which \"DAVIES screams\", and they engage in a minutely choreographed struggle, which Mick wins (28–29), ending Act One with the \"Curtain\" line, \"What's the game?\" (29).\n\n[Scene 1]\nA few seconds later\nMick demands to know Davies' name, which the latter gives as \"Jenkins\" (30), interrogates him about how well he slept the night before (30), wonders whether or not Davies is actually \"a foreigner\"—to which Davies retorts that he \"was\" indeed (in Mick's phrase) \"Born and bred in the British Isles\" (33)—going on to accuse Davies of being \"an old robber […] an old skate\" who is \"stinking the place out\" (35), and spinning a verbal web full of banking jargon designed to confuse Davies, while stating, hyperbolically, that his brother Aston is \"a number one decorator\" (36), either an outright lie or self-deceptive wishful thinking on his part.  Just as Mick reaches the climactic line of his diatribe geared to put the old tramp off balance—\"Who do you bank with?\" (36), Aston enters with a \"bag\" ostensibly for Davies, and the brothers debate how to fix the leaking roof and Davies interrupts to inject the more practical question: \"What do you do . . . when that bucket's full?\" (37) and Aston simply says, \"Empty it\" (37). The three battle over the \"bag\" that Aston has brought Davies, one of the most comic and often-cited Beckettian routines in the play (38–39). After Mick leaves, and Davies recognises him to be \"a real joker, that lad\" (40), they discuss Mick's work in \"the building trade\" and Davies ultimately discloses that the bag they have fought over and that he was so determined to hold on to \"ain't my bag\" at all (41).  Aston offers Davies the job of Caretaker, (42–43), leading to Davies' various assorted animadversions about the dangers that he faces for \"going under an assumed name\" and possibly being found out by anyone who might \"ring the bell called Caretaker\" (44).\n\n[Scene 2]\nTHE LIGHTS FADE TO BLACKOUT.\nTHEN UP TO DIM LIGHT THROUGH THE WINDOW.\nA door bangs.\nSound of a key in the door of the room.\n\nDAVIES enters, closes the door, and tries the light switch, on, off, on, off.\nIt appears to Davies that \"the damn light's gone now\", but, it becomes clear that Mick has sneaked back into the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-play-03"
+    award: "tony"
+    year: 1962
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Donald Pleasence"
+    recipient_type: "person"
+    person_id: "24352"
+    productions:
+      - "The Caretaker"
+    production_ids:
+      - "bway-321403"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-director-play-02"
+    award: "tony"
+    year: 1962
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Donald McWhinnie"
+    recipient_type: "person"
+    person_id: "24332"
+    productions:
+      - "The Caretaker"
+    production_ids:
+      - "bway-321403"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-play-02"
+    award: "tony"
+    year: 1962
+    category: "Play"
+    result: "nominated"
+    recipient: "The Caretaker"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Caretaker"
+    production_ids:
+      - "bway-321403"
+    note: "by Harold Pinter. Produced by Roger L. Stevens, Frederick Brisson, and Gilbert Miller"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -117,7 +162,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -131,6 +176,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Caretaker
@@ -219,7 +267,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Play) | Donald Pleasence | nominated |
+| 1962 | Director (Play) | Donald McWhinnie | nominated |
+| 1962 | Play | The Caretaker | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -258,7 +314,7 @@ It appears to Davies that "the damn light's gone now", but, it becomes clear tha
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -266,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caretaker (play)](https://en.wikipedia.org/wiki/The_Caretaker_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

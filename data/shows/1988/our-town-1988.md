@@ -379,7 +379,82 @@ wikipedia:
   summary: "Our Town is a three-act play written by American playwright Thornton Wilder in 1938. Described by Edward Albee as \"the greatest American play ever written\", it presents the fictional American town of Grover's Corners between 1901 and 1913 through the everyday lives of its citizens. \nWilder uses metatheatrical devices, setting the play in the actual theater where it is being performed. The main character is the stage manager of the theater who directly addresses the audience, brings in guest lecturers, fields questions from the audience, and fills in playing some of the roles. The play is performed without a set on a mostly bare stage. With a few exceptions, the actors mime actions without the use of props.\nThe first performance of Our Town was at the McCarter Theatre in Princeton, New Jersey, on January 22, 1938. It went on to success on Broadway and received the Pulitzer Prize for Drama, and remains popular today with frequent revivals."
   plot: "The Stage Manager introduces the audience to the small town of Grover's Corners, New Hampshire, its geography and main buildings and institutions, as well as the people living there, as morning breaks on May 7, 1901. Joe Crowell delivers the paper to Doc Gibbs, Howie Newsome delivers the milk, and the Webb and Gibbs households send their children (Emily and Wally Webb, George and Rebecca Gibbs) off to school on a beautifully simple morning. \nThe Stage Manager introduces Professor Willard, who speaks to the audience about the history of the town. Next, Editor Webb speaks to the audience about the town's socioeconomic status, political and religious demographics, and the accessibility and proliferation (or lack thereof) of culture and art in Grover's Corners. The Stage Manager then leads the audience through a series of pivotal moments throughout the afternoon and evening, revealing the characters' relationships and challenges. \nSimon Stimson, an organist and choir director at the Congregational Church, is introduced. It is learned from Mrs. Louella Soames that Simon Stimson is an alcoholic when she, Mrs. Gibbs, and Mrs. Webb stop on the corner after choir practice and \"gossip like a bunch of old hens\", according to Doc Gibbs, discussing Simon's alcoholism. It seems to be a well known fact amongst everyone in town that Simon Stimson has a problem with alcohol; all the characters speak of his issue as if they are aware of it and his having \"seen a peck of trouble\", a phrase repeated by more than one character throughout the show. While the majority of townsfolk choose to \"look the other way\", including the town policeman, Constable Warren, it is Mrs. Gibbs who takes Simon's struggles with addiction to heart, and has a conversation with her husband, Doc Gibbs, about Simon's drinking.\nUnderneath a glowing full moon, Act I ends with siblings George and Rebecca, and Emily gazing out of their respective bedroom windows, enjoying the smell of heliotrope in the \"wonderful (or terrible) moonlight\", with the self-discovery of Emily and George liking each other, and the realization that they are both straining to grow up in their own way.\nThe audience is dismissed to the first intermission by the Stage Manager who quips, \"That's the end of the First Act, friends. You can go and smoke now, those that smoke.\"\n\nThe Stage Manager sets the scene by explaining three years have passed, and describing the many changes that can take place when \"the sun's come up over a thousand times\". The Stage Manager notes the themes of Acts I and II – daily life, then marriage – and adds with portent, \"There's another act coming after this: I reckon you can guess what that's about.\"\nGeorge and Emily prepare to wed. The day is filled with stress. Howie Newsome is delivering milk in the pouring rain while Si Crowell, younger brother of Joe, laments how George's baseball talents will be squandered. George pays an impulsive and awkward visit to his soon-to-be in-laws. \nHere, the Stage Manager interrupts the scene and takes the audience back a year, to the end of Emily and George's junior year. Emily confronts George about his pride and, over an ice cream soda, they discuss the future and confess their love for each other. George decides not to go to college, as he had planned, but to work and eventually take over his uncle's farm. \nBack in the present, George and Emily say that they are not ready to marry – George to his mother, Emily to her father – but they both calm down and happily go through with the wedding. The Stage Manager, as officiant of the wedding, delivers a monologue on the institution of marriage: \"people were made to live two by two\" – but concludes, \"I've married over two hundred couples in my day. Do I believe in it? I don't know.\"\nNonetheless, the wedding completes and George and Emily leave, ending Act II, as Mrs. Soames exclaims, \"I'm sure they'll be happy. I always say: happiness, that's the great thing! The important thing is to be …"
   awards_text: "1938 Pulitzer Prize for Drama. On May 2, 1938, Thornton Wilder won the prize of $1,000 \"for the original American play ... which shall represent in marked fashion the educational value and power of the stage, preferably dealing with the American life\".\n1938 New York Drama Critics' Circle Award for Best American Play (runner-up)\n1989 Drama Desk Award for Outstanding Revival of a Play\n1989 Tony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-1989-actor-featured-role-play-02"
+    award: "tony"
+    year: 1989
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Eric Stoltz"
+    recipient_type: "person"
+    person_id: "31259"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actress-featured-role-play-03"
+    award: "tony"
+    year: 1989
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Penelope Ann Miller"
+    recipient_type: "person"
+    person_id: "88746"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-costume-designer-01"
+    award: "tony"
+    year: 1989
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-director-play-02"
+    award: "tony"
+    year: 1989
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Gregory Mosher"
+    recipient_type: "person"
+    person_id: "41996"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-revival-00"
+    award: "tony"
+    year: 1989
+    category: "Revival"
+    result: "won"
+    recipient: "Our Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: "Produced by Lincoln Center Theatre, Gregory Mosher, and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -394,7 +469,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -412,6 +487,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Our Town
@@ -543,7 +621,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actor (Featured Role – Play) | Eric Stoltz | nominated |
+| 1989 | Actress (Featured Role – Play) | Penelope Ann Miller | nominated |
+| 1989 | Costume Designer | Jane Greenwood | nominated |
+| 1989 | Director (Play) | Gregory Mosher | nominated |
+| 1989 | Revival | Our Town | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -570,7 +658,7 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -580,3 +668,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

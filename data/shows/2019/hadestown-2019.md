@@ -1829,7 +1829,217 @@ wikipedia:
   summary: "Hadestown is a musical with music, lyrics, and book by Anaïs Mitchell. It blends versions of two ancient Greek myths, Orpheus and Eurydice and Hades and Persephone, to explore enduring and contemporary themes such as poverty and love.\nThe original sung-through version of the musical was performed in Barre and Vergennes, Vermont, in 2006, followed by a tour in Vermont and Massachusetts in 2007. Mitchell, unsure about the future of the musical, turned it into a concept album, released in 2010.\nIn 2012, Mitchell met Rachel Chavkin, and the two reworked the stage version, with additional songs and dialogue. The new version of the musical, directed by Chavkin, premiered off-Broadway at New York Theatre Workshop (NYTW) on May 6, 2016, and ran through July 31. Following productions in Edmonton, Alberta, Canada, and London, England, the show premiered on Broadway in 2019. The Broadway production received critical acclaim, and at the 73rd Tony Awards it received 14 nominations (the most that year) and won eight, including Best Musical and Best Original Score. A filmed version was released in 2026, starring five of the original principal Broadway cast members."
   plot: "The Greek god Hermes welcomes the audience to the show, introducing the story, characters, ensemble, and band (\"Road to Hell\"). Eurydice and the Fates describe Eurydice’s cynical worldview as well as the harsh weather and famine (\"Any Way the Wind Blows\"). Orpheus, Hermes' ward, introduces himself to Eurydice and abruptly asks her to marry him (\"Come Home with Me\"). Eurydice is doubtful, as they both live in poverty. Orpheus tells her that he is writing a song to make spring come again, and they will no longer have to endure hardship (\"Wedding Song\").\nPrompted by Hermes, Orpheus tells the story of Hades and Persephone (\"Epic I\"). Persephone arrives in the world above and celebrates summertime (\"Livin' it Up on Top\"), while Eurydice begins to fall in love with Orpheus (\"All I've Ever Known\"). Hades comes early to collect Persephone, who voices her misery at having to return to Hadestown, Hades' underground factory. Despite hearing about the never-ending labor endured by the factory workers, Eurydice is intrigued by the Fates' rich praise of Hadestown, and its promise of protection (\"Way Down Hadestown\"). The cold weather returns, and Eurydice searches for food and firewood, urging Orpheus to finish his song (\"A Gathering Storm\"). Orpheus continues working on his song (\"Epic II\") as Eurydice becomes more desperate as times grow harder.\nAfter Persephone and Hades argue (\"Chant\"), Hades leaves Hadestown to find someone who will appreciate its safety and security. He comes across a desperate Eurydice, who has become caught in a snowstorm, and invites her to come to Hadestown (\"Hey, Little Songbird\"), and the Fates urge Eurydice to join him (\"When the Chips Are Down\"). With the cold surging and an empty stomach, Eurydice sees no other choice except to follow Hades. She bids goodbye to the preoccupied Orpheus and heads to Hadestown; the Fates chastise the audience for judging her for choosing self-interest over love (\"Gone, I'm Gone\"). Orpheus realizes Eurydice is missing and resolves to rescue her from Hadestown. Using Hermes' instructions, he travels to Hadestown the long way without the use of the train (\"Wait for Me\"). As Hades revels in his power and dominion over the denizens of his realm (\"Why We Build the Wall\"), Eurydice arrives in Hadestown and signs a contract to become a worker in Hadestown.\n\nPersephone sings to the patrons of a speakeasy that she runs behind Hades's back (\"Our Lady of the Underground\"). Eurydice begins to recognize the consequences of her choice to go to Hadestown: she will become a forgotten laborer and can never leave unless Hades lets her go (\"Way Down Hadestown\" (reprise)). Regretting her decision, she begins to forget her life and the world above (\"Flowers\").\nOrpheus arrives in Hadestown and promises Eurydice that he will take her home (\"Come Home with Me\" (reprise)). Hades tells him that Eurydice willingly signed the contract and orders the workers to attack Orpheus (\"Papers\"). The Fates tell him to give up hope (\"Nothing Changes\"). Orpheus vows to find a way to free Eurydice, rallying the workers and catching Persephone's attention in the process (\"If It's True\").\nPersephone is inspired by Orpheus's determination and pleads with Hades to let Eurydice go (\"How Long?\"). While the workers begin to question the freedom they were promised, Hades challenges Orpheus to sing his completed song, threatening to kill him afterwards (\"Chant\" (reprise)). Orpheus sings his song, reminding Hades of his love for Persephone (\"Epic III\"). Hades and Persephone reconcile with a dance (\"Epic III ('They Danced...')\"), after which Orpheus and Eurydice promise to stay together no matter the difficulty (\"Promises\"). Orpheus asks Hades if they may leave, and Hades tells him that he has not reached a decision. The Fates taunt Hades for his dilemma: If he kills Orpheus and keeps Eurydice captive, they become martyrs, but if he lets them go, he loses control over his workers as they have begun to agitate for their freedom …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Musical"
+    result: "won"
+    recipient: "Hadestown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-book-of-a-musical-03"
+    award: "tony"
+    year: 2019
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Hadestown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-original-score-music-and-or-lyrics-written-for-the-theatre-00"
+    award: "tony"
+    year: 2019
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "won"
+    recipient: "Hadestown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: "Music & Lyrics: Anaïs Mitchell"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-musical-03"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Eva Noblezada"
+    recipient_type: "person"
+    person_id: "32655"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-featured-role-in-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "won"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: "4528"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-featured-role-in-a-musical-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Patrick Page"
+    recipient_type: "person"
+    person_id: "87246"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-featured-role-in-a-musical-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Amber Gray"
+    recipient_type: "person"
+    person_id: "4222"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-scenic-design-of-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Scenic Design of a Musical"
+    result: "won"
+    recipient: "Rachel Hauck"
+    recipient_type: "person"
+    person_id: "90844"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-costume-design-of-a-musical-01"
+    award: "tony"
+    year: 2019
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Michael Krass"
+    recipient_type: "person"
+    person_id: "78863"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Musical"
+    result: "won"
+    recipient: "Bradley King"
+    recipient_type: "person"
+    person_id: "12615"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-sound-design-of-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Sound Design of a Musical"
+    result: "won"
+    recipient: "Nevin Steinberg and Jessica Paz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-direction-of-a-musical-00"
+    award: "tony"
+    year: 2019
+    category: "Best Direction of a Musical"
+    result: "won"
+    recipient: "Rachel Chavkin"
+    recipient_type: "person"
+    person_id: "90832"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-choreography-04"
+    award: "tony"
+    year: 2019
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "David Neumann"
+    recipient_type: "person"
+    person_id: "22098"
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-orchestrations-00"
+    award: "tony"
+    year: 2019
+    category: "Best Orchestrations"
+    result: "won"
+    recipient: "Michael Chorney and Todd Sickafoose"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hadestown"
+    production_ids:
+      - "bway-332678"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1843,7 +2053,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1860,6 +2070,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hadestown
@@ -1982,7 +2195,26 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 8 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Musical | Hadestown | won |
+| 2019 | Best Book of a Musical | Hadestown | nominated |
+| 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Hadestown | won |
+| 2019 | Best Performance by an Actress in a Leading Role in a Musical | Eva Noblezada | nominated |
+| 2019 | Best Performance by an Actor in a Featured Role in a Musical | André De Shields | won |
+| 2019 | Best Performance by an Actor in a Featured Role in a Musical | Patrick Page | nominated |
+| 2019 | Best Performance by an Actress in a Featured Role in a Musical | Amber Gray | nominated |
+| 2019 | Best Scenic Design of a Musical | Rachel Hauck | won |
+| 2019 | Best Costume Design of a Musical | Michael Krass | nominated |
+| 2019 | Best Lighting Design of a Musical | Bradley King | won |
+| 2019 | Best Sound Design of a Musical | Nevin Steinberg and Jessica Paz | won |
+| 2019 | Best Direction of a Musical | Rachel Chavkin | won |
+| 2019 | Best Choreography | David Neumann | nominated |
+| 2019 | Best Orchestrations | Michael Chorney and Todd Sickafoose | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2005,7 +2237,7 @@ Persephone is inspired by Orpheus's determination and pleads with Hades to let E
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2014,3 +2246,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hadestown](https://en.wikipedia.org/wiki/Hadestown) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

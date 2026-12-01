@@ -1902,7 +1902,112 @@ wikipedia:
   summary: "Beautiful: The Carole King Musical is a jukebox musical with a book by Douglas McGrath with songs by Carole King with Gerry Goffin, Barry Mann with Cynthia Weil, and others. The musical is a biographical piece depicting King’s songwriting career from her hiring at Aldon Music in 1958 to her debut performance in 1971, including her marriage to Goffin and their friendships with Mann and Weil. \nThe original production of Beautiful received its world premiere at the Curran Theatre, San Francisco, in October 2013, with direction by Marc Bruni and choreography by Josh Prince, and starring Jessie Mueller in a Tony Award-winning performance as Carole King and Jake Epstein as Gerry Goffin. It made its Broadway debut at the Stephen Sondheim Theatre in January 2014. A West End production starring Katie Brayben as Carole began in February 2015. In March 2022, a new version of the production was launched for a UK tour from the Leicester Curve."
   plot: "From the Beautiful: The Carole King Musical cast recording booklet"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actress-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2014
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jarrod Spector"
+    recipient_type: "person"
+    person_id: "53090"
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Anika Larsen"
+    recipient_type: "person"
+    person_id: "5066"
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-book-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Douglas McGrath"
+    recipient_type: "person"
+    person_id: "25712"
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Musical"
+    result: "nominated"
+    recipient: "Beautiful - The Carole King Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: "Producers: Paul Blake, Sony/ATV Music Publishing, Jeffrey A. Sine, Richard A. Smith, Mike Bosner, Harriet N. Leve/Elaine Krauss, Terry Schnuck, Orin Wolf, Patty Baker/Good Productions, Roger Faxon, Larry Magid, Kit Seidel, Lawrence S. Toppall, Fakston Productions/Mary Solomon, William Court Cohen, John Gore, BarLor Productions, Matthew C. Blank, Tim Hogue, Joel Hyatt, Marianne Mills, Michael J. M…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-orchestrations-02"
+    award: "tony"
+    year: 2014
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Steve Sidwell"
+    recipient_type: "person"
+    person_id: "101594"
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-sound-design-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Sound Design (Musical)"
+    result: "won"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Beautiful - The Carole King Musical"
+    production_ids:
+      - "bway-330673"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1913,7 +2018,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1930,6 +2035,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Beautiful: The Carole King Musical
@@ -2096,7 +2204,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Musical) | Jessie Mueller | won |
+| 2014 | Actor (Featured Role – Musical) | Jarrod Spector | nominated |
+| 2014 | Actress (Featured Role – Musical) | Anika Larsen | nominated |
+| 2014 | Book (Musical) | Douglas McGrath | nominated |
+| 2014 | Musical | Beautiful - The Carole King Musical | nominated |
+| 2014 | Orchestrations | Steve Sidwell | nominated |
+| 2014 | Sound Design (Musical) | Brian Ronan | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2110,7 +2230,7 @@ From the Beautiful: The Carole King Musical cast recording booklet
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2119,3 +2239,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beautiful: The Carole King Musical](https://en.wikipedia.org/wiki/Beautiful%3A_The_Carole_King_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

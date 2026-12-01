@@ -227,7 +227,37 @@ wikipedia:
   summary: "Lenny is a 1971 play by Julian Barry about the life and career of American stand-up comedian Lenny Bruce. It opened on Broadway at the Brooks Atkinson Theatre on May 26, 1972; where it ran for 453 performances. Lead actor Cliff Gorman won a Tony Award and a Drama Desk Award for his portrayal of Bruce. The play was adapted into the 1974 film of the same name starring Dustin Hoffman.\nThe play's narrative is structured around controversial stand-up comedian Lenny Bruce's own nightclub routines, spanning from his early career in 1951 to his death from a drug overdose in 1966."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1972-actor-play-00"
+    award: "tony"
+    year: 1972
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Cliff Gorman"
+    recipient_type: "person"
+    person_id: "19035"
+    productions:
+      - "Lenny"
+    production_ids:
+      - "bway-323243"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actor-featured-role-play-03"
+    award: "tony"
+    year: 1972
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Joe Silver"
+    recipient_type: "person"
+    person_id: "56509"
+    productions:
+      - "Lenny"
+    production_ids:
+      - "bway-323243"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -242,7 +272,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -256,6 +286,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lenny
@@ -373,7 +406,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actor (Play) | Cliff Gorman | won |
+| 1972 | Actor (Featured Role – Play) | Joe Silver | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -390,7 +430,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -398,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lenny (play)](https://en.wikipedia.org/wiki/Lenny_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

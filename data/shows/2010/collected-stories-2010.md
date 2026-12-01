@@ -211,7 +211,22 @@ wikipedia:
   summary: "Collected Stories is a play by Donald Margulies which premiered at South Coast Repertory in 1996, and was presented on Broadway in 2010. \nThe play was a Pulitzer Prize finalist in 1997."
   plot: "Ruth Steiner is a teacher and respected short story writer. Her student and protégée is Lisa Morrison. Over the course of six years, Lisa journeys from insecure student to successful writer.  After publishing a well-received collection of short stories, Lisa writes a novel based on Ruth's affair with the poet Delmore Schwartz. The women deal with the moral dilemma of whether a person's life events are suitable for another to use in their own creative process.\nAlthough Delmore Schwartz was a real-life poet and short-story writer, the characters of \"Ruth Steiner\" and \"Lisa\" are both entirely fictional. Margulies, who teaches playwrighting at Yale University, knows that \"mentors and protégés exist everywhere.\"\nCollected Stories was inspired by the literary scandal revealed through Stephen Spender's now-famous letter to The New York Times (Sept. 4, 1994), in which he accused American novelist, David Leavitt, of plagiarizing Stephen’s 1951 novel World Within World, especially its “literary structure, character development, dialogue and plot” in his 1993 novel, While England Sleeps."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-play-02"
+    award: "tony"
+    year: 2010
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "Collected Stories"
+    production_ids:
+      - "bway-324660"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -224,7 +239,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -241,6 +256,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Collected Stories
@@ -363,7 +381,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Play) | Linda Lavin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -381,7 +405,7 @@ Collected Stories was inspired by the literary scandal revealed through Stephen 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -390,3 +414,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Collected Stories (play)](https://en.wikipedia.org/wiki/Collected_Stories_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

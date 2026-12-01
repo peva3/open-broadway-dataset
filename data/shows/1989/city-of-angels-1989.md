@@ -906,7 +906,172 @@ wikipedia:
   summary: "City of Angels is a satirical musical comedy with music by Cy Coleman, lyrics by David Zippel, and a book by Larry Gelbart. The show takes a critical look at Hollywood through the eyes of Stine, a successful writer who is adapting his latest novel into a film. The musical explores two parallel storylines: one following Stine's struggles to adapt his novel, and the other taking place within the world of the film he's creating. The musical also serves an ode to the classic film noir genre of the 1940s."
   plot: "The setting is Hollywood, California in the late 1940s, with two stories occurring simultaneously: a Hollywood comedy and a detective drama. The real-life scenes feature full-color sets and costumes, while the movie scenes are in black-and-white. With the exception of the actors playing Stine and Stone, most of the cast doubles as characters in the \"real\" world and their fictional counterparts."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1990-actor-musical-00"
+    award: "tony"
+    year: 1990
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "James Naughton"
+    recipient_type: "person"
+    person_id: "51959"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actor-musical-02"
+    award: "tony"
+    year: 1990
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Gregg Edelman"
+    recipient_type: "person"
+    person_id: "41933"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1990
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1990
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-book-musical-00"
+    award: "tony"
+    year: 1990
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: "by Larry Gelbart"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-costume-designer-02"
+    award: "tony"
+    year: 1990
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-musical-01"
+    award: "tony"
+    year: 1990
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-lighting-designer-01"
+    award: "tony"
+    year: 1990
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-musical-00"
+    award: "tony"
+    year: 1990
+    category: "Musical"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: "Produced by Nick Vanoff, Roger Berlind, Jujamcyn Theaters, Suntory International Corp., and The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-original-musical-score-00"
+    award: "tony"
+    year: 1990
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: "Music by Cy Coleman, lyrics by David Zippel"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-scenic-designer-00"
+    award: "tony"
+    year: 1990
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -918,7 +1083,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -935,6 +1100,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # City of Angels
@@ -1095,7 +1263,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actor (Musical) | James Naughton | won |
+| 1990 | Actor (Musical) | Gregg Edelman | nominated |
+| 1990 | Actor (Featured Role – Musical) | René Auberjonois | nominated |
+| 1990 | Actress (Featured Role – Musical) | Randy Graff | won |
+| 1990 | Book (Musical) | City of Angels | won |
+| 1990 | Costume Designer | Florence Klotz | nominated |
+| 1990 | Director (Musical) | Michael Blakemore | nominated |
+| 1990 | Lighting Designer | Paul Gallo | nominated |
+| 1990 | Musical | City of Angels | won |
+| 1990 | Original Musical Score | City of Angels | won |
+| 1990 | Scenic Designer | Robin Wagner | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1110,7 +1294,7 @@ The setting is Hollywood, California in the late 1940s, with two stories occurri
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1119,3 +1303,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [City of Angels (musical)](https://en.wikipedia.org/wiki/City_of_Angels_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

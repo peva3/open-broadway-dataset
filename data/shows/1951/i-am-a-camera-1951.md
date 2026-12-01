@@ -137,7 +137,37 @@ wikipedia:
   summary: "I Am a Camera is a 1951 Broadway play by John Van Druten adapted from Christopher Isherwood's 1939 novel Goodbye to Berlin, which is part of The Berlin Stories. \nThe title is a quotation taken from the novel's first page: \"I am a camera with its shutter open, quite passive, recording, not thinking.\" The original production was staged by John Van Druten, with scenic and lighting design by Boris Aronson and costumes by Ellen Goldsborough. It opened at the Empire Theatre in New York City on November 28, 1951, and ran for 214 performances before closing on July 12, 1952.\nThe production was a critically acclaimed success for both Julie Harris as the insouciant Sally Bowles, winning her the first of five Tony Awards of her career for Best Leading Actress in a play, and for Marian Winters, who won both the Theatre World Award and Tony Award for Featured Actress in a Play. The play also won for John Van Druten the New York Drama Critics' Circle for Best American Play (1952). The gossip columnist Walter Winchell reported that humorist Goodman Ace gave an extremely short review of, \"No Leica,\" to the play. This has later been attributed to Walter Kerr."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1952-actress-play-00"
+    award: "tony"
+    year: 1952
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "I Am a Camera"
+    production_ids:
+      - "bway-322812"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
+  - id: "tony-1952-actress-featured-role-play-00"
+    award: "tony"
+    year: 1952
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Marian Winters"
+    recipient_type: "person"
+    person_id: "73256"
+    productions:
+      - "I Am a Camera"
+    production_ids:
+      - "bway-322812"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -153,7 +183,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -167,6 +197,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # I Am a Camera
@@ -268,7 +301,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1952 | Actress (Play) | Julie Harris | won |
+| 1952 | Actress (Featured Role – Play) | Marian Winters | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -286,7 +326,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -294,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Am a Camera](https://en.wikipedia.org/wiki/I_Am_a_Camera) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

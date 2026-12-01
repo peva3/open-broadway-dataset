@@ -413,7 +413,112 @@ wikipedia:
   summary: "Assassins is a musical with music and lyrics by Stephen Sondheim and a book by John Weidman, based on an original concept by Charles Gilbert Jr.\nUsing the framing device of an all-American, yet sinister, carnival game, the semi-revue portrays a group of historical figures who attempted to assassinate presidents of the United States, and explores what their presence in American history says about the ideals of their country. The score is written to reflect both popular music of the various depicted eras and a broader tradition of \"patriotic\" American music.\nThe musical opened Off-Broadway in 1990 to many mixed and negative reviews, and ran for 73 performances; in 2004, the show was produced on Broadway to highly favorable notices and won five Tony Awards, including Best Revival of a Musical."
   plot: "This synopsis reflects the current licensed version of the show. The published script of the 1992 Off-Broadway production is slightly different.\nThe show opens in a fairground shooting gallery where human figures trundle past on a conveyor belt. One by one, a collection of misfits enters, where the Proprietor of the game entices them to play, promising that their problems will be solved by killing a president (\"Everybody’s Got the Right\"). Leon Czolgosz, John Hinckley, Charles Guiteau, Giuseppe Zangara, Samuel Byck, Lynette \"Squeaky\" Fromme, and Sara Jane Moore are given their guns one by one. John Wilkes Booth enters last and the Proprietor introduces him to the others as their pioneer before he begins distributing ammunition. The assassins take aim as \"Hail to the Chief\" heralds Abraham Lincoln's offstage arrival. Booth excuses himself, a shot rings out and Booth shouts, \"Sic semper tyrannis!\"\nThe Balladeer, a personification of the American Dream, appears and begins to tell Booth's story (\"The Ballad of Booth\") as the scene changes to Richard H. Garrett's barn in 1865. Booth, mudstained and with a broken leg, is attempting to write his reasons for killing Lincoln in his diary but cannot hold the pen. He forces his associate David Herold to write for him at gunpoint. As Booth dictates, blaming Lincoln for the Civil War and for destroying the South, the Balladeer interjects that Booth's motives really had more to do with his personal problems, much to Booth's annoyance. When a Union soldier calls for Booth's surrender, Herold abandons him and surrenders. In desperation, Booth throws the Balladeer his diary so that he can tell his story to the world. The Balladeer reads out Booth's justifications, and Booth laments that his act will not be enough to heal the country. As the Union soldiers set fire to the barn, Booth commits suicide, and the Balladeer concludes that Booth was a madman whose treacherous legacy only served as inspiration for other madmen. The Balladeer rips Booth's diary and burns the pages.\nThe Assassins gather in a bar. Guiteau toasts to the U.S. presidency, speaking of his ambition to become Ambassador to France. Hinckley accidentally breaks a bottle, and Czolgosz flies into a rage, describing the bottle factory he works in and how many men die or are injured just to make a bottle. Guiteau jokingly tells Czolgosz to find another job, and the two begin to argue about the American Dream, with Guiteau defending America and Czolgosz dismissing it as a lie. Czolgosz grabs a bottle, barely stopping himself from throwing it. Booth urges Czolgosz to take control of his fate by breaking a bottle himself, but Czolgosz cannot. Zangara complains about his stomach pains, and Booth suggests fixing them by shooting Franklin D. Roosevelt.\nA radio broadcast, narrated by the Proprietor, describes Zangara's failed attempt to assassinate Roosevelt at Bayfront Park in Miami. He misses Roosevelt and accidentally kills Chicago Mayor Anton Cermak instead. Five bystanders are interviewed in turn, telling the audience their versions of the event; each is convinced that they personally saved the president (\"How I Saved Roosevelt\"). From an electric chair, Zangara sings his refusal to be afraid and that he did not care whom he killed as long as it was one of the men who control the money. Peeved that as an \"American nothing\" he has no photographers at his execution, Zangara is electrocuted as the bystanders preen for the cameras.\nAmerican anarchist Emma Goldman gives a lecture from offstage as Czolgosz listens, enraptured. He introduces himself to her and declares his love, but she tells him to redirect his passion to social justice. She gives him a leaflet that she tells him contains an idea that is \"not mine alone, but mine\". As she prepares to leave, Czolgosz offers to carry her bag, to which Goldman protests. Czolgosz, in his first display of assertiveness, still insists.\nFromme and Moore meet on a park bench and share a joint. …"
   awards_text: "Although Assassins had not run on Broadway prior to 2004, the 1992 London production and 1991 Off-Broadway production led to a ruling by the Tony Awards Administration Committee that the musical is a revival instead of an original musical."
-awards: []
+awards:
+  - id: "tony-2004-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Denis O'Hare"
+    recipient_type: "person"
+    person_id: "22947"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-lighting-designer-00"
+    award: "tony"
+    year: 2004
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jules Fisher and Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-orchestrations-00"
+    award: "tony"
+    year: 2004
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-revival-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "Assassins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-scenic-designer-01"
+    award: "tony"
+    year: 2004
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robert Brill"
+    recipient_type: "person"
+    person_id: "93798"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -425,7 +530,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -442,6 +547,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Assassins
@@ -604,7 +712,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Featured Role – Musical) | Michael Cerveris | won |
+| 2004 | Actor (Featured Role – Musical) | Denis O'Hare | nominated |
+| 2004 | Director (Musical) | Joe Mantello | won |
+| 2004 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | won |
+| 2004 | Orchestrations | Michael Starobin | won |
+| 2004 | Revival (Musical) | Assassins | won |
+| 2004 | Scenic Designer | Robert Brill | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -625,7 +745,7 @@ Fromme and Moore meet on a park bench and share a joint. …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -634,3 +754,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Assassins (musical)](https://en.wikipedia.org/wiki/Assassins_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

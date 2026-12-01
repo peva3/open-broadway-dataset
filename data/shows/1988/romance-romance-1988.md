@@ -381,7 +381,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Scott Bakula"
+    recipient_type: "person"
+    person_id: "98929"
+    productions:
+      - "Romance/Romance"
+    production_ids:
+      - "bway-2942"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Alison Fraser"
+    recipient_type: "person"
+    person_id: "3592"
+    productions:
+      - "Romance/Romance"
+    production_ids:
+      - "bway-2942"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-book-musical-03"
+    award: "tony"
+    year: 1988
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Romance/Romance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Romance/Romance"
+    production_ids:
+      - "bway-2942"
+    note: "by Barry Harman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-musical-02"
+    award: "tony"
+    year: 1988
+    category: "Musical"
+    result: "nominated"
+    recipient: "Romance/Romance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Romance/Romance"
+    production_ids:
+      - "bway-2942"
+    note: "Produced by Dasha Epstein, Harve Brosten, Jay S. Bulmash"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-original-musical-score-02"
+    award: "tony"
+    year: 1988
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Romance/Romance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Romance/Romance"
+    production_ids:
+      - "bway-2942"
+    note: "Music by Keith Herrmann, lyrics by Barry Harman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -395,7 +470,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -407,6 +482,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Romance / Romance
@@ -533,7 +611,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Musical) | Scott Bakula | nominated |
+| 1988 | Actress (Musical) | Alison Fraser | nominated |
+| 1988 | Book (Musical) | Romance/Romance | nominated |
+| 1988 | Musical | Romance/Romance | nominated |
+| 1988 | Original Musical Score | Romance/Romance | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -549,7 +637,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -557,3 +645,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -489,7 +489,37 @@ wikipedia:
   summary: "The Civil War is a musical written by Gregory Boyd and Frank Wildhorn, with lyrics by Jack Murphy and music by Wildhorn. The musical centers on the American Civil War, with the musical numbers portraying the war through Union, Confederate, and slave viewpoints.  The musical was nominated for two Tony Awards, including the Tony Award for Best Musical.  Its styles include gospel, folk, country, rock, and rhythm and blues."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Civil War."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Civil War."
+    production_ids:
+      - "bway-4034"
+    note: "Produced by Pierre Cossette, PACE Theatrical Group/SFX Entertainment, Bomurwil Productions, Kathleen Raitt, Jujamcyn Theatres"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-original-musical-score-02"
+    award: "tony"
+    year: 1999
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Civil War."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Civil War."
+    production_ids:
+      - "bway-4034"
+    note: "Music by Frank Wildhorn, lyrics by Jack Murphy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -502,7 +532,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -519,6 +549,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Civil War
@@ -693,7 +726,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Musical | The Civil War. | nominated |
+| 1999 | Original Musical Score | The Civil War. | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -709,7 +749,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -718,3 +758,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Civil War (musical)](https://en.wikipedia.org/wiki/The_Civil_War_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

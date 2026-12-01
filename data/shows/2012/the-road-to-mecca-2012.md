@@ -170,7 +170,22 @@ wikipedia:
   summary: "The Road to Mecca is a play by South African playwright Athol Fugard. It was inspired by the story of Helen Martins, who lived in Nieu-Bethesda, Eastern Cape, South Africa and created The Owl House, which is now a National heritage site."
   plot: "Miss Helen, a senior South African widow, has been working on an overgrown sculpture garden, which is a dream trip to \"Mecca\". Pastor Marius urges Helen to move to a senior home. However, Elsa, a Cape Town schoolteacher, arrives unexpectadly to encourage Helen in her art."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-lighting-design-play-01"
+    award: "tony"
+    year: 2012
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Road to Mecca"
+    production_ids:
+      - "bway-330024"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -183,7 +198,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -200,6 +215,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Road to Mecca
@@ -300,7 +318,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Lighting Design (Play) | Peter Kaczorowski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -316,7 +340,7 @@ Miss Helen, a senior South African widow, has been working on an overgrown sculp
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -325,3 +349,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Road to Mecca (play)](https://en.wikipedia.org/wiki/The_Road_to_Mecca_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

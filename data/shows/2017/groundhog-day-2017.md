@@ -426,7 +426,112 @@ wikipedia:
   summary: "Groundhog Day is a musical with music and lyrics by Tim Minchin and a book by Danny Rubin. It is based on the 1993 film of the same name, directed by Harold Ramis and written by Ramis and Rubin.\nIt tells the story of Phil Connors, an arrogant Pittsburgh TV weatherman who, during an assignment covering the annual Groundhog Day event in Punxsutawney, Pennsylvania, finds himself in a time loop, repeating the same day again and again.\nThe musical made its world premiere at The Old Vic in London in summer 2016 and was nominated for eight Laurence Olivier Awards in 2017, winning for Best New Musical and Best Actor in a Leading Role in a Musical for Andy Karl; it later opened on Broadway in 2017, and was nominated for seven Tony Awards, including Best Musical and Best Actor in a Leading Role in a Musical for Karl."
   plot: "Phil Connors, an arrogant TV weatherman, is dreading his trip to Punxsutawney, PA to report on the annual Groundhog Day Ceremony, believing it is beneath him. As his weather van arrives in town, the people of Punxsutawney are hoping that the groundhog, Punxsutawney Phil, will not see his shadow, signifying an end to winter and the start of spring (\"There Will Be Sun\"). The next morning, Phil wakes on 2 February full of scorn for everything and everyone he encounters on his way to Gobbler's Knob where the annual ceremony takes place. When he arrives on location he meets up with cameraman Larry and his new producer Rita before the groundhog's forecast of six more weeks of winter. While Phil and Rita eat lunch at a diner, Larry packs the van preparing for their departure, and the sheriff enters and tells them that a bad snowstorm has closed every road out of town, keeping them from leaving. Rita makes an entry in her journal before the Groundhog Day banquet and the townspeople remain ever hopeful for the coming spring (\"Day One\").\nThe next morning, Phil wakes on 2 February and confusedly relives his morning over again, including a run-in with obnoxious high school classmate Ned Ryerson. Phil begrudgingly reports on the ceremony with the same result as the day before, and Rita enjoys the festivities after commenting in her journal about Phil's odd behavior (\"Day Two\"). The next morning, Phil wakes on 2 February and fearing a mental breakdown (\"Day Three\"), consults every doctor and healer in town, none of whom is medically qualified, and all of whom suggest a variety of unusual remedies (\"Stuck\"). Phil decides to self-medicate at the bar instead, and finds camaraderie with two drunks who are stuck in a rut and feel that life is repetitive. The trio takes advantage of not having a future and drive recklessly on train tracks, evading the police before they are eventually caught and Phil is arrested (\"Nobody Cares\").\nThe next morning, Phil wakes on 2 February with a newfound joy as he openly treats others terribly, does as he pleases, and uses his repeated days to meet and reintroduce himself to Nancy Taylor, a local woman that he eventually manages to sleep with (\"Philandering\"). After settling into a hedonistic groove, Phil sets his sights on Rita, determined to sleep with her. He spends several days trying to manufacture her perfect date, and grows more manic as he invariably keeps failing. With success never in sight, Phil wonders why he couldn't repeat a better day, Rita wonders if she'll ever find someone she could love, and the townspeople wonder if they will ever do all the things they've been putting off, waiting for an idealized future (\"One Day\").\n\nNancy contemplates her behaviour patterns and how she presents herself (\"Playing Nancy\"). Phil arrives at Gobbler's Knob for his broadcast and interrupts his report to shoot Punxsutawney Phil and then himself. The next morning, Phil wakes on 2 February and exhausts every way to kill himself, vowing not to give up that he will one day successfully commit suicide and or escape from the time loop (\"Hope\"). Phil returns to the diner and with nothing to lose, tells Rita what is happening, proving his claims by spouting off facts about the townspeople, predicting their actions, and finally telling Rita things he has learned about her (\"Everything About You\"). Intrigued, Rita spends the day with Phil, learning various things he's done about town and theorizing what she would do in his shoes (\"If I Had My Time Again\"). That evening, Rita goes to the bed and breakfast Phil is staying in to see what happens when his day starts over, but falls asleep in his room before she can find out (\"Everything About You (Reprise)\").\nThe next morning, Phil wakes on 2 February, alone again and decides to engage with the townspeople and better himself, even learning to play the piano (\"Philosopher\"). Phil learns that Ned's wife has died, and later that evening, he finds a homeless man dead in the park, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2017-actor-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Andy Karl"
+    recipient_type: "person"
+    person_id: "4877"
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-book-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Danny Rubin"
+    recipient_type: "person"
+    person_id: "21200"
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-choreographer-01"
+    award: "tony"
+    year: 2017
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Peter Darling and Ellen Kane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-director-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Musical"
+    result: "nominated"
+    recipient: "Groundhog Day The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: "Producers: Whistle Pig, Columbia Live Stage, The Dodgers, Michael Watt, The Araca Group, Len Blavatnik, Burnt Umber Productions, Michael Coppel, Ken Davenport, Stephen Found, Greenleaf Productions, David Harris, Independent Presenters Network, The John Gore Organization, Stephanie P. McClelland, Just for Laughs Theatricals/Glass Half Full Productions, Marion Alden Badway, Marriner Group, Tommy Mo…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-original-musical-score-02"
+    award: "tony"
+    year: 2017
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Groundhog Day The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: "Music & Lyrics: Tim Minchin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-scenic-design-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "Groundhog Day The Musical"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -438,7 +543,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -455,6 +560,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Groundhog Day
@@ -594,7 +702,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Musical) | Andy Karl | nominated |
+| 2017 | Book (Musical) | Danny Rubin | nominated |
+| 2017 | Choreographer | Peter Darling and Ellen Kane | nominated |
+| 2017 | Director (Musical) | Matthew Warchus | nominated |
+| 2017 | Musical | Groundhog Day The Musical | nominated |
+| 2017 | Original Musical Score | Groundhog Day The Musical | nominated |
+| 2017 | Scenic Design (Musical) | Rob Howell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -614,7 +734,7 @@ The next morning, Phil wakes on 2 February, alone again and decides to engage wi
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -623,3 +743,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Groundhog Day (musical)](https://en.wikipedia.org/wiki/Groundhog_Day_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -230,7 +230,97 @@ wikipedia:
   summary: "The Miracle Worker is a three-act play by William Gibson adapted from his 1957 Playhouse 90 teleplay of the same name. It was based on Helen Keller's 1903 autobiography The Story of My Life.\nThe play's title was inspired by a Mark Twain quote: \"Helen is a miracle, and Miss Sullivan is the miracle worker\"."
   plot: "In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and consequently mute (deaf-mute). Pitied and badly spoiled by her parents, Helen is taught no discipline and, by the age of six, grows into a wild, angry, tantrum-throwing child in control of the household. Desperate, the Kellers hire Annie Sullivan to serve as governess and teacher for their daughter. After several fierce battles with Helen, Annie convinces the Kellers that she needs two weeks alone with Helen in order to achieve any progress in the girl's education. In this time, Annie teaches Helen discipline through persistence and consistency, and language through hand signals, a double breakthrough that changes Helen's life and has a direct effect on the lives of everyone in the family."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actress-play-00"
+    award: "tony"
+    year: 1960
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Anne Bancroft"
+    recipient_type: "person"
+    person_id: "5773"
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-director-play-00"
+    award: "tony"
+    year: 1960
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Arthur Penn"
+    recipient_type: "person"
+    person_id: "7233"
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-play-00"
+    award: "tony"
+    year: 1960
+    category: "Play"
+    result: "won"
+    recipient: "The Miracle Worker"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: "by William Gibson. Produced by Fred Coe"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-producer-play-00"
+    award: "tony"
+    year: 1960
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Fred Coe"
+    recipient_type: "person"
+    person_id: "36352"
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-scenic-design-play-03"
+    award: "tony"
+    year: 1960
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "George Jenkins"
+    recipient_type: "person"
+    person_id: "38939"
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-stage-technician-00"
+    award: "tony"
+    year: 1960
+    category: "Stage Technician"
+    result: "won"
+    recipient: "John Walters, chief carpenter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -245,7 +335,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -259,6 +349,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Miracle Worker
@@ -373,7 +466,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actress (Play) | Anne Bancroft | won |
+| 1960 | Director (Play) | Arthur Penn | won |
+| 1960 | Play | The Miracle Worker | won |
+| 1960 | Producer (Play) | Fred Coe | won |
+| 1960 | Scenic Design (Play) | George Jenkins | nominated |
+| 1960 | Stage Technician | John Walters, chief carpenter | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -390,7 +494,7 @@ In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and c
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -398,3 +502,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miracle Worker (play)](https://en.wikipedia.org/wiki/The_Miracle_Worker_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

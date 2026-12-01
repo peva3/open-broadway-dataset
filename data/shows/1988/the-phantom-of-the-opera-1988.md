@@ -9274,7 +9274,157 @@ wikipedia:
   summary: "The Phantom of the Opera is a musical with music by Andrew Lloyd Webber, lyrics by Charles Hart, additional lyrics by Richard Stilgoe, and a libretto by Lloyd Webber and Stilgoe. Based on the 1910 novel by Gaston Leroux, it tells the tragic story of beautiful soprano Christine Daaé, who becomes the obsession of a mysterious and disfigured musical genius living in the subterranean labyrinth beneath the Paris Opera House.\nThe musical opened in London's West End in 1986 and on Broadway in New York in 1988, in a production directed by Harold Prince and starring English classical soprano Sarah Brightman (Lloyd Webber's then-wife) as Christine Daaé, screen and stage star Michael Crawford as the Phantom, and international stage performer Steve Barton as Raoul. It won the 1986 Olivier Award and the 1988 Tony Award for Best Musical, with Crawford winning the Olivier and Tony for Best Actor in a Musical. A film adaptation, directed by Joel Schumacher, was released in 2004.\nThe Phantom of the Opera is the longest running show in Broadway history, and celebrated its 10,000th performance on 11 February 2012, becoming the first Broadway production in history to do so. It is the second …"
   plot: "In 1919, the Paris Opéra House hosts an auction of theatre memorabilia. Among the attendees is Raoul de Chagny, who purchases Lot 665, a papier-mâché music box with a monkey figurine. He cryptically observes that it appears \"exactly as she said\". The next lot – Lot 666 –  is a broken chandelier, portions of which have been renovated with electrical wiring. The auctioneer states that this chandelier was involved in a famous disaster, connected to \"the strange affair of the Phantom of the Opera, a mystery never fully explained\". He commands the auction assistants to turn on the chandelier. As the overture plays, the chandelier flickers to life and ascends to the ceiling, a transition back in time restoring the opera house to its former grandeur (\"Overture\").\n\nIn 1881, the cast of a new production, Hannibal, is rehearsing (\"Hannibal Rehearsal\"). Carlotta, the Opéra's resident soprano prima donna, begins performing an aria when a backdrop falls from the flies, causing anxious chorus girls to shout, \"He's here! The Phantom of the Opera!\" The new owners, Firmin and André, downplay the incident, but Carlotta storms offstage. Madame Giry, the Opéra's ballet mistress, suggests that Christine Daaé, a chorus girl and orphaned daughter of a prominent Swedish violinist, has been \"well taught\" and can sing Carlotta's role. As their only alternative is cancelling the show, the managers audition her, and discover that she is indeed talented. As Christine sings the aria during the evening performance, the Opéra's new patron, Raoul, Vicomte de Chagny, recognizes her as his childhood friend and playmate (\"Think of Me\").\n\nBackstage after her triumphant debut, Christine confesses to her friend, Madame Giry's daughter Meg, that her singing has been inspired by an unseen tutor she knows only as the \"Angel of Music\" (\"Angel of Music\").  Raoul visits Christine in her dressing room and the two reminisce about \"Angel of Music\" stories that her father used to tell them. Christine confides that the Angel has visited her and taught her to sing (\"Little Lotte\"). Raoul indulges what he assumes are fantasies and insists on taking Christine to dinner. When Raoul leaves to fetch his hat, Christine hears the Phantom's voice and entreats him to reveal himself. The Phantom appears in her mirror (\"The Mirror/Angel of Music (Reprise)\"). Christine is hypnotized and drawn through the mirror to the Phantom, who leads her into the shadowy sewers below the Opéra house. The two board a small boat and cross a subterranean lake to his lair (\"The Phantom of the Opera\"). The Phantom explains that he has chosen Christine to sing his musical compositions (\"I Have Brought You\"). A mirror reflects an image of her in a wedding dress; when the mirror image spreads its arms towards the real Christine, she faints. The Phantom lays her on a bed and covers her with his cloak (\"The Music of the Night\").\nAs the Phantom composes music at his organ, Christine awakens to the sound of the monkey music box (\"I Remember\"). She slips behind the Phantom, lifts his mask, and beholds his disfigured face. The Phantom rails at her prying, then ruefully expresses his longing to be loved (\"Stranger Than You Dreamt It\"). Moved by pity, Christine returns the mask to the Phantom, and he escorts her back above ground.\nJoseph Buquet, the Opéra's chief stagehand, regales the ballet girls with tales of the \"Opéra Ghost\" and his terrible Punjab lasso. Madame Giry warns Buquet to restrain himself (\"Magical Lasso\"). Arguments break out in the managers' office between Firmin, André, Raoul, and Carlotta over notes sent by the Phantom, including a demand that Christine replace Carlotta in the starring role of the new opera, Il Muto (\"Notes\").  Firmin and André assure Carlotta that she will remain the star (\"Prima Donna\").\nThe première of Il Muto goes well until the Phantom enchants Carlotta's voice, reducing it to a frog-like croak. Firmin rushes to defuse the situation by announcing to the audience that …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Michael Crawford"
+    recipient_type: "person"
+    person_id: "78553"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-book-musical-02"
+    award: "tony"
+    year: 1988
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Phantom of the Opera"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: "by Richard Stilgoe and Andrew Lloyd Webber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-choreographer-02"
+    award: "tony"
+    year: 1988
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Gillian Lynne"
+    recipient_type: "person"
+    person_id: "40560"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-costume-designer-00"
+    award: "tony"
+    year: 1988
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Maria Björnson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-lighting-designer-00"
+    award: "tony"
+    year: 1988
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-musical-00"
+    award: "tony"
+    year: 1988
+    category: "Musical"
+    result: "won"
+    recipient: "The Phantom of the Opera"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: "Produced by Cameron Mackintosh and The Really Useful Theatre Company, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-original-musical-score-01"
+    award: "tony"
+    year: 1988
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Phantom of the Opera"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: "Music by Andrew Lloyd Webber, lyrics by Charles Hart and Richard Stilgoe"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-scenic-designer-00"
+    award: "tony"
+    year: 1988
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Maria Björnson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -9286,7 +9436,7 @@ gaps:
   - "No closing date recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -9303,6 +9453,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Phantom of the Opera
@@ -9502,7 +9655,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Musical) | Michael Crawford | won |
+| 1988 | Actress (Featured Role – Musical) | Judy Kaye | won |
+| 1988 | Book (Musical) | The Phantom of the Opera | nominated |
+| 1988 | Choreographer | Gillian Lynne | nominated |
+| 1988 | Costume Designer | Maria Björnson | won |
+| 1988 | Director (Musical) | Harold Prince | won |
+| 1988 | Lighting Designer | Andrew Bridge | won |
+| 1988 | Musical | The Phantom of the Opera | won |
+| 1988 | Original Musical Score | The Phantom of the Opera | nominated |
+| 1988 | Scenic Designer | Maria Björnson | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -9524,7 +9692,7 @@ The première of Il Muto goes well until the Phantom enchants Carlotta's voice, 
 - No closing date recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -9533,3 +9701,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Phantom of the Opera (musical)](https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

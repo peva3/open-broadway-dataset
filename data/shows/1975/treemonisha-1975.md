@@ -476,7 +476,22 @@ wikipedia:
   summary: "Treemonisha (1911) is an opera by American ragtime composer Scott Joplin. It is sometimes referred to as a \"ragtime opera\", though Joplin did not refer to it as such and it encompasses a wide range of musical styles. The music of Treemonisha includes an overture and prelude, along with various recitatives, choruses, small ensemble pieces, a ballet, and a few arias.\nThe opera was largely unknown before its first complete performance in 1972. Joplin was posthumously awarded the Pulitzer Prize for music in 1976 for Treemonisha. The performance was called a \"semimiracle\" by music historian Gilbert Chase, who said Treemonisha \"bestowed its creative vitality and moral message upon many thousands of delighted listeners and viewers\" when it was recreated. The musical style of the opera is the popular romantic one of the early 20th century. It has been described as \"charming and piquant and ... deeply moving\", with elements of black folk songs and dances, including a kind of pre-blues music, spirituals, and a call-and-response style scene featuring a preacher and congregation.\nThe opera celebrates African-American music and culture while stressing that education is the salvation of African …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-original-musical-score-03"
+    award: "tony"
+    year: 1976
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Treemonisha"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Treemonisha"
+    production_ids:
+      - "bway-2799"
+    note: "Music and lyrics by Scott Joplin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -492,7 +507,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -506,6 +521,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Treemonisha
@@ -662,7 +680,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Original Musical Score | Treemonisha | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -680,7 +704,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -688,3 +712,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Treemonisha](https://en.wikipedia.org/wiki/Treemonisha) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

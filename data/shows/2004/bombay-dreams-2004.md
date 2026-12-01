@@ -722,7 +722,52 @@ wikipedia:
   summary: "Bombay Dreams is a Bollywood-themed musical theatre play, with music by A. R. Rahman, lyrics by Don Black and the book by Meera Syal and Thomas Meehan, originally produced by Andrew Lloyd Webber. The London production opened in 2002 and ran for two years. The musical was later produced on Broadway in 2004."
   plot: "The story centers around Akaash, a young man from the slums of Bombay who dreams of becoming the next big star in Bollywood. Fate steps in when a rich lawyer and his fiancée, an aspiring documentary filmmaker, arrive to prevent the demolition of Akaash's slum. Akaash quickly falls in love with the lawyer's fiancée, Priya, who happens to be the daughter of a famous Bollywood director. Complications arise as Akaash faces the reality of show business, fame, his love for Priya, and his obligations to his family, friends, and his Paradise slum.\nThe story also deals with the change of name from Bombay to Mumbai and the identity issues that this raises."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-choreographer-03"
+    award: "tony"
+    year: 2004
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Anthony Van Laast and Farah Khan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-costume-designer-03"
+    award: "tony"
+    year: 2004
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-orchestrations-01"
+    award: "tony"
+    year: 2004
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Paul Bogaev"
+    recipient_type: "person"
+    person_id: "87468"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -734,7 +779,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -751,6 +796,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bombay Dreams
@@ -947,7 +995,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Choreographer | Anthony Van Laast and Farah Khan | nominated |
+| 2004 | Costume Designer | Mark Thompson | nominated |
+| 2004 | Orchestrations | Paul Bogaev | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -963,7 +1019,7 @@ The story also deals with the change of name from Bombay to Mumbai and the ident
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -972,3 +1028,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bombay Dreams](https://en.wikipedia.org/wiki/Bombay_Dreams) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

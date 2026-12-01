@@ -388,7 +388,82 @@ wikipedia:
   summary: "You Can't Take It with You is a comedic play in three acts by George S. Kaufman and Moss Hart.  The original production of the play premiered at the Chestnut Street Opera House in Philadelphia, on November 30, 1936. The production then transferred to Broadway's Booth Theatre on December 14, 1936, where it played for 838 performances.\nThe play won the 1937 Pulitzer Prize for Drama, and was adapted for the screen as You Can't Take It with You in 1938, which won the Academy Award for Best Picture and Best Director.\nThe play is popular among theater programs of high school institutions, and has been one of the 10 most-produced school plays every year since amateur rights became available in 1939."
   plot: "The story takes place entirely in the home of the Sycamores, a slightly odd New York City family. \nGrandpa Vanderhof, the family patriarch, is a whimsical old man who keeps pet snakes and hasn’t worked a day in thirty-five years. His daughter, Penny, is a writer of racy melodrama plays. Penny’s husband, Paul Sycamore, manufactures fireworks in the basement with the help of his assistant, Mr. De Pinna, who used to be the family's iceman. Paul and Penny have two daughters: Essie, a candy maker who dreams of being a ballerina, even though she is a terrible dancer, and Alice, an office worker who is relatively “normal” compared to the rest of the family. Also living in the house are Essie’s husband Ed Carmichael, the family’s maid Rheba, and her boyfriend Donald, who works as the family’s handyman.\nEssie tells Grandpa that some letters have arrived for him from the United States Government, but that she misplaced them. Shortly afterwards, Alice comes home and announces that she has fallen in love with Tony Kirby, vice-president of Kirby & Co. and the son of her boss. Alice tells her family that Tony will be coming over shortly to take her on a date and goes upstairs to change clothes.\nThe doorbell rings. Penny answers the door and greets the visitor, thinking he must be Tony. The man at the door clarifies that his name is Wilbur C. Henderson, and he is investigating Grandpa for his evasion of income tax for the last twenty-four years. Grandpa refuses to pay, stating he never believed in it, and that the government would not know what to do with the money if he did pay it, angering Henderson. Henderson spots Grandpa's pet snakes and flees the house in fear, but not before promising Grandpa that he will be hearing from the United States government.\nThe real Tony Kirby arrives, and Alice is nervous that her family will scare him away. As they attempt to leave for their date, Mr. Boris Kolenkhov, Essie's eccentric Russian ballet instructor, arrives and complains to the family about the Revolution. During this discussion, Alice and Tony make their escape. The rest of the family sit down for dinner.\nLater that night, Tony and Alice return to the Sycamore house. They are deeply in love, but Tony’s attempts to propose are repeatedly interrupted by the various members of the family. Finally, Tony and Alice become engaged to marry.\n\nSeveral days later, Alice has invited Tony and his parents over for dinner the next evening. Alice implores her family to act as normal as possible to make a good impression. \nPenny has brought actress Gay Wellington over to read over her latest play, but Gay becomes very drunk and passes out on the living room couch. Essie asks Ed to help deliver her candies around the neighborhood, but he is reluctant as he believes he was followed the last time. Mr. De Pinna comes up from the cellar carrying a painting that Penny had started of him as a discus thrower. He asks Penny to finish it and she agrees. She puts on her painting smock and Mr. De Pinna puts on a toga costume. Mr. Kolenkhov arrives and begins Essie's ballet lesson. Ed provides accompanying music on the xylophone. Rheba runs in and out of the kitchen cleaning.\nIn the midst of the chaos, Tony, having forgotten for which night the dinner was planned, appears in the doorway with Mr. and Mrs. Kirby. Alice is incredibly embarrassed. Penny tells Alice not to worry, and insists that the Kirbys stay for dinner. Grandpa tries to keep the party under control for the sake of his granddaughter. Mr. Kirby, a straitlaced businessman, is unamused by Paul’s childish interests. Mrs. Kirby mentions her passion for spiritualism, which Penny derides. During a discussion of hobbies, Mr. Kolenkhov brings up that the Romans' hobby was wrestling, and demonstrates by throwing Mr. Kirby to the floor, angering him.\nTo break the tension, Penny suggests they play a free association game and instructs everyone to write down \"the first thing that pops into their heads\" after she says …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-actress-featured-role-play-00"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Annaleigh Ashford"
+    recipient_type: "person"
+    person_id: "5763"
+    productions:
+      - "You Can't Take It with You"
+    production_ids:
+      - "bway-330993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-costume-design-play-02"
+    award: "tony"
+    year: 2015
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Jane Greenwood, for"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "You Can't Take It with You"
+    production_ids:
+      - "bway-330993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-play-02"
+    award: "tony"
+    year: 2015
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "You Can't Take It with You"
+    production_ids:
+      - "bway-330993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-revival-play-03"
+    award: "tony"
+    year: 2015
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "You Can't Take It with You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "You Can't Take It with You"
+    production_ids:
+      - "bway-330993"
+    note: "Producers: Jeffrey Richards, Jerry Frankel, Jam Theatricals, Dominion Pictures, Gutterman & Winkler, Daryl Roth, Terry Schnuck, Jane Bergère, Caiola Productions, Rebecca Gold, Laruffa & Hinderliter, Larry Magid, Gabrielle Palitz, Spisto & Kierstead, SunnySpot Productions, Venuworks Theatricals, Jessica Genick, Will Trice, Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Syd…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-scenic-design-play-03"
+    award: "tony"
+    year: 2015
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "You Can't Take It with You"
+    production_ids:
+      - "bway-330993"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -401,7 +476,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -418,6 +493,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # You Can't Take It with You
@@ -548,7 +626,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actress (Featured Role – Play) | Annaleigh Ashford | won |
+| 2015 | Costume Design (Play) | Jane Greenwood, for | nominated |
+| 2015 | Director (Play) | Scott Ellis | nominated |
+| 2015 | Revival (Play) | You Can't Take It with You | nominated |
+| 2015 | Scenic Design (Play) | David Rockwell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -574,7 +662,7 @@ To break the tension, Penny suggests they play a free association game and instr
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -583,3 +671,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

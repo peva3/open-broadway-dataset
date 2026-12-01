@@ -17,7 +17,7 @@ closing the 2021–2026 gap in the production index.
 - [x] Markdown renderer (`render.py`) + role classifier (`roles.py`)
 - [x] CLI: `generate`, `enrich`, `stats`
 - [x] Tests for parsing, matching, rendering, name recovery
-- [x] Generate one data file per production, 1927+ (7,338 files incl. 160 discovered runs)
+- [x] Generate one data file per production, 1927+ (7,377 files incl. 199 discovered runs)
 
 ## Phase 1 — Source inventory and licensing ✅
 
@@ -37,7 +37,7 @@ compiled dataset does not have.
 
 - [x] Seed index of productions with an opening date, 1927-01-01 → 2020 (7,114)
 - [x] Stable ids (`bway-<seed id>`) and file slugs (`<slug>-<year>`)
-- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 160 runs discovered from weekly box-office reports
+- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 199 runs discovered from weekly box-office reports
 - [ ] Verify the *Show Boat* 1927 opening house (seed says National Theatre, Washington DC; opened at the Ziegfeld)
 - [x] Find and merge an authoritative list of openings 2021–2026 (Playbill weekly reports; 24 openings confirmed from article text)
 - [ ] Deduplicate productions that the seed splits or merges (revivals vs. transfers)
@@ -73,7 +73,18 @@ compiled dataset does not have.
 - [x] Compute lifetime gross, average ticket, capacity, attendance per production
 - [x] Mark pre-1990 productions as "no reported grosses" rather than zero
 - [ ] Import potential gross, average and top ticket per week into the weekly series
-- [x] Add 2021–2026 productions discovered in the weekly reports to the index (160 runs)
+- [x] Add 2021–2026 productions discovered in the weekly reports to the index (199 runs)
+
+## Phase 5b — Tony Awards ✅
+
+- [x] Ingest official ceremony pages 1947–2026 (80 pages, 6,387 records)
+- [x] Parse modern attribute lines, older person-first and show-first lines, and honorary awards
+- [x] Link records to productions by title and ceremony window; separate revivals
+- [x] Link person recipients to `person_id` through each production's cast credits
+- [x] Render awards into front matter and the show page, with source provenance
+- [x] Add tests for every parse style, linking, and rendered output
+- [ ] Link person recipients for discovered 2021+ runs once their cast credits exist
+- [ ] Add other awards (Drama Desk, Olivier, Pulitzer, Grammy) when sources are settled
 
 ## Phase 6 — Credits depth ⬜
 
@@ -87,7 +98,8 @@ compiled dataset does not have.
 
 - [x] Unit tests for CSV parsing, role classification, Wikipedia scoring, gross matching, rendering, CLI
 - [x] YAML front matter parsed back in tests (schema completeness)
-- [x] Full-corpus check: all 7,338 files parse and match `schema/show.schema.json` keys
+- [x] Full-corpus check: all 7,377 files parse and match `schema/show.schema.json` keys
+- [x] Tony record invariants: every rendered award references a rendered production id
 - [ ] Invariants: closing ≥ opening, previews ≤ opening, performances > 0
 - [ ] Theatre must be a New York house for a Broadway production
 - [ ] Cross-field checks against Wikipedia infobox dates

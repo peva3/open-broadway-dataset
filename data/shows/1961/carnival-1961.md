@@ -360,7 +360,112 @@ wikipedia:
   summary: "Carnival  is a musical, originally produced by David Merrick on Broadway in 1961, with the book by Michael Stewart and music and lyrics by Bob Merrill. The musical is based on the 1953 film Lili, which again was based on the short story and treatment titled \"The Seven Souls of Clement O'Reilly\" by Paul Gallico. The show's title originally used an exclamation point (as Carnival!); it was eventually dropped during the show's run, as director Gower Champion felt it gave the wrong impression, saying, \"It's not a blockbuster. It's a gentle show.\""
   plot: "A lone figure, Jacquot, is playing \"Love Makes the World Go 'Round\" on a concertina as the carnival is being set up (\"Opening\"). Gradually, the other carnival members arrive and parade their colorful banners and bright costumes (\"Direct From Vienna\"). Lili, an optimistic orphan, enters the carnival, in hopes of a job (\"A Very Nice Man\"). But instead, Grobert, the souvenir salesman, tries to sexually assault her. Marco the Magnificent, a handsome magician, enters as Lili escapes from Grobert, and performs a magic trick, which enchants Lili so much that she falls in love with him.\nIn another part of the carnival Paul Berthalet, a lonely and bitter puppeteer who has become crippled because of his war wounds, is preparing his new act, which is lifeless and uninteresting. The carnival manager B. F. Schlegel, fires him. Jacquot, who is his assistant puppeteer, tells Paul he can smooth things over; but Paul, unhappy with his new life as a cripple, declares his need to find a meaning for his life (\"I've Got to Find a Reason\"). Lili happens by at that moment, and Paul dismisses her. Lili tells Paul and a charmed Jacquot that she cannot leave because she has come from a long way from \"Mira\" and longs to live a grand life. At that moment, Marco returns from the parade and a jealous Paul tells him to leave her alone because \"she's not like the others.\" Marco invites her to his trailer and charms her (\"A Sword and a Rose and a Cape\"). His longtime mistress and aging assistant Rosalie learns that Marco has a female friend over and worries that Marco is trying to have an affair behind her back (\"Humming\").\nMarco offers Lili a job in his magic show and an excited Lili takes the role (\"Yes, My Heart\"). Meanwhile, Jacquot convinces Paul to stay with the carnival because no matter where he goes, he will never again be the famous dancer that he once was. Paul ponders on how miserable he has been since becoming crippled, comparing himself to the smiling puppets (\"Everyone Likes You\"). At the magic show, unable to keep her enthusiasm under control, Lili ruins one of Marco's magic tricks during his show and gets herself fired (\"Magic, Magic\"). Despite the mishap, the rest of the carnival goes on without a hitch (\"Tanz Mit Mir\"/\"Carnival Ballet\").\nHumiliated, she starts to attempt a suicidal jump from the acrobat's ladder, but is stopped by a small redheaded puppet named Carrot Top. Lili meets the three other puppets: Horrible Henry, Marguerite, and Reynardo the Fox. After singing a song to comfort Horrible Henry (\"Love Makes the World Go 'Round\"), Lili is invited to join the puppet act. When she leaves with Jacquot to find a place to stay in the carnival, Marco taunts Paul through Carrot Top, \"Poor old Carrot Top...she loves ME!\"\n\nThe puppet act becomes a hit as Lili becomes close with the puppets, not realizing what they really are (\"Yum Ticky\"/\"The Rich\"/\"Love Makes the World Go 'Round\" [Reprise]/\"Beautiful Candy\"). Paul notices that he pays a lot of attention to Lili and curses his obsession with \"Her Face\", only to realize the emotion he is feeling is love. All the same, he treats her with increasing cruelty, but increasing care through his four alter egos. Jacquot sees that the carnival is gaining popularity and predicts that the carnival will soon be \"The Grand Imperial Cirque De Paris.\" In the morning, Paul watches Marco and Lili almost kiss and stops them. Jealous, Paul is verbally abusive to her while practicing with Lili, correcting her every move and executes a dance step miserably, causing him to fall. He causes Lili to have a breakdown and he kisses her. Lili, shocked, angry and confused about his feelings, decides to leave the carnival as Paul mourns that she will never know his true feelings. Lili still has not put together that the puppets she loves so much and who are nice to her, are in fact the hated Paul (\"I Hate Him\"/\"Her Face\" Reprise).\nThe next day, the circus travels to a new town (\"The Grand Imperial Cirque De …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actress-musical-00"
+    award: "tony"
+    year: 1962
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Anna Maria Alberghetti"
+    recipient_type: "person"
+    person_id: "5624"
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1962
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Pierre Olaf"
+    recipient_type: "person"
+    person_id: "90181"
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-book-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Michael Stewart and Helen Deutsch"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-director-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Musical"
+    result: "nominated"
+    recipient: "Carnival"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: "Book by Michael Stewart and Helen Deutsch, music and lyrics by Bob Merrill. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-producer-musical-02"
+    award: "tony"
+    year: 1962
+    category: "Producer (Musical)"
+    result: "nominated"
+    recipient: "David Merrick"
+    recipient_type: "person"
+    person_id: "22057"
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-scenic-designer-00"
+    award: "tony"
+    year: 1962
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Will Steven Armstrong"
+    recipient_type: "person"
+    person_id: "110050"
+    productions:
+      - "Carnival"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -377,7 +482,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -392,6 +497,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Carnival!
@@ -539,7 +647,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actress (Musical) | Anna Maria Alberghetti | won |
+| 1962 | Actor (Featured Role – Musical) | Pierre Olaf | nominated |
+| 1962 | Book (Musical) | Michael Stewart and Helen Deutsch | nominated |
+| 1962 | Director (Musical) | Gower Champion | nominated |
+| 1962 | Musical | Carnival | nominated |
+| 1962 | Producer (Musical) | David Merrick | nominated |
+| 1962 | Scenic Designer | Will Steven Armstrong | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -563,7 +683,7 @@ The next day, the circus travels to a new town ("The Grand Imperial Cirque De �
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -572,3 +692,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carnival!](https://en.wikipedia.org/wiki/Carnival%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

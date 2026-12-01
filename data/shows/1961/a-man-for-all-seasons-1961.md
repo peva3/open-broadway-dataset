@@ -213,7 +213,67 @@ wikipedia:
   summary: "A Man for All Seasons is a play by Robert Bolt based on the life of Sir Thomas More. An early form of the play had been written for BBC Radio in 1954, and a one-hour live television version starring Bernard Hepton was produced in 1957 by the BBC, but after Bolt's success with The Flowering Cherry, he reworked it for the stage.\nIt was first performed in London opening at the Globe Theatre (now Gielgud Theatre) on 1 July 1960. It later found its way to Broadway, enjoying a critically and commercially successful run of over a year. It has had several revivals, and was subsequently made into a multi-Academy Award-winning 1966 feature film and a 1988 television movie.\nThe plot is based on the historical events leading up to the execution of More, the 16th-century Lord Chancellor of England, who refused to endorse Henry VIII's wish to divorce his wife Catherine of Aragon, who did not bear him a surviving son, so that he could marry Anne Boleyn.\nThe play portrays More as a man of principle, envied by rivals such as Thomas Cromwell, but loved by the common people and by his family."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-play-00"
+    award: "tony"
+    year: 1962
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Paul Scofield"
+    recipient_type: "person"
+    person_id: "87977"
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-323058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-director-play-00"
+    award: "tony"
+    year: 1962
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Noel Willman"
+    recipient_type: "person"
+    person_id: "85116"
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-323058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-play-00"
+    award: "tony"
+    year: 1962
+    category: "Play"
+    result: "won"
+    recipient: "A Man for All Seasons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-323058"
+    note: "by Robert Bolt. Produced by Robert Whitehead and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-producer-play-00"
+    award: "tony"
+    year: 1962
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Robert Whitehead and Roger L. Stevens"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-323058"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -229,7 +289,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -243,6 +303,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Man for All Seasons
@@ -355,7 +418,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Play) | Paul Scofield | won |
+| 1962 | Director (Play) | Noel Willman | won |
+| 1962 | Play | A Man for All Seasons | won |
+| 1962 | Producer (Play) | Robert Whitehead and Roger L. Stevens | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -373,7 +445,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -381,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

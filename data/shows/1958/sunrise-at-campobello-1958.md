@@ -266,7 +266,97 @@ wikipedia:
   summary: "Sunrise at Campobello is a 1958 play by American producer and writer Dore Schary based on U.S. President Franklin Delano Roosevelt's struggle with polio. The film version was released in 1960."
   plot: "The play starred Ralph Bellamy as Roosevelt. Others in the cast included Henry Jones as Louis Howe, Mary Fickett as Eleanor Roosevelt; Anne Seymour as Sara Delano Roosevelt and, in his Broadway debut, James Earl Jones. Bellamy repeated his role in the film version of the play.\n\nCampobello Island was Roosevelt's summer home in New Brunswick, Canada. Early scenes in the play's actions take place there, where we see Roosevelt afflicted with paralysis of his legs, before the play's story shifts to Roosevelt's home in New York City, where he struggles to overcome the paralysis. The play ends with the 1924 Democratic National Convention speech, which catapulted him back into politics after an absence of several years.\nThe Scenic and Lighting Design were by Ralph Alswang; the costumes by Virginia Volland."
   awards_text: "Awards\n1958 Tony Award for Best Play\n1958 Tony Award for Best Actor in Play - Ralph Bellamy\n1958 Tony Award for Best Featured Actor in a Play - Henry Jones\n1958 Tony Award for Best Director - Smajo Salcin\nNominations\n1958 Tony Award for Best Featured Actress in a Play - Mary Fickett"
-awards: []
+awards:
+  - id: "tony-1958-actor-play-00"
+    award: "tony"
+    year: 1958
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Ralph Bellamy"
+    recipient_type: "person"
+    person_id: "91001"
+    productions:
+      - "Sunrise At Campobello"
+    production_ids:
+      - "bway-322957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actor-featured-role-play-00"
+    award: "tony"
+    year: 1958
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Henry Jones"
+    recipient_type: "person"
+    person_id: "46209"
+    productions:
+      - "Sunrise At Campobello"
+    production_ids:
+      - "bway-322957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-actress-featured-role-play-03"
+    award: "tony"
+    year: 1958
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mary Fickett"
+    recipient_type: "person"
+    person_id: "75764"
+    productions:
+      - "Sunrise At Campobello"
+    production_ids:
+      - "bway-322957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-director-play-or-musical-00"
+    award: "tony"
+    year: 1958
+    category: "Director [Play or Musical]"
+    result: "won"
+    recipient: "Vincent J. Donehue"
+    recipient_type: "person"
+    person_id: "107437"
+    productions:
+      - "Sunrise At Campobello"
+    production_ids:
+      - "bway-322957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-play-00"
+    award: "tony"
+    year: 1958
+    category: "Play"
+    result: "won"
+    recipient: "Sunrise At Campobello"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunrise At Campobello"
+    production_ids:
+      - "bway-322957"
+    note: "by Dore Schary. Produced by Lawrence Langner, Theresa Helburn, Armina Marshall and Dore Schary"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "tony-1958-producer-play-00"
+    award: "tony"
+    year: 1958
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Lawrence Langer, Theresa Helburn, Armina Marshall, and Dore Schary"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunrise at Campobello"
+    production_ids:
+      - "bway-322957"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -281,7 +371,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -295,6 +385,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sunrise at Campobello
@@ -411,7 +504,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actor (Play) | Ralph Bellamy | won |
+| 1958 | Actor (Featured Role – Play) | Henry Jones | won |
+| 1958 | Actress (Featured Role – Play) | Mary Fickett | nominated |
+| 1958 | Director [Play or Musical] | Vincent J. Donehue | won |
+| 1958 | Play | Sunrise At Campobello | won |
+| 1958 | Producer (Play) | Lawrence Langer, Theresa Helburn, Armina Marshall, and Dore Schary | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -431,7 +535,7 @@ The Scenic and Lighting Design were by Ralph Alswang; the costumes by Virginia V
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -439,3 +543,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunrise at Campobello (play)](https://en.wikipedia.org/wiki/Sunrise_at_Campobello_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

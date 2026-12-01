@@ -337,7 +337,127 @@ wikipedia:
   summary: "The House of Blue Leaves is a play by American playwright John Guare which premiered Off-Broadway in 1971, and was revived in 1986, both Off-Broadway and on Broadway, and was again revived on Broadway in 2011. The play won the Drama Critics' Circle Award for Best American Play and the Obie Award for Best American Play in 1971. The play is set in 1965, when Pope Paul VI visited New York City."
   plot: null
   awards_text: "New York Drama Critics' Circle Award for Best American Play (winner)\nObie Award for Best American Play (winner)\nClarence Derwent Award, Katherine Helmond (winner)\n\nTony Award for Best Play (nomination)\nTony Award Best Direction of a Play, Jerry Zaks (winner)\nTony Award Best Featured Actor in a Play, John Mahoney (winner)\nTony Award Best Featured Actress in a Play\nSwoosie Kurtz (winner)\nStockard Channing (nominee)\nTony Award Best Scenic Design, Tony Walton (winner)\nTony Award Best Costume Design, Ann Roth (nominee)\nTony Award Best Lighting Design, Paul Gallo (nominee)\nTheatre World Award, Julie Hagerty (winner)\nDrama Desk Award for Outstanding Revival (winner)\nDrama Desk, Outstanding Set Design, Tony Walton (winner)\nDrama Desk, Outstanding Director, Jarry Zaks (winner)\nObie Award, Best Performance, Swoosie Kurtz (winner)\nClarence Derwent Award, John Mahoney (winner)\nHenry Hewes Design Award, Tony Walton (winner)\n\nTony Award Best Featured Actress in a Play – Edie Falco (nominee)"
-awards: []
+awards:
+  - id: "tony-1986-actor-featured-role-play-00"
+    award: "tony"
+    year: 1986
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "John Mahoney"
+    recipient_type: "person"
+    person_id: "58050"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actress-featured-role-play-00"
+    award: "tony"
+    year: 1986
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Swoosie Kurtz"
+    recipient_type: "person"
+    person_id: "102441"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-actress-featured-role-play-01"
+    award: "tony"
+    year: 1986
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Stockard Channing"
+    recipient_type: "person"
+    person_id: "101777"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-costume-designer-03"
+    award: "tony"
+    year: 1986
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-director-play-00"
+    award: "tony"
+    year: 1986
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-lighting-designer-02"
+    award: "tony"
+    year: 1986
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-play-03"
+    award: "tony"
+    year: 1986
+    category: "Play"
+    result: "nominated"
+    recipient: "The House of Blue Leaves"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: "by John Guare. Produced by Lincoln Center Theater, Gregory Mosher, and Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-scenic-designer-00"
+    award: "tony"
+    year: 1986
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "The House of Blue Leaves"
+    production_ids:
+      - "bway-323647"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -351,7 +471,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -368,6 +488,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The House of Blue Leaves
@@ -491,7 +614,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actor (Featured Role – Play) | John Mahoney | won |
+| 1986 | Actress (Featured Role – Play) | Swoosie Kurtz | won |
+| 1986 | Actress (Featured Role – Play) | Stockard Channing | nominated |
+| 1986 | Costume Designer | Ann Roth | nominated |
+| 1986 | Director (Play) | Jerry Zaks | won |
+| 1986 | Lighting Designer | Paul Gallo | nominated |
+| 1986 | Play | The House of Blue Leaves | nominated |
+| 1986 | Scenic Designer | Tony Walton | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -508,7 +644,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -517,3 +653,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

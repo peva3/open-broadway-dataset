@@ -465,7 +465,97 @@ wikipedia:
   summary: "Greenwillow is a musical with a book by Lesser Samuels and Frank Loesser and music and lyrics by Loesser, based on the novel by B. J. Chute. The musical is set in the magical town of Greenwillow. It ran on Broadway in 1960."
   plot: "In Greenwillow, the eldest in each generation of Briggs men must obey the \"call to wander\", while the women they leave behind care for the home and rear their children in the hope that someday their husbands will return. Gideon loves his girlfriend, Dorrie, and would like nothing better than to settle down with her. He finds in the town's newest inhabitant, the Reverend Birdsong, an ally who will try to help him make his dream come true."
   awards_text: "The musical received 1960 Tony Award nominations:\n\nBest Actor in a Musical (Perkins)\nBest Featured Actress in a Musical (Pert Kelton)\nBest Scenic Design (Musical) (Peter Larkin)\nBest Costume Design (Alvin Colt)\nBest Choreography (Joe Layton)\nBest Conductor and Musical Director (Abba Bogin)\nBest Stage Technician (James Orr)\nCecil Kellaway won the Outer Critics Circle Award for Outstanding Actor in a Musical."
-awards: []
+awards:
+  - id: "tony-1960-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1960
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Pert Kelton"
+    recipient_type: "person"
+    person_id: "88957"
+    productions:
+      - "Greenwillow"
+    production_ids:
+      - "bway-4922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-choreographer-02"
+    award: "tony"
+    year: 1960
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "Greenwillow"
+    production_ids:
+      - "bway-4922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-conductor-and-musical-director-01"
+    award: "tony"
+    year: 1960
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Abba Bogin"
+    recipient_type: "person"
+    person_id: "513"
+    productions:
+      - "Greenwillow"
+    production_ids:
+      - "bway-4922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-costume-designer-01"
+    award: "tony"
+    year: 1960
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Alvin Colt"
+    recipient_type: "person"
+    person_id: "4089"
+    productions:
+      - "Greenwillow"
+    production_ids:
+      - "bway-4922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-scenic-design-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: "89287"
+    productions:
+      - "Greenwillow"
+    production_ids:
+      - "bway-4922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-stage-technician-02"
+    award: "tony"
+    year: 1960
+    category: "Stage Technician"
+    result: "nominated"
+    recipient: "James Orr, chief electrician"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Greenwillow"
+    production_ids:
+      - "bway-4922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -480,7 +570,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -494,6 +584,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Greenwillow
@@ -651,7 +744,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actress (Featured Role – Musical) | Pert Kelton | nominated |
+| 1960 | Choreographer | Joe Layton | nominated |
+| 1960 | Conductor and Musical Director | Abba Bogin | nominated |
+| 1960 | Costume Designer | Alvin Colt | nominated |
+| 1960 | Scenic Design (Musical) | Peter Larkin | nominated |
+| 1960 | Stage Technician | James Orr, chief electrician | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -668,7 +772,7 @@ In Greenwillow, the eldest in each generation of Briggs men must obey the "call 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -676,3 +780,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Greenwillow](https://en.wikipedia.org/wiki/Greenwillow) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

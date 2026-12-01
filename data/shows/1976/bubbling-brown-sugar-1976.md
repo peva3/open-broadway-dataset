@@ -295,7 +295,52 @@ wikipedia:
   summary: "Bubbling Brown Sugar is a musical revue written by Loften Mitchell based on a concept by Rosetta LeNoire and featuring the music of numerous African-American artists who were popular during the Harlem Renaissance, 1920–1940, including Duke Ellington, Eubie Blake, Count Basie, Cab Calloway, and Fats Waller. Original music, including the title theme song \"Bubbling Brown Sugar,\" was composed by pianist Emme Kemp, a protégé of the legendary Eubie Blake. It was nominated for the Tony Award for Best Musical and the Laurence Olivier Award for Best New Musical. Robert M. Cooper directed and produced the Broadway and tour productions.\nThe show was set in a Harlem nightclub of the 1920s-1940s. It originally played at the Church of St. Paul and St. Andrew, opening on February 15, 1975, and running for 12 performances. It opened on Broadway at the ANTA Playhouse on March 2, 1976, and closed on December 31, 1977, after 766 performances."
   plot: "Setting: Harlem, 1970s and 1920-1940\nBased on a reading of the original book by Loften Mitchell.\nThe show opens in the 1970s on the corner of 131st Street and 7th Avenue. The ensemble (composed of GENE, MARSHA, BILL, TONY, NORMA, LAURA, SKIP, RAY, and HELEN) greets IRENE PAIGE, who is out searching for her old partner, JOHN SAGE. Irene explains that when they were younger, she pursued a career doing \"downtown shows\" in lieu of helping Sage build up new theatre venues in Harlem. This caused them to separate, though they have remained close over the years. Irene has traveled to Paris, London, and Rome, but she declares that Harlem will forever be her true home.\nSage and CHECKERS CLARK enter with an old trunk they intend to donate to the Schomburg Collection for Black History and Culture. The trunk contains old costumes and props from a time when they performed alongside Irene. A young couple (JIM and ELLA) enter, greeting Sage, Checker, and Irene. Jim complains about Ella dragging him around Harlem to examine the historical sights, including a landmark known as the Tree of Hope. Sage and Irene try to impart a history lesson regarding the Tree, though their bickering gets in the way.\nIt is revealed that, in their younger days, Sage and Checkers would take white people on tours of Harlem, though Irene insists the former never got his facts straight and the latter would always get the group lost. They recall an old comedian, Bert Williams, and recreate his famous Poker Game Pantomime routine. Sage offers to take Jim and Ella on a tour \"through space and time\", invoking an old Legend of Harlem that asserts you can travel to the past by looking into the setting sun's last ray of light. Sage tells Irene to stay behind, insisting she'll get caught up in the glamorous lifestyle that undid their love so long ago.\nAfter traveling through time, the group (Sage, Checkers, Jim, and Ella) find themselves at an unnamed speakeasy in the 1920s. Sage is excited to see a white performer named JUDY CANTRELL but is put off by the waiter, who initially tries to deny them service before overcharging for drinks. Judy introduces the group to her white boyfriend, CHARLES PENDLETON III. Charles is a \"horn-rimmed, Ivy League-suited young man in his twenties\" who is eager to \"do a little slumming\". When Charles pays for their drinks with a large sum of cash, Sage is convinced that he and Judy should join their tour.\nOn the streets of New York City, Charles learns about \"strolling\" and how to dance the Charleston. At 135th and Lancy, the group discusses the Grand Central Station of Harlem, otherwise known as \"The Pearly Gates\" for everyone who came to the neighborhood looking to start a new life. Irene attempts to join them in the past to straighten out some of Sage's facts, but she is dismissed.\nYoung versions of Irene, Sage, and Checkers are seen meeting for the first time. The older Irene reappears and recreates a routine with the older Sage. Their revelry is spoiled when Sage prioritizes his tour for the wealthy Charles, which causes Irene to storm off.\nThe group tours the club scene, visiting locations like the 101 Ranch, Connie's Inn, Dickie Wells, and Saratoga. Sage and Checkers appear as \"Rusty\" and \"Dusty\" to perform a comedy routine. As the group begins to make their way to the Savoy, Irene is confronted by DUTCH, the gangster who convinced her to perform at the Cotton Club when she was a younger woman. Irene changes the past and rejects Dutch's offer, proclaiming that she'll stick with Sage instead.\nJim and Ella are invited to attend a House Rent Party, at which the latter performs a song to secure their admission and access to food. They run into BUMPY JACKSON, a numbers man who is seen threatening Dutch. As Prohibition has recently been repealed, Bumpy is concerned that the Dutch will begin infringing on his numbers racket.\nJudy and Charlie, having lost Checkers and the rest of the group, continue to explore Harlem on their own. Charlie is …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-actress-musical-01"
+    award: "tony"
+    year: 1976
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Vivian Reed"
+    recipient_type: "person"
+    person_id: "108203"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-choreographer-03"
+    award: "tony"
+    year: 1976
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Billy Wilson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-musical-01"
+    award: "tony"
+    year: 1976
+    category: "Musical"
+    result: "nominated"
+    recipient: "Bubbling Brown Sugar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: "Produced by J. Lloyd Grant, Richard Bell, Robert M. Cooper, and Ashton Springer in association with Moe Septee, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -311,7 +356,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -326,6 +371,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bubbling Brown Sugar
@@ -462,7 +510,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actress (Musical) | Vivian Reed | nominated |
+| 1976 | Choreographer | Billy Wilson | nominated |
+| 1976 | Musical | Bubbling Brown Sugar | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -489,7 +545,7 @@ Judy and Charlie, having lost Checkers and the rest of the group, continue to ex
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -498,3 +554,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bubbling Brown Sugar](https://en.wikipedia.org/wiki/Bubbling_Brown_Sugar) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

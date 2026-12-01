@@ -175,7 +175,82 @@ wikipedia:
   summary: "Bedroom Farce is a 1975 play by British playwright Alan Ayckbourn. It had a London production at the National Theatre in 1977, transferring subsequently to the Prince of Wales Theatre."
   plot: "The play takes place in three bedrooms during one night and the following morning. The cast consists of four married couples. At the beginning of the play, the oldest couple, Delia and Ernest, are getting ready to go out for a meal to celebrate their wedding anniversary; Malcolm and Kate, the youngest, are about to host a housewarming party, to which the other two couples, Jan and Nick and Susannah and Trevor (the only ones whose bedroom is not seen), have been invited. At the last minute Nick has hurt his back and is unable to go. The complicating factor is that Jan used to be Trevor's girlfriend, and after Susannah and Trevor have a blazing row, Susannah finds Trevor kissing Jan. As a result Susannah leaves the party and goes to visit Delia and Ernest, whose connection with the rest of the plot is that they are Trevor's parents; she ends up sharing Delia's bed, while Ernest is forced to sleep in the spare room. Meanwhile Trevor himself, feeling unable to go home, is also offered a bed in a spare room by Kate, but decides to go and \"straighten things out\" with Nick and Jan, leaving Kate waiting up for him. Eventually Trevor and Susannah seem to be reconciled."
   awards_text: "1979 Selection, The Burns Mantle Theater Yearbook, The Best Plays of 1978-1979"
-awards: []
+awards:
+  - id: "tony-1979-actor-featured-role-play-00"
+    award: "tony"
+    year: 1979
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Michael Gough"
+    recipient_type: "person"
+    person_id: "78718"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-featured-role-play-00"
+    award: "tony"
+    year: 1979
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Joan Hickson"
+    recipient_type: "person"
+    person_id: "55929"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-featured-role-play-02"
+    award: "tony"
+    year: 1979
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Susan Littler"
+    recipient_type: "person"
+    person_id: "102129"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-director-play-01"
+    award: "tony"
+    year: 1979
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Alan Ayckbourn and Peter Hall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-play-01"
+    award: "tony"
+    year: 1979
+    category: "Play"
+    result: "nominated"
+    recipient: "Bedroom Farce"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: "by Alan Ayckbourn. Produced by Robert Whitehead, Roger L. Stevens, George W. George, and Frank Milton"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -190,7 +265,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -204,6 +279,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bedroom Farce
@@ -309,7 +387,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Featured Role – Play) | Michael Gough | won |
+| 1979 | Actress (Featured Role – Play) | Joan Hickson | won |
+| 1979 | Actress (Featured Role – Play) | Susan Littler | nominated |
+| 1979 | Director (Play) | Alan Ayckbourn and Peter Hall | nominated |
+| 1979 | Play | Bedroom Farce | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -326,7 +414,7 @@ The play takes place in three bedrooms during one night and the following mornin
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -334,3 +422,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bedroom Farce (play)](https://en.wikipedia.org/wiki/Bedroom_Farce_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

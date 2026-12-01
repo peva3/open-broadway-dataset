@@ -262,7 +262,67 @@ wikipedia:
   summary: "Vivat! Vivat Regina! ( VY-vat rij-EYE-nə) is a play written by Robert Bolt. It debuted at Chichester in 1970 and later at the Piccadilly Theatre London. Principal actors were \nSarah Miles and Eileen Atkins. The play was directed by Peter Dews and designed by Carl Toms.  Richard Pearson also played a role. Later, the play had a successful run on Broadway in 1972.\nThe play tells the story of two rival monarchs who never met: Scotland's Mary, Queen of Scots and her cousin, Queen Elizabeth I of England. The play's title is Latin for \"Long live! Long live the Queen!\", and is taken from the acclamation at the Coronation Service.\nThe first act contrasts the personalities of the two monarchs, as they engage in a battle of wiles. Elizabeth is portrayed as a woman who has given up on love and family in order to maintain a firm grasp on power, while Mary is portrayed as a reckless, impulsive woman ready to risk power for love.\nThe second act concentrates on Mary's term as a prisoner of Elizabeth, during which time she reflected on her own pending execution.\nEileen Atkins played Elizabeth in the play's British and American debuts. Bolt's wife Sarah Miles played Mary in the original British …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1972-actress-play-01"
+    award: "tony"
+    year: 1972
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Eileen Atkins"
+    recipient_type: "person"
+    person_id: "28717"
+    productions:
+      - "Vivat! Vivat Regina!"
+    production_ids:
+      - "bway-321701"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actor-featured-role-play-01"
+    award: "tony"
+    year: 1972
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Douglas Rain"
+    recipient_type: "person"
+    person_id: "25735"
+    productions:
+      - "Vivat! Vivat Regina!"
+    production_ids:
+      - "bway-321701"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actor-featured-role-play-02"
+    award: "tony"
+    year: 1972
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lee Richardson"
+    recipient_type: "person"
+    person_id: "65713"
+    productions:
+      - "Vivat! Vivat Regina!"
+    production_ids:
+      - "bway-321701"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-play-03"
+    award: "tony"
+    year: 1972
+    category: "Play"
+    result: "nominated"
+    recipient: "Vivat! Vivat Regina!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Vivat! Vivat Regina!"
+    production_ids:
+      - "bway-321701"
+    note: "by Robert Bolt. Produced by David Merrick and Arthur Cantor"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -278,7 +338,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -292,6 +352,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Vivat!  Vivat Regina!
@@ -409,7 +472,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actress (Play) | Eileen Atkins | nominated |
+| 1972 | Actor (Featured Role – Play) | Douglas Rain | nominated |
+| 1972 | Actor (Featured Role – Play) | Lee Richardson | nominated |
+| 1972 | Play | Vivat! Vivat Regina! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -427,7 +499,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -435,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vivat! Vivat Regina!](https://en.wikipedia.org/wiki/Vivat%21_Vivat_Regina%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

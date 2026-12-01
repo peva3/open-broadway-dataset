@@ -197,7 +197,52 @@ wikipedia:
   summary: "Ma Rainey's Black Bottom is a 1982 play by August Wilson, set in a recording studio in 1920s Chicago, during a recording session of the titular song by the blues singer Ma Rainey. The play deals with issues of race, art, religion, and the historic exploitation of Black recording artists by white producers; it is part of the ten-play Pittsburgh Cycle (also referred to as The Century Cycle) by the playwright, chronicling the 20th century African-American experience.\nMa Rainey's Black Bottom was published in the early 1980s and premiered at the Eugene O'Neill Theater Center. Its Broadway debut at the Cort Theatre in 1984 won a New York Drama Critics' Circle award and garnered a Tony Award nomination for Best Play. In 2020, Wilson's play was adapted for film."
   plot: "In a Chicago recording studio in 1927, Ma Rainey's band players Cutler, Toledo, Slow Drag, and Levee gather to record a new album of her songs. As they wait for her to arrive they tell stories, joke, philosophize, and argue. Tension is apparent between the young hot-headed trumpeter Levee who dreams of having his own band, and veterans Cutler, Slow Drag, and Toledo who all desire to stay true to Ma Rainey.\nBy the time Ma Rainey arrives with entourage in tow, recording has fallen badly behind schedule, enraging producers Sturdyvant and Irvin. Ma's insistence that her stuttering nephew Sylvester speak the title song's introduction wreaks further havoc. As the band waits for various technical problems to be solved, Levee and Cutler come to blows. Levee is then simultaneously fired by Ma for his uncompromising behavior and rejected by producer Sturdyvant when he tries to get his own record deal. In a rage, Levee fatally stabs Toledo, destroying any possibility of a future for himself."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-actor-featured-role-play-01"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Charles S. Dutton"
+    recipient_type: "person"
+    person_id: "16932"
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-actress-featured-role-play-02"
+    award: "tony"
+    year: 1985
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Theresa Merritt"
+    recipient_type: "person"
+    person_id: "104254"
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-play-03"
+    award: "tony"
+    year: 1985
+    category: "Play"
+    result: "nominated"
+    recipient: "Ma Rainey's Black Bottom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: "by August Wilson. Produced by Ivan Bloch, Robert Cole, and Frederick M. Zollo"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -212,7 +257,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -226,6 +271,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ma Rainey's Black Bottom
@@ -339,7 +387,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actor (Featured Role – Play) | Charles S. Dutton | nominated |
+| 1985 | Actress (Featured Role – Play) | Theresa Merritt | nominated |
+| 1985 | Play | Ma Rainey's Black Bottom | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -357,7 +413,7 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -365,3 +421,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -147,7 +147,67 @@ wikipedia:
   summary: "The Philanthropist is a play by Christopher Hampton, written as a response to Molière's The Misanthrope. After opening at the Royal Court Theatre, London in August 1970, the piece, directed by Robert Kidd, transferred to the May Fair Theatre in the West End and ran there for over three years, subsequently going on a regional tour in 1974. In the meantime, the play, directed once again by Kidd, premiered on Broadway in March 1971, running till May of the same year. Kidd had previously collaborated with Hampton on When Did You Last See Your Mother? (1964), which had also been staged at the Royal Court Theatre.\nDescribed by Hampton as a \"bourgeois comedy\", the piece is set in an \"English University Town\". The Philanthropist demonstrated Hampton's ability \"to write witty, subtle and revealing dialogue.\""
   plot: "A CurtainUp! review gave the following summary:\n\nThe prelude to the play is so very clever and it must have marked out the young Christopher Hampton for notice. It reminded me of [Tom] Stoppard's The Real Thing when everything isn't as it seems and the audience are strung along. Philip and Donald are in a tutorial with a student, John, discussing John's play which has a dramatic but unbelievable ending. The first act continues in Philip's rooms in college where his fiancée Celia is cooking dinner for six. First on the guest list is fellow don, and English lecturer, Donald, colleague and confidant of Philip. They are to be joined by a writer, Braham, Araminta and Liz. After a pairing off with lifts offered home, the six mix and meld. The next morning they reap the aftermath of the previous night's sexual activity or even inactivity."
   awards_text: "1970 Theatre Critics Awards\nBest New Play (winner)\n1971 Tony Awards\nBest Play (nominee)\nBest Actor in Play (McCowen, nominee)\nBest Featured Actor in a Play (Zimmermann, nominee)\n1971 Drama Desk Awards\nOutstanding Performance (McCowen, winner)\n2005 Evening Standard Awards\nBest Actor (Beale, winner)\n2006 Critics' Circle Awards\nBest Actor (Beale, winner)"
-awards: []
+awards:
+  - id: "tony-1971-actor-play-02"
+    award: "tony"
+    year: 1971
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Alec McCowen"
+    recipient_type: "person"
+    person_id: "2395"
+    productions:
+      - "The Philanthropist"
+    production_ids:
+      - "bway-321684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actor-featured-role-play-03"
+    award: "tony"
+    year: 1971
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Ed Zimmermann"
+    recipient_type: "person"
+    person_id: "26653"
+    productions:
+      - "The Philanthropist"
+    production_ids:
+      - "bway-321684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-play-02"
+    award: "tony"
+    year: 1971
+    category: "Play"
+    result: "nominated"
+    recipient: "The Philanthropist"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Philanthropist"
+    production_ids:
+      - "bway-321684"
+    note: "by Christopher Hampton. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-producer-play-02"
+    award: "tony"
+    year: 1971
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "David Merrick"
+    recipient_type: "person"
+    person_id: "22057"
+    productions:
+      - "The Philanthropist"
+    production_ids:
+      - "bway-321684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -162,7 +222,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -176,6 +236,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Philanthropist
@@ -275,7 +338,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actor (Play) | Alec McCowen | nominated |
+| 1971 | Actor (Featured Role – Play) | Ed Zimmermann | nominated |
+| 1971 | Play | The Philanthropist | nominated |
+| 1971 | Producer (Play) | David Merrick | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -294,7 +366,7 @@ The prelude to the play is so very clever and it must have marked out the young 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -302,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philanthropist (play)](https://en.wikipedia.org/wiki/The_Philanthropist_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

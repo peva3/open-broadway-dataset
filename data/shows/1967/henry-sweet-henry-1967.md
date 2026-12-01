@@ -408,7 +408,37 @@ wikipedia:
   summary: "Henry, Sweet Henry is a musical with a book by Nunnally Johnson and music and lyrics by Bob Merrill.\nBased on the 1964 novel The World of Henry Orient by Johnson's daughter Nora and the subsequent film of the same name, the plot focuses on Valerie and Marian, two wealthy, love-struck teenagers who stalk an avant-garde composer and aging philanderer."
   plot: null
   awards_text: "Source: Playbill\n\nTony Award for Best Featured Actress in a Musical (Playten, nominee)\nTony Award for Best Choreography (Bennett, nominee)\nTheatre World Award (Playten, winner)"
-awards: []
+awards:
+  - id: "tony-1968-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1968
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Alice Playten"
+    recipient_type: "person"
+    person_id: "3428"
+    productions:
+      - "Henry, Sweet Henry"
+    production_ids:
+      - "bway-5060"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-choreographer-01"
+    award: "tony"
+    year: 1968
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Henry, Sweet Henry"
+    production_ids:
+      - "bway-5060"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -424,7 +454,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -438,6 +468,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Henry, Sweet Henry
@@ -582,7 +615,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actress (Featured Role – Musical) | Alice Playten | nominated |
+| 1968 | Choreographer | Michael Bennett | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -600,7 +640,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -608,3 +648,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Henry, Sweet Henry](https://en.wikipedia.org/wiki/Henry%2C_Sweet_Henry) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

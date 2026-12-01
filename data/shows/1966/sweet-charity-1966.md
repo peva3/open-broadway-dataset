@@ -321,7 +321,144 @@ wikipedia:
   summary: "Sweet Charity is a musical with music by Cy Coleman, lyrics by Dorothy Fields, and book by Neil Simon, based on the screenplay for the 1957 Italian film Nights of Cabiria. It was directed and choreographed for Broadway by Bob Fosse starring his wife and muse Gwen Verdon as a dancer-for-hire at a Times Square dance hall, alongside John McMartin.\nThe musical premiered on Broadway in 1966, where it was nominated for nine Tony Awards, winning the Tony Award for Best Choreography. The production also ran in the West End and has run several revivals and international productions. It was adapted for the screen in 1969, directed and choreographed by Fosse in his feature-film directorial debut. Shirley MacLaine starred as the title character, and McMartin reprised his Broadway role as Oscar Lindquist."
   plot: "The young woman Charity Hope Valentine is a taxi dancer at a dance hall called the Fandango Ballroom in New York City. With a shoulder bag and a heart tattooed on her left shoulder, Charity meets her boyfriend Charlie in Central Park. While Charlie silently preens himself, Charity speaks the pick-up lines she imagines him saying, and tells him how handsome he is (\"You Should See Yourself\"). Charlie then steals her handbag and pushes her into the lake (usually the orchestra pit) before running off. Passers-by discuss the apparent drowning but do nothing, until a young Spaniard finally rescues her. In the Hostess Room of the Fandango Ballroom, Charity tries to convince both herself and the other skeptical taxi dancers that Charlie tried to save her. Nickie, a fellow dancer, tells Charity that “your big problem is you run your heart like a hotel – you got guys checkin’ in and out all the time”. The manager, Herman, arrives to tell them it is time for work. The hostess dancers proposition the audience in the front room of the Fandango Ballroom (\"Big Spender\"). Helene and Nickie try to comfort Charity about Charlie's absence (\"Charity's Soliloquy\").\nOn the street, after work, Charity gives to every beggar who approaches her until she realizes she has no money. Just then, film star Vittorio Vidal rushes out of the smart Pompeii Club, in pursuit of his beautiful mistress, Ursula. Ursula refuses to go back inside with Vittorio, who promptly takes the only-too-willing Charity instead. Inside the Pompeii Club, the dancers are dancing the latest craze, The Rich Man's Frug. To everyone's astonishment, the famous Vittorio is accompanied by the unknown Charity. She tries to steer him away from the subject of Ursula. Finally, he wants to dance. Not having eaten since breakfast, Charity faints. There is general agreement amongst the dancers that she needs to be \"laid down\". Vittorio asks \"where?\", and Charity recovers enough to prompt Vittorio with \"your apartment!\".\nLying down on Vittorio's bed, Charity claims she is no longer hungry. She admits she is a dance hall hostess, putting it down to \"the fickle finger of fate\" (a favorite expression of hers). Vittorio is struck by her humor and honesty. Starstruck, Charity asks for a signed photograph to prove to the girls she was really in his apartment. While Vittorio fetches props from his old movies for further evidence, Charity remarks on her good fortune (\"If My Friends Could See Me Now\"). Ursula arrives to apologize for her jealousy; Charity is swiftly bundled into a closet before Vittorio opens the door to Ursula. (\"Too Many Tomorrows\")  While Charity watches from the closet, Vittorio and Ursula have sex inside his four-poster bed.  The following morning, Charity is escorted from the room by a mortified Vittorio. In the Hostess Room, the girls are disappointed that Charity failed to get more out of Vittorio. Nickie announces she is not going to remain at this job for the rest of her life, prompting the girls to speculate on alternative careers (\"There's Gotta Be Something Better Than This\"), but Herman brings them back down to earth. Charity decides to seek some cultural enlightenment at the 92nd Street Y, where she gets stuck in a broken elevator with shy tax accountant Oscar Lindquist. While trying to calm him down, Charity learns that he is not married. She declares, \"Oh Oscar... You're gonna be all right.\" After helping Oscar overcome his claustrophobia (\"I'm the Bravest Individual\"), the pair are plunged into new panic when the lights stop working.\n\nAfter being trapped in a broken elevator, Oscar and Charity are finally rescued when it starts working again. Oscar invites Charity to go to church with him, to which she hesitantly agrees. As they walk under the Manhattan Bridge to the church, the faint cries of the next person to be stuck in the elevator are heard. The Rhythm of Life Church turns out to be a thin veneer on hippie culture (\"The Rhythm of Life\"). A police raid breaks up …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actress-musical-03"
+    award: "tony"
+    year: 1966
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Gwen Verdon"
+    recipient_type: "person"
+    person_id: "42421"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1966
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1966
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Helen Gallagher"
+    recipient_type: "person"
+    person_id: "45199"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-choreographer-00"
+    award: "tony"
+    year: 1966
+    category: "Choreographer"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-costume-designer-03"
+    award: "tony"
+    year: 1966
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Irene Sharaff"
+    recipient_type: "person"
+    person_id: "48549"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-director-musical-02"
+    award: "tony"
+    year: 1966
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-musical-03"
+    award: "tony"
+    year: 1966
+    category: "Musical"
+    result: "nominated"
+    recipient: "Sweet Charity"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: "Book by Neil Simon, music by Cy Coleman, lyrics by Dorothy Fields. Produced by Sylvia and Joseph Harris, Robert Fryer, and Lawrence Carr"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-original-musical-score-01"
+    award: "tony"
+    year: 1966
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Cy Coleman and Dorothy Fields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-scenic-designer-03"
+    award: "tony"
+    year: 1966
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robert Randolph"
+    recipient_type: "person"
+    person_id: "94704"
+    productions:
+      - "Anya, Skyscraper"
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7201"
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -336,7 +473,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -350,6 +487,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sweet Charity
@@ -484,7 +624,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actress (Musical) | Gwen Verdon | nominated |
+| 1966 | Actor (Featured Role – Musical) | John McMartin | nominated |
+| 1966 | Actress (Featured Role – Musical) | Helen Gallagher | nominated |
+| 1966 | Choreographer | Bob Fosse | won |
+| 1966 | Costume Designer | Irene Sharaff | nominated |
+| 1966 | Director (Musical) | Bob Fosse | nominated |
+| 1966 | Musical | Sweet Charity | nominated |
+| 1966 | Original Musical Score | Cy Coleman and Dorothy Fields | nominated |
+| 1966 | Scenic Designer | Robert Randolph | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -505,7 +659,7 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -513,3 +667,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

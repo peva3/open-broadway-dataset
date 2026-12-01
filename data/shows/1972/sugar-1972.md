@@ -393,7 +393,67 @@ wikipedia:
   summary: "Sugar is a 1972 musical with a book by Peter Stone, music by Jule Styne, and lyrics by Bob Merrill. The musical is based on the 1959 film Some Like It Hot, which was adapted by Billy Wilder and I.A.L. Diamond from a story by Robert Thoeren and Michael Logan.\nThe musical's name, spotlighting the lead female character, resulted from producer David Merrick being unable to license the film title. A revised Sugar with additional songs would tour nationally between 2002 and 2003 as Some Like It Hot: The Musical, boosted by the casting of film star Tony Curtis as elderly millionaire Osgood."
   plot: "Two unemployed musicians, bass player Jerry and saxophone player Joe, witness the St. Valentine's Day Massacre in Chicago. In order to escape gangster Spats Palazzo and his henchmen, they dress as women and join Sweet Sue and Her Society Syncopaters, an all-female band about to leave town for an engagement at a Miami Beach hotel.\nComplications arise when Joe, now known as Josephine, falls in love with beautiful band singer Sugar Kane, who has a slight drinking problem that tends to interfere with her ability to choose a romantic partner wisely. More than anything, Sugar wants to marry a millionaire, prompting Joe to disguise himself as the man of her dreams.\nMeanwhile, wealthy and elderly Osgood Fielding Jr. is pursuing Daphne, unaware she really is Jerry in drag. As much as he knows he needs to reveal his true gender to his over-amorous paramour, Jerry is beginning to enjoy all the expensive gifts bestowed upon him on a regular basis.\nTotal chaos erupts when Spats and his gang descend upon the hotel and realize who Josephine and Daphne really are."
   awards_text: "Original Broadway production"
-awards: []
+awards:
+  - id: "tony-1973-actor-musical-02"
+    award: "tony"
+    year: 1973
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Robert Morse"
+    recipient_type: "person"
+    person_id: "94569"
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-choreographer-01"
+    award: "tony"
+    year: 1973
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-musical-02"
+    award: "tony"
+    year: 1973
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-musical-03"
+    award: "tony"
+    year: 1973
+    category: "Musical"
+    result: "nominated"
+    recipient: "Sugar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: "Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -408,7 +468,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -422,6 +482,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sugar
@@ -570,7 +633,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Musical) | Robert Morse | nominated |
+| 1973 | Choreographer | Gower Champion | nominated |
+| 1973 | Director (Musical) | Gower Champion | nominated |
+| 1973 | Musical | Sugar | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -590,7 +662,7 @@ Total chaos erupts when Spats and his gang descend upon the hotel and realize wh
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -598,3 +670,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sugar (musical)](https://en.wikipedia.org/wiki/Sugar_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

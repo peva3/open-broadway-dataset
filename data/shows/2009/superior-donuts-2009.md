@@ -301,7 +301,22 @@ wikipedia:
   summary: "Superior Donuts is a play by American playwright Tracy Letts. Its world premiere was staged by the Steppenwolf Theatre Company in Chicago in 2008. It premiered on Broadway in 2009."
   plot: "The play focuses on the relationship between despondent Arthur Przybyszewski, a former 1960s radical who owns a rundown donut shop in Chicago's Uptown, and Franco, his energetic but troubled young African American assistant, who wants to update the establishment with lively music and healthy menu options. Dialogue scenes are separated by soliloquies in which Arthur discusses his past and reminisces about the city as it was in his younger years."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actor-featured-role-play-03"
+    award: "tony"
+    year: 2010
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Jon Michael Hill"
+    recipient_type: "person"
+    person_id: "59049"
+    productions:
+      - "Superior Donuts"
+    production_ids:
+      - "bway-324668"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -313,7 +328,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -330,6 +345,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Superior Donuts
@@ -464,7 +482,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actor (Featured Role – Play) | Jon Michael Hill | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -479,7 +503,7 @@ The play focuses on the relationship between despondent Arthur Przybyszewski, a 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -488,3 +512,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Superior Donuts](https://en.wikipedia.org/wiki/Superior_Donuts) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

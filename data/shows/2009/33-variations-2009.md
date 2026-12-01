@@ -323,7 +323,82 @@ wikipedia:
   summary: "33 Variations is a play by Moisés Kaufman, inspired by Ludwig van Beethoven's Diabelli Variations. It débuted on Broadway on March 9, 2009, starring Jane Fonda. Originally written in 2007, its world première was held at Arena Stage in Washington, D.C. before continuing on to La Jolla Playhouse in 2008."
   plot: "The play simultaneously examines the creative process behind Beethoven's Diabelli Variations and the journey of a musicologist, Katherine Brandt, to discover the meaning behind why Beethoven was compelled to write thirty-three distinct variations on a simple theme by a minor music publisher. The progression of her Amyotrophic lateral sclerosis (ALS) and her relationship with her daughter are also themes of the story, as is Beethoven's growing deafness.\nThe action takes place both in Beethoven's time and the present, switching back and forth between the two. However, at certain key points, characters from both time periods appear on stage to deliver lines simultaneously, emphasizing the parallels between the exploits of both sets of characters."
   awards_text: "2009 Tony Awards:\n\nBest Play (nominated)\nBest Performance by a Leading Actress in a Play, Jane Fonda (nominated)\nBest Performance by a Featured Actor in a Play, Zach Grenier (nominated)\nBest Scenic Design of a Play, Derek McLane (WINNER)\nBest Lighting Design of a Play, David Lander (nominated)\nIt won the 2007 Edgerton New American Play Award  and the 2008 Harold and Mimi Steinberg American Theatre Critics Association New Play Award."
-awards: []
+awards:
+  - id: "tony-2009-actress-play-02"
+    award: "tony"
+    year: 2009
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Jane Fonda"
+    recipient_type: "person"
+    person_id: "52571"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actor-featured-role-play-02"
+    award: "tony"
+    year: 2009
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Zach Grenier"
+    recipient_type: "person"
+    person_id: "112460"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-lighting-design-play-02"
+    award: "tony"
+    year: 2009
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "David Lander"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-play-03"
+    award: "tony"
+    year: 2009
+    category: "Play"
+    result: "nominated"
+    recipient: "33 Variations"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: "Author: Moises Kaufman; Producers: David Binder, Ruth Hendel, Barbara Whitman, Goldberg/Mills, Latitude Link, Arielle Tepper Madover, Bill Resnick, Eric Schnall, Jayne Baron Sherman, Willis/True Love Productions, Tectonic Theater Project, Greg Reiner, Dominick Balletta, Jeffrey LaHoste"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-scenic-design-play-00"
+    award: "tony"
+    year: 2009
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -336,7 +411,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -353,6 +428,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # 33 Variations
@@ -494,7 +572,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actress (Play) | Jane Fonda | nominated |
+| 2009 | Actor (Featured Role – Play) | Zach Grenier | nominated |
+| 2009 | Lighting Design (Play) | David Lander | nominated |
+| 2009 | Play | 33 Variations | nominated |
+| 2009 | Scenic Design (Play) | Derek McLane | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -511,7 +599,7 @@ The action takes place both in Beethoven's time and the present, switching back 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -520,3 +608,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [33 Variations](https://en.wikipedia.org/wiki/33_Variations) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

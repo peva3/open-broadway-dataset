@@ -471,7 +471,82 @@ wikipedia:
   summary: "Milk and Honey is a musical with a book by Don Appell and music and lyrics by Jerry Herman. The story centers on a busload of lonely American widows hoping to catch husbands while touring Israel and is set against the backdrop of the country's struggle for recognition as an independent nation. It was Herman's first Broadway book musical following a succession of off-Broadway revues."
   plot: "The calm of a morning street scene in modern Jerusalem is shattered when a police officer orders a Yemenite boy to remove his flock of sheep to a side street. Phil Arkin, an American visiting his married daughter, defends the boy, and in the ensuing fracas he meets Ruth Stein, a tourist travelling with a group of widows from the United States. She is impressed with Phil's command of Hebrew as he explains the meaning of the word \"Shalom\".\nThey keep running into each other and together they celebrate Israel's Independence Day (\"Independence Day Hora\"). Their friendship begins to deepen and Phil's conscience starts troubling him. Although he has been separated from his wife for many years, he does not think it right to continue seeing Ruth since he is still married. Phil's daughter, Barbara, however, likes Ruth and invites her to go with them to her farm in the Negev. After some hesitation, Ruth accepts.\nOn the farm - called a Moshav - Phil tries to talk Barbara and her husband David into going back to Baltimore with him. But the young man vows his devotion to his country and is joined in its praise by his neighbors, including his cynical friend Adi, who claims he would rather live in the city (\"Milk and Honey\").\nPhil, who is falling in love with Ruth, asks her to stay at Barbara's a little longer. In fact, he is even thinking of building a house of his own there that he would like her to share (\"There's No Reason in the World\").\nMeanwhile, the group of touring widows comes to visit. When they eye the virile young farmers, the ladies, led by Clara Weiss, reveal their hopes of finding suitable husbands. Though their dreams are quickly dashed when all the men turn out to be married, Clara is still optimistic (\"Chin Up, Ladies\").\nLater, Phil tells Ruth that he has bought a lot on which to build a home, and she gives him her approval (\"That Was Yesterday\"). But Barbara is shocked at the news, and urges her father to tell Ruth that he is married. Reluctantly he does, but he also tells her why she must remain (\"Let's Not Waste a Moment\"). At a wedding ceremony that they attend, Phil and Ruth, envious of the younger people, express their deep love for each other and, forgetting the consequences for the moment, go off together (\"The Wedding\").\n\nPhil energetically feels the spirit of the new land and goes out to work the fields with the other farmers (\"Like A Young Man\"). Barbara, however, brings news that Ruth, realizing the consequences of living with a married man, has run off to Tel Aviv, and Phil goes off to bring her back. When they are alone, David, convinced that Barbara really longs to go back to the United States, asserts that he would go anywhere to be with her (\"I Will Follow You\").\nIn Tel Aviv, Phil finds Clara at the Cafe Hotok, but she refuses to tell him where Ruth is. When he leaves, Clara accidentally meets Sol Horowitz, a widower from Jerusalem, and they promptly show mutual interest. Alone, she seeks her late husband's permission to remarry if Sol proposes (\"Hymn to Hymie\").\nBack at the moshav, Phil, after much inner conflict, realizes that it would be wrong to live with Ruth. Although she comes back to him, he tells her that she must leave (\"As Simple as That\").\nAt Lydda Airport, the touring widows are preparing to board the plane home. Phil and Ruth have their final, brief moment together during which he promises to fly to Paris, where his wife lives, and plead for a divorce. Ruth boards the plane with the hope that somehow Phil will succeed and she will be able to come back to him (\"Finale\")."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actress-musical-02"
+    award: "tony"
+    year: 1962
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Molly Picon"
+    recipient_type: "person"
+    person_id: "81557"
+    productions:
+      - "Milk and Honey"
+    production_ids:
+      - "bway-6019"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-costume-designer-03"
+    award: "tony"
+    year: 1962
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Miles White"
+    recipient_type: "person"
+    person_id: "79944"
+    productions:
+      - "Milk and Honey"
+    production_ids:
+      - "bway-6019"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-musical-02"
+    award: "tony"
+    year: 1962
+    category: "Musical"
+    result: "nominated"
+    recipient: "Milk and Honey"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Milk and Honey"
+    production_ids:
+      - "bway-6019"
+    note: "Book by Don Appell, lyrics and music by Jerry Herman. Produced by Gerard Oestreicher"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-original-musical-score-02"
+    award: "tony"
+    year: 1962
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Jerry Herman"
+    recipient_type: "person"
+    person_id: "54944"
+    productions:
+      - "Milk and Honey"
+    production_ids:
+      - "bway-6019"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-producer-musical-03"
+    award: "tony"
+    year: 1962
+    category: "Producer (Musical)"
+    result: "nominated"
+    recipient: "Gerard Oestriecher"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Milk and Honey"
+    production_ids:
+      - "bway-6019"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -486,7 +561,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -500,6 +575,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Milk and Honey
@@ -656,7 +734,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actress (Musical) | Molly Picon | nominated |
+| 1962 | Costume Designer | Miles White | nominated |
+| 1962 | Musical | Milk and Honey | nominated |
+| 1962 | Original Musical Score | Jerry Herman | nominated |
+| 1962 | Producer (Musical) | Gerard Oestriecher | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -683,7 +771,7 @@ At Lydda Airport, the touring widows are preparing to board the plane home. Phil
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -691,3 +779,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Milk and Honey (musical)](https://en.wikipedia.org/wiki/Milk_and_Honey_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

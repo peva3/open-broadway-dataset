@@ -468,7 +468,22 @@ wikipedia:
   summary: "Two's Company is a musical revue with principal sketches by Charles Sherman and Peter DeVries, principal lyrics by Ogden Nash and Sammy Cahn, and principal music by Vernon Duke.\nThe evening consisted of a series of show business-themed comedy sketches and song-and-dance routines tailored for the talents of its centerpiece, Bette Davis, who accepted the challenge of an eight-shows-a-week schedule when good film roles failed to follow her triumph in All About Eve.\nThe out-of-town tryout opened at the Shubert Theatre in Detroit on October 19, 1952. In the middle of the third chorus of her first song, an overworked Davis collapsed. Revived by her then-husband Gary Merrill, she walked to the apron of the stage and with a smile commented to the audience, \"Well, you can't say I didn't fall for you!,\" winning over both them and the critics, whose reviews were kind. \nFrom there the show moved to Pittsburgh, where it was met with less enthusiasm, and the creative team began reshaping it on a nightly basis. By the time it reached Boston it was in serious trouble, and noted play doctor and Davis friend John Murray Anderson was called in for consultation. Roles were recast, sketches were …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1953-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1953
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Hiram Sherman"
+    recipient_type: "person"
+    person_id: "47087"
+    productions:
+      - "Two's Company"
+    production_ids:
+      - "bway-7664"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -484,7 +499,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -498,6 +513,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Two's Company
@@ -650,7 +668,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1953 | Actor (Featured Role – Musical) | Hiram Sherman | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -668,7 +692,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -676,3 +700,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two's Company (musical)](https://en.wikipedia.org/wiki/Two%27s_Company_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

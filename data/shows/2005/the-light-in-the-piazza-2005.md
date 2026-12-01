@@ -641,7 +641,172 @@ wikipedia:
   summary: "The Light in the Piazza is an American musical with music and lyrics by Adam Guettel and book by Craig Lucas. \nBased on the 1960 novella by Elizabeth Spencer, the story is set in the 1950s and tells the story of Margaret Johnson, a wealthy woman from the American South, and Clara, her daughter, who is developmentally disabled due to a childhood accident. The two spend a summer together in Florence, Italy. When Clara falls in love with a young Italian man, Fabrizio, Margaret is forced to reconsider not only Clara's future, but her own deep-seated hopes and regrets as well.\nThe score breaks from the 21st century tradition of pop music on Broadway by moving into the territory of Neoromantic classical music and opera, with unexpected harmonic shifts and extended melodic structures, and is more heavily orchestrated than most Broadway scores. Many of the lyrics are in Italian or broken English, as many of the characters are fluent only in Italian."
   plot: "In the early morning of their first day in Florence, Margaret reads to Clara from her guide book as the piazza around them wakes up and comes to life (\"Statues and Stories\"). A breeze carries Clara's hat off her head and across the square. A young Italian man, Fabrizio, catches it, mid-air, and returns it to her. The two are instantly smitten, but Margaret steers her daughter away from the encounter, bringing her to the Uffizi Gallery where the marble statues and reaching figures in the paintings speak to Clara of her own yearnings (\"The Beauty Is\"). Fabrizio appears, hoping to arrange a time to meet with Clara, but Margaret intervenes again.\nFabrizio, alone, declares his love for Clara, along with a heartfelt cry of fear that she could never love anyone as lost and without position as he (\"Il Mondo Era Vuoto\"). Fabrizio begs his father, Signor Naccarelli, and his brother, Giuseppe, to help him appear more presentably for Clara. Giuseppe attempts to teach Fabrizio some dance steps as well (\"American Dancing\").\nAt the Duomo, Fabrizio catches up with Margaret and Clara, this time with Fabrizio's father, who is able to help penetrate Margaret's resistance to any further involvement. They all agree to meet later that day at sunset to take a walk and admire the view of the city from above at the Piazzale Michelangelo (\"Passeggiata\").\nMargaret and Clara are invited to have tea at the Naccarelli home. Giuseppe's wife, Franca, takes Clara on a tour of the apartment, and alone in a separate room, she warns Clara about how quickly love can stale in marriage (\"The Joy You Feel\"). Though the Naccarellis are universally impressed with Clara, Margaret tries without success to share her deep reservations. When she looks in Fabrizio's eyes and sees the love there, she cannot bring herself to disappoint him, as much as she feels she must; for there is something about Clara that none of these people know. Clara secretly makes plans to meet Fabrizio at midnight near the hotel.\nMargaret calls her husband Roy, who is back in the states. She tries to tell him what is happening with Clara and Fabrizio, but he is brusque and not very understanding, cutting short the conversation. Margaret, alone in her hotel room, reflects on the loneliness in her marriage (\"Dividing Day\"). She checks in Clara's room and finds that she is missing.\nOn her way to meet Fabrizio, Clara becomes lost in the maze-like streets of Florence. She loses all poise and control, becoming hysterical and screaming like a child (\"Hysteria\"). Her mother takes her back to the hotel and, as Clara sleeps, reveals the source of her disquiet to the audience. For Clara's 12th birthday party, her parents rented a Shetland pony, and the pony kicked Clara, causing traumatic brain injury and consequent abnormal development of her mental and emotional abilities.. Margaret feels that she must take Clara away from Florence at once, and she steps down into the lobby to have a drink. While she is away, Fabrizio comes to the room, distraught; he cannot find the right words to express his feelings, and Clara urges him to use any other means; Clara accepts Fabrizio's proposal of marriage, and the two are embracing, half undressed, as Margaret walks in on them (\"Say It Somehow\").\n\nMargaret takes Clara to Rome to distract her and put an end to the affair. Back in Florence, the Naccarelli household is in complete chaos. As the family despairs, Signora Naccarelli translates in an aside; Fabrizio believes he has ruined everything with Clara, his father attempts to comfort him, and Giuseppe and Franca desire finer details (\"Aiutami\").\nNo matter what Margaret tries, her daughter refuses to give her an inch, culminating in a painful confrontation wherein Margaret slaps Clara across the face. Clara erupts with a torrent of feeling, centered on Fabrizio and the nature of love (\"The Light in the Piazza\"). This causes Margaret to relent, to set aside her doubts and considerations, and to no longer stand in the way …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actress-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Matthew Morrison"
+    recipient_type: "person"
+    person_id: "76741"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2005
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-book-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Craig Lucas"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-costume-design-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-director-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-lighting-design-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Light in the Piazza"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-orchestrations-00"
+    award: "tony"
+    year: 2005
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Ted Sperling, Adam Guettel and Bruce Coughlin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-original-musical-score-00"
+    award: "tony"
+    year: 2005
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Light in the Piazza"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: "Music & Lyrics: Adam Guettel"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -653,7 +818,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -670,6 +835,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Light in the Piazza
@@ -831,7 +999,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actress (Musical) | Victoria Clark | won |
+| 2005 | Actor (Featured Role – Musical) | Matthew Morrison | nominated |
+| 2005 | Actress (Featured Role – Musical) | Kelli O'Hara | nominated |
+| 2005 | Book (Musical) | Craig Lucas | nominated |
+| 2005 | Costume Design (Musical) | Catherine Zuber | won |
+| 2005 | Director (Musical) | Bartlett Sher | nominated |
+| 2005 | Lighting Design (Musical) | Christopher Akerlind | won |
+| 2005 | Musical | The Light in the Piazza | nominated |
+| 2005 | Orchestrations | Ted Sperling, Adam Guettel and Bruce Coughlin | won |
+| 2005 | Original Musical Score | The Light in the Piazza | won |
+| 2005 | Scenic Design (Musical) | Michael Yeargan | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -854,7 +1038,7 @@ No matter what Margaret tries, her daughter refuses to give her an inch, culmina
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -863,3 +1047,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Light in the Piazza (musical)](https://en.wikipedia.org/wiki/The_Light_in_the_Piazza_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

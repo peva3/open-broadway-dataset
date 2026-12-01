@@ -983,7 +983,37 @@ wikipedia:
   summary: "The Little Mermaid is a stage musical produced by Disney Theatrical Productions, based on the 1989 film by Walt Disney Animation Studios and the fairy tale by Hans Christian Andersen about a mermaid who dreams of the world above the sea and gives up her voice to find true love. Its book is by Doug Wright, music by Alan Menken and lyrics by Howard Ashman (written for the film), with additional lyrics by Glenn Slater. Its underwater setting and story about aquatic characters requires unusual technical designs and strategies to create gliding movements for the actors.\nAfter a pre-Broadway tryout in Denver, Colorado from July to September 2007, the musical began Broadway previews on November 3, 2007, at the Lunt-Fontanne Theatre, replacing Disney's Beauty and the Beast. The production officially opened on January 10, 2008, and closed on August 30, 2009, after 685 performances and 50 previews. It introduced Broadway debuts by director Francesca Zambello and Sierra Boggess in the title role.\nSubsequent productions have been seen in US regional theatres and internationally. A modified version of the musical with a new book and direction by Glenn Casale was developed in 2012, and this …"
   plot: "Prince Eric, his nautical expert Pilot, and his advisor, Grimsby, and sailors are aboard a ship at sea, discussing the \"mythical\" merfolk that supposedly live under the sea. Grimsby wants Eric to return to court to fulfill his birthright as king. However, Eric hears a beautiful voice and commands it to be followed (\"Fathoms Below\").\nDeep on the ocean floor in the merfolk kingdom, a concert in honor of a thwarted coup d'état by the sea witch Ursula is underway, being performed by the daughters of King Triton, the ruler of the sea. King Triton's court composer, Sebastian the crab, has composed a song for the girls to perform (\"Daughters of Triton\"). However, the youngest daughter, Ariel, is not there for her solo, bringing the concert to a halt. Ariel has forgotten about the concert and is swimming around the surface, admiring a new item for her collection, a fork. She reveals that she is fascinated with the human world (\"The World Above\"). Together with her best friend Flounder, Ariel visits Scuttle and his fellow seagulls to ask about the human things she's collected, and he explains them somewhat erroneously (\"Human Stuff\").\nElsewhere, Ursula is seeking revenge against her brother, King Triton. She was banished from the palace for using black magic, and tells her minions Flotsam and Jetsam to keep an eye on Ariel, whom she thinks will be the key to getting the crown and trident (\"I Want the Good Times Back\").\nWhen Ariel returns home, King Triton is angered to learn that she has been on the surface and reprimands her: King Triton is xenophobic towards humans, believing them to be nothing but savage fish-eaters. Ariel rushes off distraught, and King Triton assigns Sebastian to watch over Ariel to make sure she doesn't get into trouble. Ariel sits alone in her grotto, which contains her collection of human things, and imagines living in the human world (\"Part of Your World\"). Ariel and Flounder meet Scuttle at the surface to see Prince Eric's ship up close. On board, Grimsby tells Eric that he must find a bride and take his place as king. A storm suddenly hits, and Eric is tossed overboard. Ariel saves him from drowning and drags him to shore. She realizes that she is falling in love with him, and vows to find a way to be with him (\"Part of Your World (Reprise)\").\nAfter Ariel returns home, her behavior makes her sisters and Flounder suspect that she has fallen in love (\"She's in Love\"). On land, Eric is determined to find the woman who saved his life, but the only clue he has is (\"Her Voice\"). Sebastian reveals to King Triton that Ariel has saved a human. Triton angrily confronts her about it (\"The World Above (Reprise)\"), uncovers her grotto and uses his trident to destroy Ariel's human collection. After the king leaves, Sebastian tries to comfort Ariel by pointing out the wonders of the undersea world (\"Under the Sea\"), but she is disappointed with him for reporting to her father and sneaks off with Flounder during the song. Once she is away, she is stopped by Flotsam and Jetsam, who sweet talk her into seeking help from Ursula (\"Sweet Child\").\nAriel goes to meet Ursula, who presents a deal: Ariel will be turned into a human for three days, during which she has to win the kiss of true love from Eric. If she does, she will be human permanently; if not, her soul will belong to Ursula. In exchange, Ariel must give up her voice, which will stay in Ursula's magic nautilus shell (\"Poor Unfortunate Souls\"). Ariel signs the agreement and sings into the shell, after which she is transformed into a human and swims up to the surface.\n\nSebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagulls give her a pep talk to raise her spirits and help her get used to her new legs (\"Positoovity\"). Eric arrives, but when Ariel tries to talk to him, she cannot speak. Eric brings Ariel back to his palace, where Carlotta, the head mistress, and the maids bathe and dress Ariel. Ariel is fascinated by the human world, while the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-lighting-design-musical-03"
+    award: "tony"
+    year: 2008
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "The Little Mermaid"
+    production_ids:
+      - "bway-11353"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-original-musical-score-02"
+    award: "tony"
+    year: 2008
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Little Mermaid"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Little Mermaid"
+    production_ids:
+      - "bway-11353"
+    note: "Music: Alan Menken Lyrics: Howard Ashman and Glenn Slater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -995,7 +1025,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1012,6 +1042,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Little Mermaid
@@ -1215,7 +1248,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Lighting Design (Musical) | Natasha Katz | nominated |
+| 2008 | Original Musical Score | The Little Mermaid | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1237,7 +1277,7 @@ Sebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagu
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1246,3 +1286,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Mermaid (musical)](https://en.wikipedia.org/wiki/The_Little_Mermaid_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

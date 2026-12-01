@@ -801,7 +801,157 @@ wikipedia:
   summary: "The Full Monty is a musical with book by Terrence McNally and score by David Yazbek.\nIn this Americanized musical stage version adapted from the 1997 British film of the same name, six unemployed Buffalo steelworkers, low on both cash and prospects, decide to present a strip act at a local club after seeing their wives' enthusiasm for a touring company of Chippendales. As they prepare for the show, working through their fears, self-consciousness, and anxieties, they overcome their inner demons and find strength in their camaraderie."
   plot: "While relocated to Buffalo, New York, the musical closely follows the film."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actor-musical-04"
+    award: "tony"
+    year: 2001
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Patrick Wilson"
+    recipient_type: "person"
+    person_id: "87280"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "John Ellison Conlee"
+    recipient_type: "person"
+    person_id: "57384"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kathleen Freeman"
+    recipient_type: "person"
+    person_id: "62482"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-book-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-choreographer-01"
+    award: "tony"
+    year: 2001
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-musical-03"
+    award: "tony"
+    year: 2001
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Full Monty"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: "Producers: Fox Searchlight Pictures, Lindsay Law, Thomas Hall"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-orchestrations-03"
+    award: "tony"
+    year: 2001
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-original-musical-score-02"
+    award: "tony"
+    year: 2001
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Full Monty"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: "Music & Lyrics: David Yazbek"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -814,7 +964,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -831,6 +981,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Full Monty
@@ -976,7 +1129,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 10 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Musical) | Patrick Wilson | nominated |
+| 2001 | Actor (Featured Role – Musical) | John Ellison Conlee | nominated |
+| 2001 | Actor (Featured Role – Musical) | André De Shields | nominated |
+| 2001 | Actress (Featured Role – Musical) | Kathleen Freeman | nominated |
+| 2001 | Book (Musical) | Terrence McNally | nominated |
+| 2001 | Choreographer | Jerry Mitchell | nominated |
+| 2001 | Director (Musical) | Jack O'Brien | nominated |
+| 2001 | Musical | The Full Monty | nominated |
+| 2001 | Orchestrations | Harold Wheeler | nominated |
+| 2001 | Original Musical Score | The Full Monty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -992,7 +1160,7 @@ While relocated to Buffalo, New York, the musical closely follows the film.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1001,3 +1169,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Full Monty (musical)](https://en.wikipedia.org/wiki/The_Full_Monty_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -426,7 +426,67 @@ wikipedia:
   summary: "Sweeney Todd: The Demon Barber of Fleet Street (often referred to simply as Sweeney Todd) is a 1979 musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. It is based on the 1970 play Sweeney Todd by Christopher Bond. The character of Sweeney Todd first appeared in a Victorian penny dreadful titled The String of Pearls.\nSweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the Tony Award for Best Musical and Olivier Award for Best New Musical. It has been revived many times and inspired a film adaptation. A panel of five American critics assembled by New York magazine in 2011 described the work as being among the three \"greatest New York\" musicals."
   plot: "The citizens of London, who act as a Greek chorus throughout the play, drop a body bag and pour ashes into a shallow grave. Sweeney Todd rises forth (\"The Ballad of Sweeney Todd\"), and introduces the drama."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1990-actor-musical-03"
+    award: "tony"
+    year: 1990
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Bob Gunton"
+    recipient_type: "person"
+    person_id: "12012"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-musical-02"
+    award: "tony"
+    year: 1990
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Beth Fowler"
+    recipient_type: "person"
+    person_id: "10295"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-musical-03"
+    award: "tony"
+    year: 1990
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Susan H. Schulman"
+    recipient_type: "person"
+    person_id: "102102"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-revival-01"
+    award: "tony"
+    year: 1990
+    category: "Revival"
+    result: "nominated"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: "Produced by Circle in the Square Theatre, Theodore Mann, and Paul Libin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -438,7 +498,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -455,6 +515,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sweeney Todd
@@ -595,7 +658,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actor (Musical) | Bob Gunton | nominated |
+| 1990 | Actress (Musical) | Beth Fowler | nominated |
+| 1990 | Director (Musical) | Susan H. Schulman | nominated |
+| 1990 | Revival | Sweeney Todd | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -610,7 +682,7 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -619,3 +691,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -129,7 +129,22 @@ wikipedia:
   summary: "Beyond the Fringe is a British comedy stage revue written and performed by Alan Bennett, Peter Cook, Jonathan Miller and Dudley Moore. It debuted at the 1960 Edinburgh Festival and went on to play in London's West End and then in America, both on tour and on New York's Broadway in the early 1960s. Hugely successful, it is widely regarded as central to the \"satire boom\", the rise of satirical comedy in 1960s Britain."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-stage-technician-01"
+    award: "tony"
+    year: 1963
+    category: "Stage Technician"
+    result: "nominated"
+    recipient: "Milton Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beyond the Fringe"
+    production_ids:
+      - "bway-3505"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -147,7 +162,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -162,6 +177,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Beyond the Fringe
@@ -268,7 +286,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Stage Technician | Milton Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -287,7 +311,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -296,3 +320,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beyond the Fringe](https://en.wikipedia.org/wiki/Beyond_the_Fringe) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

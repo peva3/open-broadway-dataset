@@ -227,7 +227,97 @@ wikipedia:
   summary: "Our Country's Good is a 1988 play written by British playwright Timberlake Wertenbaker, adapted from the Thomas Keneally novel The Playmaker.  The story concerns a group of Royal Marines and convicts in a penal colony in New South Wales, in the 1780s, who put on a production of The Recruiting Officer.\nIt was first staged at the Royal Court Theatre, London, on 10 September 1988, directed by Max Stafford-Clark.  It ran on Broadway in 1991."
   plot: "In the hold of the convict ship Sirius, the convicts witness an (off-stage) flogging and express fear about their future. In Sydney Cove, an unnamed Aboriginal Australian witnesses the arrival of the first fleet. Throughout the play, he comments on the British settlement's effect on the indigenous populations, reacting with curiosity, confusion, and finally fear.\nSome time after arriving in Sydney, Governor Arthur Philip, Captain David Collins, Captain Watkin Tench, and Midshipman Harry Brewer debate the purpose of prison: should it be to punish or rehabilitate?; and the nature of criminal tendencies: are they innate or acquired? When Tench mentions that the convicts consider hanging to be \"entertainment,\" Philip wonders if they could be offered something else. He suggests that the convicts could stage a play, but nevertheless orders Harry to find a hangman and execute three men who have been convicted of stealing food.\nAfter hanging two of the thieves, Harry is plagued by guilt, especially as one of the thieves, Handy Baker, was Harry's rival for the affection of Duckling Smith, a young convict woman. Harry tells Second Lieutenant Ralph Clark about the Governor's idea to have the convicts stage a play and Ralph decides to take this project on, hoping to get the Governor to notice him.\nRalph chooses George Farquhar's restoration comedy The Recruiting Officer and holds auditions. Some of the convicts who audition are Meg Long, an aged prostitute; Robert Sideway, a flamboyant pickpocket; the shy Mary Brenham; her more outspoken friend Dabby Bryant; and the hardened criminal Liz Morden. Ralph offers Mary the main female role of Silvia and reluctantly agrees that Dabby can play Rose. Liz Morden is offered the role of Melinda.\nOne evening, the officers discuss theatre, punishment, criminality and morality, and debate the value of Ralph's project. Major Ross, his acolyte Captain Campbell, and the pragmatic Captain Tench express conservative opinions and oppose the play, which is defended vehemently by Philip, Collins and Ralph Clark. Collins conducts a vote and with the majority in favour, Ralph is allowed to start rehearsals.\nDuckling complains that Harry is always watching her, leaving her no freedom. To appease her, he says that he will let her take part in the play. Dabby and Mary start learning their lines. Mary feels inadequate to play a noble lady, as she is ashamed of having sold herself to a sailor on the ship for food. Dabby argues that Mary was no virgin and that she might otherwise not have survived the voyage. Liz interrupts them and demands to be included, but Dabby becomes resentful when it becomes clear that Liz can't read. Their fight is broken up by James “Ketch” Freeman, the hangman. Freeman visits Ralph in his tent, claims that he is innocent of the murder that got him transported to Australia. He explains why he agreed to take on the office of hangman; having been convicted for stealing food, he was told “hang or be hanged”. He finally begs Ralph for a part in the play. A Jewish convict, John Wisehammer, engages Mary in a conversation about the meanings and sounds of words; she suggests he also take part in the play.\nAt the first rehearsal, two actors, Kable and Arscott, are missing; Sideway overacts, and Liz can't act at all. A convict named Black Caesar arrives and asks to play a servant. The rehearsal is interrupted by Ross and Campbell, who inform Ralph that Cable and Arscott have escaped. Ross arrests Caesar, who initially went with the escapees but came back. He also arrests Wisehammer, because Cable was last seen near Wisehammer's hut; and Liz, accused of helping Cable steal food from the stores. The rehearsal is left in shambles.\nIn prison, Liz tells Wisehammer her life story. Wisehammer protests that he is innocent. Caesar dreams of making another escape attempt and returning to Madagascar. John Arscott, who has been recaptured, desperately cries out that escape is impossible. Sideway, Duckling and …"
   awards_text: "1988 Laurence Olivier Award\nBBC Award for the Play of the Year {Winner}\nDirector of the Year (nominee)\nActor of the Year in a New Play (David Haig (Winner))\n1991 Tony Award\nBest Play (nominee)\nBest Actor in Play (Peter Frechette) (nominee)\nBest Actress in a Play (Cherry Jones) (nominee)\nBest Featured Actress in a Play\nAmelia Campbell (nominee)\nJ. Smith-Cameron (nominee)\nBest Direction of a Play (nominee)\n1991 New York Drama Critics' Circle Award\nBest Foreign Play\nDrama Desk Award\nOutstanding Featured Actress in a Play (Tracey Ellis) (nominee)\n2012 Manchester Theatre Award\nBest Visiting Production (Original Theatre Company) (nominee)"
-awards: []
+awards:
+  - id: "tony-1991-actor-play-01"
+    award: "tony"
+    year: 1991
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Peter Frechette"
+    recipient_type: "person"
+    person_id: "89157"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-play-03"
+    award: "tony"
+    year: 1991
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Cherry Jones"
+    recipient_type: "person"
+    person_id: "17485"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-featured-role-play-01"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Amelia Campbell"
+    recipient_type: "person"
+    person_id: "4249"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-featured-role-play-03"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "J. Smith-Cameron"
+    recipient_type: "person"
+    person_id: "49770"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-play-02"
+    award: "tony"
+    year: 1991
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Mark Lamos"
+    recipient_type: "person"
+    person_id: "74697"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-play-01"
+    award: "tony"
+    year: 1991
+    category: "Play"
+    result: "nominated"
+    recipient: "Our Country's Good"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: "by Timberlake Wertenbaker. Produced by Frank and Woji Gero, Karl Sydow, Raymond L:. Gaspard, Frederick Zollo, Diana Bliss, and Hartford Stage Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -240,7 +330,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -257,6 +347,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Our Country's Good
@@ -378,7 +471,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Play) | Peter Frechette | nominated |
+| 1991 | Actress (Play) | Cherry Jones | nominated |
+| 1991 | Actress (Featured Role – Play) | Amelia Campbell | nominated |
+| 1991 | Actress (Featured Role – Play) | J. Smith-Cameron | nominated |
+| 1991 | Director (Play) | Mark Lamos | nominated |
+| 1991 | Play | Our Country's Good | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -401,7 +505,7 @@ In prison, Liz tells Wisehammer her life story. Wisehammer protests that he is i
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -410,3 +514,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Country's Good](https://en.wikipedia.org/wiki/Our_Country%27s_Good) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

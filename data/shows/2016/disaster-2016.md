@@ -292,7 +292,22 @@ wikipedia:
   summary: "Disaster! is a jukebox musical comedy created by Seth Rudetsky and written by Rudetsky and Jack Plotnick. Earthquakes, tidal waves, piranhas, infernos and the songs of the '70s take center stage in this comedic homage to 1970s disaster films.\nThe show debuted at The Box on March 23, 2011. A second production at Triad Theatre, with choreography by Denis Jones and music supervision by Steve Marzullo, opened on January 22, 2012, and ran through March 25. A third production ran from November 2013 through April 2014 at New York's St. Luke's Theatre. The show opened on Broadway at the Nederlander Theatre on March 8, 2016, with previews beginning on February 9, 2016. The show starred Rudetsky, along with Roger Bart, Kerry Butler, Kevin Chamberlin, Adam Pascal, Faith Prince, Rachel York, Max Crumm and Jennifer Simard. Baylee Littrell and Lacretta Nicole made their Broadway debuts. The show closed on May 8, 2016, after playing 32 previews and 72 regular performances.\nThe plot follows a group of New Yorkers that attend the opening of a floating casino and discothèque that quickly succumbs to multiple disasters. These calamities correlate with plots of various disaster films of the 1970s, …"
   plot: "Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, the first floating casino and discothèque in New York. The characters gather to gamble and dance, unaware of impending natural disasters, and the building's lack of safety measures compounds these catastrophes. Notably, the casino's structure was built on a fault line, which causes earthquakes throughout the show. The plot follows several characters' dynamics and interactions throughout the opening night as they deal with various plot elements reminiscent of 1970s disaster cult films such as The Poseidon Adventure and Airport 1975."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jennifer Simard"
+    recipient_type: "person"
+    person_id: "54604"
+    productions:
+      - "Disaster!"
+    production_ids:
+      - "bway-331410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -305,7 +320,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -322,6 +337,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Disaster!
@@ -448,7 +466,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actress (Featured Role – Musical) | Jennifer Simard | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -464,7 +488,7 @@ Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, t
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -473,3 +497,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Disaster! (musical)](https://en.wikipedia.org/wiki/Disaster%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

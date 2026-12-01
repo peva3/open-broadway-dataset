@@ -120,7 +120,82 @@ wikipedia:
   summary: "The Subject Was Roses is a Pulitzer Prize-winning 1964 play written by Frank D. Gilroy, who also adapted the work in 1968 for a film with the same title."
   plot: "Timmy Cleary returns home from his service during World War II. While he seems to vindicate himself in his father's eyes for surviving the war, his drinking and cursing disturb his mother. Though his parents, John and Nettie, seem to be happy, the peace proves to be a façade. Soon old emotional wounds and unresolved marital problems resurface. Caught in the middle, Timmy feels responsible for their squabbling, but can see no way to resolve their problems."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actor-featured-role-play-00"
+    award: "tony"
+    year: 1965
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Jack Albertson"
+    recipient_type: "person"
+    person_id: "50041"
+    productions:
+      - "The Subject was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-actor-featured-role-play-02"
+    award: "tony"
+    year: 1965
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Martin Sheen"
+    recipient_type: "person"
+    person_id: "75358"
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-author-play-02"
+    award: "tony"
+    year: 1965
+    category: "Author (Play)"
+    result: "nominated"
+    recipient: "Frank Gilroy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-director-play-02"
+    award: "tony"
+    year: 1965
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Ulu Grosbard"
+    recipient_type: "person"
+    person_id: "106405"
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-play-00"
+    award: "tony"
+    year: 1965
+    category: "Play"
+    result: "won"
+    recipient: "The Subject Was Roses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: "by Frank Gilroy. Produced by Edgar Lansbury"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -134,7 +209,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -148,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Subject Was Roses
@@ -242,7 +320,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actor (Featured Role – Play) | Jack Albertson | won |
+| 1965 | Actor (Featured Role – Play) | Martin Sheen | nominated |
+| 1965 | Author (Play) | Frank Gilroy | nominated |
+| 1965 | Director (Play) | Ulu Grosbard | nominated |
+| 1965 | Play | The Subject Was Roses | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -258,7 +346,7 @@ Timmy Cleary returns home from his service during World War II. While he seems t
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -266,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Subject Was Roses](https://en.wikipedia.org/wiki/The_Subject_Was_Roses) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -641,7 +641,37 @@ wikipedia:
   summary: "Singin' in the Rain is a stage musical with story by Betty Comden and Adolph Green, lyrics by Arthur Freed, and music by Nacio Herb Brown. Adapted from the 1952 movie of the same name, the plot closely adheres to the original. Set in Hollywood in the waning days of the silent screen era, it focuses on romantic lead Don Lockwood, his sidekick Cosmo Brown, aspiring actress Kathy Selden, and Lockwood's leading lady Lina Lamont, whose less-than-dulcet vocal tones make her an unlikely candidate for stardom in talking pictures.\nThe show had its world premiere in 1983 at the London Palladium, where it ran for more than two years, and has spawned a Broadway production and many stagings worldwide."
   plot: "Outside of Grauman's Chinese Theater in 1927 (\"Overture\"), celebrity news reporter, Dora Bailey, interviews Monumental Pictures' president R.F. Simpson, director Roscoe Dexter, actress Lina Lamont, her co-star and supposed fiancée Don Lockwood, and Don's best friend and composer, Cosmo Brown. After being pressed by Dora and the audience in attendance, Don recaps his early days as an aspiring actor and vaudevillian, how he met Cosmo, and got his start in show business, which ultimately led to a talent scout seeing both Don and Cosmo's talents and recruiting them both for bigger projects. (\"Fit as a Fiddle\")\nInside the theater, fans applaud a screening of the latest Lockwood-Lamont picture, The Royal Rascal, as Don hastily pulls Lina off-stage during their post-film speech. Lina, who is revealed to have a harsh, nasally voice, proclaims Don to really be her \"fee-yan-see\" in spite of Don's clear resentment of her as well as the entire engagement being nothing more than a publicity stunt. Processing his feelings on the matter, Don decides to walk to the after-party being held at R.F.'s mansion, where he is accosted by crazed fans. Don manages to dissuade them by pretending to be a normal passer-by, claiming to be the boyfriend of a nearby woman. When the woman tries to call the police on Don, she eventually recognizes him and introduces herself as Kathy Selden, a stage actress. Unimpressed with Don's \"pantomime on the screen\", the two of them trade insults back and forth, with Don becoming completely smitten over Kathy (\"You Stepped Out of a Dream\"). When a crowd begins to form around Don, he quickly escapes the commotion as a mob of women tear off his jacket sleeve. During a transition, the men, now left behind by their dates, dance with a new group of women as the scene moves to R.F.'s mansion, where an already intoxicated Lina sings along. (\"Temptation Tango\")\nAt R.F.'s party, a demonstration of a \"talking picture\" is shown to the party-goers, with everyone visibly disturbed and conflicted at the revelation of the gadget. Afterwards, Lina tries to flirt with Don, only to be interrupted by Kathy jumping out of a massive cake, revealed to be nothing more than a showgirl who performs a dance routine for the guests (\"All I Do\"). Enraged that Don has found out her true occupation and annoyed by his constant belittlement, Kathy throws a pie at Don, only to end up hitting Lina. Kathy runs off in embarrassment, leaving Don regretful (\"You Stepped out of a Dream (Reprise)\").\nThree weeks later, Don is on the set of his newest film, The Dueling Cavalier, still heartbroken over losing Kathy. Cosmo tries to cheer Don up by reminding him of his acting chops (\"Make 'Em Laugh\"), before Dexter and his assistant directors begin filming. Lina reveals to Don that she had Kathy fired from her job at the Coconut Grove, causing Don to explode at her. R.F. interrupts the shoot to halt production, as Warner Brothers' latest film, The Jazz Singer (a talking picture), was a smash hit in spite of everyone's predictions of failure. Realizing \"talkies\" are the way of the future, R.F. orders Cavalier to be converted into a talking picture, much to the annoyance of Dexter and his crew.\nWhile filming a musical on another lot (\"Beautiful Girl\"), director Sid Phillips has Kathy, who was one of the dancers in the number, perform for R.F. for a chance at an upcoming role (\"You Are My Lucky Star\"). Cosmo, who performs the music for Kathy's audition, tells Don of his discovery, allowing Don to reunite with Kathy. Learning of Kathy's connection to Lina, R.F. hires Kathy in secret, as Don takes Kathy out to lunch and professes his love for her (\"You Were Meant for Me\").\nDon and Lina take diction courses in order to perfect their speech for their upcoming movie (\"Moses Supposes\"), as Dexter and his crew struggle to record Lina's lines efficiently (\"Moses Supposes (Reprise)\"). At the preview for Dueling Cavalier, the entire showing goes awry due to Lina's flat …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-actor-musical-01"
+    award: "tony"
+    year: 1986
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Don Correia"
+    recipient_type: "person"
+    person_id: "23927"
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-book-musical-02"
+    award: "tony"
+    year: 1986
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Singin' in the Rain"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: "by Betty Comden and Adolph Green"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -653,7 +683,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -670,6 +700,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Singin' in the Rain
@@ -831,7 +864,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actor (Musical) | Don Correia | nominated |
+| 1986 | Book (Musical) | Singin' in the Rain | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -851,7 +891,7 @@ Don and Lina take diction courses in order to perfect their speech for their upc
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -860,3 +900,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Singin' in the Rain (musical)](https://en.wikipedia.org/wiki/Singin%27_in_the_Rain_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

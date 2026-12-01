@@ -586,7 +586,52 @@ wikipedia:
   summary: "The Capeman is a musical play with music by Paul Simon and book and lyrics by Simon and Derek Walcott based on the life of convicted murderer Salvador Agrón. The play opened at the Marquis Theatre in 1998 to poor reviews and ran for 68 performances.\nA blend of doo-wop, gospel, and Latin music, it received Tony Award nominations for Best Original Score, Best Orchestrations and Best Scenic Design.  Renoly Santiago received a Drama Desk nomination for Outstanding Featured Performer in a Musical.  Ednita Nazario won the Theater World Award for her performance.\nIn 2008, Simon and the Spanish Harlem Orchestra performed The Capeman at the Brooklyn Academy of Music with some of the original cast and other well-known artists. Simon also devoted a section of his two-night performances at the Beacon Theatre to The Capeman. The NY Public Theater presented a concert production of the musical in the Summer of 2010 at Central Park's Delacorte Theater, directed by Diane Paulus."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-orchestrations-03"
+    award: "tony"
+    year: 1998
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Stanley Silverman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-original-musical-score-02"
+    award: "tony"
+    year: 1998
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Capeman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: "Music by Paul Simon, lyrics by Derek Walcott"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-scenic-designer-01"
+    award: "tony"
+    year: 1998
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -599,7 +644,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -616,6 +661,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Capeman
@@ -802,7 +850,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Orchestrations | Stanley Silverman | nominated |
+| 1998 | Original Musical Score | The Capeman | nominated |
+| 1998 | Scenic Designer | Bob Crowley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -818,7 +874,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -827,3 +883,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Capeman](https://en.wikipedia.org/wiki/The_Capeman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

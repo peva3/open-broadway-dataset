@@ -182,7 +182,22 @@ wikipedia:
   summary: "The Amen Corner is a three-act play by James Baldwin. It was Baldwin's first work for the stage following the success of his novel Go Tell It on the Mountain. The drama was first published in 1954, and inspired a short-lived 1983 Broadway musical adaptation with the slightly truncated title, Amen Corner. In the UK, Anton Philips's production of the play at the Tricycle Theatre in 1987 was the first black-produced and directed play to transfer to the West End of London, staged at the Lyric Theatre in Shaftesbury Avenue (12 March – 30 May 1987). Phillips directed a revival of the play, again at The Tricycle, in 1999. The play was revived at the National Theatre in London in the summer of 2013.\nActress Juanita Moore was a friend of both Marlon Brando and Baldwin. She asked Brando to lend Baldwin $75 to write The Amen Corner. The Original Cambridge Players took a Los Angeles premiere of James Baldwin's The Amen Corner to Broadway at the Ethel Barrymore Theater in April 1965. Produced by Maria Cole, the production was directed by Frank Silvera, with Scenic Design by Vantile Whitfield.\nInternet Broadway Database(IBDB) Broadway Cast: Art Evans, Gertude Jeanette, Amentha Dymally, Whitman …"
   plot: "The play addresses themes of the role of a church in an African-American family and the effect of a poverty born of racial prejudice on an African-American community.\nThe Amen Corner takes place in two settings: a \"corner\" church in Harlem and the apartment dwelling of Margaret Alexander, the church pastor, and of her son, David, and sister Odessa. After giving a fiery Sunday morning sermon, Margaret is confronted by the unexpected arrival of her long-estranged husband, Luke, who collapses from illness shortly thereafter. Their son, David, along with several elders of the congregation, learn from Luke that, while Margaret had led everyone to believe that he had abandoned her with their son years ago, it was in fact Margaret who had left a dysfunctional Luke and pursued a religious life. This information precipitates confrontations between Margaret and her son, her congregation, and her estranged husband, regarding what they perceive as the hypocritical nature of her religious convictions, and the breakup of her family.\nAfter an important conversation with his dying father, David informs Margaret that he is leaving home to pursue his calling as a jazz musician. On his deathbed, Luke declares to Margaret that he has always loved her, and that she should not have left him. Finally, Margaret’s congregation decides to oust her, based on their perception that she unjustly ruined her own family in the name of religion. Only after losing her son, her husband, and her congregation, does Margaret finally realize that she should not have used religion as an excuse to escape the struggles of life and love, but that \"To love the Lord is to love all His children—all of them, everyone!—and suffer with them and rejoice with them and never count the cost!\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actress-play-02"
+    award: "tony"
+    year: 1965
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Bea Richards"
+    recipient_type: "person"
+    person_id: "8716"
+    productions:
+      - "The Amen Corner"
+    production_ids:
+      - "bway-321520"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -196,7 +211,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -210,6 +225,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Amen Corner
@@ -311,7 +329,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actress (Play) | Bea Richards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -329,7 +353,7 @@ After an important conversation with his dying father, David informs Margaret th
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -337,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Amen Corner](https://en.wikipedia.org/wiki/The_Amen_Corner) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

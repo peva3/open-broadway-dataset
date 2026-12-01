@@ -348,7 +348,52 @@ wikipedia:
   summary: "Play On! is a musical adaptation of Shakespeare's Twelfth Night, featuring the music of Duke Ellington, conceived by Sheldon Epps, with a book by Cheryl L. West. The musical relocates the story from Illyria to 1940s Swing-era Harlem.\nPremiering at the Old Globe Theatre in San Diego, the production moved to Broadway at the Brooks Atkinson Theatre in 1997. The New York production received three nominations at the 51st Tony Awards, including for performances by Tonya Pinkins and André De Shields."
   plot: "Vy comes to swinging 1940s Harlem to write songs for the Duke, Harlem's greatest band leader.  To overcome the sexist barriers of the time against women songwriters, she disguises herself as a man, Vy-man.  She finds the Duke in tears over his loss of Lady Liv, Harlem's \"queen of the blues\".  The Duke likes Vy-man's music, so he instructs the songwriter to go to the Cotton Club and present one of her songs as if it were a new song written by the Duke for Lady Liv. Once Lady Liv finds Vy-man to be quite charming, a series of mistaken pairings ensue.\nMeanwhile, Jester and several other Cotton Club performers are rebelling against the overly serious and tyrannical club manager, Rev. Since Rev has a crush on Lady Liv, the performers persuade him that he should woo her by learning to swing and scat, giving up his old fashioned ballads.  More confusion results before the truth is revealed, and the couples are appropriately united."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1997-actress-musical-02"
+    award: "tony"
+    year: 1997
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Play On!"
+    production_ids:
+      - "bway-6684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1997
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Play On!"
+    production_ids:
+      - "bway-6684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "tony-1997-orchestrations-02"
+    award: "tony"
+    year: 1997
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Luther Henderson"
+    recipient_type: "person"
+    person_id: "70250"
+    productions:
+      - "Play On!"
+    production_ids:
+      - "bway-6684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -362,7 +407,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -379,6 +424,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Play On!
@@ -527,7 +575,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actress (Musical) | Tonya Pinkins | nominated |
+| 1997 | Actor (Featured Role – Musical) | André De Shields | nominated |
+| 1997 | Orchestrations | Luther Henderson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -545,7 +601,7 @@ Meanwhile, Jester and several other Cotton Club performers are rebelling against
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -554,3 +610,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Play On!](https://en.wikipedia.org/wiki/Play_On%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

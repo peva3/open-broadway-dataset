@@ -662,7 +662,52 @@ wikipedia:
   summary: "American Idiot is a sung-through rock musical based on the 2004 concept album  of the same name by rock band Green Day. After a run at the Berkeley Repertory Theatre in 2009, the show moved to the St. James Theatre on Broadway. Previews began on March 24, 2010, and the musical officially opened on April 20, 2010. The show closed on April 24, 2011, after 422 performances. While Green Day did not appear in the production, vocalist/guitarist Billie Joe Armstrong performed the role of St. Jimmy occasionally throughout the run.\nThe story, expanded from that of the album by Armstrong and director Michael Mayer, centers on three disaffected young men, Johnny, Will, and Tunny. Johnny and Tunny flee a stifling suburban lifestyle and parental restrictions, while Will stays at home to work out his relationship with his pregnant girlfriend, Heather. The former pair look for meaning in life and try out the freedom and excitement of the city. Tunny quickly gives up on life in the city, joins the military and is shipped off to war. Johnny turns to drugs and finds a part of himself that he grows to dislike, has a relationship and experiences lost love.\nThe book was written by Armstrong and …"
   plot: "Set in the early 2000s, the musical opens with a group of suburban youths living unhappily in \"Jingletown, USA\". Fed up with the state of the union, the company explodes in frustration during \"American Idiot\". One of the youths, Johnny, begins to tell his story in \"Jesus of Suburbia\", revealing he comes from a broken home and feels dissatisfied with the world. He soon goes to commiserate with his friend Will, and a third friend, Tunny, joins the two at Will's house. As they party and get drunk they run out of beer, prompting them to pick up more at the local 7-Eleven. Tunny exposes the do-nothing go-nowhere quicksand of their lives in the \"City of the Damned\". Realizing they are not going anywhere, Johnny challenges his friends to start caring about their lives and everything around them (\"I Don't Care\"). Will's girlfriend, Heather, finds out that she is pregnant with Will's child, and expresses her conflicting feelings in \"Dearly Beloved\". Johnny borrows money and buys bus tickets to the city for the three young men, eager to escape suburbia. Before the boys are able to leave, Heather tells Will of her pregnancy. With no other choice, he tells his friends he must stay at home in \"Tales of Another Broken Home\". Johnny and Tunny depart for the city with a group of other jaded youths (\"Holiday\").\nJohnny's dreams and expectations of the city have fallen short so far, and he walks around the city to establish more of a bond with it. While wandering the streets alone, he pines for a woman he sees in an apartment window (\"Boulevard of Broken Dreams\"). While Tunny finds it hard to adjust to urban life, he spends his time watching television and is seduced by advertisements featuring America's favorite son, an attractive and masculine all-American sex symbol. He becomes convinced that the favorite son is everything he wants to be as well. The favorite son is revealed to be an American soldier (\"Favorite Son\"). Believing that joining the military will give Tunny the purpose he believed Johnny and the city would give him, Tunny enlists (\"Are We the Waiting\").\nBack in the city, a frustrated Johnny manifests a rebellious drug-dealing alter ego called St. Jimmy, who is the carefree punk Johnny has always wanted to be. Johnny takes party drugs for the first time during \"St. Jimmy\". His new-found courage thanks to St. Jimmy and the drugs allow Johnny to make a successful move on the girl in the window. Two weeks later, Johnny admits he has injected heroin for the first time and spends the night with the girl he saw in the window, whom he calls \"Whatsername\". Back in Jingletown, Will sits on the couch drinking beer as Heather's pregnancy progresses. Meanwhile, Tunny is deployed to a war zone, and is shot and wounded. Will and Tunny beg for relief in \"Give Me Novacaine\".\nJohnny is smitten with Whatsername and they go to a club together to celebrate, but St. Jimmy has other plans for them in \"Last of the American Girls / She's a Rebel\". St. Jimmy hands Johnny heroin and Johnny pressures Whatsername into injecting with him. St. Jimmy sets the mood, Whatsername expresses her trust in Johnny, and Heather pledges her love to her newborn baby in \"Last Night on Earth\".\nWill is increasingly neglectful as Heather devotes herself to caring for their baby. Heather has had enough of Will's pot-and-alcohol-fuelled apathy. Despite Will's protestations, she takes the baby and walks out (\"Too Much, Too Soon\"). At around the same time, lying in a bed in an army hospital surrounded by fellow injured soldiers, Tunny falls victim to the hopelessness he has seen during wartime (\"Before the Lobotomy\"). Tunny hallucinates while on medication and imagines he and his nurse engaging in a balletic aerial dance (\"Extraordinary Girl\"). He quickly falls in love with her. His hallucination disappears, and he's left with his fellow soldiers in agony (\"Before the Lobotomy (Reprise)\").\nBack in the city, Johnny refuses some dope from Jimmy and instead chooses to reveal the …"
   awards_text: "American Idiot won a total of five awards. At a meeting of the Tony Administration Committee on April 30, 2010, the score of American Idiot was deemed ineligible for a Tony Award for Best Original Score nomination because less than 50% of it was written for the stage production."
-awards: []
+awards:
+  - id: "tony-2010-lighting-design-musical-00"
+    award: "tony"
+    year: 2010
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-musical-01"
+    award: "tony"
+    year: 2010
+    category: "Musical"
+    result: "nominated"
+    recipient: "American Idiot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: "Producers: Tom Hulce & Ira Pittelman, Ruth and Steven Hendel, Vivek J. Tiwary and Gary Kaplan, Aged in Wood and Burnt Umber, Scott Delman, Latitude Link, HOP Theatricals and Jeffrey Finn, Larry Welk, Bensinger Filerman and Moellenberg Taylor, Allan S. Gordon/Elan V. McAllister, Berkeley Repertory Theatre, Awaken Entertainment, John Pinckard and John Domo"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-scenic-design-musical-00"
+    award: "tony"
+    year: 2010
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Christine Jones"
+    recipient_type: "person"
+    person_id: "17932"
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -674,7 +719,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -691,6 +736,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # American Idiot
@@ -863,7 +911,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Lighting Design (Musical) | Kevin Adams | won |
+| 2010 | Musical | American Idiot | nominated |
+| 2010 | Scenic Design (Musical) | Christine Jones | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -883,7 +939,7 @@ Back in the city, Johnny refuses some dope from Jimmy and instead chooses to rev
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -892,3 +948,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Idiot (musical)](https://en.wikipedia.org/wiki/American_Idiot_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

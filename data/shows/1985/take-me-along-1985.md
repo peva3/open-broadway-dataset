@@ -293,7 +293,22 @@ wikipedia:
   summary: "Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell."
   plot: "In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes \"Staying Young,\" \"That's How It Starts,\" \"Promise Me A Rose,\" and the title song."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kurt Knudson"
+    recipient_type: "person"
+    person_id: "64226"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7468"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -308,7 +323,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -322,6 +337,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Take Me Along
@@ -451,7 +469,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actor (Featured Role – Musical) | Kurt Knudson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -468,7 +492,7 @@ In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -476,3 +500,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

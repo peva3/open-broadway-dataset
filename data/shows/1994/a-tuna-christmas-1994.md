@@ -140,7 +140,22 @@ wikipedia:
   summary: "A Tuna Christmas is the second in a series of comedic plays (preceded by Greater Tuna and followed by Red, White and Tuna and Tuna Does Vegas), each set in the fictional town of Tuna, Texas, the \"third-smallest\" town in the state.  The trilogy was written by Jaston Williams, Joe Sears, and Ed Howard.  The plays are at once an affectionate comment on small-town, Southern life and attitudes but also a withering satire of same.  The plays are notable in that two men play the entire cast of over twenty eccentric characters of multiple genders and various ages.  The first play, Greater Tuna, debuted in 1981 in Austin; A Tuna Christmas debuted in 1989 with touring ending in 2012 after Sears' retirement from the troupe.\nWilliams and Sears regularly toured the country to perform all four plays, with Howard directing.  Sears and Williams did command performances of both Greater Tuna and A Tuna Christmas at the White House for President George H. W. Bush and Barbara Bush.\nA videotaped performance of A Tuna Christmas is available on VHS and DVD.\nThe play continues to be regularly performed across the country to positive reviews."
   plot: "The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display Contest, won 14 times in a row by Vera Carp.  A mysterious \"Christmas Phantom\", known for vandalizing the yard displays, threatens to throw the contest into turmoil.  Among the subplots are Stanley Bumiller's attempts to end his probation and leave Tuna, Bertha Bumiller's trying to hold her family together at Christmas time, and Joe Bob Lipsey's struggle to mount successfully his production of A Christmas Carol despite numerous vexations and obstacles."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actor-play-03"
+    award: "tony"
+    year: 1995
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Joe Sears"
+    recipient_type: "person"
+    person_id: "56505"
+    productions:
+      - "A Tuna Christmas"
+    production_ids:
+      - "bway-311788"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -153,7 +168,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -170,6 +185,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Tuna Christmas
@@ -283,7 +301,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actor (Play) | Joe Sears | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -299,7 +323,7 @@ The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -308,3 +332,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tuna Christmas](https://en.wikipedia.org/wiki/A_Tuna_Christmas) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -215,7 +215,22 @@ wikipedia:
   summary: "This Is Our Youth is a play by American dramatist and screenwriter Kenneth Lonergan. It premiered Off-Broadway in 1996 and since been produced all over the world, including the West End, Broadway, Sydney, and Toronto."
   plot: "The play takes place in Dennis Ziegler's family's apartment on the Upper West Side of Manhattan in March 1982.\nDennis's friend Warren Straub, a dejected 19-year-old, has just been kicked out of his house and stolen $15,000 from his abusive lingerie tycoon father.  Dennis, the more wily and domineering of the two, spends some of the money on cocaine, hoping to sell it to a friend for much more. Jessica Goldman, an \"anxiously insightful\" fashion student, arrives, and Warren hopes that he can use the money to entice her into bed.\nThe play explores timeless issues of adolescence and maturity, as well as the Reagan Era in which it is set: the characters feel adrift in 1980s-style materialism."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-revival-play-02"
+    award: "tony"
+    year: 2015
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "This Is Our Youth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "This Is Our Youth"
+    production_ids:
+      - "bway-330946"
+    note: "Producers: Scott Rudin, Eli Bush, Roger Berlind, William Berlind, Jon B. Platt, Roy Furman, The Shubert Organization, Ruth Hendel, Scott M. Delman, Stephanie P. McClelland, Sonia Friedman, Tulchin Bartner, The Araca Group, Heni Koenigsberg, Daryl Roth, Joan Raffe & Jhett Tolentino, Catherine & Fred Adler, Joey Parnes, Sue Wagner, John Johnson, Steppenwolf Theatre Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -227,7 +242,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -244,6 +259,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # This is Our Youth
@@ -345,7 +363,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Revival (Play) | This Is Our Youth | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -362,7 +386,7 @@ The play explores timeless issues of adolescence and maturity, as well as the Re
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -371,3 +395,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [This Is Our Youth](https://en.wikipedia.org/wiki/This_Is_Our_Youth) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

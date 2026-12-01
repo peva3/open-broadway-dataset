@@ -361,7 +361,173 @@ wikipedia:
   summary: "Pipe Dream is the seventh musical by the team of Richard Rodgers and Oscar Hammerstein II; it premiered on Broadway on November 30, 1955. The work is based on John Steinbeck's novel Sweet Thursday—Steinbeck wrote the novel, a sequel to Cannery Row, in the hope of having it adapted into a musical. Set in Monterey, California, the musical tells the story of the romance between Doc, a marine biologist, and Suzy, who in the novel is a prostitute; her profession is only alluded to in the stage work. Pipe Dream was not an outright flop but was a financial disaster for Rodgers and Hammerstein.\nBroadway producers Cy Feuer and Ernie Martin held the rights to Sweet Thursday and wanted Frank Loesser to compose a musical based on it.  When Loesser proved unavailable, Feuer and Martin succeeded in interesting Rodgers and Hammerstein in the project. As Hammerstein adapted Sweet Thursday, he and Rodgers had concerns about featuring a prostitute as female lead and setting part of the musical in a bordello. They signed operatic diva Helen Traubel to play Fauna, the house madam.\nAs the show progressed through tryouts, Hammerstein repeatedly revised it, obscuring Suzy's profession and the nature of …"
   plot: "The action of the play is in the mid-1950s, and takes place on Cannery Row in Monterey, California. In the Steinbeck book which forms the basis for the musical, the Bear Flag is a bordello and Suzy a prostitute. This is alluded to in the musical, but never expressed outright."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actor-musical-02"
+    award: "tony"
+    year: 1956
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "William Johnson"
+    recipient_type: "person"
+    person_id: "110959"
+    productions:
+      - "Pipe Dream"
+    production_ids:
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1956
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Mike Kellin"
+    recipient_type: "person"
+    person_id: "79606"
+    productions:
+      - "Pipe Dream"
+    production_ids:
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1956
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Judy Tyler"
+    recipient_type: "person"
+    person_id: "60820"
+    productions:
+      - "Pipe Dream"
+    production_ids:
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-choreographer-02"
+    award: "tony"
+    year: 1956
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Boris Runanin"
+    recipient_type: "person"
+    person_id: "12502"
+    productions:
+      - "Phoenix '55"
+      - "Pipe Dream"
+    production_ids:
+      - "bway-324605"
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-conductor-and-musical-director-01"
+    award: "tony"
+    year: 1956
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Salvatore Dell'Isola"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Pipe Dream"
+    production_ids:
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-costume-designer-00"
+    award: "tony"
+    year: 1956
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Alvin Colt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Pipe Dream"
+    production_ids:
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-costume-designer-02"
+    award: "tony"
+    year: 1956
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Alvin Colt"
+    recipient_type: "person"
+    person_id: "4089"
+    productions:
+      - "The Lark"
+      - "Phoenix '55"
+      - "Pipe Dream"
+    production_ids:
+      - "bway-322917"
+      - "bway-324605"
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-director-play-or-musical-02"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Harold Clurman"
+    recipient_type: "person"
+    person_id: "43235"
+    productions:
+      - "Bus Stop"
+      - "Pipe Dream"
+      - "Tiger at the Gates"
+    production_ids:
+      - "bway-322901"
+      - "bway-6650"
+      - "bway-322908"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-musical-01"
+    award: "tony"
+    year: 1956
+    category: "Musical"
+    result: "nominated"
+    recipient: "Pipe Dream"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Pipe Dream"
+    production_ids:
+      - "bway-6650"
+    note: "Book and lyrics by Oscar Hammerstein II, music by Richard Rodgers. Produced by Rodgers and Hammerstein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-03"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Cat on a Hot Tin Roof"
+      - "The Lark"
+      - "Middle of the Night"
+      - "Pipe Dream"
+    production_ids:
+      - "bway-11362"
+      - "bway-322917"
+      - "bway-312458"
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -376,7 +542,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -390,6 +556,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Pipe Dream
@@ -530,7 +699,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actor (Musical) | William Johnson | nominated |
+| 1956 | Actor (Featured Role – Musical) | Mike Kellin | nominated |
+| 1956 | Actress (Featured Role – Musical) | Judy Tyler | nominated |
+| 1956 | Choreographer | Boris Runanin | nominated |
+| 1956 | Conductor and Musical Director | Salvatore Dell'Isola | nominated |
+| 1956 | Costume Designer | Alvin Colt | won |
+| 1956 | Costume Designer | Alvin Colt | nominated |
+| 1956 | Director [Play or Musical] | Harold Clurman | nominated |
+| 1956 | Musical | Pipe Dream | nominated |
+| 1956 | Scenic Designer | Jo Mielziner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -547,7 +731,7 @@ The action of the play is in the mid-1950s, and takes place on Cannery Row in Mo
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -555,3 +739,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pipe Dream (musical)](https://en.wikipedia.org/wiki/Pipe_Dream_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

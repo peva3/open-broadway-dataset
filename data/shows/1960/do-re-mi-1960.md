@@ -463,7 +463,82 @@ wikipedia:
   summary: "Do Re Mi is a musical with music by Jule Styne, lyrics by Betty Comden and Adolph Green, and a book by Garson Kanin, who also directed the original 1960 Broadway production. The plot centers on a minor-league con man who decides to go (somewhat) straight by moving into the legitimate business of juke boxes and music promotion. The musical was headlined by the comedy couple of Phil Silvers and Nancy Walker, both of whom were Tony nominated. Popular songs introduced included \"Cry Like the Wind\" and \"Make Someone Happy\"."
   plot: "Hubie Cram is \"a loser endlessly scheming to win big.\" His long-suffering and patient wife Kay urges him to \"Take a Job,\" while he plots. He finds three pals, Fatso O'Rear, Brains Berman and Skin Demopoulos, and they scheme to enter the juke-box business (\"It's Legitimate\"). Soon they have 300 juke-boxes, which they plan on selling to John Henry Wheeler, a record producer.  Hubie discovers a naive singer, Tilda Mullen, and they plan their future (\"Ambition\"). At a fancy nightclub Hubie explains, and demonstrates, gangster's behavior that he learned from watching the Late Late Show. Kay compares her abandoned comfortable existence with the insecurity of life with Hubie (\"Adventure\").  Tilda and Wheeler fall in love (\"Make Someone Happy\"). In the end Hubie realizes that he has nothing except a wonderful marriage."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-actor-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Phil Silvers"
+    recipient_type: "person"
+    person_id: "89628"
+    productions:
+      - "Do Re Mi"
+    production_ids:
+      - "bway-4265"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actress-musical-03"
+    award: "tony"
+    year: 1961
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Nancy Walker"
+    recipient_type: "person"
+    person_id: "83611"
+    productions:
+      - "Do Re Mi"
+    production_ids:
+      - "bway-4265"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Nancy Dussault"
+    recipient_type: "person"
+    person_id: "83467"
+    productions:
+      - "Do Re Mi"
+    production_ids:
+      - "bway-4265"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-director-musical-02"
+    award: "tony"
+    year: 1961
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Garson Kanin"
+    recipient_type: "person"
+    person_id: "37660"
+    productions:
+      - "Do Re Mi"
+    production_ids:
+      - "bway-4265"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Musical"
+    result: "nominated"
+    recipient: "Do Re Mi"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Do Re Mi"
+    production_ids:
+      - "bway-4265"
+    note: "Book by Garson Kanin, music by Jules Styne, lyrics by Betty Comden and Adolph Green. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -478,7 +553,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -492,6 +567,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Do Re Mi
@@ -649,7 +727,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actor (Musical) | Phil Silvers | nominated |
+| 1961 | Actress (Musical) | Nancy Walker | nominated |
+| 1961 | Actress (Featured Role – Musical) | Nancy Dussault | nominated |
+| 1961 | Director (Musical) | Garson Kanin | nominated |
+| 1961 | Musical | Do Re Mi | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -666,7 +754,7 @@ Hubie Cram is "a loser endlessly scheming to win big." His long-suffering and pa
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -674,3 +762,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Do Re Mi (musical)](https://en.wikipedia.org/wiki/Do_Re_Mi_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

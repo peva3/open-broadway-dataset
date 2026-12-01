@@ -176,7 +176,22 @@ wikipedia:
   summary: "Outside Mullingar is a play by John Patrick Shanley, which ran on Broadway in 2014."
   plot: null
   awards_text: "Outside Mullingar was nominated for two 2014 Outer Critics Circle Award nominations, for Outstanding New Broadway Play and Outstanding Actor in a Play (Brían F. O’Byrne). The play received two 2014 Drama Desk Award nominations: Outstanding Play and Outstanding Featured Actor in a Play (Peter Maloney).\nThe play received one 2014 Tony Award nomination, for Best Play."
-awards: []
+awards:
+  - id: "tony-2014-play-04"
+    award: "tony"
+    year: 2014
+    category: "Play"
+    result: "nominated"
+    recipient: "Outside Mullingar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Outside Mullingar"
+    production_ids:
+      - "bway-330752"
+    note: "Author: John Patrick Shanley Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -190,7 +205,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -207,6 +222,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Outside Mullingar
@@ -314,7 +332,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Play | Outside Mullingar | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -331,7 +355,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -340,3 +364,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Outside Mullingar](https://en.wikipedia.org/wiki/Outside_Mullingar) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

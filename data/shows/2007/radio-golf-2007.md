@@ -229,7 +229,67 @@ wikipedia:
   summary: "Radio Golf is a play by American playwright, August Wilson, the final installment in his ten-part series, The Century Cycle, and his final work overall. It was first performed in 2005 by the Yale Repertory Theatre in New Haven, Connecticut and had its Broadway premiere in 2007 at the Cort Theatre."
   plot: "Harmond Wilks, an Ivy League-educated man who has inherited a real estate agency from his father, his ambitious wife Mame, and his friend Roosevelt Hicks want to redevelop the Hill District in Pittsburgh, Pennsylvania. The project, called the Bedford Hills Redevelopment Project, includes two high-rise apartment buildings and high-end chain stores like Starbucks, Whole Foods, and Barnes & Noble. Harmond is also about to declare his candidacy to be Pittsburgh's first black mayor. Roosevelt has just been named a vice-president of Mellon Bank and has been tapped by a Bernie Smith to help him acquire a local radio station at less than market value, which is possible through a minority tax incentive.\nA complication arises when Harmond discovers that the house at 1839 Wylie, slated for demolition, was acquired illegally. Harmond offers the owner of the property market value for the house, but the owner refuses to sell. Harmond decides the only way to proceed is to build around the house, which will require minor modifications to the planned development, and calls the demolition company to cancel the demolition. Roosevelt sees no reason to delay since no one but Harmond, Roosevelt, Mame, and the house's owner know the truth, a view Mame supports. When, on the day of the demolition, which Roosevelt has put back into motion, Harmond refuses to be swayed from his stand, Roosevelt announces he will be buying Harmond out and Bernie Smith will be helping him. Harmond accuses Roosevelt of being Smith's \"black face\" and the two argue over the consequences of Harmond demanding changes in the development plans and if Roosevelt is allowing himself to be used by Bernie Smith.  Harmond tells Roosevelt to leave the Bedford Hills Redevelopment office, which is owned by Wilks Realty. The scene ends with Harmond leaving the office to join the group of Hill residents at 1839 Wylie protesting the demolition."
   awards_text: "Awards\n2007 New York Drama Critics' Circle Award for Best American Play\nNominations\n2007 Tony Award for Best Play\n2007 Tony Award for Best Featured Actor in a Play -- Anthony Chisholm\n2007 Tony Award for Best Featured Actor in a Play -- John Earl Jelks\n2007 Drama Desk Award for Outstanding Play\n2007 Drama League Award for Distinguished Production of a Play\n2007 Outer Critics Circle Award for Outstanding New Broadway Play"
-awards: []
+awards:
+  - id: "tony-2007-actor-featured-role-play-01"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anthony Chisholm"
+    recipient_type: "person"
+    person_id: "6146"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actor-featured-role-play-03"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "John Earl Jelks"
+    recipient_type: "person"
+    person_id: "57362"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-play-03"
+    award: "tony"
+    year: 2007
+    category: "Play"
+    result: "nominated"
+    recipient: "Radio Golf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: "Author: August Wilson; Producers: Jujamcyn Theaters, Margo Lion, Jeffrey Richards/Jerry Frankel, Tamara Tunie/Wendell Pierce, Fran Kirmser, Bunting Management Group, Georgia Frontiere and Open Pictures, Lauren Doll/Steven Greil & The AW Group, Wonder City, Inc./Townsend Teague, Jack Viertel, Gordon Davidson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-scenic-design-play-02"
+    award: "tony"
+    year: 2007
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -242,7 +302,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -259,6 +319,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Radio Golf
@@ -386,7 +449,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Featured Role – Play) | Anthony Chisholm | nominated |
+| 2007 | Actor (Featured Role – Play) | John Earl Jelks | nominated |
+| 2007 | Play | Radio Golf | nominated |
+| 2007 | Scenic Design (Play) | David Gallo | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -403,7 +475,7 @@ A complication arises when Harmond discovers that the house at 1839 Wylie, slate
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -412,3 +484,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Radio Golf](https://en.wikipedia.org/wiki/Radio_Golf) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

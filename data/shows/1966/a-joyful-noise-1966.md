@@ -388,7 +388,52 @@ wikipedia:
   summary: "A Joyful Noise is a musical with a script by Edward Padula and music and lyrics by Oscar Brand and Paul Nassau.  The 1966 Broadway production was a flop but introduced choreographer Michael Bennett in his Broadway debut.\nBased on Mississippi author Borden Deal's 1959 novel The Insolent Breed, the story centers on Shade Motley, a fiddler who arrives in a small Southern town and shocks the stern community with his exuberant love of hillbilly music and life in general."
   plot: "A wandering minstrel, Shade Motley, arrives in a small Tennessee town with his fiddle under his arm. The young women of the town find the stranger attractive. One young woman in particular, Jenny Lee, falls immediately in love with him, although she is engaged to Brother Locke, the local minister. Shade gives Jenny a locket, but her father Walter Wishenant, tells him to leave town. Just then Bliss Stanley arrives, with an offer to make Shade rich through his singing.\nJenny Lee ends up marrying Brother Locke, and Shade goes off to make his fortune. He returns for a visit with Mary Texas, an extroverted blonde."
   awards_text: "Tony Award nominations went to Watson and Palmer as Best Featured Actress in a Musical and to Bennett for his choreography."
-awards: []
+awards:
+  - id: "tony-1967-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1967
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Leland Palmer"
+    recipient_type: "person"
+    person_id: "65892"
+    productions:
+      - "A Joyful Noise"
+    production_ids:
+      - "bway-5382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1967
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Susan Watson"
+    recipient_type: "person"
+    person_id: "102218"
+    productions:
+      - "A Joyful Noise"
+    production_ids:
+      - "bway-5382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-choreographer-01"
+    award: "tony"
+    year: 1967
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "A Joyful Noise"
+    production_ids:
+      - "bway-5382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -403,7 +448,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -417,6 +462,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Joyful Noise
@@ -552,7 +600,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Actress (Featured Role – Musical) | Leland Palmer | nominated |
+| 1967 | Actress (Featured Role – Musical) | Susan Watson | nominated |
+| 1967 | Choreographer | Michael Bennett | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -570,7 +626,7 @@ Jenny Lee ends up marrying Brother Locke, and Shade goes off to make his fortune
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -578,3 +634,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Joyful Noise](https://en.wikipedia.org/wiki/A_Joyful_Noise) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1082,7 +1082,127 @@ wikipedia:
   summary: "Fosse is a three-act musical revue showcasing the choreography of Bob Fosse. The musical was conceived by Richard Maltby Jr., Chet Walker, and Ann Reinking."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Desmond Richardson"
+    recipient_type: "person"
+    person_id: "23187"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1999
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Scott Wise"
+    recipient_type: "person"
+    person_id: "99089"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1999
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Valarie Pettiford"
+    recipient_type: "person"
+    person_id: "106546"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-costume-designer-01"
+    award: "tony"
+    year: 1999
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-director-musical-01"
+    award: "tony"
+    year: 1999
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Richard Maltby Jr. & Ann Reinking"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-lighting-designer-00"
+    award: "tony"
+    year: 1999
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-musical-00"
+    award: "tony"
+    year: 1999
+    category: "Musical"
+    result: "won"
+    recipient: "Fosse."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fosse."
+    production_ids:
+      - "bway-4634"
+    note: "Produced by Livent (U.S.) Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-orchestrations-00"
+    award: "tony"
+    year: 1999
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Ralph Burns and Douglas Besterman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1096,7 +1216,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1113,6 +1233,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Fosse
@@ -1272,7 +1395,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actor (Featured Role – Musical) | Desmond Richardson | nominated |
+| 1999 | Actor (Featured Role – Musical) | Scott Wise | nominated |
+| 1999 | Actress (Featured Role – Musical) | Valarie Pettiford | nominated |
+| 1999 | Costume Designer | Santo Loquasto | nominated |
+| 1999 | Director (Musical) | Richard Maltby Jr. & Ann Reinking | nominated |
+| 1999 | Lighting Designer | Andrew Bridge | won |
+| 1999 | Musical | Fosse. | won |
+| 1999 | Orchestrations | Ralph Burns and Douglas Besterman | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1289,7 +1425,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1298,3 +1434,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fosse (musical)](https://en.wikipedia.org/wiki/Fosse_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1504,7 +1504,187 @@ wikipedia:
   summary: "Roald Dahl's Matilda, also known simply as Matilda and Matilda the Musical, is a musical with music and lyrics by Tim Minchin and a book by Dennis Kelly. It is based on the 1988 novel Matilda by Roald Dahl. The musical's narrative centres on Matilda Wormwood, a precocious five-year-old girl with the gift of telekinesis, who loves reading, overcomes obstacles caused by her family and school, and helps her teacher to reclaim her life. After a twelve-week trial run staged by the Royal Shakespeare Company (RSC) at Stratford-upon-Avon from November 2010 to January 2011, it received its West End premiere on 24 November 2011 at the Cambridge Theatre and its Broadway premiere on 11 April 2013 at the Shubert Theatre.\nMatilda the Musical has received widespread critical acclaim and box-office popularity, winning seven 2012 Olivier Awards, including Best New Musical—at the time, the highest number of such awards ever won by a single show. Cleo Demetriou, Kerry Ingram, Eleanor Worthington-Cox and Sophia Kiely shared a Laurence Olivier Award for Best Actress in a Leading Role in a Musical. Ten-year-old Worthington-Cox became the youngest winner of the award in any category. At the 2013 Tony …"
   plot: "Mrs. Wormwood gives birth to Matilda, but the new mother is only worried about a ballroom dancing contest she has missed. Similarly shallow, Mr. Wormwood—a used-car salesman and scam artist dismisses the child when he realizes she is a girl (\"Miracle\"). Five years later, Matilda is an avid reader and lives unhappily with her parents and her older brother Michael. The Wormwoods are oblivious to her genius and frequently mock and verbally abuse her. They prefer to watch TV over reading. Matilda adds some of her mother's peroxide to her father's hair oil, leaving Mr. Wormwood with bright green hair (\"Naughty\").\nAt the library, Matilda spends time with the kind librarian Mrs. Phelps and makes up a story about a world famous acrobat and escapologist who cannot have children. Out of despair, the couple decide to put on a show containing a very dangerous act (\"Once Upon a Time\"). Matilda has her first day at school (\"School Song\"). Her teacher Miss Honey instantly sees that Matilda is exceptionally intelligent and decides to request that Matilda be moved to the top class (\"Pathetic\"). However, the child-hating and tyrannical headmistress Miss Trunchbull dismisses Miss Honey's suggestion. Miss Trunchbull explains that Matilda is better off in Miss Honey's class. Miss Trunchbull doesn't feel that Matilda is ready to be in the top class. (\"The Hammer\")\nMatilda's father takes out his career frustration on Matilda, so she puts superglue around the rim of his hat. At school, Matilda is told of Miss Trunchbull's cruel punishments, including The Chokey: a tiny cupboard lined with sharp objects in which she locks disobedient children for hours (\"The Chokey Chant\"). After Matilda meets her best friend Lavender and saves their friend Nigel from Miss Truncbhull when he's accused of putting syrup on her chair, Miss Trunchubll throws their classmate Amanda Thripp over the fence by her hair as punishment for wearing pigtails. Later, Miss Honey meets Mrs. Wormwood and her dance partner Rudolpho. Mrs. Wormwood mocks Matilda's interest in books and intellect (\"Loud\"). Miss Honey is desperate to help Matilda but feels powerless to do so (\"This Little Girl\").\nContinuing her story, Matilda explains that the escapologist announces that their act is canceled because the acrobat is pregnant, but her sister refuses to cancel the show and refund tickets, and produces a contract legally binding them to perform the act or go to prison (\"The Great Day Arrived\"). At school, Miss Trunchbull attempts to accuse Matilda of eating a chocolate cake she had been saving, but quickly learns that the student who ate the cake was Bruce Bogtrotter. As punishment, she forces him to eat an entire chocolate cake as the rest of the students watch him, half of them anticipating that he'll eat the entire cake, while the others are doubtful (\"Bruce\"). Even though Bruce manages to finish the entire cake, Miss Trunchbull still sends him to The Chokey.\n\nMr. Wormwood advises the audience against reading in favour of watching television (\"Telly\"). Matilda's classmates sing about their hopes for the future (\"When I Grow Up\"). Matilda tells Mrs. Phelps more of the story of the acrobat and the escapologist. Legally bound by their contract, they perform their act. The acrobat is fatally injured, living just long enough to give birth to a girl. The acrobat asks her husband to take care of their daughter and love her. After giving birth, the acrobat dies from her injuries. The escapologist invites the acrobat's sister to move in and look after his daughter. The girl's aunt is secretly cruel to her niece. The aunt blames the girl for her sister's death (\"The Trick Started Well\").\nMr. Wormwood is pleased because he tricked his Russian customers (\"I'm So Clever\"). Matilda scolds him, so he locks her in her bedroom. Matilda continues the story of the acrobat and escapologist's daughter. The aunt locks her in the cellar, where the father finds her crying. Filled with rage, he goes to confront the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actor-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Bertie Carvel"
+    recipient_type: "person"
+    person_id: "10063"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Gabriel Ebert"
+    recipient_type: "person"
+    person_id: "37432"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lauren Ward"
+    recipient_type: "person"
+    person_id: "65103"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-book-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Dennis Kelly"
+    recipient_type: "person"
+    person_id: "23045"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-choreographer-02"
+    award: "tony"
+    year: 2013
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Peter Darling"
+    recipient_type: "person"
+    person_id: "89096"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-costume-design-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-director-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-lighting-design-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Hugh Vanstone"
+    recipient_type: "person"
+    person_id: "47745"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Musical"
+    result: "nominated"
+    recipient: "Matilda The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: "Producers: The Royal Shakespeare Company and The Dodgers"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-orchestrations-01"
+    award: "tony"
+    year: 2013
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Chris Nightingale"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-original-musical-score-03"
+    award: "tony"
+    year: 2013
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Matilda The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: "Music & Lyrics: Tim Minchin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-scenic-design-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "Matilda The Musical"
+    production_ids:
+      - "bway-330273"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1516,7 +1696,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1533,6 +1713,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Matilda the Musical
@@ -1737,7 +1920,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Musical) | Bertie Carvel | nominated |
+| 2013 | Actor (Featured Role – Musical) | Gabriel Ebert | won |
+| 2013 | Actress (Featured Role – Musical) | Lauren Ward | nominated |
+| 2013 | Book (Musical) | Dennis Kelly | won |
+| 2013 | Choreographer | Peter Darling | nominated |
+| 2013 | Costume Design (Musical) | Rob Howell | nominated |
+| 2013 | Director (Musical) | Matthew Warchus | nominated |
+| 2013 | Lighting Design (Musical) | Hugh Vanstone | won |
+| 2013 | Musical | Matilda The Musical | nominated |
+| 2013 | Orchestrations | Chris Nightingale | nominated |
+| 2013 | Original Musical Score | Matilda The Musical | nominated |
+| 2013 | Scenic Design (Musical) | Rob Howell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1758,7 +1958,7 @@ Mr. Wormwood is pleased because he tricked his Russian customers ("I'm So Clever
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1767,3 +1967,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Matilda the Musical](https://en.wikipedia.org/wiki/Matilda_the_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

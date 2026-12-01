@@ -161,7 +161,82 @@ wikipedia:
   summary: "Ain't Misbehavin' is a musical revue with a book by Murray Horwitz and Richard Maltby Jr., and music by various composers and lyricists as arranged and orchestrated by Luther Henderson. It is named after the song by Fats Waller (with Harry Brooks and Andy Razaf), \"Ain't Misbehavin'\".\nThe musical is a tribute to the music of Waller (1904–1943), who composed in a time when Manhattan nightclubs such as the Cotton Club and the Savoy Ballroom were the playgrounds of high society and Lenox Avenue dives were filled with piano players banging out the new beat known as swing. Five performers present an evening of rowdy, raunchy, and humorous songs that encapsulate the various moods of the era and reflect Waller's view of life as a journey meant for pleasure and play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1978
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Nell Carter"
+    recipient_type: "person"
+    person_id: "84203"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1978
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Charlaine Woodard"
+    recipient_type: "person"
+    person_id: "15831"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-choreographer-01"
+    award: "tony"
+    year: 1978
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Arthur Faria"
+    recipient_type: "person"
+    person_id: "6989"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-director-musical-00"
+    award: "tony"
+    year: 1978
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Richard Maltby, Jr."
+    recipient_type: "person"
+    person_id: "92949"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-musical-00"
+    award: "tony"
+    year: 1978
+    category: "Musical"
+    result: "won"
+    recipient: "Ain't Misbehavin'"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: "Produced by Emanuel Azenberg, Dasha Epstein, The Shubert Organization, Jane Gaynor, and Ron Dante"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -177,7 +252,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -191,6 +266,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ain't Misbehavin'
@@ -305,7 +383,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actress (Featured Role – Musical) | Nell Carter | won |
+| 1978 | Actress (Featured Role – Musical) | Charlaine Woodard | nominated |
+| 1978 | Choreographer | Arthur Faria | nominated |
+| 1978 | Director (Musical) | Richard Maltby, Jr. | won |
+| 1978 | Musical | Ain't Misbehavin' | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -323,7 +411,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -331,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Misbehavin' (musical)](https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

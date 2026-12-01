@@ -427,7 +427,157 @@ wikipedia:
   summary: "Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell."
   plot: "In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes \"Staying Young,\" \"That's How It Starts,\" \"Promise Me A Rose,\" and the title song."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actor-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Jackie Gleason"
+    recipient_type: "person"
+    person_id: "50797"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actor-musical-01"
+    award: "tony"
+    year: 1960
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Robert Morse"
+    recipient_type: "person"
+    person_id: "94569"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actor-musical-02"
+    award: "tony"
+    year: 1960
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Walter Pidgeon"
+    recipient_type: "person"
+    person_id: "109256"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Eileen Herlie"
+    recipient_type: "person"
+    person_id: "28760"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-choreographer-04"
+    award: "tony"
+    year: 1960
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Onna White"
+    recipient_type: "person"
+    person_id: "86080"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-conductor-and-musical-director-02"
+    award: "tony"
+    year: 1960
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Lehman Engel"
+    recipient_type: "person"
+    person_id: "65787"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-costume-designer-03"
+    award: "tony"
+    year: 1960
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Miles White"
+    recipient_type: "person"
+    person_id: "79944"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-director-musical-02"
+    award: "tony"
+    year: 1960
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Peter Glenville"
+    recipient_type: "person"
+    person_id: "89174"
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-musical-04"
+    award: "tony"
+    year: 1960
+    category: "Musical"
+    result: "nominated"
+    recipient: "Take Me Along"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: "Book by Joseph Stein and Robert Russell, lyrics and music by Bob Merrill. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-stage-technician-01"
+    award: "tony"
+    year: 1960
+    category: "Stage Technician"
+    result: "nominated"
+    recipient: "Al Alloy, chief electrician"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Take Me Along"
+    production_ids:
+      - "bway-7467"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -442,7 +592,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -456,6 +606,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Take Me Along
@@ -604,7 +757,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actor (Musical) | Jackie Gleason | won |
+| 1960 | Actor (Musical) | Robert Morse | nominated |
+| 1960 | Actor (Musical) | Walter Pidgeon | nominated |
+| 1960 | Actress (Musical) | Eileen Herlie | nominated |
+| 1960 | Choreographer | Onna White | nominated |
+| 1960 | Conductor and Musical Director | Lehman Engel | nominated |
+| 1960 | Costume Designer | Miles White | nominated |
+| 1960 | Director (Musical) | Peter Glenville | nominated |
+| 1960 | Musical | Take Me Along | nominated |
+| 1960 | Stage Technician | Al Alloy, chief electrician | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -621,7 +789,7 @@ In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -629,3 +797,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

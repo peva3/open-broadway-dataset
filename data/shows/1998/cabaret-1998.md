@@ -1849,7 +1849,157 @@ wikipedia:
   summary: "Cabaret is an American musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff. It is based on the play I Am a Camera by John Van Druten, which premiered in 1951, and which in turn was based on the 1939 novel Goodbye to Berlin by Christopher Isherwood.\nSet in 1929–1930 Berlin during the twilight of the Jazz Age as the Nazis rise to power, the musical focuses on the hedonistic nightlife at the seedy Kit Kat Klub and revolves around American writer Clifford Bradshaw's relations with English cabaret performer Sally Bowles. A subplot involves the doomed romance between German boarding house owner Fräulein Schneider and her elderly suitor Herr Schultz, a Jewish fruit vendor. Overseeing the action is the master of ceremonies at the Kit Kat Klub, and the club itself serves as a metaphor for ominous political developments in late Weimar Germany.\nThe original Broadway production opened on November 20, 1966, at the Broadhurst Theatre in New York City and became a box office hit that ran for 1,166 performances. The production won eight Tony Awards and inspired numerous subsequent productions around the world, including the 1968 West End debut, as well as the 1972 …"
   plot: "At the twilight of the Jazz Age in Berlin, the incipient Nazi Party is growing stronger. The Kit Kat Klub is a seedy cabaret – a place of decadent celebration. The club's Master of Ceremonies (Emcee), together with the cabaret girls and waiters, warms up the audience (\"Willkommen\"). Meanwhile, a young American writer named Clifford Bradshaw arrives via a railway train in Berlin. He has journeyed to the city to work on a new novel. Cliff encounters Ernst Ludwig, a German smuggler who offers him black market work and recommends a boarding house. At the boarding house, the proprietress Fräulein Schneider offers Cliff a room for one hundred reichsmarks, but he can only pay fifty. After a brief debate, she relents and allows Cliff to live there for fifty marks. Fräulein Schneider observes that she has learned to take whatever life offers (\"So What?\").\nWhen Cliff visits the Kit Kat Klub, the Emcee introduces an English chanteuse, Sally Bowles, who performs a flirtatious number (\"Don't Tell Mama\"). Afterward, she asks Cliff to recite poetry for her, and he recites Ernest Thayer's mock-heroic poem \"Casey at the Bat\". Cliff offers to escort Sally home, but she says that her boyfriend Max, the club's owner, is too jealous. Sally performs her final number at the Kit Kat Klub aided by a female ensemble of jazz babies (\"Mein Herr\"). The cabaret ensemble performs a song and dance, calling each other on inter-table phones and inviting each other for dances and drinks (\"The Telephone Song\").\nThe next day at the boarding house, Cliff has just finished giving an English lesson to Ernst when Sally arrives. Max has fired her and thrown her out, and now she has no place to live. Sally asks Cliff if she can live in his room. At first he resists, but she persuades him to take her in (\"Perfectly Marvelous\"). The Emcee and two female companions sing a song (\"Two Ladies\") that comments on Cliff and Sally's new living arrangement. Herr Schultz, an elderly Jewish fruit-shop owner who lives in the boarding house, gives a pineapple to Fräulein Schneider as a romantic gesture (\"It Couldn't Please Me More\"). In the Kit Kat Klub, a young waiter starts to sing a song – a patriotic anthem to the Fatherland that slowly descends into a darker, Nazi-inspired marching song (\"Tomorrow Belongs to Me\"). He initially sings a cappella, before the customers and the band join in.\nMonths later, Cliff and Sally are still living together and have grown intimate. Cliff knows that he is in a \"dream\", but he enjoys living with Sally too much to come to his senses (\"Why Should I Wake Up?\"). Sally reveals that she is pregnant, but she does not know who the father is and decides to have an abortion. Cliff reminds her that it could be his child and tries to persuade her to have the baby (\"Maybe This Time\"). Ernst enters and offers Cliff a chance to earn easy money – picking up a suitcase in Paris and delivering it to a client in Berlin. The Emcee comments on this with the song \"Sitting Pretty\" (or, in later versions, \"Money\").\nMeanwhile, Fräulein Schneider has caught one of her boarders, the prostitute Fräulein Kost, bringing sailors into her room. Fräulein Schneider forbids her from doing so again, but Kost threatens to leave. Kost reveals that she has seen Fräulein Schneider with Herr Schultz in her room. Herr Schultz saves Fräulein Schneider's reputation by telling Fräulein Kost that he and Fräulein Schneider are to be married in three weeks. After Fräulein Kost departs, Fräulein Schneider thanks Herr Schultz for lying to Fräulein Kost. Herr Schultz says that he still wishes to marry Fräulein Schneider (\"Married\").\nAt Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and delivers the suitcase of contraband to Ernst. Sally and Cliff gift the couple a crystal fruit bowl. A tipsy Schultz sings \"Meeskite\" (meeskite, he explains, is Yiddish for ugly or funny-looking), a song with a moral (\"Anyone responsible for loveliness, large or small / Is not a meeskite at …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-actor-musical-00"
+    award: "tony"
+    year: 1998
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Alan Cumming"
+    recipient_type: "person"
+    person_id: "1794"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actress-musical-00"
+    award: "tony"
+    year: 1998
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1998
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Ron Rifkin"
+    recipient_type: "person"
+    person_id: "95681"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1998
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Mary Louise Wilson"
+    recipient_type: "person"
+    person_id: "76021"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-choreographer-03"
+    award: "tony"
+    year: 1998
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-costume-designer-01"
+    award: "tony"
+    year: 1998
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-director-musical-03"
+    award: "tony"
+    year: 1998
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Sam Mendes with Rob Marshall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-lighting-designer-02"
+    award: "tony"
+    year: 1998
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Peggy Eisenhauer and Mike Baldassari"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-orchestrations-02"
+    award: "tony"
+    year: 1998
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Michael Gibson"
+    recipient_type: "person"
+    person_id: "78695"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-revival-musical-00"
+    award: "tony"
+    year: 1998
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: "Produced by Roundabout Theatre Company, Todd Haimes, Ellen Richard"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1862,7 +2012,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1879,6 +2029,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cabaret
@@ -2040,7 +2193,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actor (Musical) | Alan Cumming | won |
+| 1998 | Actress (Musical) | Natasha Richardson | won |
+| 1998 | Actor (Featured Role – Musical) | Ron Rifkin | won |
+| 1998 | Actress (Featured Role – Musical) | Mary Louise Wilson | nominated |
+| 1998 | Choreographer | Rob Marshall | nominated |
+| 1998 | Costume Designer | William Ivey Long | nominated |
+| 1998 | Director (Musical) | Sam Mendes with Rob Marshall | nominated |
+| 1998 | Lighting Designer | Peggy Eisenhauer and Mike Baldassari | nominated |
+| 1998 | Orchestrations | Michael Gibson | nominated |
+| 1998 | Revival (Musical) | Cabaret | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2061,7 +2229,7 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2070,3 +2238,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -483,7 +483,52 @@ wikipedia:
   summary: "My Favorite Year is a musical with a book by Joseph Dougherty, music by Stephen Flaherty, and lyrics by Lynn Ahrens. It is based on the 1982 film of the same name."
   plot: "In the 1950s, Benjy Stone (a Mel Brooks-type) is a sketch writer for a live television variety show starring King Kaiser (a Sid Caesar-type). Signed for a guest appearance is Alan Swann (an Errol Flynn-type), a one-time movie idol whose career was disrupted by his addiction to alcohol and loose women. The task of keeping him sober and celibate until airtime falls to Benjy, who soon finds himself involved in a sequence of shenanigans. Various characters, including Benjy's pushy mother Belle Steinberg Carroca and Alan Swann's estranged daughter Tess, complicate Benjy's task. The other writers, Sy, Alice and Herb, add to the chaos."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-musical-01"
+    award: "tony"
+    year: 1993
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Tim Curry"
+    recipient_type: "person"
+    person_id: "104936"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lainie Kazan"
+    recipient_type: "person"
+    person_id: "64515"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -496,7 +541,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -513,6 +558,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # My Favorite Year
@@ -685,7 +733,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Musical) | Tim Curry | nominated |
+| 1993 | Actress (Featured Role – Musical) | Andrea Martin | won |
+| 1993 | Actress (Featured Role – Musical) | Lainie Kazan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -701,7 +757,7 @@ In the 1950s, Benjy Stone (a Mel Brooks-type) is a sketch writer for a live tele
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -710,3 +766,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Favorite Year (musical)](https://en.wikipedia.org/wiki/My_Favorite_Year_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -677,7 +677,52 @@ wikipedia:
   summary: "The Tale of the Allergist's Wife is a play by Charles Busch.\nIn his first play written for a mainstream audience, Busch explores the Upper West Side milieu of aspiring intellectual and middle-aged upper class matron Marjorie Taub, who lives comfortably with her doctor husband Ira in an expensively furnished condo near Zabar's and spends her days and evenings pursuing culture at various museums and the theatre. Her ongoing effort to improve her mind and soul has brought Marjorie to the conclusion she never will be more than mediocre, a feeling enhanced by her elderly mother's constant complaints about her shortcomings and her husband's altruistic dedication to serving the needs of the homeless. Following an emotional outburst in a Disney Store resulting in considerable breakage, Marjorie retires to the safety of her home to wallow in a mid-life crisis. Unexpectedly invading her depression is flamboyant childhood friend Lee who, much like The Man Who Came to Dinner, becomes entrenched in the Taub household as a seemingly permanent guest, not only drawing Marjorie out of her dark mood, but affecting her marriage as well.\nThe original Manhattan Theatre Club production opened on …"
   plot: null
   awards_text: "Outer Critics Circle Award for Outstanding Off-Broadway Play (nominee)\nOuter Critics Circle John Gassner Award for Outstanding Playwrighting (Charles Busch, winner)\nTony Award for Best Play (nominee)\nTony Award for Best Performance by a Leading Actress in a Play (Linda Lavin, nominee)\nTony Award for Best Performance by a Featured Actress in a Play (Michele Lee, nominee)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actress in a Play (Lavin, nominee)"
-awards: []
+awards:
+  - id: "tony-2001-actress-play-02"
+    award: "tony"
+    year: 2001
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Tale of the Allergist's Wife"
+    production_ids:
+      - "bway-311576"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-play-04"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Michele Lee"
+    recipient_type: "person"
+    person_id: "79383"
+    productions:
+      - "The Tale of the Allergist's Wife"
+    production_ids:
+      - "bway-311576"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-play-03"
+    award: "tony"
+    year: 2001
+    category: "Play"
+    result: "nominated"
+    recipient: "The Tale of the Allergist's Wife"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Tale of the Allergist's Wife"
+    production_ids:
+      - "bway-311576"
+    note: "by Charles Busch. Producer: Manhattan Theatre Club, Lynne Meadow, Barry Grove,Carole Shorenstein Hays, Daryl Roth, Stuart Thompson, Douglas S. Cramer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -691,7 +736,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -708,6 +753,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Tale Of The Allergist's Wife
@@ -831,7 +879,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actress (Play) | Linda Lavin | nominated |
+| 2001 | Actress (Featured Role – Play) | Michele Lee | nominated |
+| 2001 | Play | The Tale of the Allergist's Wife | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -848,7 +904,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -857,3 +913,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tale of the Allergist's Wife](https://en.wikipedia.org/wiki/The_Tale_of_the_Allergist%27s_Wife) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

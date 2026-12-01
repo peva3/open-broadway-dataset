@@ -163,7 +163,52 @@ wikipedia:
   summary: "Redwood Curtain is an American drama television film that premiered on ABC on April 23, 1995, as part of the Hallmark Hall of Fame anthology series. The film is directed by John Korty from a teleplay by Ed Namzug, based on the play of the same name by Lanford Wilson. It stars Jeff Daniels, Lea Salonga, Debra Monk, Catherine Hicks, and John Lithgow, with Daniels and Monk reprising their roles from the original 1993 Broadway production. The film earned a Primetime Emmy Award nomination for its sound mixing. The film was shot in Santa Cruz, California."
   plot: "In her search for her biological father, an Amerasian piano prodigy comes to California's redwood forests to an area populated by Vietnam veterans unable to reintegrate into society."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actress-featured-role-play-00"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Redwood Curtain"
+    production_ids:
+      - "bway-324005"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-lighting-designer-03"
+    award: "tony"
+    year: 1993
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Dennis Parichy"
+    recipient_type: "person"
+    person_id: "23065"
+    productions:
+      - "Redwood Curtain"
+    production_ids:
+      - "bway-324005"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-scenic-designer-01"
+    award: "tony"
+    year: 1993
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Redwood Curtain"
+    production_ids:
+      - "bway-324005"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -176,7 +221,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -193,6 +238,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Redwood Curtain
@@ -306,7 +354,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actress (Featured Role – Play) | Debra Monk | won |
+| 1993 | Lighting Designer | Dennis Parichy | nominated |
+| 1993 | Scenic Designer | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -322,7 +378,7 @@ In her search for her biological father, an Amerasian piano prodigy comes to Cal
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -331,3 +387,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Redwood Curtain](https://en.wikipedia.org/wiki/Redwood_Curtain) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

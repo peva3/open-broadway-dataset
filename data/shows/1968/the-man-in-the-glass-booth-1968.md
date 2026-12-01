@@ -218,7 +218,52 @@ wikipedia:
   summary: "The Man in the Glass Booth is a 1975 American drama film directed by Arthur Hiller and starring Maximilian Schell, Lois Nettleton and Lawrence Pressman. The screenplay was adapted from Robert Shaw's 1967 novel and 1968 stage play, both of the same name. The film was produced and released as part of the American Film Theatre, which adapted theatrical works for a subscription cinema series.\nThe plot was inspired by the kidnapping and trial of the German Nazi SS-Obersturmbannführer Adolf Eichmann, who was one of the major organizers of the Holocaust. It centers on Arthur Goldman (Schell), a wealthy Jewish American businessman who is accused of being a fugitive Nazi war criminal, and taken to Jerusalem to face trial for genocide.\nThe film was released on January 27, 1975. Schell was nominated for an Academy Award and a Golden Globe Award for Best Actor for his performance. Edward Anhalt's screenplay was nominated for a Writers Guild of America Award for Best Adapted Screenplay."
   plot: "Arthur Goldman is Jewish and a Nazi death camp survivor. Now a rich industrialist, he lives in luxury in a Manhattan high-rise. He banters with his assistant Charlie, often shocking him with his outrageousness and irreverence about aspects of Jewish life. One day, Israeli Mossad agents kidnap Goldman and take him to Israel for trial on charges of being a Nazi war criminal. Goldman's trial forces his accusers to face not only his presumed guilt, but theirs as well.\nAt the end, it appears that Goldman is neither a Nazi nor a war criminal after all; he falsified the dental records which the Israelis used to identify him to bring about the trial. When the deception is revealed by the Israeli prosecutor, Goldman is left standing in the trial court's bulletproof glass box, a broken man. The stress shatters his mental health and he becomes catatonic. He then relives in his mind a Nazi firing squad execution and dies as those in the courtroom whisper the Jewish prayer, \"Sh'ma Yis'ra'eil Adonai Eloheinu Adonai echad\" (\"Hear, O Israel: The LORD is our God, the LORD is one\"). He is posed inside the glass box unmistakably as Christ was on the cross."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actor-play-03"
+    award: "tony"
+    year: 1969
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Donald Pleasence"
+    recipient_type: "person"
+    person_id: "24352"
+    productions:
+      - "The Man in the Glass Booth"
+    production_ids:
+      - "bway-321628"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-director-play-02"
+    award: "tony"
+    year: 1969
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Harold Pinter"
+    recipient_type: "person"
+    person_id: "43398"
+    productions:
+      - "The Man in the Glass Booth"
+    production_ids:
+      - "bway-321628"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-play-03"
+    award: "tony"
+    year: 1969
+    category: "Play"
+    result: "nominated"
+    recipient: "The Man in the Glass Booth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Man in the Glass Booth"
+    production_ids:
+      - "bway-321628"
+    note: "by Robert Shaw. Produced by Glasshouse Productions and Peter Bridge, Ivor David Balding Associates Ltd., and Edward M. Meyers with Leslie Ogden"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -233,7 +278,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -247,6 +292,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Man in the Glass Booth
@@ -354,7 +402,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actor (Play) | Donald Pleasence | nominated |
+| 1969 | Director (Play) | Harold Pinter | nominated |
+| 1969 | Play | The Man in the Glass Booth | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -372,7 +428,7 @@ At the end, it appears that Goldman is neither a Nazi nor a war criminal after a
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -380,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man in the Glass Booth](https://en.wikipedia.org/wiki/The_Man_in_the_Glass_Booth) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

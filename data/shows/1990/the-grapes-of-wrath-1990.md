@@ -347,7 +347,127 @@ wikipedia:
   summary: "The Grapes of Wrath is a 1988 play adapted by Frank Galati from the classic 1939 John Steinbeck novel of the same name, with incidental music by Michael Smith. The play debuted at the Steppenwolf Theatre in Chicago, followed by a May 1989 production at the La Jolla Playhouse in San Diego and a June 1989 production at the Royal National Theatre in London. After eleven previews, the Broadway production, directed by Galati, opened on March 22, 1990 at the Cort Theatre, where it ran for 188 performances. The cast included Gary Sinise, Kathryn Erbe, Terry Kinney, Jeff Perry, Lois Smith, Sally Murphy, Francis Guinan, and Stephen Bogardus. The play was adapted for television in 1990 for the PBS series American Playhouse.\nA new production opened on 25 July 2024 at the Lyttleton Theatre, part of the National Theatre.  The cast included Harry Treadaway, Cherry Jones, Greg Hicks, Natey Jones and Maimuna Memon."
   plot: null
   awards_text: "Awards\n\n1990 Tony Award for Best Play\n2005 2nd in the Nation for High School Productions"
-awards: []
+awards:
+  - id: "tony-1990-actor-featured-role-play-02"
+    award: "tony"
+    year: 1990
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Terry Kinney"
+    recipient_type: "person"
+    person_id: "103560"
+    productions:
+      - "The Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actor-featured-role-play-03"
+    award: "tony"
+    year: 1990
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Gary Sinise"
+    recipient_type: "person"
+    person_id: "37768"
+    productions:
+      - "The Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-featured-role-play-03"
+    award: "tony"
+    year: 1990
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lois Smith"
+    recipient_type: "person"
+    person_id: "68381"
+    productions:
+      - "The Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-costume-designer-03"
+    award: "tony"
+    year: 1990
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Erin Quigley"
+    recipient_type: "person"
+    person_id: "31388"
+    productions:
+      - "The Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-play-00"
+    award: "tony"
+    year: 1990
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Frank Galati"
+    recipient_type: "person"
+    person_id: "35473"
+    productions:
+      - "Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-lighting-designer-03"
+    award: "tony"
+    year: 1990
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Kevin Rigdon"
+    recipient_type: "person"
+    person_id: "63705"
+    productions:
+      - "The Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-play-00"
+    award: "tony"
+    year: 1990
+    category: "Play"
+    result: "won"
+    recipient: "The Grapes of Wrath"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: "by Frank Galati. Produced by The Shubert Organization, Steppenwolf Theater Co., Suntory International Corp, and Jujamcyn Theaters"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-scenic-designer-02"
+    award: "tony"
+    year: 1990
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Kevin Rigdon"
+    recipient_type: "person"
+    person_id: "63705"
+    productions:
+      - "Grapes of Wrath"
+    production_ids:
+      - "bway-323955"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -362,7 +482,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -376,6 +496,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Grapes of Wrath
@@ -509,7 +632,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actor (Featured Role – Play) | Terry Kinney | nominated |
+| 1990 | Actor (Featured Role – Play) | Gary Sinise | nominated |
+| 1990 | Actress (Featured Role – Play) | Lois Smith | nominated |
+| 1990 | Costume Designer | Erin Quigley | nominated |
+| 1990 | Director (Play) | Frank Galati | won |
+| 1990 | Lighting Designer | Kevin Rigdon | nominated |
+| 1990 | Play | The Grapes of Wrath | won |
+| 1990 | Scenic Designer | Kevin Rigdon | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -526,7 +662,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -534,3 +670,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grapes of Wrath (play)](https://en.wikipedia.org/wiki/The_Grapes_of_Wrath_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

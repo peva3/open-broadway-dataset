@@ -460,7 +460,22 @@ wikipedia:
   summary: "My Fair Lady is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe. The story, based on George Bernard Shaw's 1913 play Pygmalion and on the 1938 film adaptation of the play, concerns Eliza Doolittle, a Cockney flower girl who takes speech lessons from professor Henry Higgins, a phonetician, so that she may pass as a lady. Despite his cynical nature and difficulty understanding women, Higgins grows attached to her.\nThe musical's 1956 Broadway production was a notable critical and popular success, winning six Tony Awards, including Best Musical. It set a record for the longest run of any musical on Broadway up to that time and was followed by a hit London production. Rex Harrison and Julie Andrews starred in both productions. Many revivals have followed, and the 1964 film version won the Academy Award for Best Picture."
   plot: "In Edwardian London, Eliza Doolittle is a flower girl with a thick Cockney accent. The noted phonetician Professor Henry Higgins encounters Eliza at Covent Garden and laments the vulgarity of her dialect (\"Why Can't the English?\"). Higgins also meets Colonel Pickering, another linguist, and invites him to stay as his houseguest. Eliza and her friends wonder what it would be like to live a comfortable life (\"Wouldn't It Be Loverly?\").\nEliza's dustman father, Alfred P. Doolittle, stops by the next morning searching for money for a drink (\"With a Little Bit of Luck\"). Soon after, Eliza comes to Higgins's house, seeking elocution lessons so that she can get a job as an assistant in a florist's shop. Higgins wagers Pickering that, within six months, by teaching Eliza to speak properly, he will enable her to pass for a proper lady.\nEliza becomes part of Higgins's household. Though Higgins sees himself as a kindhearted man who merely cannot get along with women (\"I'm an Ordinary Man\"), to others he appears self-absorbed and misogynistic. Eliza endures Higgins's tyrannical speech tutoring. Frustrated, she dreams of different ways to kill him (\"Just You Wait\"). Higgins's servants lament the stressful atmosphere (\"The Servants' Chorus\").\nJust as Higgins is about to give up on her, Eliza suddenly recites one of her diction exercises in perfect upper-class style (\"The Rain in Spain\"). Though Mrs Pearce, the housekeeper, insists that Eliza go to bed, she declares she is too excited to sleep (\"I Could Have Danced All Night\").\nFor her first public tryout, Higgins takes Eliza to his mother's box at Ascot Racecourse (\"Ascot Gavotte\"). Though Eliza shocks everyone when she forgets herself while watching a race and reverts to foul language, she does capture the heart of Freddy Eynsford-Hill. Freddy calls on Eliza that evening, and he declares that he will wait for her in the street outside Higgins' house (\"On the Street Where You Live\").\nEliza's final test requires her to pass as a lady at the Embassy Ball. After more weeks of preparation, she is ready. (\"Eliza's Entrance\"). All the ladies and gentlemen at the ball admire her, and the Queen of Transylvania invites her to dance with the prince (\"Embassy Waltz\"). A Hungarian phonetician, Zoltan Karpathy, attempts to discover Eliza's origins. Higgins allows Karpathy to dance with Eliza.\n\nThe ball is a success; Karpathy has declared Eliza to be a Hungarian princess. Pickering and Higgins revel in their triumph (\"You Did It\"), failing to pay attention to Eliza. Eliza is insulted at receiving no credit for her success, packing up and leaving the Higgins house. As she leaves she finds Freddy, who begins to tell her how much he loves her, but she tells him that she has heard enough words; if he really loves her, he should show it (\"Show Me\").\nEliza and Freddy return to Covent Garden but she finds she no longer feels at home there. Her father is there as well, and he tells her that he has received a surprise bequest from an American millionaire, which has raised him to middle-class respectability, and now must marry his lover. Doolittle and his friends have one last spree before the wedding (\"Get Me to the Church on Time\").\nHiggins awakens the next morning. He finds himself out of sorts without Eliza. He wonders why she left after the triumph at the ball and concludes that men (especially himself) are far superior to women (\"A Hymn to Him\"). Col. Pickering is concerned about Eliza's well-being, calling the police as well as contacting an old chum he believes will help them track her down.\nHiggins despondently visits his mother's house, where he finds Eliza. Eliza declares she no longer needs Higgins (\"Without You\"). As Higgins walks home, he realizes he's grown attached to Eliza (\"I've Grown Accustomed to Her Face\"). At home, he sentimentally reviews the recording he made the day Eliza first came to him for lessons, hearing his own harsh words. Eliza suddenly appears in his home. In suppressed joy at …"
   awards_text: "Sources: BroadwayWorld TheatreWorldAwards DramaCritics.org\n\nSources: BroadwayWorld Drama Desk\n\nSource: Olivier Awards\n\nSource: BroadwayWorld\n\nSource: Drama Desk\n\nSource: Olivier Awards"
-awards: []
+awards:
+  - id: "tony-1982-revival-03"
+    award: "tony"
+    year: 1982
+    category: "Revival"
+    result: "nominated"
+    recipient: "My Fair Lady"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6144"
+    note: "Produced by Mike Merrick and Don Gregory"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -475,7 +490,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -489,6 +504,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # My Fair Lady
@@ -645,7 +663,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Revival | My Fair Lady | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -672,7 +696,7 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -680,3 +704,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

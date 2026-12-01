@@ -352,7 +352,82 @@ wikipedia:
   summary: "Over Here! is a musical with a score by Richard M. Sherman and Robert B. Sherman and book by Will Holt. The original Broadway production was directed by Tom Moore and choreographed by Patricia Birch, with scenic design by Douglas W. Schmidt and costumes by Carrie F. Robbins.\nOver Here! was a follow-up to the Sherman brothers' World War II musical Victory Canteen, an off-Broadway production that featured 1940s icon Patty Andrews. The setting is a cross-country train trip in the United States during World War II (hence the name of the play, in contrast to the popular patriotic war anthem entitled Over There). The show begins as a nostalgic look at 1940s America (where fashion, music, big bands and swing dance dominates) but,  quickly evolves into a social commentary about the fear of dying in battle, prejudice, and discrimination."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1974
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Janie Sell"
+    recipient_type: "person"
+    person_id: "53017"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-choreographer-01"
+    award: "tony"
+    year: 1974
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-costume-designer-04"
+    award: "tony"
+    year: 1974
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Carrie F. Robbins"
+    recipient_type: "person"
+    person_id: "15102"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-director-musical-03"
+    award: "tony"
+    year: 1974
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Tom Moore"
+    recipient_type: "person"
+    person_id: "105521"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-musical-01"
+    award: "tony"
+    year: 1974
+    category: "Musical"
+    result: "nominated"
+    recipient: "Over Here!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: "Produced by Kenneth Waissman and Maxine Fox"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -367,7 +442,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -381,6 +456,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Over Here!
@@ -527,7 +605,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actress (Featured Role – Musical) | Janie Sell | won |
+| 1974 | Choreographer | Patricia Birch | nominated |
+| 1974 | Costume Designer | Carrie F. Robbins | nominated |
+| 1974 | Director (Musical) | Tom Moore | nominated |
+| 1974 | Musical | Over Here! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -544,7 +632,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -552,3 +640,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Over Here!](https://en.wikipedia.org/wiki/Over_Here%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

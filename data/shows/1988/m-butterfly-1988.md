@@ -720,7 +720,112 @@ wikipedia:
   summary: "M. Butterfly is a play by David Henry Hwang. The story is inspired by the opera Madama Butterfly and on the real-life relationship between French diplomat Bernard Boursicot and Shi Pei Pu, a Beijing opera singer. The play premiered on Broadway in 1988 and won the 1988 Tony Award for Best Play. In addition, it was a Pulitzer Prize for Drama finalist in 1989."
   plot: "The first act introduces the main character, René Gallimard, a civil servant attached to the French embassy in China. In a prison, Gallimard is serving a sentence for treason. Through a series of flashbacks and imagined conversations, Gallimard tells an audience his story about a woman that he loved and lost. He falls in love with a beautiful Chinese opera singer, Song Liling. Gallimard is unaware that all female roles in traditional Beijing opera were actually played by men, as women were banned from the stage. The first act ends with Gallimard returning to France in shame and living alone after he asks his wife, Helga, for a divorce, admitting to her that he's had a mistress.\nIt is revealed in act 2 that Song had been acting as a spy for the Chinese government, and she is actually a man who has disguised himself as a woman to seduce Gallimard and extract information from him. They stay together for 20 years until the truth is revealed, and Gallimard is convicted of treason and imprisoned. Unable to face the fact that his \"perfect woman\" is a man, he retreats deep within himself and his memories. The action of the play is depicted as his disordered, distorted recollection of the events surrounding their affair.\nIn act three, Song reveals himself to the audience as a man, without makeup and dressed in men's clothing. Gallimard claims he only loved the idea of Butterfly, never Song himself. Gallimard throws Song and his clothing off the stage, but holds onto Butterfly's kimono. In scene three, the setting returns to Gallimard's prison cell, as he puts on makeup and Butterfly's wig and kimono. Then he stabs himself, committing suicide just as Butterfly does in the opera."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-play-02"
+    award: "tony"
+    year: 1988
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actor-featured-role-play-00"
+    award: "tony"
+    year: 1988
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "B.D. Wong"
+    recipient_type: "person"
+    person_id: "7990"
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-costume-designer-02"
+    award: "tony"
+    year: 1988
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Eiko Ishioka"
+    recipient_type: "person"
+    person_id: "28713"
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-play-00"
+    award: "tony"
+    year: 1988
+    category: "Director (Play)"
+    result: "won"
+    recipient: "John Dexter"
+    recipient_type: "person"
+    person_id: "57270"
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-lighting-designer-03"
+    award: "tony"
+    year: 1988
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Andy Phillips"
+    recipient_type: "person"
+    person_id: "4894"
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-play-00"
+    award: "tony"
+    year: 1988
+    category: "Play"
+    result: "won"
+    recipient: "M. Butterfly"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: "by David Henry Hwang. Produced by Stuart Ostrow and David Geffen"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-scenic-designer-01"
+    award: "tony"
+    year: 1988
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Eiko Ishioka"
+    recipient_type: "person"
+    person_id: "28713"
+    productions:
+      - "M. Butterfly"
+    production_ids:
+      - "bway-323943"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -732,7 +837,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -749,6 +854,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # M. Butterfly
@@ -885,7 +993,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Play) | John Lithgow | nominated |
+| 1988 | Actor (Featured Role – Play) | B.D. Wong | won |
+| 1988 | Costume Designer | Eiko Ishioka | nominated |
+| 1988 | Director (Play) | John Dexter | won |
+| 1988 | Lighting Designer | Andy Phillips | nominated |
+| 1988 | Play | M. Butterfly | won |
+| 1988 | Scenic Designer | Eiko Ishioka | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -902,7 +1022,7 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -911,3 +1031,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [M. Butterfly](https://en.wikipedia.org/wiki/M._Butterfly) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

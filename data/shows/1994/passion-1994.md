@@ -482,7 +482,157 @@ wikipedia:
   summary: "Passion is a one-act musical, with music and lyrics by Stephen Sondheim and a book by James Lapine. The story is adapted from Ettore Scola's 1981 film Passione d'Amore, and its source material, Iginio Ugo Tarchetti's 1869 novel Fosca. Central themes include love, sex, obsession, illness, passion, and the nature of beauty and power. Passion is notable as one of the few projects that Sondheim himself conceived, along with Sweeney Todd and Road Show.\nSet in Risorgimento-era Italy, the plot concerns a young soldier and the changes in him brought about by the obsessive love of Fosca, his Colonel's homely, ailing cousin."
   plot: "The musical is usually presented in one act. An intermission was added only for the London production."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-actor-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Jere Shea"
+    recipient_type: "person"
+    person_id: "54697"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actress-musical-00"
+    award: "tony"
+    year: 1994
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Tom Aldredge"
+    recipient_type: "person"
+    person_id: "105275"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Marin Mazzie"
+    recipient_type: "person"
+    person_id: "73897"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-book-musical-00"
+    award: "tony"
+    year: 1994
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Passion"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: "by James Lapine"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-costume-designer-02"
+    award: "tony"
+    year: 1994
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-director-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-lighting-designer-01"
+    award: "tony"
+    year: 1994
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-musical-00"
+    award: "tony"
+    year: 1994
+    category: "Musical"
+    result: "won"
+    recipient: "Passion"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: "Produced by The Shubert Organization, Capital Cities/ABC, Roger Berlind, Scott Rudin, Lincoln Center Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-original-musical-score-00"
+    award: "tony"
+    year: 1994
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Passion"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -494,7 +644,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -511,6 +661,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Passion
@@ -657,7 +810,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actor (Musical) | Jere Shea | nominated |
+| 1994 | Actress (Musical) | Donna Murphy | won |
+| 1994 | Actor (Featured Role – Musical) | Tom Aldredge | nominated |
+| 1994 | Actress (Featured Role – Musical) | Marin Mazzie | nominated |
+| 1994 | Book (Musical) | Passion | won |
+| 1994 | Costume Designer | Jane Greenwood | nominated |
+| 1994 | Director (Musical) | James Lapine | nominated |
+| 1994 | Lighting Designer | Beverly Emmons | nominated |
+| 1994 | Musical | Passion | won |
+| 1994 | Original Musical Score | Passion | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -672,7 +840,7 @@ The musical is usually presented in one act. An intermission was added only for 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -681,3 +849,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passion (musical)](https://en.wikipedia.org/wiki/Passion_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

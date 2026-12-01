@@ -797,7 +797,157 @@ wikipedia:
   summary: "Something Rotten! is a musical comedy with a book by John O'Farrell and Karey Kirkpatrick and music and lyrics by Karey and Wayne Kirkpatrick. Set in 1595, the story follows the Bottom brothers, Nick and Nigel, who struggle to find success in the theatrical world as they compete with the wild popularity of their contemporary William Shakespeare.\nSomething Rotten! opened on Broadway at the St. James Theatre on April 22, 2015, where it played for 708 performances. It was nominated for ten Tony Awards, including Best Musical, and won one for Best Featured Actor in a Musical (Christian Borle). Tours and international productions have followed."
   plot: "The Minstrel welcomes everyone (\"Welcome to the Renaissance\"). Nick Bottom runs a theatre troupe with his brother Nigel. They are rehearsing their upcoming play, Richard II, when Lord Clapham, a patron of the troupe, announces that Shakespeare is doing Richard II. The news outrages Nick, as Shakespeare has already done Richard III, and the thought of going backwards seems absurd to him. Lord Clapham tells the brothers he is stopping their funds unless they have another play by the next morning, sending Nick into a rant: \"God, I Hate Shakespeare\".\nOn the way home, Nick encounters Shylock the Jew who wants to help fund the troupe, but Nick rejects this as it is illegal to employ a Jew. Nick and his wife Bea are saving for a better life, and when Nick tries to open the Money Box, Bea pulls it away, instead offering to help them by working, but Nick is adamant (\"Right Hand Man\"). Despite Nick's arguments, Bea goes out to do jobs that Nick claims are for men. Nick reveals that he hates Shakespeare because he is jealous of Shakespeare's success (\"God, I Hate Shakespeare\" (reprise)). He seeks a way to top Shakespeare and steals from the Money Box to see a soothsayer named Thomas Nostradamus (the nephew of Nostradamus). Nick asks him what the next big thing in theatre will be, and Nostradamus says that it will be \"a musical\", where the speaking stops, and the story is told through songs. Nick finds this ridiculous but quickly warms up to the idea (\"A Musical\").\nNigel has just met Portia, the daughter of Brother Jeremiah, and they immediately fall in love. Nick tells him that he shouldn't pursue her because she is a Puritan. Nick soon tells Nigel about the musical idea but does not tell him about seeing Nostradamus. Nigel wants to musicalize \"The Brothers from Cornwall\", the story of how they came to England, but Nick says it has to be bigger and decides to adapt the Black Death. The troupe performs a song for Lord Clapham (\"The Black Death\"). Lord Clapham is disgusted and deserts the troupe, and Brother Jeremiah threatens to have Nick executed if he continues with his work.\nNigel tries to write a new play. Portia sneaks out to see him; they discover that they both love poetry (\"I Love the Way\"). Nigel tells Portia he sent one of his sonnets to Shakespeare for feedback. A messenger arrives with an invitation for Nigel to attend Shakespeare in the Park and an after-party. Nigel takes Portia as his \"plus one\", and they watch Shakespeare perform (\"Will Power\"). \nBea tells Nick she's pregnant, and he is ecstatic, yet also worried. Shylock also has an invitation to the after-party and tells Nick that Nigel is attending it. Furious at Nigel, Nick goes to the party to tell him off. There, Portia gets drunk, and Shakespeare asks to read Nigel's journal of poems and writings. Nick chastises Shakespeare for trying to steal Nigel's ideas and reprimands Nigel for his naiveté. Brother Jeremiah arrives to find a drunk Portia and once again admonishes Nigel. Desperate and out of options, Nick agrees to let Shylock invest in his play.\nNick goes back to Nostradamus with the remaining money from the Money Box to ask what Shakespeare's new hit is going to be. Nostradamus sees Hamlet but misinterprets it as \"Omelette\" and sees the protagonist eating a danish pastry rather than being a Danish prince. Nick dreams of a future in which crowds cheer for him and Shakespeare bows down to him (\"Bottom's Gonna Be on Top\").\n\nThe Minstrel notes the stresses that the Bottom brothers and Shakespeare face (\"Welcome to the Renaissance\" (reprise)). Shakespeare laments trying to write hits while managing his fame. A spy tells him that the brothers are trying to steal his upcoming hit. Shakespeare decides to disguise himself as \"Toby Belch\" and audition for the brothers' troupe to steal the play (\"Hard to Be the Bard\").\nThe troupe is rehearsing Omelette: The Musical (\"It's Eggs!\"). Shylock is their new investor, but they cannot find a title that would make his role legal. …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-actor-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brad Oscar"
+    recipient_type: "person"
+    person_id: "12580"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-book-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Karey Kirkpatrick, John O'Farrell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-choreographer-04"
+    award: "tony"
+    year: 2015
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-costume-design-musical-01"
+    award: "tony"
+    year: 2015
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-musical-01"
+    award: "tony"
+    year: 2015
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Musical"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: "Producers: Kevin McCollum, Broadway Global Ventures, CMC, Mastro/Goodman, Jerry & Ronald Frankel, Morris Berchard, Kyodo Tokyo Inc., Wendy Federman, Barbara Freitag, LAMS Productions, Winkler/DeSimone, Timothy Laczynski, Dan Markley, Harris/Karmazin, Jam Theatricals, Robert Greenblatt, Jujamcyn Theaters"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-orchestrations-02"
+    award: "tony"
+    year: 2015
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-original-musical-score-02"
+    award: "tony"
+    year: 2015
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: "Music & Lyrics: Wayne Kirkpatrick and Karey Kirkpatrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -810,7 +960,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -827,6 +977,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Something Rotten!
@@ -971,7 +1124,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Musical) | Brian d'Arcy James | nominated |
+| 2015 | Actor (Featured Role – Musical) | Christian Borle | won |
+| 2015 | Actor (Featured Role – Musical) | Brad Oscar | nominated |
+| 2015 | Book (Musical) | Karey Kirkpatrick, John O'Farrell | nominated |
+| 2015 | Choreographer | Casey Nicholaw | nominated |
+| 2015 | Costume Design (Musical) | Gregg Barnes | nominated |
+| 2015 | Director (Musical) | Casey Nicholaw | nominated |
+| 2015 | Musical | Something Rotten! | nominated |
+| 2015 | Orchestrations | Larry Hochman | nominated |
+| 2015 | Original Musical Score | Something Rotten! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -995,7 +1163,7 @@ The troupe is rehearsing Omelette: The Musical ("It's Eggs!"). Shylock is their 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1004,3 +1172,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something Rotten!](https://en.wikipedia.org/wiki/Something_Rotten%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

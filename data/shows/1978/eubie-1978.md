@@ -287,7 +287,52 @@ wikipedia:
   summary: "Eubie! is a revue featuring the jazz and ragtime music of composer Eubie Blake, with lyrics by Noble Sissle, Andy Razaf, Johnny Brandon, F. E. Miller, and Jim Europe. The revue features no book, simply showcasing 23 of Eubie Blake's popular songs. The show was conceived by Julianne Boyd and opened in 1978, receiving positive reviews from Time, Newsweek, Variety, Backstage, and The Today Show."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1979
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-choreographer-01"
+    award: "tony"
+    year: 1979
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Henry LeTang and Billy Wilson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-original-musical-score-02"
+    award: "tony"
+    year: 1979
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Eubie!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: "Music by Eubie Blake, lyrics by Noble Sissle, Andy Razaf, F. E. Miller, Johnny Brandon, and Jim Europe"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -302,7 +347,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -316,6 +361,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Eubie!
@@ -442,7 +490,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Featured Role – Musical) | Gregory Hines | nominated |
+| 1979 | Choreographer | Henry LeTang and Billy Wilson | nominated |
+| 1979 | Original Musical Score | Eubie! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -459,7 +515,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -467,3 +523,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eubie!](https://en.wikipedia.org/wiki/Eubie%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

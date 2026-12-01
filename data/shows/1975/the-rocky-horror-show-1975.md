@@ -189,7 +189,22 @@ wikipedia:
   summary: "The Rocky Horror Show is a musical with music, lyrics and book by Richard O'Brien. A humorous tribute to various B movies associated with the science fiction and horror genres from the 1930s to the early 1960s, the musical tells the story of a newly engaged couple getting caught in a storm and coming to the home of a mad transvestite scientist, Dr. Frank-N-Furter, unveiling his new creation, Rocky, a sort of Frankenstein-style monster in the form of an artificially made, fully grown, physically perfect muscle man.\nThe show was produced and directed by Jim Sharman. The original London production of the musical was premiered at the Royal Court Theatre (Upstairs) on 19 June 1973 (after two previews on 16 and 18 June 1973). It later moved to several other locations in London and closed on 13 September 1980. The show ran for a total of 2,960 performances in London and won the 1973 Standard Theatre Award for Best Musical. Songs in the musical include \"Time Warp\" and \"Sweet Transvestite\" (co-written by O'Brien and Richard Hartley), while the costumes were designed by Sue Blane. Its 1974 debut in the United States in Los Angeles had a successful nine-month run, but its 1975 Broadway debut …"
   plot: "The Usherette, sometimes referred to as \"Trixie\", who works in a derelict cinema, introduces tonight's \"film\" (\"Science Fiction/Double Feature\").\nAfter attending the wedding of his best friend Ralph Hapschatt to Betty Munroe, Brad Majors confesses his love to Betty's friend Janet Weiss and the two become engaged (\"Dammit Janet\"). The Narrator explains that Brad and Janet are leaving Denton to visit Dr. Everett Scott, their former science tutor, while driving into a rainstorm. During the trip, their car has a flat tire and they are forced to walk through the rain to an old castle seeking a telephone (\"Over at the Frankenstein Place\"). The Narrator explains that Brad and Janet are feeling \"apprehensive and uneasy\". As they arrive rain-soaked, Riff Raff, the hunchbacked handyman and live-in butler, greets them with his sister Magenta, the maid. Riff Raff, Magenta and Columbia (a groupie) mention a delivery boy, Eddie, who fell victim to unfortunate circumstances after he botched a delivery; they then perform a vigorous dance number (\"Time Warp\"). Brad and Janet, alarmed, try to leave, but are stopped when Dr. Frank-N-Furter, a pansexual, cross-dressing mad scientist, makes an entrance. He introduces himself as \"a sweet transvestite from Transsexual, Transylvania\" and invites Brad and Janet up to his laboratory (\"Sweet Transvestite\"). Brad and Janet are stripped to their underwear to dry off.\nIn the laboratory, Frank-N-Furter gives Brad and Janet lab coats to wear. Frank announces that he has discovered the secret to creating life. He unveils his creation, a blond muscle man, Rocky, whom he brings to life. As his bandages are removed, Rocky appears anxious (\"The Sword of Damocles\"). Frank admires Rocky's physique in a tribute to bodybuilders (\"Charles Atlas Song\"/\"I Can Make You a Man\"). A Coca-Cola freezer in the laboratory opens to reveal Frank and Columbia's former lover, Eddie, a biker covered in surgical scars, who has been rendered a brain-damaged zombie. Intent on rescuing Columbia, Eddie rides crazily out of the freezer and causes extensive damage to Frank's laboratory (\"Hot Patootie – Bless My Soul\"). Frank panics, forces Eddie back into the freezer and hacks him to death with an axe. Frank tells Rocky – the recipient of half of Eddie's brain – that he prefers his physique to Eddie's, and so Eddie had to go (\"Charles Atlas Song\" (reprise)/\"I Can Make You a Man\" (reprise)). Brad and Janet, flustered after witnessing Eddie's brutal murder, are ushered to separate bedrooms.\n\nThe Narrator muses that Brad and Janet may be unsafe. Janet welcomes Brad's advances in her darkened bedroom before realising that it is Frank in disguise. He persuades Janet that pleasure is no crime; she asks him to promise not to tell Brad, and they resume making love. In Brad's darkened bedroom, Janet arrives to make love to Brad, who discovers that his lover is Frank in disguise. Frank promises not to tell Janet, and they resume, but Riff Raff interrupts on the television monitor with the message that Rocky has escaped. Janet searches for Brad in the laboratory and discovers Rocky hiding there. Checking the television monitor, Janet sees Brad in bed with Frank and seduces Rocky (\"Touch-a, Touch-a, Touch-a, Touch Me\"). The rest of the group discovers on the television monitor that Janet has slept with Rocky; Brad is hurt and angry (\"Once in a While\"). Riff Raff notifies Frank that there is another visitor entering the castle: Dr. Scott, the paraplegic science tutor whom Brad and Janet intended to visit.\nDr. Scott in a wheelchair is brought into the laboratory by Columbia, where Frank accuses him and Brad of spying on his castle, knowing that Dr. Scott has connections with the FBI. Dr. Scott assures him that he has come in search of his nephew, Eddie (\"Eddie's Teddy\"). Frank displays Eddie's corpse to the group and then uses a device to electronically anchor the three visitors and a rebellious Rocky to the floor (\"Planet Schmanet Janet\"); the …"
   awards_text: "The original London production won the award for Best Musical of 1973 at the Standard Theatre Awards. All three Broadway productions have accrued both Tony and Drama Desk nominations."
-awards: []
+awards:
+  - id: "tony-1975-lighting-designer-01"
+    award: "tony"
+    year: 1975
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Chip Monk"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-2797"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -204,7 +219,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -218,6 +233,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Rocky Horror Show
@@ -327,7 +345,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Lighting Designer | Chip Monk | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -349,7 +373,7 @@ Dr. Scott in a wheelchair is brought into the laboratory by Columbia, where Fran
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -357,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rocky Horror Show](https://en.wikipedia.org/wiki/The_Rocky_Horror_Show) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

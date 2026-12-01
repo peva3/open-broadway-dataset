@@ -151,7 +151,52 @@ wikipedia:
   summary: "The Potting Shed is a 1957 play by Graham Greene in three acts. The psychological drama centres on a secret held by the Callifer family for nearly thirty years."
   plot: "The patriarch of the family is dying and James, his estranged son, appears unexpectedly. He can remember nothing about a mysterious moment that occurred in the family's potting shed when he was age 14. Family members who recall the event are unwilling to describe it to him. With the help of a psychoanalyst, James tries to recall just what happened that day that left him rejected by his father, alienated from his family, and alone in the world."
   awards_text: "1957 Tony Award for Best Play (nominee)\n1957 Tony Award for Best Actress in a Play (Sybil Thorndike, nominee)\n1957 Tony Award for Best Actor in a Play (Frank Conroy, winner)\n1956–57 Theatre World Award (Carol Lynley, winner)"
-awards: []
+awards:
+  - id: "tony-1957-actress-play-03"
+    award: "tony"
+    year: 1957
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Sybil Thorndike"
+    recipient_type: "person"
+    person_id: "20572"
+    productions:
+      - "The Potting Shed"
+    production_ids:
+      - "bway-321282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actor-featured-role-play-00"
+    award: "tony"
+    year: 1957
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Frank Conroy"
+    recipient_type: "person"
+    person_id: "35321"
+    productions:
+      - "The Potting Shed"
+    production_ids:
+      - "bway-321282"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-play-02"
+    award: "tony"
+    year: 1957
+    category: "Play"
+    result: "nominated"
+    recipient: "The Potting Shed"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Potting Shed"
+    production_ids:
+      - "bway-321282"
+    note: "by Graham Greene. Produced by Carmen Capalbo and Stanley Chase"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -166,7 +211,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -180,6 +225,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Potting Shed
@@ -274,7 +322,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actress (Play) | Sybil Thorndike | nominated |
+| 1957 | Actor (Featured Role – Play) | Frank Conroy | won |
+| 1957 | Play | The Potting Shed | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -291,7 +347,7 @@ The patriarch of the family is dying and James, his estranged son, appears unexp
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -299,3 +355,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Potting Shed](https://en.wikipedia.org/wiki/The_Potting_Shed) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

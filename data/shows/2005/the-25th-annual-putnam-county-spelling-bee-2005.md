@@ -967,7 +967,97 @@ wikipedia:
   summary: "The 25th Annual Putnam County Spelling Bee is a musical comedy with music and lyrics by William Finn, with a book written by Rachel Sheinkin, created by Rebecca Feldman with additional material by Jay Reiss. The show centers on a fictional spelling bee set in a geographically ambiguous Putnam Valley Middle School, some students being from various elementary schools. These six quirky adolescents compete in the Bee, run by three equally quirky grown-ups.\nThe 2005 Broadway production, directed by James Lapine and produced by David Stone, James L. Nederlander, Barbara Whitman, Patrick Catullo, Barrington Stage Company and Second Stage Theater, earned good reviews and box-office success and was nominated for six Tony Awards, winning two, including Best Book. The show has spawned various other productions in the United States, and other countries.\nAn unusual aspect of the show is that four real audience members are invited on stage to compete in the spelling bee alongside the six young characters. During the 2005 Tony Awards, former presidential candidate Al Sharpton competed. Another amusing aspect of the show is that the official pronouncer, usually an improv comedian, provides …"
   plot: "While setting up for the spelling bee, moderator Rona Lisa Peretti has a flashback to when she won the Third Annual Spelling Bee, but is interrupted by the entrance of Chip Tolentino. The spellers are introduced as they enter, and they sing about their anticipation of the bee (\"The Twenty-Fifth Annual Putnam County Spelling Bee\"). Rona calls up four audience participants and requests to speak privately to Olive Ostrovsky, who has not yet paid the entrance fee. After Olive reveals that her parents are not present and she arrived by bus, Rona decides to let the fee slide for the moment. She then introduces the official word pronouncer, Douglas Panch, and comfort counselor, Mitch Mahoney. Mitch leads the spellers in the Pledge of Allegiance with everyone speaking at different speeds. While Panch explains the rules, Rona gushes over what she loves about the bee (\"The Spelling Rules / My Favorite Moment of the Bee 1\").\nThe spelling bee begins. Each time a speller is called, Rona shares a piece of information about them. When Leaf Coneybear is first called up, he has a flashback that reveals he came in third in his local spelling bee and only qualified for the county bee because the winner and first runner up couldn't make it. His word is capybara, which he ends up spelling correctly while in a trance. Olive is shown to be shy and reserved, a result of her largely absent parents. She has come to love spelling by reading the dictionary in her home (\"My Friend, the Dictionary\"). When William Barfée is called to spell for the first time, Rona describes his unusual technique – he spells the word out on the ground with his foot to get a visual before speaking it. After the audience spellers get easy words (except for the unlucky one who gets epicalyx), the cast spellers rant about how the element of luck makes the bee unfair (\"Pandemonium\"). Logainne then gets cystitis, and is shown studying with her two often-arguing fathers in a flashback. When Leaf is called the second time, he reminisces about how his family calls him \"dumb\" (\"I'm Not That Smart\").\nBarfée is called, and sings about his technique (\"Magic Foot\"). When Marcy is called for the second time, she correctly spells qaimaqam, proving herself to be the best speller, though she is somewhat hurt when Rona claims that she is \"all business\". Chip is called next, but he is reluctant to take his turn because he has an erection after fantasizing about Leaf's sister, Marigold, who is sitting in the front row of the audience. Under threat of disqualification (a fact not helped because he is asked to spell tittup), he misspells his word (T-I-T-U-P) and Mitch hauls him off (\"Pandemonium (Reprise) / My Favorite Moment of the Bee 2\").\nAt this point, the last audience speller is eliminated. Mitch sings a special serenade to this audience member for making it this far (\"Prayer of the Comfort Counselor\").\n\nPanch calls a snack break, and Chip passes through the audience selling snacks. He explains to the audience why he lost (\"My Unfortunate Erection (Chip's Lament)\"). Barfée taunts Chip, who throws a bag of peanut M&M's at him. Barfée is allergic to peanuts, so Olive picks them up for him. Olive and Barfée converse before the second half of the bee begins, with the line from Olive \"Did you know that if you switch the first two vowels of Olive, it becomes I love?\" Barfée responds with \"Well, did you know if you switch the first two vowels of William you get... William?\" Olive finishes with \"But if you switch the next two, you get Will Aim?\" and Barfée begins to develop a crush on Olive.\nLogainne describes her two overbearing fathers and the stress that they put on her (\"Woe Is Me\"). In a montage sequence, the bee is shown progressing through many rounds, ending with Leaf's elimination. He walks away with his head held high, having proven to himself that he is smarter than his family gave him credit for (\"I'm Not that Smart (Reprise)\").\nMarcy reveals more about her stressful life (\"I Speak Six …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Dan Fogler"
+    recipient_type: "person"
+    person_id: "20645"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: "15725"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-book-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Rachel Sheinkin"
+    recipient_type: "person"
+    person_id: "90876"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-director-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Musical"
+    result: "nominated"
+    recipient: "The 25th Annual Putnam County Spelling Bee"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: "Producers: David Stone, James L. Nederlander, Barbara Whitman, Patrick Catullo, Barrington Stage Company, Second Stage Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-original-musical-score-03"
+    award: "tony"
+    year: 2005
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The 25th Annual Putnam County Spelling Bee"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: "Music & Lyrics: William Finn"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -979,7 +1069,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -996,6 +1086,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The 25th Annual Putnam County Spelling Bee
@@ -1142,7 +1235,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actor (Featured Role – Musical) | Dan Fogler | won |
+| 2005 | Actress (Featured Role – Musical) | Celia Keenan-Bolger | nominated |
+| 2005 | Book (Musical) | Rachel Sheinkin | won |
+| 2005 | Director (Musical) | James Lapine | nominated |
+| 2005 | Musical | The 25th Annual Putnam County Spelling Bee | nominated |
+| 2005 | Original Musical Score | The 25th Annual Putnam County Spelling Bee | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1164,7 +1268,7 @@ Marcy reveals more about her stressful life ("I Speak Six …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1173,3 +1277,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 25th Annual Putnam County Spelling Bee](https://en.wikipedia.org/wiki/The_25th_Annual_Putnam_County_Spelling_Bee) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

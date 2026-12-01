@@ -239,7 +239,97 @@ wikipedia:
   summary: "Private Lives is a 1930 comedy of manners in three acts by the English playwright Noël Coward. It concerns a divorced couple who, while honeymooning with their new spouses, discover that they are staying in adjacent rooms at the same hotel. Despite a perpetually stormy relationship, they realise that they still have feelings for each other. Its second-act love scene was nearly censored in Britain as too risqué. Coward wrote one of his most popular songs, \"Someday I'll Find You\", for the play.\nAfter touring the British provinces, the play opened the new Phoenix Theatre in London in 1930, starring Coward, Gertrude Lawrence, Adrianne Allen and Laurence Olivier. A Broadway production followed in 1931, and the play has been revived at least a half-dozen times each in the West End and on Broadway. The leading roles have attracted a wide range of actors: among those who have succeeded Coward as Elyot are Robert Stephens, Richard Burton, Alan Rickman and Matthew Macfadyen, and successors to Lawrence as Amanda have included Tallulah Bankhead, Elizabeth Taylor, Joan Collins, Elaine Stritch, Maggie Smith, Penelope Keith and Lindsay Duncan. Directors of new productions have included John …"
   plot: "Act 1\nFollowing a brief courtship, Elyot and Sibyl are honeymooning at a hotel in Deauville, France, although her curiosity about his first marriage is not helping his romantic mood. In the adjoining suite Amanda and Victor are starting their new life together, although he cannot stop thinking of the cruelty Amanda's ex-husband displayed towards her. Elyot and Amanda, following a volatile three-year-long marriage, have been divorced for five years, but they now discover that they are sharing a terrace while on their honeymoons with their new and younger spouses. Elyot and Amanda separately beg their new spouses to leave the hotel with them immediately, but both new spouses refuse to cooperate and each storms off to dine alone. Realising they still love each other and regretting having divorced, Elyot and Amanda abandon their spouses and run off to Amanda's flat in Paris.\n\nAct 2\n\nAfter dinner at the Paris flat several days later, Elyot and Amanda use their code word \"Solomon Isaacs\", soon abbreviated to \"Sollocks\", to stop their arguments from getting out of hand. They kiss passionately, but the harmony cannot last: whilst Elyot and Amanda cannot live without each other, neither can they live together. They argue violently and try to outwit each other, just as they had done during their stormy marriage. Their ongoing argument escalates to a point of fury, as Amanda breaks a record over Elyot's head and he retaliates by slapping her face. They seem trapped in a repeating cycle of love and hate, consumed by their private passions and jealousies. At the height of their biggest fight, Sibyl and Victor walk in.\n\nAct 3\nThe next morning Amanda tries to sneak away early but is surprised to find Sibyl and Victor there. As they talk, Elyot enters, and he and Amanda start bickering again. It has been decided that neither of the new spouses will grant a divorce for a year, to give Amanda and Elyot time to confirm if this is really what they want. As tempers rise, Sibyl and Victor begin to bicker with each other, defending their respective spouses. Amanda and Elyot realise that Sibyl and Victor are as suited to each other as they are, forgive each other and sneak out, leaving the younger two together. As Elyot and Amanda tiptoe out, Victor and Sibyl have reached the point of mutual violence."
   awards_text: "The premiere of Private Lives predates both the Olivier Awards and Tony Awards. The 1969 Broadway production of Private Lives was the first to receive major theatre awards, with Tammy Grimes winning both the Tony Award for Leading Actress in a Play and the Drama Desk Award for Outstanding Actress during the 1970 awards season. Brian Bedford won the Drama Desk Award for Outstanding Actor. \nThe 2001 London production won three Olivier Awards out of seven nominations, for Lindsay Duncan as Amanda and the set designs by Tim Hatley and costumes by Jenny Beavan. On Broadway in 2002, the same production won three Tonys out of five nominations, including Best Revival, Best Actress (Duncan) and Best Scenic Design (Hatley). It also won the corresponding three Drama Desk awards, out of seven nominations."
-awards: []
+awards:
+  - id: "tony-2002-actor-play-03"
+    award: "tony"
+    year: 2002
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Alan Rickman"
+    recipient_type: "person"
+    person_id: "1917"
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-311696"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actress-play-00"
+    award: "tony"
+    year: 2002
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Lindsay Duncan"
+    recipient_type: "person"
+    person_id: "67851"
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-311696"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-costume-designer-01"
+    award: "tony"
+    year: 2002
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jenny Beavan"
+    recipient_type: "person"
+    person_id: "54641"
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-311696"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-director-play-01"
+    award: "tony"
+    year: 2002
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Howard Davies"
+    recipient_type: "person"
+    person_id: "47389"
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-311696"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-revival-play-00"
+    award: "tony"
+    year: 2002
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Private Lives"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-311696"
+    note: "Producers: Emanuel Azenberg, Ira Pittelman, Scott Nederlander, Frederick Zollo, Nicholas Paleologos, Broccoli/Sine, James Nederlander, Kevin McCollum, Jeffrey Seller, Duncan C. Weldon and Paul Elliott for Triumph Entertainment Partners Ltd"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-scenic-designer-00"
+    award: "tony"
+    year: 2002
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-311696"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -252,7 +342,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -269,6 +359,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Private Lives
@@ -387,7 +480,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Play) | Alan Rickman | nominated |
+| 2002 | Actress (Play) | Lindsay Duncan | won |
+| 2002 | Costume Designer | Jenny Beavan | nominated |
+| 2002 | Director (Play) | Howard Davies | nominated |
+| 2002 | Revival (Play) | Private Lives | won |
+| 2002 | Scenic Designer | Tim Hatley | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -411,7 +515,7 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -420,3 +524,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

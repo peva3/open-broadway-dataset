@@ -430,7 +430,67 @@ wikipedia:
   summary: "Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actor-play-03"
+    award: "tony"
+    year: 2007
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Christopher Plummer"
+    recipient_type: "person"
+    person_id: "18134"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-costume-design-play-03"
+    award: "tony"
+    year: 2007
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-lighting-design-play-02"
+    award: "tony"
+    year: 2007
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-revival-play-01"
+    award: "tony"
+    year: 2007
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Inherit the Wind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: "Producers: Boyett Ostar Productions, The Shubert Organization, Lawrence Horowitz, Jon Avnet/Ralph Guild, Roy Furman, Debra Black/Daryl Roth, Bill Rollnick/Nancy Ellison Rollnick, Stephanie P. McClelland"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -444,7 +504,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -461,6 +521,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Inherit the Wind
@@ -610,7 +673,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Play) | Christopher Plummer | nominated |
+| 2007 | Costume Design (Play) | Santo Loquasto | nominated |
+| 2007 | Lighting Design (Play) | Brian MacDevitt | nominated |
+| 2007 | Revival (Play) | Inherit the Wind | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -627,7 +699,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -636,3 +708,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

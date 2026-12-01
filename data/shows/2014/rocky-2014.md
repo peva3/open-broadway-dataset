@@ -495,7 +495,67 @@ wikipedia:
   summary: "Rocky the Musical (originally Rocky: Das Musical)  is a 2012 musical with music by Stephen Flaherty, lyrics by Lynn Ahrens, and a book by Thomas Meehan and Sylvester Stallone, based on the 1976 film of the same name written by Stallone. The show held its world premiere in Hamburg in 2012 and opened on Broadway in 2014 at the Winter Garden Theatre."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actor-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Andy Karl"
+    recipient_type: "person"
+    person_id: "4877"
+    productions:
+      - "Rocky"
+    production_ids:
+      - "bway-6929"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-choreographer-01"
+    award: "tony"
+    year: 2014
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Steven Hoggett & Kelly Devine"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Rocky"
+    production_ids:
+      - "bway-6929"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "Rocky"
+    production_ids:
+      - "bway-6929"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-musical-00"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Christopher Barreca"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Rocky"
+    production_ids:
+      - "bway-6929"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -507,7 +567,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -524,6 +584,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rocky
@@ -682,7 +745,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actor (Musical) | Andy Karl | nominated |
+| 2014 | Choreographer | Steven Hoggett & Kelly Devine | nominated |
+| 2014 | Lighting Design (Musical) | Christopher Akerlind | nominated |
+| 2014 | Scenic Design (Musical) | Christopher Barreca | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -697,7 +769,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -706,3 +778,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rocky the Musical](https://en.wikipedia.org/wiki/Rocky_the_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

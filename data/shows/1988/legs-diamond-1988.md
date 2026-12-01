@@ -530,7 +530,52 @@ wikipedia:
   summary: "Legs Diamond is a musical with a book by Harvey Fierstein and Charles Suppon based on the Warner Brothers film The Rise and Fall of Legs Diamond (1960), with a screenplay by Joseph Landon. The music and lyrics are by Peter Allen, who starred as the title character in the Broadway production.\nThe \"Almost Totally Fictitious Musical Hystery\" [sic] of Legs Diamond follows the travails of its title character, a Depression-era mobster who wants to break into show business."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1989
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Julie Wilson"
+    recipient_type: "person"
+    person_id: "61255"
+    productions:
+      - "Legs Diamond"
+    production_ids:
+      - "bway-5558"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-choreographer-03"
+    award: "tony"
+    year: 1989
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Alan Johnson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Legs Diamond"
+    production_ids:
+      - "bway-5558"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-costume-designer-02"
+    award: "tony"
+    year: 1989
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Legs Diamond"
+    production_ids:
+      - "bway-5558"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -543,7 +588,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -560,6 +605,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Legs Diamond
@@ -737,7 +785,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actress (Featured Role – Musical) | Julie Wilson | nominated |
+| 1989 | Choreographer | Alan Johnson | nominated |
+| 1989 | Costume Designer | Willa Kim | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -753,7 +809,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -762,3 +818,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Legs Diamond (musical)](https://en.wikipedia.org/wiki/Legs_Diamond_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

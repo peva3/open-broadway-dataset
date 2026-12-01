@@ -460,7 +460,157 @@ wikipedia:
   summary: "The Sound of Music is a musical with music by Richard Rodgers, lyrics by Oscar Hammerstein II, and a book by Howard Lindsay and Russel Crouse. It is based on the 1949 book The Story of the Trapp Family Singers by Maria von Trapp. Set in Austria on the eve of the Anschluss in 1938, the musical tells the story of Maria, who takes a job as governess to a large family while she decides whether to become a nun. She falls in love with the children, and eventually their widowed father, Captain von Trapp. He is ordered to accept a commission in the German Navy, but he opposes the Nazis. He and Maria decide on a plan to flee Austria with the children. Many songs from the musical have become standards, including \"Do-Re-Mi\", \"My Favorite Things\", \"Edelweiss\", \"Climb Ev'ry Mountain\", and the title song \"The Sound of Music\".\nThe original Broadway production, starring Mary Martin and Theodore Bikel, opened in 1959 and won five Tony Awards, including Best Musical, out of nine nominations. The first London production opened at the Palace Theatre in 1961. The show has enjoyed numerous productions and revivals since then. It was adapted as a 1965 film starring Julie Andrews and Christopher Plummer, …"
   plot: "In Salzburg, Federal State of Austria, just before World War II, nuns from Nonnberg Abbey sing the Dixit Dominus. One of the postulants, Maria Rainer, is on the nearby mountainside, regretting leaving the beautiful hills (\"The Sound of Music\"). She returns late to the abbey where the Mother Abbess and the other nuns have been considering what to do about the free-spirit (\"Maria\"). Maria explains her lateness, saying she was raised on that mountain, and apologizes for singing in the garden without permission. The Mother Abbess joins her in song (\"My Favorite Things\"). The Mother Abbess tells her that she should spend some time outside the abbey to decide whether she is suited for the monastic life. She will act as the governess to the seven children of a widower, Austro-Hungarian Navy submarine Captain Georg von Trapp.\nMaria arrives at the villa of Captain von Trapp. He explains her duties and summons the children with a boatswain's call. They march in, clad in uniforms. He teaches her their individual signals on the call, but she openly disapproves of this militaristic approach. Alone with them, she breaks through their wariness and teaches them the basics of music (\"Do-Re-Mi\").\nRolf, a young messenger, delivers a telegram and then meets with the eldest child, Liesl, outside the villa. He claims he knows what is right for her because he is a year older than she (\"Sixteen Going on Seventeen\"). They kiss, and he runs off, leaving her squealing with joy. Meanwhile, the housekeeper, Frau Schmidt, gives Maria material to make new clothes, as Maria had given all her possessions to the poor. Maria sees Liesl slipping in through the window, wet from a sudden thunderstorm, but agrees to keep her secret. The other children are frightened by the storm. Maria sings \"The Lonely Goatherd\" to distract them.\nCaptain von Trapp arrives a month later from Vienna with Baroness Elsa Schraeder and Max Detweiler. Elsa tells Max that something is preventing the Captain from marrying her. He opines that only poor people have the time for great romances (\"How Can Love Survive\"). Rolf enters, looking for Liesl, and greets them with \"Heil\". The Captain orders him away, saying that he is Austrian, not German. Maria and the children leapfrog in, wearing play-clothes that she made from the old drapes in her room. Infuriated, the Captain sends them off to change. She tells him that the children need him to show his love for them, and he angrily orders her back to the abbey. As she apologizes, they hear the children singing \"The Sound of Music\", which she had taught them, to welcome Elsa Schraeder. He joins in and embraces them. Alone with Maria, he asks her to stay, thanking her for bringing music back into his house. Elsa is suspicious of her until she explains that she will be returning to the abbey in September.\nThe Captain gives a party to introduce Elsa, and guests argue over the Anschluss (the Nazi German annexation of Austria). Kurt asks Maria to teach him to dance the Ländler. When he fails to negotiate a complicated figure, the Captain steps in to demonstrate. He and Maria dance until they come face-to-face and she breaks away, embarrassed and confused. Discussing the expected marriage between Elsa and the Captain, Brigitta tells Maria that she thinks Maria and the Captain are really in love with each other. Elsa asks the Captain to allow the children to say goodnight to the guests with a song (\"So Long, Farewell\"). Max is amazed at their talent and wants them for the Kaltzburg Festival, which he is organizing. The guests leave for the dining room, and Maria slips out the front door with her luggage.\nAt the abbey, Maria says that she is ready to take her monastic vows; but the Mother Abbess realizes that she is running away from her feelings. She tells her to face the Captain and discover if they love each other, and tells her to search for and find the life she was meant to live (\"Climb Ev'ry Mountain\").\n\nMax teaches the children how to sing on …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actress-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Mary Martin"
+    recipient_type: "person"
+    person_id: "76066"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1960
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Theodore Bikel"
+    recipient_type: "person"
+    person_id: "104118"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1960
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kurt Kasznar"
+    recipient_type: "person"
+    person_id: "64222"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Patricia Neway"
+    recipient_type: "person"
+    person_id: "87069"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lauri Peters and the Children (Kathy Dunn, Evanna Lien, Mary Susan Locke, Marilyn Rogers, William Snowden, Joseph Stewart)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-conductor-and-musical-director-00"
+    award: "tony"
+    year: 1960
+    category: "Conductor and Musical Director"
+    result: "won"
+    recipient: "Frederick Dvonch"
+    recipient_type: "person"
+    person_id: "36905"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-director-musical-01"
+    award: "tony"
+    year: 1960
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Vincent J. Donehue"
+    recipient_type: "person"
+    person_id: "107437"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Musical"
+    result: "won"
+    recipient: "The Sound of Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: "by Howard Lindsay and Russel Crouse. Lyrics by Oscar Hammerstein II, music by Richard Rodgers. Produced by Leland Hayward, Richard Halliday, and Rodgers and Hammerstein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-producer-musical-01"
+    award: "tony"
+    year: 1960
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "Leland Hayward, Richard Halliday, and Rodgers and Hammerstein"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-scenic-design-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: "85993"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -475,7 +625,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -489,6 +639,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Sound of Music
@@ -646,7 +799,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actress (Musical) | Mary Martin | won |
+| 1960 | Actor (Featured Role – Musical) | Theodore Bikel | nominated |
+| 1960 | Actor (Featured Role – Musical) | Kurt Kasznar | nominated |
+| 1960 | Actress (Featured Role – Musical) | Patricia Neway | won |
+| 1960 | Actress (Featured Role – Musical) | Lauri Peters and the Children (Kathy Dunn, Evanna Lien, Mary Susan Locke, Marilyn Rogers, William Snowden, Joseph Stewart) | nominated |
+| 1960 | Conductor and Musical Director | Frederick Dvonch | won |
+| 1960 | Director (Musical) | Vincent J. Donehue | nominated |
+| 1960 | Musical | The Sound of Music | won |
+| 1960 | Producer (Musical) | Leland Hayward, Richard Halliday, and Rodgers and Hammerstein | won |
+| 1960 | Scenic Design (Musical) | Oliver Smith | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -670,7 +838,7 @@ Max teaches the children how to sing on …
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -678,3 +846,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sound of Music](https://en.wikipedia.org/wiki/The_Sound_of_Music) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -481,7 +481,52 @@ wikipedia:
   summary: "Biloxi Blues is a semi-autobiographical play by Neil Simon. It portrays the conflict of Sergeant Merwin J. Toomey and Arnold Epstein, one of many privates enlisted in the military stationed in Biloxi, Mississippi, seen through the eyes of Eugene Jerome, one of the other soldiers. This play is the second chapter in what is known as his Eugene trilogy, following Brighton Beach Memoirs and preceding Broadway Bound. The play won the Tony Award for Best Play, and Barry Miller won a Tony Award for Best Featured Actor in a Play for his performance as Arnold Epstein."
   plot: null
   awards_text: "Source: Tony Awards at BroadwayWorld, Playbill\n\nTony Award for Best Play (winner)\nTony Award for Best Performance by a Featured Actor in a Play (Barry Miller, winner)\nTony Award for Best Direction of a Play (Gene Saks, winner)\nTheatre World Award (Barry Miller, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Featured Actor in a Play (Barry Miller, winner; William  Sadler, nominee)\nDrama Desk Award for Outstanding Director of a Play (Gene Saks, nominee)\nNew York Drama Critics' Circle for Best Play (nominee)"
-awards: []
+awards:
+  - id: "tony-1985-actor-featured-role-play-00"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Barry Miller"
+    recipient_type: "person"
+    person_id: "8574"
+    productions:
+      - "Biloxi Blues"
+    production_ids:
+      - "bway-323874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-director-play-00"
+    award: "tony"
+    year: 1985
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Biloxi Blues"
+    production_ids:
+      - "bway-323874"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-play-00"
+    award: "tony"
+    year: 1985
+    category: "Play"
+    result: "won"
+    recipient: "Biloxi Blues"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Biloxi Blues"
+    production_ids:
+      - "bway-323874"
+    note: "by Neil Simon. Produced by Emanuel Azenberg, and the Center Theater Group/Ahmanson Theatre, Los Angeles"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -495,7 +540,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -512,6 +557,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Biloxi Blues
@@ -637,7 +685,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actor (Featured Role – Play) | Barry Miller | won |
+| 1985 | Director (Play) | Gene Saks | won |
+| 1985 | Play | Biloxi Blues | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -654,7 +710,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -663,3 +719,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Biloxi Blues](https://en.wikipedia.org/wiki/Biloxi_Blues) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

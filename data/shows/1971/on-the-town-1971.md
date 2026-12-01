@@ -383,7 +383,22 @@ wikipedia:
   summary: "On the Town is a musical with music by Leonard Bernstein and book and lyrics by Betty Comden and Adolph Green, based on Jerome Robbins' idea for his  1944 ballet Fancy Free, which he had set to Bernstein's music. The musical introduced several popular and classic songs, among them \"New York, New York\", \"Lonely Town\", \"I Can Cook, Too\" (for which Bernstein also wrote the lyric), and \"Some Other Time\". The story concerns three American sailors on a 24-hour shore leave in New York City in 1944, during World War II. Each of the three sailors meets and quickly connects with a woman.\nOn the Town was first produced on Broadway in 1944 and was made into a film in 1949, although the film replaced all but four of the original Broadway numbers with Hollywood-written substitutes. The show has enjoyed several major revivals. The musical integrates dance into its storytelling: Robbins made several ballets and extended dance sequences for the show, including the \"Imaginary Coney Island\" ballet."
   plot: "A trio of dockyard workers mourns the start of a new workday (\"I Feel Like I'm Not Out of Bed Yet\"). The whistle blows at 6 AM, and three sailors emerge: Ozzie, Chip, and Gabey, excited for 24 hours of shore leave (\"New York, New York\"). Chip is excited to see all the sights that his father told him about after his trip to New York in 1934, with his decade-old guidebook by his side. Ozzie is interested in finding a date (or several) because Manhattan women are the prettiest in the world. Gabey is looking for one special girl, hopefully one who reminds him of his 7th-grade girlfriend, Minnie Finchley. On the subway, the three spot a poster of Ivy Smith, \"Miss Turnstiles\" for June. Gabey, overcome with love for the picture, takes it with him. An old lady angrily tells him that she will have him arrested for vandalism and the three run off.\nGabey wants to meet Ivy Smith, despite Chip's protests that the city is too big for things like that to happen. Ozzie, recounting an incident where Gabey saved their lives, convinces Chip to help Gabey find her. Chip grudgingly agrees and Ozzie coaches Gabey on what to do once he meets Ivy (\"Gabey's Comin',\" performed in the 2014 Broadway revival). The three break up, Gabey to Carnegie Hall, Ozzie to the Museum of Modern Art, and Chip to the \"subway people.\" The three imagine what Miss Turnstiles must be like, and a ballet is performed in which Ivy demonstrates all the many different, contradictory, skills she has.\nThe little old lady finds a policeman and the two chase after the sailors.\nA young woman cabbie named Hildy is found asleep in her cab by her irate boss S. Uperman. He fires her and tells her to return the cab in an hour or he will call the police. Looking for one last fare, she comes across Chip. It is love at first sight, at least for Hildy. She forcefully kisses Chip, but Chip wants nothing more than to find Ivy. Hildy tempts him into taking a tour of the city, but all the places he wants to go to (the Hippodrome, the Forrest Theatre to see Tobacco Road, the New York City Aquarium, and the Woolworth Building) are either no longer in existence or no longer notable. The only place Hildy wants to take Chip is her apartment (\"Come Up to My Place\"). Uperman joins the lady and the cop in the chase, implying Hildy stole the cab.\nOzzie goes to the museum but mistakenly arrives at the Museum of Natural History instead of the Museum of Modern Art. There he meets a budding anthropologist, Claire de Loone. She is amazed at his resemblance to a prehistoric man and asks him for his measurements. He mistakes her scientific interest for romantic interest, but as she explains, she is engaged to be married to the famous Judge Pitkin W. Bridgework. Pitkin has taught her to learn to know men scientifically, but she, like Ozzie, often gets \"Carried Away.\" The two of them accidentally knock over a dinosaur. Waldo Figment, the professor who built the dinosaur, joins Uperman, the cop, and the lady in the chase.\nGabey mopes around the city. Without love, New York is nothing but a \"Lonely Town.\"\nAt Carnegie Hall, Ivy Smith is taking lessons from Madame Dilly, a drunk who clearly does not know vocal training. Ivy is not quite as glamorous as the Miss Turnstiles contest has made her out to be. In reality, while she is studying to do all the things they said she was, she is nothing more than a \"cooch dancer\" at Coney Island. When Madame Dilly leaves to refill her flask, Gabey enters. He asks Ivy to go out with him, and to his surprise, she accepts. Gabey leaves ecstatically. Madame Dilly advises Ivy to break the date as \"sex and art don't mix\" (\"Carnegie Hall Pavane\").\nOzzie accompanies Claire back to her apartment, where he meets Claire's fiancé, Pitkin W. Bridgework. They try desperately to explain what they are doing together, but Pitkin does not mind (\"I Understand\"). He leaves them alone to go to a meeting, reminding Claire that they are to meet at Diamond Eddie's to celebrate their engagement. The two …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1972-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1972
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "On The Town"
+    production_ids:
+      - "bway-6383"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -398,7 +413,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -412,6 +427,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # On the Town
@@ -559,7 +577,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actress (Featured Role – Musical) | Bernadette Peters | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -583,7 +607,7 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -591,3 +615,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

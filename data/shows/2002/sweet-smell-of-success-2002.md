@@ -473,7 +473,112 @@ wikipedia:
   summary: "Sweet Smell of Success is a musical created by Marvin Hamlisch (music), Craig Carnelia (lyrics), and John Guare (book).  The show is based on the 1957 movie of the same name, which in turn was based on the 1955 novelette of the same name by Ernest Lehman. The show tells the story of a powerful newspaper columnist named J. J. Hunsecker (based on famed New York columnist Walter Winchell) who uses his connections to ruin his sister's relationship with a man he deems inappropriate.\nIt was a critical and commercial failure."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actor-musical-00"
+    award: "tony"
+    year: 2002
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2002
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-book-musical-02"
+    award: "tony"
+    year: 2002
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "John Guare"
+    recipient_type: "person"
+    person_id: "57601"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-lighting-designer-02"
+    award: "tony"
+    year: 2002
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-musical-02"
+    award: "tony"
+    year: 2002
+    category: "Musical"
+    result: "nominated"
+    recipient: "Sweet Smell of Success"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: "Producers: Clear Channel Entertainment, David Brown, Ernest Lehman, Marty Bell, Martin Richards, Roy Furman, Joan Cullman, Bob Boyett, East of Doheny, Bob and Harvey Weinstein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-orchestrations-02"
+    award: "tony"
+    year: 2002
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-original-musical-score-01"
+    award: "tony"
+    year: 2002
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Sweet Smell of Success"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: "Music: Marvin Hamlisch Lyrics: Craig Carnelia"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -486,7 +591,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -503,6 +608,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sweet Smell of Success
@@ -680,7 +788,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Musical) | John Lithgow | won |
+| 2002 | Actor (Featured Role – Musical) | Brian d'Arcy James | nominated |
+| 2002 | Book (Musical) | John Guare | nominated |
+| 2002 | Lighting Designer | Natasha Katz | nominated |
+| 2002 | Musical | Sweet Smell of Success | nominated |
+| 2002 | Orchestrations | William David Brohn | nominated |
+| 2002 | Original Musical Score | Sweet Smell of Success | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -696,7 +816,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -705,3 +825,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Smell of Success (musical)](https://en.wikipedia.org/wiki/Sweet_Smell_of_Success_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -417,7 +417,52 @@ wikipedia:
   summary: "Bravo Giovanni is a musical with a book by A. J. Russell, lyrics by Ronny Graham, and music by Milton Schafer. It is based upon Howard Shaw's 1959 novel, The Crime of Giovanni Venturi. The musical was conceived as a vehicle for opera star Cesare Siepi, and the story concerned a family-owned Italian restaurant's efforts to compete with a restaurant chain."
   plot: "Giovanni Venturi is the owner of a small, family-style trattoria in Rome. When a branch of the upscale Uriti restaurant chain opens up next door and threatens him with bankruptcy, his friend Amadeo suggests he tunnel from his basement to the Uriti basement kitchen, steal food from the dumbwaiter, and serve it in his place at reduced prices in order to stay competitive. Giovanni and his girlfriend Miranda successfully build the tunnel, and their efforts are profitable."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-choreographer-01"
+    award: "tony"
+    year: 1963
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Carol Haney"
+    recipient_type: "person"
+    person_id: "14733"
+    productions:
+      - "Bravo Giovanni"
+    production_ids:
+      - "bway-3684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-conductor-and-musical-director-02"
+    award: "tony"
+    year: 1963
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Anton Coppola"
+    recipient_type: "person"
+    person_id: "6315"
+    productions:
+      - "Bravo Giovanni"
+    production_ids:
+      - "bway-3684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-original-musical-score-03"
+    award: "tony"
+    year: 1963
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Milton Schafer and Ronny Graham"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bravo Giovanni"
+    production_ids:
+      - "bway-3684"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -432,7 +477,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -446,6 +491,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bravo Giovanni
@@ -584,7 +632,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Choreographer | Carol Haney | nominated |
+| 1963 | Conductor and Musical Director | Anton Coppola | nominated |
+| 1963 | Original Musical Score | Milton Schafer and Ronny Graham | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -601,7 +657,7 @@ Giovanni Venturi is the owner of a small, family-style trattoria in Rome. When a
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -609,3 +665,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bravo Giovanni](https://en.wikipedia.org/wiki/Bravo_Giovanni) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

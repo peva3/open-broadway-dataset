@@ -770,7 +770,142 @@ wikipedia:
   summary: "Anything Goes is a musical with music and lyrics by Cole Porter. The original book was a collaborative effort by Guy Bolton and P. G. Wodehouse, revised considerably by the team of Howard Lindsay and Russel Crouse. The story concerns madcap antics aboard an ocean liner bound from New York to London. Billy Crocker is a stowaway in love with heiress Hope Harcourt, who is engaged to Lord Evelyn Oakleigh. Nightclub singer Reno Sweeney and Public Enemy Number 13, \"Moonface\" Martin, aid Billy in his quest to win Hope. Songs introduced that later became pop and jazz standards are \"Anything Goes\", \"You're the Top\", \"All Through the Night\", and \"I Get a Kick Out of You\".\nSince its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Simon Theatre) on Broadway, the musical has been revived several times in the United States and Britain. It has been adapted for film three times (in 1936, 1956 and a filmed version of a stage production in 2021), and adapted for television also three times (in 1950, 1954 and 1962). The musical has long been a popular choice for school and community productions."
   plot: "Five versions of the libretto of Anything Goes exist: the original 1934 libretto, the 1962 off-Broadway revival libretto, the 1987 revival libretto, the 2011 revival libretto, and the 2022 revised libretto. The story has been revised, though all involve similar romantic complications aboard the SS American and feature the same major characters. The score has been altered, with some songs cut and others reassigned to different scenes and characters, and augmented with various Porter songs from other shows."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Adam Godley"
+    recipient_type: "person"
+    person_id: "776"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-choreographer-00"
+    award: "tony"
+    year: 2011
+    category: "Choreographer"
+    result: "won"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-costume-design-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-director-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-lighting-design-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-revival-musical-00"
+    award: "tony"
+    year: 2011
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "Anything Goes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-scenic-design-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -781,7 +916,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -798,6 +933,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Anything Goes
@@ -977,7 +1115,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Musical) | Sutton Foster | won |
+| 2011 | Actor (Featured Role – Musical) | Adam Godley | nominated |
+| 2011 | Choreographer | Kathleen Marshall | won |
+| 2011 | Costume Design (Musical) | Martin Pakledinaz | nominated |
+| 2011 | Director (Musical) | Kathleen Marshall | nominated |
+| 2011 | Lighting Design (Musical) | Peter Kaczorowski | nominated |
+| 2011 | Revival (Musical) | Anything Goes | won |
+| 2011 | Scenic Design (Musical) | Derek McLane | nominated |
+| 2011 | Sound Design (Musical) | Brian Ronan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -991,7 +1143,7 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1000,3 +1152,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

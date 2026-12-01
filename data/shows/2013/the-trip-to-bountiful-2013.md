@@ -336,7 +336,67 @@ wikipedia:
   summary: "The Trip to Bountiful is a play by American playwright Horton Foote. It was first performed on March 1, 1953, on NBC television before premiering on the Broadway stage in November 1953.\nThe play depicts an elderly woman, Carrie Watts, \"who has to live with a daughter-in-law who hates her and a son who does not dare take her side.\" While residing with this unhappy family in a Houston apartment, Watts dreams of returning to the tiny town of Bountiful, Texas, where she was raised. She manages to escape the apartment and embarks by bus to her destination. She meets several people along the way. Her stay in Bountiful is brief, as she is whisked back to Houston by her son and daughter-in-law.\nThe play was adapted into a film of the same name, released in 1985."
   plot: null
   awards_text: "The Broadway production was recognized with Drama League Award nominations for Outstanding Revival of a Broadway or Off-Broadway Play and with Distinguished Performance Award nominations for both Cicely Tyson and Vanessa L. Williams. The production received four Outer Critics Circle Award nominations: Outstanding Revival of a Play (Broadway or Off-Broadway), Outstanding Director of a Play (Michael Wilson), Outstanding Actress in a Play (Cicely Tyson) and Outstanding Featured Actress in a Play (Vanessa L. Williams), with Tyson winning. The play earned three 58th Drama Desk Award nominations, with Tyson winning for Outstanding Actress in a Play. The play received four Tony Award nominations for the 67th Tony Awards, winning Best Actress in a Play. The show received an Artios Award nomination from The Casting Society of America for Outstanding Achievement in Casting, New York Broadway Theatre – Drama."
-awards: []
+awards:
+  - id: "tony-2013-actress-play-00"
+    award: "tony"
+    year: 2013
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Cicely Tyson"
+    recipient_type: "person"
+    person_id: "18256"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-featured-role-play-04"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Condola Rashad"
+    recipient_type: "person"
+    person_id: "19425"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-revival-play-03"
+    award: "tony"
+    year: 2013
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Trip to Bountiful"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: "Producers: Nelle Nugent, Kevin Liles, Paula Marie Black, David R. Weinreb, Stephen C. Byrd, Alia M. Jones, Kenneth Teaton, Carole L. Haber/Philip Geier, Wendy Federman/Carl Moellenberg/Ricardo Hornos, Fifty Church Street Productions/Hallie Foote/Tyson and Kimberly Chandler, Joseph Sirola, Howard and Janet Kagan/Charles Salameno, Sharon A. Carr/Patricia R. Klausner, Raymond Gaspard/Andréa M. Price…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-sound-design-play-01"
+    award: "tony"
+    year: 2013
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "John Gromada"
+    recipient_type: "person"
+    person_id: "57599"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -350,7 +410,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -367,6 +427,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Trip to Bountiful
@@ -484,7 +547,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actress (Play) | Cicely Tyson | won |
+| 2013 | Actress (Featured Role – Play) | Condola Rashad | nominated |
+| 2013 | Revival (Play) | The Trip to Bountiful | nominated |
+| 2013 | Sound Design (Play) | John Gromada | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -501,7 +573,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -510,3 +582,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

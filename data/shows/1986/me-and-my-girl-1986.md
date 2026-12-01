@@ -1313,7 +1313,202 @@ wikipedia:
   summary: "Me and My Girl is a musical with music by Noel Gay and its original book and lyrics by Douglas Furber and L. Arthur Rose. The story, set in the late 1930s, tells of an unapologetically unrefined Cockney gentleman named Bill Snibson, who learns that he is the 14th heir to the Earl of Hareford. The action is set in Hampshire, and in  Mayfair and Lambeth in London.\nThe musical had a successful original run in the West End in 1937, and was turned into a film in 1939, titled The Lambeth Walk, named after one of the show's songs. \"The Lambeth Walk\" was also the subject of a news story in The Times of October 1938: \"While dictators rage and statesmen talk, all Europe dances – to The Lambeth Walk.\" The production also included the song \"The Sun Has Got His Hat On\".\nAfter returning to the West End briefly in 1952, the musical's book received a revision by Stephen Fry with Mike Ockrent in the 1980s. The show was revised again and revived in the West End in 1984, where it received two Laurence Olivier Awards and ran for eight years. The same production was revived on Broadway in 1986 for a three-year run. The production won three of 11 Tony Award nominations."
   plot: "Setting: London, in and around Hareford Hall, Hampshire; Mayfair and Lambeth in the later 1930s.\n\nAct I\nThe Harefords, a family of haughty aristocrats, are seeking the legitimate heir to the title of Earl of Hareford. Bill Snibson, a Cockney from Lambeth, is found and named as that heir. The 13th Earl had secretly and briefly wed a girl from a bad neighbourhood, and Bill is the couple's son. His rough behaviour does not satisfy the very proper executors of the 13th Earl's estate (Maria, Duchess of Dene, and Sir John Tremayne). Under the terms of the Earl's will, he must learn gentlemanly manners to their satisfaction to inherit the title and estate. The Duchess thinks that she can make Bill \"fit and proper\", but not his Cockney girlfriend, Sally Smith. The Duchess plans a party in Bill's honour, but Sally is not to be invited. Sir John tells Sally that she and Bill ought to return to Lambeth, but he is moved by Sally's heartfelt declaration of love for Bill (\"Once You Lose Your Heart\").\nAt the party, Bill puts on airs and tries to please his new-found upper-class lawyers, family and servants, but his everyman roots quickly begin to show. Sally shows up in inappropriate garb, with her Lambeth friends, saying that she is going back to where she belongs. Bill seconds this at first, but then teaches the nobility \"The Lambeth Walk\".\n\nAct II\nBill must make a speech in the House of Lords in coronet and \"vermin\"-trimmed peer's robes. Sally leaves, telling him to marry someone with good blood, and, in a scene inspired by Gilbert and Sullivan's Ruddigore, the portraits of Bill's ancestors awaken to remind him of his noblesse oblige. Bill and Sally have gained an ally in Sir John, who offers to help them by engaging a speech professor (implied to be Henry Higgins from Pygmalion) to help Sally impress the Duchess.\nBill constantly bemoans his separation from Sally.  Preparing another party for Bill, the Duchess realises how much Sally means to him.  This puts her in a romantic mood, and she accepts an offer of marriage from Sir John. Bill, dressed in his old outrageous Cockney clothes, declares that he is going home and goes upstairs to pack.  Just then, Sally astonishes everyone by arriving in an elegant gown and tiara and speaking with a perfect upper-crust accent. When Bill returns downstairs, Sally conceals her identity; once she reveals it, Bill is relieved and the couple gain the acceptance of the family."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-actor-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Robert Lindsay"
+    recipient_type: "person"
+    person_id: "94427"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-musical-00"
+    award: "tony"
+    year: 1987
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Maryann Plunkett"
+    recipient_type: "person"
+    person_id: "76377"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1987
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "George S. Irving"
+    recipient_type: "person"
+    person_id: "39347"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1987
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Timothy Jerome"
+    recipient_type: "person"
+    person_id: "105071"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jane Connell"
+    recipient_type: "person"
+    person_id: "52516"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jane Summerhays"
+    recipient_type: "person"
+    person_id: "52771"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-book-musical-01"
+    award: "tony"
+    year: 1987
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Me and My Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: "by L. Arthur Rose, Douglas Furber, Stephen Fry, and Mike Ockrent"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-choreographer-00"
+    award: "tony"
+    year: 1987
+    category: "Choreographer"
+    result: "won"
+    recipient: "Gillian Gregory"
+    recipient_type: "person"
+    person_id: "40556"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-costume-designer-02"
+    award: "tony"
+    year: 1987
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Ann Curtis"
+    recipient_type: "person"
+    person_id: "5232"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-director-musical-03"
+    award: "tony"
+    year: 1987
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Mike Ockrent"
+    recipient_type: "person"
+    person_id: "79629"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-musical-01"
+    award: "tony"
+    year: 1987
+    category: "Musical"
+    result: "nominated"
+    recipient: "Me and My Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: "Produced by Richard Armitage, Terry Allen Kramer, James M. Nederlander, Stage Promotions Limited & Co"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-original-musical-score-01"
+    award: "tony"
+    year: 1987
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Me and My Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: "Music by Noel Gay, lyrics by L. Arthur Rose and Douglas Furber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-scenic-designer-02"
+    award: "tony"
+    year: 1987
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Martin Johns"
+    recipient_type: "person"
+    person_id: "75286"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1326,7 +1521,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1343,6 +1538,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Me and My Girl
@@ -1511,7 +1709,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 10 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actor (Musical) | Robert Lindsay | won |
+| 1987 | Actress (Musical) | Maryann Plunkett | won |
+| 1987 | Actor (Featured Role – Musical) | George S. Irving | nominated |
+| 1987 | Actor (Featured Role – Musical) | Timothy Jerome | nominated |
+| 1987 | Actress (Featured Role – Musical) | Jane Connell | nominated |
+| 1987 | Actress (Featured Role – Musical) | Jane Summerhays | nominated |
+| 1987 | Book (Musical) | Me and My Girl | nominated |
+| 1987 | Choreographer | Gillian Gregory | won |
+| 1987 | Costume Designer | Ann Curtis | nominated |
+| 1987 | Director (Musical) | Mike Ockrent | nominated |
+| 1987 | Musical | Me and My Girl | nominated |
+| 1987 | Original Musical Score | Me and My Girl | nominated |
+| 1987 | Scenic Designer | Martin Johns | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1535,7 +1751,7 @@ Bill constantly bemoans his separation from Sally.  Preparing another party for 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1544,3 +1760,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Me and My Girl](https://en.wikipedia.org/wiki/Me_and_My_Girl) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

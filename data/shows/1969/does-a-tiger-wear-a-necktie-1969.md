@@ -235,7 +235,52 @@ wikipedia:
   summary: "Does a Tiger Wear a Necktie? (1969) was written by American playwright and screenwriter Don Petersen and premiered at the Belasco Theatre in New York. It helped to launch the careers of actors Al Pacino, Roger Robinson and Ron Thompson."
   plot: "The story is a racially charged drama about teen drug addicts at a rehabilitation center, located on an island in a river bordering a large industrial city.\nAn English teacher tries to make a difference in his students' lives. He encounters barriers in trying to do this—the same barriers created by the system that hinders the addicts' development and keeps them coming back.\nOne addict, Bickham, is a tough white teenager who searched for his father and found him working in a seedy barber shop. Upon meeting his son, the barber shows him a dirty photograph.\nContrasting Bickham is Conrad, an African-American addict. Conrad wants to recover and marry his love Linda. During the play, his character leaves the rehabilitation group to live with his sister, who is also an addict.\nAside from the students, there are only four characters in the rehabilitation center – a teacher, a psychiatrist, a policeman, and the center's principal."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actor-featured-role-play-00"
+    award: "tony"
+    year: 1969
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Al Pacino"
+    recipient_type: "person"
+    person_id: "1651"
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-actress-featured-role-play-02"
+    award: "tony"
+    year: 1969
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Lauren Jones"
+    recipient_type: "person"
+    person_id: "65075"
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-director-play-03"
+    award: "tony"
+    year: 1969
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael A. Schultz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -250,7 +295,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -264,6 +309,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Does a Tiger Wear a Necktie?
@@ -372,7 +420,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actor (Featured Role – Play) | Al Pacino | won |
+| 1969 | Actress (Featured Role – Play) | Lauren Jones | nominated |
+| 1969 | Director (Play) | Michael A. Schultz | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -393,7 +449,7 @@ Aside from the students, there are only four characters in the rehabilitation ce
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -401,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Does a Tiger Wear a Necktie?](https://en.wikipedia.org/wiki/Does_a_Tiger_Wear_a_Necktie%3F) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

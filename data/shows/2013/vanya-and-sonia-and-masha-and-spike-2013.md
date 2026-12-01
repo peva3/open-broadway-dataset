@@ -272,7 +272,97 @@ wikipedia:
   summary: "Vanya and Sonia and Masha and Spike is a comedy play written by Christopher Durang. The story revolves around the relationships of three middle-aged single siblings, two of whom live together (Vanya and Sonia), and takes place during a visit by the third, Masha, who supports them. They discuss their lives and loves, argue, and Masha threatens to sell the house. Some of the show's elements were derived from works of Anton Chekhov, including several character names and sibling relationships, the play's setting in a country house (in Bucks County, Pennsylvania) with a vestigial cherry orchard, the performance of an \"avant-garde\" play by one of the main characters (as in The Seagull), and the themes of old vs. new generations, real vs. assumed identities, the challenges of a woman growing older after successes in a career that seems to be ending, the hope and carelessness of youth, intrafamilial rivalries, and the possible loss of an ancestral home.\nThe play premiered at McCarter Theatre in Princeton, New Jersey in 2012, followed by an Off-Broadway production later the same year. It transferred to Broadway in 2013. The original McCarter, Off-Broadway, and Broadway casts included David …"
   plot: "Middle-aged siblings Vanya and Sonia live in the family home in Bucks County, Pennsylvania.  Named after Chekhov's characters by their theater-enthusiast professor parents, Vanya and Sonia have not had to grow up. After spending their adulthood looking after their now-dead parents, neither has a job, and money is provided by their movie star sister Masha, who owns the house and pays the bills. Vanya (who is gay) and Sonia (who is forever reminding everyone that she was adopted) spend their days reflecting on their lost chances, debating whether the grove of nine cherry trees on their property constitutes an orchard, and bemoaning their rather Chekhovian lot in life. The only other resident of the house is their cleaning woman Cassandra, who, like her namesake, is prone to making dire prophecies that no one believes.\nThis static environment is disrupted when Masha returns home, bringing with her a flurry of drama, an endless litany of insecurity, and a much younger, gorgeous, dimwitted lover named Spike.  Sonia's resentments and Masha's competitive nature begin to spark arguments, and while Vanya tries to keep the peace, he is repeatedly distracted by the preening Spike, who takes every opportunity possible to strip down and show off his muscular body. Masha's fifth marriage has recently ended and her career is starting to stall. Spike's career has never started, and his biggest claim to fame is nearly landing a part in the sequel to Entourage, Entourage 2.  Another interloper arrives, the neighbor's pretty niece Nina, an aspiring actress who provokes envy in Masha, lust in Spike, and sympathy in Vanya.\nMasha has returned home to attend a costume party at an influential neighbor's house and insists that her friends and family dress as characters from Disney's animated Snow White and the Seven Dwarfs, choosing to dress as Snow White. When told she will be going as one of the dwarfs, Sonia rebels and dresses up as the Evil Queen, imagining her as portrayed by Maggie Smith on her way to the Oscars. As they prepare for the party, Masha tells them she intends to sell the house, leaving Vanya and Sonia devastated.\nThings come to a head the day after the party. As Cassandra uses a voodoo doll on Masha, trying to dissuade thoughts of selling the house, Sonia receives a phone call from a man she met at the party, requesting a date. Hesitantly, she accepts. Vanya, who is secretly writing a play inspired by Konstantin's imagined symbolist drama in The Seagull, is convinced by Nina to let her read it in front of the others. During the reading (which stars Nina as a molecule and takes place after the destruction of the earth), Spike rudely answers a text on his phone, and dismisses Vanya's suggestion of a handwritten response. Vanya reacts by launching into an impassioned rant, criticizing America's cultural regression in communication and media, while fondly and wistfully recalling the surroundings and memories of his childhood. Concluding that the intent of such progress seems to make people like him feel lost and forgotten, he retreats into the kitchen in tears.\nMasha realizes that the person Spike is texting is her personal assistant, with whom he has been having an affair. She ends her relationship with him and kicks him out of the house, announcing she no longer intends to sell it. As the play ends, the three siblings, optimistic for the first time in a very long time, sit quietly together and listen to The Beatles' song \"Here Comes the Sun\"."
   awards_text: "The play received six Tony Award nominations for the 67th Tony Awards, winning the Tony Award for Best Play. Magnussen earned his first Tony nomination for his role. Grant also earned her first Tony nomination. The play won the 58th Drama Desk Award for Outstanding Play and the 2013 New York Drama Critics' Circle Award for Best Play. Grant received a Theatre World Award for Best Debut Performance. Emily Rebholz earned a 2013 Lucille Lortel Award nomination for Outstanding Costume Design of the Off-Broadway production.\nThe Off-Broadway and Original Broadway productions were jointly recognized with Drama League Award nominations for Outstanding Production of a Broadway or Off-Broadway Play and with Distinguished Performance Award nominations for both Nielsen and Pierce; the play won for Outstanding Production of a Broadway or Off-Broadway Play. The production received four Outer Critics Circle Award nominations: Outstanding New Broadway Play, Outstanding Director of a Play (Martin), Outstanding Actor in a Play (Pierce), and Outstanding Featured Actress in a Play (Nielsen), and won the awards for Outstanding New Broadway Play and Outstanding Featured Actress in a Play. The production won the 2013 Off-Broadway Alliance Award for Best New Play. The show received an Artios Award from The Casting Society of America for Outstanding Achievement in Casting, New York Broadway Theatre – Comedy."
-awards: []
+awards:
+  - id: "tony-2013-actor-play-03"
+    award: "tony"
+    year: 2013
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-play-03"
+    award: "tony"
+    year: 2013
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Kristine Nielsen"
+    recipient_type: "person"
+    person_id: "64183"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-featured-role-play-03"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Billy Magnussen"
+    recipient_type: "person"
+    person_id: "11569"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-featured-role-play-02"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Shalita Grant"
+    recipient_type: "person"
+    person_id: "99464"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-director-play-01"
+    award: "tony"
+    year: 2013
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Nicholas Martin"
+    recipient_type: "person"
+    person_id: "84592"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-play-00"
+    award: "tony"
+    year: 2013
+    category: "Play"
+    result: "won"
+    recipient: "Vanya and Sonia and Masha and Spike"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: "Author: Christopher Durang; Producers: Joey Parnes, Larry Hirschhorn, Joan Raffe & Jhett Tolentino, Martin Platt & David Elliott, Pat Flicker Addiss, Catherine Adler, John O'Boyle, Joshua Goodman, Jamie deRoy/Richard Winkler, Cricket Hooper Jiranek/Michael Palitz, Mark S. Golub & David S. Golub, Radio Mouse Entertainment, ShadowCatcher Entertainment, Mary Cossette/Barbara Manocherian, Megan Savag…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -285,7 +375,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -302,6 +392,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Vanya and Sonia and Masha and Spike
@@ -412,7 +505,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Play) | David Hyde Pierce | nominated |
+| 2013 | Actress (Play) | Kristine Nielsen | nominated |
+| 2013 | Actor (Featured Role – Play) | Billy Magnussen | nominated |
+| 2013 | Actress (Featured Role – Play) | Shalita Grant | nominated |
+| 2013 | Director (Play) | Nicholas Martin | nominated |
+| 2013 | Play | Vanya and Sonia and Masha and Spike | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -432,7 +536,7 @@ Masha realizes that the person Spike is texting is her personal assistant, with 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -441,3 +545,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vanya and Sonia and Masha and Spike](https://en.wikipedia.org/wiki/Vanya_and_Sonia_and_Masha_and_Spike) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

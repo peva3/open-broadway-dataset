@@ -193,7 +193,22 @@ wikipedia:
   summary: "First Monday in October is a 1978 play by Jerome Lawrence and Robert E. Lee.  The title refers to the day on which the United States Supreme Court traditionally convenes following its summer recess."
   plot: "The play begins after the death of Stanley Moorehead, an Associate Justice of the United States Supreme Court.  The remaining justices speculate about whom the President of the United States will appoint to fill the vacancy, with jokes among the justices that the appointee may be a black man, or a woman.  While playing tennis, Ruth Loomis, a staunch conservative judge from the United States Court of Appeals for the Ninth Circuit in California, learns that she is to be the nominee.  Associate Justice Daniel Snow is appalled to learn this, as her conservative views are strongly in conflict with his own liberal thinking.\nLoomis testifies before the United States Senate, and is questioned about the business ties of her late husband.  The Senate confirms her, and she is the first woman appointed to the US Supreme Court.  On the court, Loomis and Snow immediately clash on their opposing legal and philosophical viewpoints, on such matters as freedom of speech and individual rights vs. the rights of society as a whole.  One case concerns a fictional pornographic film, The Naked Nymphomaniac.\nAlthough Snow and Loomis never concur on any of the issues before the Court, they learn to develop a respect and affection for one another with the passing of time."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actress-play-02"
+    award: "tony"
+    year: 1979
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "First Monday in October"
+    production_ids:
+      - "bway-323378"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -208,7 +223,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -222,6 +237,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # First Monday in October
@@ -329,7 +347,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actress (Play) | Jane Alexander | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -348,7 +372,7 @@ Although Snow and Loomis never concur on any of the issues before the Court, the
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -356,3 +380,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Monday in October](https://en.wikipedia.org/wiki/First_Monday_in_October) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

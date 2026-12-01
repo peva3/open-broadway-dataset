@@ -1272,7 +1272,142 @@ wikipedia:
   summary: "Dear Evan Hansen is a stage musical with music and lyrics by Benj Pasek and Justin Paul, and a book by Steven Levenson. The musical follows Evan Hansen, a high school senior with social anxiety, \"who invents an important role for himself in a tragedy that he did not earn\".\nThe show's world premiere was at the Arena Stage in Washington, D.C. in July 2015.  After an Off-Broadway production at Second Stage Theatre from March to May 2016, the musical transferred to Broadway, opening at the Music Box Theatre in December 2016.  It closed on September 18, 2022.\nThe show received critical acclaim; at the 71st Tony Awards, it was nominated for nine awards, winning six, including Best Musical, Best Book, Best Score, Best Actor for Ben Platt, and Best Featured Actress for Rachel Bay Jones.\nA film adaptation was directed by Stephen Chbosky and co-produced by Marc Platt, the father of Ben Platt, who reprised his performance in the title role. Released by Universal Pictures on September 24, 2021, it was a box-office disappointment and received negative reviews from critics. This, along with soft ticket sales caused by the COVID-19 pandemic, became the leading factors that would cause both the …"
   plot: "Evan Hansen, a 17-year-old high school senior in Maryland with social anxiety and depression, is assigned by his therapist to write letters to himself detailing what will be good about each day, starting each with \"Dear Evan Hansen, today is going to be a good day, and here's why\". Evan's overworked mother, Heidi, suggests that Evan, having fallen out of a tree and broken his arm, ask people to sign his cast to make friends. Meanwhile, Cynthia and Larry Murphy struggle to connect with their own 17-year-old son, Connor, a sullen and equally depressed drug abuser who is abusive to his younger sister, Zoe (\"Anybody Have a Map?\").\nAt school, Evan meets compulsively-overachieving classmate Alana Beck and his reluctant \"family friend\" Jared Kleinman, both of whom neglect to sign his cast. Evan runs into Connor, who misinterprets his awkwardness for hostility and pushes him to the ground. Zoe, with whom Evan is infatuated, feels obliged to apologize for her brother's behavior. Evan wonders if his destiny in life is to always be ignored (\"Waving Through a Window\"). Evan writes the letter to himself in the school library, wondering how he could talk to Zoe and if anyone at school would notice if he disappeared (\"Waving Through a Window\" [Reprise #1]). Connor bumps into Evan again, this time ironically offering to sign Evan's cast. He finds Evan's letter on the printer and, thinking that Evan intentionally made the letter so Connor would find it, becomes furious and storms out, taking the letter with him. Meanwhile, Alana ponders her own inner anxieties (\"Waving Through a Window\" [Reprise #2]).\nA few days later, Evan is called to the principal's office, where Connor's parents tell him that their son has died by suicide. They found Evan's letter in Connor's pocket, and mistakenly believe it is a suicide note Connor wrote to Evan. Despite Evan's fumbling attempts to explain the truth, the Murphys believe the two boys had a close friendship and invite Evan to their house for dinner. There, Evan tells them what he thinks they want to hear to avoid discomfort, pretending that he and Connor had secretly been best friends, and recounting a fictional version of the day he broke his arm at an abandoned apple orchard the family had visited years ago (\"For Forever\"). Evan enlists Jared's help in creating fake, backdated email conversations between him and Connor (\"Sincerely, Me\").\nAfter Evan shows the Murphys the fake emails, Cynthia is ecstatic to \"learn\" that her son had a friend, but Larry is hurt, believing Connor took his family and his privileged life for granted, and Zoe still refuses to mourn Connor because of how he abused her (\"Requiem\"). However, after reading the \"suicide note\", Zoe notices that she is mentioned fondly and asks Evan why Connor would say that about her, so he tells her all the reasons he likes her under the guise of Connor saying them (\"If I Could Tell Her\"). Evan impulsively tries to kiss Zoe, but she pulls away.\nDisgusted by the idea of Connor being forgotten, and motivated by Alana and a vision of Connor, Evan enlists Alana and Jared's help in founding \"The Connor Project\" to keep Connor's memory alive, which the Murphys eagerly encourage (\"Disappear\"). While making a speech at a school assembly for Connor, Evan suffers from a panic attack but composes himself, and the speech goes viral online; Zoe, overcome by the impact her brother and Evan have had, kisses him (\"You Will Be Found\").\n\nEvan and Alana pitch a fundraising campaign on The Connor Project's website, to raise $50,000 to restore the abandoned apple orchard. Meanwhile, Jared continues to help Evan write fabricated emails, narrowly avoiding a fabricated incest subplot from Jared (\"Sincerely Me\" [Reprise]). After Heidi learns about Evan's speech about Connor online, she asks him why she never knew about this or the \"friendship\", and they get into a fight. Evan runs to the Murphys' house, where he bonds with Larry, who offers Evan Connor's old, unused …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2017-actor-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Ben Platt"
+    recipient_type: "person"
+    person_id: "9272"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Mike Faist"
+    recipient_type: "person"
+    person_id: "79591"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Rachel Bay Jones"
+    recipient_type: "person"
+    person_id: "90827"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-book-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Steven Levenson"
+    recipient_type: "person"
+    person_id: "101675"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-director-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Greif"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-lighting-design-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Japhy Weideman"
+    recipient_type: "person"
+    person_id: "53051"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Musical"
+    result: "won"
+    recipient: "Dear Evan Hansen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: "Producers: Stacey Mindich, Mickey Liddell, Hunter Arnold, Caiola Productions, Double Gemini Productions, Fakston Productions, Roy Furman, Harris Karma Productions, On Your Marks Group, Darren Bagert, Roger & William Berlind, Bob Boyett, Colin Callender, Caitlin Clements, Freddy DeMann, Dante Di Loreto, Bonnie & Kenneth Feld, FickStern Productions, Eric & Marsi Gardiner, Robert Greenblatt, Jere Ha…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-orchestrations-00"
+    award: "tony"
+    year: 2017
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Alex Lacamoire"
+    recipient_type: "person"
+    person_id: "2509"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-original-musical-score-00"
+    award: "tony"
+    year: 2017
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Dear Evan Hansen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: "Music & Lyrics: Benj Pasek & Justin Paul"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1285,7 +1420,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1302,6 +1437,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dear Evan Hansen
@@ -1429,7 +1567,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Musical) | Ben Platt | won |
+| 2017 | Actor (Featured Role – Musical) | Mike Faist | nominated |
+| 2017 | Actress (Featured Role – Musical) | Rachel Bay Jones | won |
+| 2017 | Book (Musical) | Steven Levenson | won |
+| 2017 | Director (Musical) | Michael Greif | nominated |
+| 2017 | Lighting Design (Musical) | Japhy Weideman | nominated |
+| 2017 | Musical | Dear Evan Hansen | won |
+| 2017 | Orchestrations | Alex Lacamoire | won |
+| 2017 | Original Musical Score | Dear Evan Hansen | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1451,7 +1603,7 @@ Evan and Alana pitch a fundraising campaign on The Connor Project's website, to 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1460,3 +1612,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear Evan Hansen](https://en.wikipedia.org/wiki/Dear_Evan_Hansen) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -182,7 +182,39 @@ wikipedia:
   summary: "The Happiest Millionaire is a 1967 American musical film starring Fred MacMurray, based upon the true story of Philadelphia millionaire Anthony Drexel Biddle. The film, featuring music by the Sherman Brothers, was nominated for an Academy Award for Best Costume Design by Bill Thomas. The screenplay by A. J. Carothers was adapted from the play, based on the book My Philadelphia Father by Cordelia Drexel Biddle. Walt Disney acquired the rights to the play in the early 1960s. The film was the last live-action film to be produced by Disney before his death on December 15, 1966."
   plot: "In autumn 1916, Irish immigrant John Lawless has applied for a butler position with eccentric Philadelphia millionaire Anthony J. Drexel Biddle. Even though the family is a bit strange, Lawless soon learns that he fits right in. Mr. Biddle takes a liking to him immediately.\nMr. Biddle busies himself with his Biddle Boxing and Bible School (located in his stable) and with his alligators in the conservatory. He is also anxious to get America into the war in Europe, despite the government's policy of neutrality. His wife, Cordelia, stands quietly by, accepting his eccentricities with a sense of pride and class. Their two sons, Tony and Livingston, are headed to boarding school, not to be seen again. Their daughter, Cordy, is a tomboy with a mean right hook who was educated by private tutors and has had limited contact with conventional society. She is frustrated by her apparent inability to attract suitors and wants to see what is beyond the Biddle manor.\nMr. Biddle reluctantly lets Cordy go to a boarding school as well after some prodding from both Cordy and from his Aunt Mary. Cordy's roommate teaches her how to lure men with feminine wiles, and at a social dance hosted by her aunt and uncle, Cordy meets Angier Buchanan Duke and they fall in love. He tells Cordy that he is fascinated with the invention of the automobile and wants to head to Detroit to make his fortune there, instead of taking over his family's tobacco business.\nThat winter, Cordy comes back to her parents' home and tells them that she is engaged. At first, this is a difficult thing for Mr. Biddle to take. He does not want to give her up, but after meeting Angier and witnessing first-hand his Jiu Jitsu fighting skills, Mr. Biddle takes a liking to him and accepts the engagement. Then Cordy travels with Angier to New York City to meet his mother. Soon the Biddles and the Dukes are making arrangements for a very grand wedding.\nIt is by now spring 1917, and constant condescending comments from Angier's mother anger Cordy. To make matters worse, their families' elaborate planning for the \"social event of the season\", makes both Cordy and Angier feel pushed aside. The tension reaches a climax when Cordy learns that Angier has abandoned his plans for Detroit, and is instead taking his place in the family business, following his mother's wishes. Cordy angrily calls the wedding off, thinking of Angier as a mama's boy, and Angier storms out of the house. Both families are instantly in a tremendous state of upheaval. Mr. Biddle sends John Lawless to look after Angier.\nJohn finds Angier at the local tavern, contemplating what he will do next, and tries to convince Angier to go back to Cordy. However, Angier is stubborn and thinks of other ways to deal with his problems, among other things saying that he wants to join the Foreign Legion. Angier unwittingly starts a bar fight (with a little help from John) and is hauled off to jail.\nThe next morning, Mr. Biddle comes to bail Angier out. He tells Angier he has to forget about his own dreams and accept his place in the family business. His words have the desired effect, inspiring Angier to defy his mother and elope with Cordy and go to Detroit. Cordy, however, believes her father talked Angier into it, so to prove his sincerity, amid the cheering of the cellmates, Angier throws Cordy over his shoulder and carries her out of the jail house to start their new life together."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actress-featured-role-play-05"
+    award: "tony"
+    year: 1957
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Diana Van Der Vlis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Happiest Millionaire"
+    production_ids:
+      - "bway-322932"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-scenic-designer-03"
+    award: "tony"
+    year: 1957
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "George Jenkins"
+    recipient_type: "person"
+    person_id: "38939"
+    productions:
+      - "The Happiest Millionaire"
+      - "Too Late The Phalarope"
+    production_ids:
+      - "bway-322932"
+      - "bway-321266"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -197,7 +229,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +243,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Happiest Millionaire
@@ -316,7 +351,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actress (Featured Role – Play) | Diana Van Der Vlis | nominated |
+| 1957 | Scenic Designer | George Jenkins | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -339,7 +381,7 @@ The next morning, Mr. Biddle comes to bail Angier out. He tells Angier he has to
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -347,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happiest Millionaire](https://en.wikipedia.org/wiki/The_Happiest_Millionaire) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

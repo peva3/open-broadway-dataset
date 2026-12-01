@@ -1418,7 +1418,217 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actor-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Hank Azaria"
+    recipient_type: "person"
+    person_id: "43041"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actor-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Tim Curry"
+    recipient_type: "person"
+    person_id: "104936"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2005
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christopher Sieber"
+    recipient_type: "person"
+    person_id: "18151"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Sara Ramirez"
+    recipient_type: "person"
+    person_id: "98657"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-book-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Eric Idle"
+    recipient_type: "person"
+    person_id: "31168"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-choreographer-03"
+    award: "tony"
+    year: 2005
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-costume-design-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-director-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-lighting-design-musical-03"
+    award: "tony"
+    year: 2005
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Hugh Vanstone"
+    recipient_type: "person"
+    person_id: "47745"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-musical-00"
+    award: "tony"
+    year: 2005
+    category: "Musical"
+    result: "won"
+    recipient: "Monty Python's Spamalot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: "Producers: Boyett Ostar Productions, The Shubert Organization, Arielle Tepper, Stephanie McClelland/Lawrence Horowitz, Élan V. McAllister/Allan S. Gordon, Independent Presenters Network, Roy Furman, GRS Associates, Jam Theatricals, TGA Entertainment, Clear Channel Entertainment"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-orchestrations-01"
+    award: "tony"
+    year: 2005
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-original-musical-score-02"
+    award: "tony"
+    year: 2005
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Monty Python’s Spamalot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Monty Python’s Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: "Music: John Du Prez & Eric Idle Lyrics: Eric Idle"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Monty Python's Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1432,7 +1642,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1444,6 +1654,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Monty Python's Spamalot
@@ -1622,7 +1835,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 11 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actor (Musical) | Hank Azaria | nominated |
+| 2005 | Actor (Musical) | Tim Curry | nominated |
+| 2005 | Actor (Featured Role – Musical) | Michael McGrath | nominated |
+| 2005 | Actor (Featured Role – Musical) | Christopher Sieber | nominated |
+| 2005 | Actress (Featured Role – Musical) | Sara Ramirez | won |
+| 2005 | Book (Musical) | Eric Idle | nominated |
+| 2005 | Choreographer | Casey Nicholaw | nominated |
+| 2005 | Costume Design (Musical) | Tim Hatley | nominated |
+| 2005 | Director (Musical) | Mike Nichols | won |
+| 2005 | Lighting Design (Musical) | Hugh Vanstone | nominated |
+| 2005 | Musical | Monty Python's Spamalot | won |
+| 2005 | Orchestrations | Larry Hochman | nominated |
+| 2005 | Original Musical Score | Monty Python’s Spamalot | nominated |
+| 2005 | Scenic Design (Musical) | Tim Hatley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1638,7 +1870,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -1646,3 +1878,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

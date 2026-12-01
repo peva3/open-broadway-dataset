@@ -355,7 +355,22 @@ wikipedia:
   summary: "Seven Brides for Seven Brothers is a musical with a book by Lawrence Kasha and David Landay, music by Gene de Paul, Al Kasha and Joel Hirschhorn, and lyrics by Johnny Mercer, Al Kasha and Joel Hirschhorn. It is based on the 1954 Stanley Donen film of the same name which is, itself, an adaption of the short story \"The Sobbin' Women,\" by Stephen Vincent Benét, based on the Ancient Roman legend of The Rape of the Sabine Women.\nThe show's 1978–79 premiere tour was canceled without reaching Broadway: after touring for eighteen months from 1981 a subsequent production opened on Broadway in July 1982, to close three days and five performances after its official opening. In 1985, a West End production had a six-week limited engagement run, with a further five and a half week West End run at The Prince of Wales Theatre. Revised versions of the musical have met with success in U.S. regional theatres and in amateur productions on both sides of the Atlantic."
   plot: "Act 1\nIn 1850s Oregon, Adam goes into town seeking a wife to run the household that consists of just himself and his six brothers. There he meets Milly, a waitress at a local restaurant. Milly and Adam rush into marriage and immediately return to Adam's remote ranch in the mountains. As soon as they return home, Adam reverts to his true self: an ill-mannered and inconsiderate slob. Milly meets his six brothers, Benjamin, Caleb, Daniel, Ephraim, Frank and Gideon, all of whom also share Adam's love for all things disorderly. Milly decides to reform the brothers and help them change their ways. She teaches them to dance and then takes them to a barn-raising. There, the six brothers meet six girls they like and start courting them. Conflicts arise when each of the six girls turns out to have her own jealous suitor. Upon returning home Adam reads his brothers the story of The Rape of the Sabine Women, inciting them to kidnap the girls and bring them back home with them.\n\nAct 2\nThe brothers kidnap the girls and then cause an avalanche to fall and block the suitors' way, making the brothers' house unreachable until spring.  The girls are crying and furious by the time they reach the house.  An angry Milly scolds the boys and sends them all to live in the barn, and Adam flees up to their hunting cabin in the mountains to live by himself.  They live there all through the winter, but by the time spring arrives, the girls miss the brothers' attention and find themselves to be in love. Gideon goes to the cabin and attempts to get Adam to return home by telling him that Milly had a baby girl. A changed Adam returns home to find his wife and newborn daughter waiting for him. The snow clears up and the angry suitors make their way up to the house in the mountains to find that the girls are happy and want to marry the brothers. The story ends with a shotgun wedding of the six remaining couples."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-original-musical-score-03"
+    award: "tony"
+    year: 1983
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Seven Brides for Seven Brothers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Brides for Seven Brothers"
+    production_ids:
+      - "bway-7073"
+    note: "Music by Gene de Paul, Al Kasha, and Joel Hirschhorn, lyrics by Johnny Mercer, Al Kasha and Joel Hirschhorn"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -370,7 +385,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -384,6 +399,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Seven Brides for Seven Brothers
@@ -519,7 +537,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Original Musical Score | Seven Brides for Seven Brothers | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -540,7 +564,7 @@ The brothers kidnap the girls and then cause an avalanche to fall and block the 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -548,3 +572,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Brides for Seven Brothers (musical)](https://en.wikipedia.org/wiki/Seven_Brides_for_Seven_Brothers_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -468,7 +468,82 @@ wikipedia:
   summary: "Jane Eyre is a musical drama with music and lyrics by composer-lyricist Paul Gordon and a book by John Caird, based on the 1847 novel by Charlotte Brontë. The musical premiered on Broadway in 2000.\nOn February 15th, 2026, the musical was part of the Manhattan Concert Production Broadway Series at Lincoln Center’s David Geffen Hall starring Erika Henningsen and Ramin Karimloo. [1] \n30 years on since the original production, the musical will make its UK premiere at London's Southwark Playhouse on 28th August 2026. It will be directed by John Caird."
   plot: "Act 1\nJane Eyre, a young orphan, is living at Gateshead but is ill-treated by her Aunt Mrs. Reed and cousin John Reed. Jane is sent to a boarding school. Over the years, Jane becomes a teacher at the boarding school but longs to see other sights. She becomes a tutor of Adèle Varens, a young French girl who lives at Thornfield Hall as the ward of the owner, Edward Rochester. When a fire breaks out, Jane puts it out and saves Edward's life, and the two become close. Edward, however, cannot accept his affection for Jane, and so invites wealthy guests as a distraction. It appears that Blanche Ingram and Edward may be getting married, and Jane is unhappy over this.\nMason, an old friend, arrives, and Edward is disturbed. He asks Jane whether she would leave if he had a terrible secret, and she vows her faithfulness.\n\nAct 2\nWhen Mason is attacked in the attic, he is helped by Jane and Edward and leaves.\nEdward, pretending to be a gypsy, tells Blanche Ingram that he is not rich, and she hastily departs Thornfield. Edward at last tells Jane that he loves her and proposes marriage, and Jane happily accepts. However, on the day of the wedding, Mason tells the secret. Edward is already married to Bertha (who is Mason's sister) and his mad wife lives in the attic of Thornfield. Jane, unwilling to live with Edward without being married, leaves. Bertha meanwhile sets fire to Thornfield, and dies in the flames.\nJane, hungry and exhausted after wandering the moors, has returned to Gateshead Hall, and discovers that her aged aunt is near death. Mrs. Reed has tried to steal her inheritance, but Jane forgives this last evil treatment. St. John Rivers, a clergyman, proposes marriage and Jane almost accepts. But, she hears Edward calling out to her. She returns to Thornfield to see that it has been destroyed. Jane and Edward, blind and crippled in the attempt to save his wife, are married. Edward's sight is partially restored as Jane shows him their new-born son."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actress-musical-04"
+    award: "tony"
+    year: 2001
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Marla Schaffel"
+    recipient_type: "person"
+    person_id: "74869"
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-book-musical-03"
+    award: "tony"
+    year: 2001
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "John Caird"
+    recipient_type: "person"
+    person_id: "57058"
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-lighting-designer-01"
+    award: "tony"
+    year: 2001
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher and Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-musical-03"
+    award: "tony"
+    year: 2001
+    category: "Musical"
+    result: "nominated"
+    recipient: "Jane Eyre"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: "Producers: Annette Niemtzow, Janet Robinson, Pamela Koslow, Margaret McFeeley Golden, Jennifer Manocherian, Carolyn Kim McCarthy"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-original-musical-score-03"
+    award: "tony"
+    year: 2001
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Jane Eyre"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: "Music: Paul Gordon Lyrics: Paul Gordon and John Caird"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -480,7 +555,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -497,6 +572,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jane Eyre
@@ -650,7 +728,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actress (Musical) | Marla Schaffel | nominated |
+| 2001 | Book (Musical) | John Caird | nominated |
+| 2001 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | nominated |
+| 2001 | Musical | Jane Eyre | nominated |
+| 2001 | Original Musical Score | Jane Eyre | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -672,7 +760,7 @@ Jane, hungry and exhausted after wandering the moors, has returned to Gateshead 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -681,3 +769,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jane Eyre (musical)](https://en.wikipedia.org/wiki/Jane_Eyre_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

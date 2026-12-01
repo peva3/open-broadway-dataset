@@ -367,7 +367,127 @@ wikipedia:
   summary: "High Spirits is a musical with a book, lyrics, and music by Hugh Martin and Timothy Gray, based on the play Blithe Spirit by Noël Coward, about a man coping with the ghost of his dead wife.\nMartin and Gray adhered closely to Coward's original text, while expanding the medium's character to the star role, initially calling the show Faster Than Sound. The playwright was delighted with their adaptation and agreed to direct it himself."
   plot: "Hampstead Heath, in the north of London, claims as two of its more distinguished residents the best-selling author of mystery novels, Charles Condomine, and his second wife, Ruth. They are preparing to entertain at dinner, and Madame Arcati is expected later to conduct one of her famous séances. After dinner Madame Arcati breezes in on her bicycle, explains the details of the forthcoming séance, and begins the session to communicate with a spirit in the unknown. The spirit is Charles’ late wife, Elvira, whose voice is audible only to Charles. Unexpectedly, Elvira, clad in a greenish cloud-like garment, flies across the room, unseen by the guests. Charles sees Elvira and has a lengthy conversation with her. He even tries to introduce her to Ruth, who is upset, thinking her husband has gone slightly daffy. Ruth storms out of the room, leaving Charles with Elvira.\nThe next morning at breakfast, Ruth feels that Charles’ unusual behavior was due to the effects of alcohol, but when Elvira shoves a bowl of flowers in her face, Ruth believes. Ruth goes to Madame Arcati’s coffee shop, where she is surrounded by her student spiritualists, to plead with her to get rid of Elvira. Madame Arcati has bungled the job; she doesn’t know how to do it. While Ruth and Madame Arcati are having their difficulties, Charles and Elvira reminisce about their marriage. Charles agrees to take Elvira to the Penthouse Club for old times’ sake. She tries to convince Charles to forget everything and follow her, as she describes her astral activities. Excited about the wonderful things that Elvira describes, and encouraged by her, he mounts the parapet, extends his arms in an attempt to fly, and plunges out of sight.\n\nRuth points out to Charles, who as a result of his plunge has a bandaged head, that Elvira is attempting to kill him off. Elvira tampers with Charles’ car, hoping to kill him when he drives it. Instead Ruth drives it first and is killed. Elvira declares her spiritual return a flop because she hasn’t been successful in bringing Charles to her world. She confesses homesickness and sings about the extraordinary environment of her \"Home Sweet Heaven.\" Charles and Elvira arrive at Madame Arcati’s coffee shop to try to send Elvira back home. To Madame Arcati’s delight, Charles’ consternation and Elvira’s disgust, Ruth suddenly appears, fully materialized. Ruth bemoans the fact that she will have to spend eternity alone with Elvira. By mystical machinations, Elvira places an \"extremely long distance call\" to Merlin the Magician, somewhere in the great beyond. Merlin immediately dispenses a deadly poison, \"instant\" hemlock, which is poured into the brandy decanter. Charles and his two ectoplasmic wives try to make the best of an impossible situation. Madame Arcati attempts to untangle the mess. She discovers that Edith, the maid, unknown even to herself, is a natural medium. She dematerializes the two ghostly wives. As the dematerialized spirits romp around the house, playing havoc with the furnishings, Charles and Madame Arcati drink a toast to their success. The poisoned brandy acts quickly with Charles and Madame Arcati joining Elvira and Ruth in the celestial world of the unknown, where they will all fly faster than sound forever."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actress-musical-01"
+    award: "tony"
+    year: 1964
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Beatrice Lillie"
+    recipient_type: "person"
+    person_id: "8829"
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1964
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Louise Troy"
+    recipient_type: "person"
+    person_id: "69644"
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-book-musical-03"
+    award: "tony"
+    year: 1964
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Hugh Martin and Timothy Gray"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-choreographer-01"
+    award: "tony"
+    year: 1964
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Danny Daniels"
+    recipient_type: "person"
+    person_id: "21155"
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-conductor-and-musical-director-03"
+    award: "tony"
+    year: 1964
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Fred Werner"
+    recipient_type: "person"
+    person_id: "36710"
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-director-musical-02"
+    award: "tony"
+    year: 1964
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Noel Coward"
+    recipient_type: "person"
+    person_id: "85087"
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-musical-02"
+    award: "tony"
+    year: 1964
+    category: "Musical"
+    result: "nominated"
+    recipient: "High Spirits"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: "Book, lyrics, and music by Hugh Martin and Timothy Gray. Produced by Lester Osterman, Robert Fletcher, and Richard Horner"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-original-musical-score-01"
+    award: "tony"
+    year: 1964
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Hugh Martin and Timothy Gray"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "High Spirits"
+    production_ids:
+      - "bway-5090"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -382,7 +502,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -396,6 +516,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # High Spirits
@@ -536,7 +659,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actress (Musical) | Beatrice Lillie | nominated |
+| 1964 | Actress (Featured Role – Musical) | Louise Troy | nominated |
+| 1964 | Book (Musical) | Hugh Martin and Timothy Gray | nominated |
+| 1964 | Choreographer | Danny Daniels | nominated |
+| 1964 | Conductor and Musical Director | Fred Werner | nominated |
+| 1964 | Director (Musical) | Noel Coward | nominated |
+| 1964 | Musical | High Spirits | nominated |
+| 1964 | Original Musical Score | Hugh Martin and Timothy Gray | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -556,7 +692,7 @@ Ruth points out to Charles, who as a result of his plunge has a bandaged head, t
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -564,3 +700,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Spirits (musical)](https://en.wikipedia.org/wiki/High_Spirits_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

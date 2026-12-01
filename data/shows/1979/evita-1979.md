@@ -440,7 +440,172 @@ wikipedia:
   summary: "Evita is a sung-through musical with music by Andrew Lloyd Webber and lyrics by Tim Rice. It covers the early life, rise to power, charity work, controversies and death of the Argentine political leader Eva Perón, the second wife of the Argentine president Juan Perón.\nThe musical began as a rock opera concept album released in 1976. Its success led to productions in London's West End in 1978, winning the Laurence Olivier Award for Best Musical, and on Broadway a year later, where it was the first British musical to receive the Tony Award for Best Musical.\nThis has been followed by a string of professional tours and worldwide productions and numerous cast albums, as well as a 1996 film adaptation. The musical was revived in London's West End in 2006, 2014, 2017, and 2025, and on Broadway in 2012, with a second revival scheduled for 2027."
   plot: "Act I\nOn 26 July 1952, a crowd in a Buenos Aires, Argentina theatre is watching a movie (\"A Cinema in Buenos Aires, 26 July 1952\") that is interrupted when news breaks of the death of First Lady Eva Perón. Both the crowd and the nation go into a period of public mourning (\"Requiem for Evita\") as Che, a member of the public, marvels at the spectacle and promises to show how Eva did \"nothing for years\" (\"Oh What a Circus\").\nIn 1934, 15-year-old Eva Duarte lives in the city of Junín, and longs to seek a better life in Buenos Aires. Eva takes up with a tango singer-songwriter, Agustín Magaldi, after she meets him at one of his shows (\"On This Night of a Thousand Stars\"). Eva persuades an initially resistant Magaldi to take her with him to Buenos Aires (\"Eva, Beware of the City\"). Upon her arrival in the city, Eva sings about her hopes and ambitions of glory (\"Buenos Aires\").\nAfter her arrival, Eva is quick to leave Magaldi and pursue other romantic connections to climb up the social ladder (\"Goodnight and Thank You\"). Che tells of both a coup in 1943 and Eva's success, implying that Argentine politics and Eva's career may soon coincide. Che also makes a point to introduce the figure of Colonel Juan Domingo Perón, an ambitious army colonel making his way up the Argentine political ladder (\"The Lady's Got Potential\"). Perón and other military figures compete for power and exhibit their political strategy, with Perón rising above the pack (\"The Art of the Possible\").\nAfter a massive earthquake hits the town of San Juan, Perón organizes a charity concert at Luna Park to provide aid to the earthquake's victims, which Eva attends. Perón's rousing speech is well-received by the crowd (\"Charity Concert\"). Eva introduces herself to Perón and they share a secret rendezvous following the charity concert, where Eva hints that she could help Perón rise to power (\"I'd Be Surprisingly Good For You\"). Eva dismisses Perón's unnamed mistress, who ponders the rejection and her fate (\"Another Suitcase in Another Hall\").\nUpon moving in with Perón, Eva is introduced to high society only to be met with disdain from the upper classes and the Argentine Army (\"Perón's Latest Flame\"). In 1946, after launching his presidential bid, Perón discusses his chances of winning the election with Eva. After reassuring him of their chances of winning, Eva organizes rallies for the descamisados (shirtless ones) and gives them hope for a better future while Perón and his allies plot to dispose of anyone who stands in their way (\"A New Argentina\").\nAct II\nPerón is elected President in a sweeping victory in 1946. He stands \"On The Balcony of the Casa Rosada\" addressing his descamisados. Eva speaks from the balcony of the Presidential Palace to her adoring supporters, where she proclaims that despite her elevated status, her heart remains with the people of her country (\"Don't Cry for Me Argentina\"). Che analyses the price of fame as Eva dances at the Inaugural Ball with Perón, now the president-elect (\"High Flying, Adored\").\nEva insists on a glamorous image to impress the people of Argentina and promote Peronism. She prepares to tour Europe as she is dressed for success by her fashion consultants (\"Rainbow High\"). Her famous 1947 tour meets with mixed results (\"Rainbow Tour\"); Spaniards adore her, but the Italians liken her husband to Benito Mussolini. France is impressed, and the British snub her by inviting her to a country estate, rather than Buckingham Palace. Eva affirms her disdain for the upper class, while Che asks her to start helping those in need as she made a promise (\"The Actress Hasn't Learned the Lines (You'd Like to Hear)\"). Eva begins the Eva Perón Foundation to direct her charity work. Che describes Eva's controversial charitable work and possible money laundering (\"And the Money Kept Rolling In (And Out)\").\nEva appears at a church to take the sacrament in front of her adoring supporters (\"Santa Evita\"), but passes out suddenly, and while unconscious, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1980-actress-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1980
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Bob Gunton"
+    recipient_type: "person"
+    person_id: "12012"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-book-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: "by Tim Rice"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-choreographer-02"
+    award: "tony"
+    year: 1980
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Larry Fuller"
+    recipient_type: "person"
+    person_id: "64698"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-costume-designer-02"
+    award: "tony"
+    year: 1980
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Timothy O'Brien and Tazeena Firth"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-director-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-lighting-designer-00"
+    award: "tony"
+    year: 1980
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Musical"
+    result: "won"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: "Produced by Robert Stigwood"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-original-musical-score-00"
+    award: "tony"
+    year: 1980
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: "Music by Andrew Lloyd Webber, lyrics by Tim Rice"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-scenic-designer-02"
+    award: "tony"
+    year: 1980
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Timothy O'Brien and Tazeena Firth"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -457,7 +622,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -472,6 +637,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Evita
@@ -635,7 +803,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actress (Musical) | Patti LuPone | won |
+| 1980 | Actor (Featured Role – Musical) | Mandy Patinkin | won |
+| 1980 | Actor (Featured Role – Musical) | Bob Gunton | nominated |
+| 1980 | Book (Musical) | Evita | won |
+| 1980 | Choreographer | Larry Fuller | nominated |
+| 1980 | Costume Designer | Timothy O'Brien and Tazeena Firth | nominated |
+| 1980 | Director (Musical) | Harold Prince | won |
+| 1980 | Lighting Designer | David Hersey | won |
+| 1980 | Musical | Evita | won |
+| 1980 | Original Musical Score | Evita | won |
+| 1980 | Scenic Designer | Timothy O'Brien and Tazeena Firth | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -662,7 +846,7 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -671,3 +855,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

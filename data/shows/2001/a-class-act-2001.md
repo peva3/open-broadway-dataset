@@ -335,7 +335,82 @@ wikipedia:
   summary: "A Class Act is a quasi-autobiographical musical loosely based on the life of composer-lyricist Edward Kleban, who died at the age of 48 in 1987.  Featuring a book by Linda Kline and Lonny Price along with music and lyrics by Kleban himself, the musical uses flashbacks and the device of time running backwards to retrace the high and low points of the composer's personal and professional life.\nThe original production concept was haphazardly thrown together by Kleban's close friend and author of the book by using a trunkful of songs that Kleban had written for a number of unproduced musicals, and writing new scenes or reworking original scenes around them, with Price polishing up the results.\nIn addition to serving as a tribute to one of the award-winning collaborators of A Chorus Line, A Class Act provides another behind-the-scenes glimpse at how a musical is created and brought to the stage. In contrast to A Chorus Line, the piece offers a more severe warning about how an artist's personal life—including struggles with mental illness and cancer—can interfere with, obstruct, and eventually doom his professional and personal pursuits."
   plot: "In 1988, a memorial service to Ed Kleban is being held at the Shubert Theatre.  Ed appears at his own memorial. His friends and colleagues remember him and think back over the past.  As the time shifts backwards, the friends reminisce about the songwriting workshop held by Lehman Engel (now known as the BMI Lehman Engel Musical Theater Workshop).  As Ed interacts with the people in his life, he deals with ambitions, success, failures, and loves."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actress-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-book-musical-01"
+    award: "tony"
+    year: 2001
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Linda Kline and Lonny Price"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-musical-01"
+    award: "tony"
+    year: 2001
+    category: "Musical"
+    result: "nominated"
+    recipient: "A Class Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: "Producers: Marty Bell, Chase Mishkin, Arielle Tepper, Manhattan Theatre Club"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-orchestrations-01"
+    award: "tony"
+    year: 2001
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-original-musical-score-01"
+    award: "tony"
+    year: 2001
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "A Class Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: "Music & Lyrics: Edward Kleban"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -347,7 +422,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -364,6 +439,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Class Act
@@ -507,7 +585,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actress (Musical) | Randy Graff | nominated |
+| 2001 | Book (Musical) | Linda Kline and Lonny Price | nominated |
+| 2001 | Musical | A Class Act | nominated |
+| 2001 | Orchestrations | Larry Hochman | nominated |
+| 2001 | Original Musical Score | A Class Act | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -522,7 +610,7 @@ In 1988, a memorial service to Ed Kleban is being held at the Shubert Theatre.  
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -531,3 +619,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Class Act](https://en.wikipedia.org/wiki/A_Class_Act) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

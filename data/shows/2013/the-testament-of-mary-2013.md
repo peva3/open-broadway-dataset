@@ -120,7 +120,52 @@ wikipedia:
   summary: "The Testament of Mary is a play written by Colm Tóibín, based on his 2012 novella of the same name and 2011 play Testament. The play is a solo performance depicting \"the mother of Jesus [who] tells her story of her son’s Crucifixion\" and questions his death and divinity. After a 2011 Irish production, the play ran briefly on Broadway in 2013, closing after only two weeks of a scheduled 12-week run, but it was nominated for three Tony Awards, including Best Play."
   plot: null
   awards_text: "The Testament of Mary received three nominations for Tony Awards in the categories of Best Play, Best Lighting Design and Best Sound Design.  Mel Mercier won the Drama Desk Award for Outstanding Sound Design.\nThe play also received two Drama League Award nominations but did not win either. The production received two Outer Critics Circle Award nominations but did not win."
-awards: []
+awards:
+  - id: "tony-2013-lighting-design-play-02"
+    award: "tony"
+    year: 2013
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "The Testament of Mary"
+    production_ids:
+      - "bway-330622"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-play-03"
+    award: "tony"
+    year: 2013
+    category: "Play"
+    result: "nominated"
+    recipient: "The Testament of Mary"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Testament of Mary"
+    production_ids:
+      - "bway-330622"
+    note: "Author: Colm Tóibín; Producers: Scott Rudin, Stuart Thompson, Jon B. Platt, Roger Berlind, Broadway Across America, Scott M. Delman, Jean Doumanian, Roy Furman, Stephanie P. McClelland, Sonia Friedman Productions/Tulchin Bartner Productions, The Araca Group, Heni Koenigsberg, Daryl Roth, Eli Bush"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-sound-design-play-02"
+    award: "tony"
+    year: 2013
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Mel Mercier"
+    recipient_type: "person"
+    person_id: "78019"
+    productions:
+      - "The Testament of Mary"
+    production_ids:
+      - "bway-330622"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -134,7 +179,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -151,6 +196,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Testament of Mary
@@ -250,7 +298,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Lighting Design (Play) | Jennifer Tipton | nominated |
+| 2013 | Play | The Testament of Mary | nominated |
+| 2013 | Sound Design (Play) | Mel Mercier | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -267,7 +323,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -276,3 +332,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Testament of Mary (play)](https://en.wikipedia.org/wiki/The_Testament_of_Mary_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

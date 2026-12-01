@@ -397,7 +397,82 @@ wikipedia:
   summary: "Network is a play by Lee Hall, adapted from the 1976 film of the same name which had an Academy Award–winning screenplay by Paddy Chayefsky and was directed by Sidney Lumet."
   plot: "The plot closely follows that of the 1976 film but uses stage devices and audio visual technology to immerse the audience as participants. The audience becomes part of the play both as diners and a studio audience. The distance between fact and fiction is reduced, mimicking the blurring of truth and fiction in contemporary news media. The play's most significant diversion from the film is a final monologue delivered by Howard Beale. Freed in death from his derangement, Beale warns about the destructive nature of absolute beliefs, urging the audience to instead exercise compassion and connection."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "won"
+    recipient: "Bryan Cranston"
+    recipient_type: "person"
+    person_id: "13291"
+    productions:
+      - "Network"
+    production_ids:
+      - "bway-332818"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-scenic-design-of-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Jan Versweyveld"
+    recipient_type: "person"
+    person_id: "52437"
+    productions:
+      - "Network"
+    production_ids:
+      - "bway-332818"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Jan Versweyveld and Tal Yarden"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Network"
+    production_ids:
+      - "bway-332818"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-sound-design-of-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Eric Sleichim"
+    recipient_type: "person"
+    person_id: "31255"
+    productions:
+      - "Network"
+    production_ids:
+      - "bway-332818"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-direction-of-a-play-03"
+    award: "tony"
+    year: 2019
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "Ivo van Hove"
+    recipient_type: "person"
+    person_id: "49156"
+    productions:
+      - "Network"
+    production_ids:
+      - "bway-332818"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -410,7 +485,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -427,6 +502,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Network
@@ -546,7 +624,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Performance by an Actor in a Leading Role in a Play | Bryan Cranston | won |
+| 2019 | Best Scenic Design of a Play | Jan Versweyveld | nominated |
+| 2019 | Best Lighting Design of a Play | Jan Versweyveld and Tal Yarden | nominated |
+| 2019 | Best Sound Design of a Play | Eric Sleichim | nominated |
+| 2019 | Best Direction of a Play | Ivo van Hove | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -562,7 +650,7 @@ The plot closely follows that of the 1976 film but uses stage devices and audio 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -571,3 +659,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Network (play)](https://en.wikipedia.org/wiki/Network_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -390,7 +390,84 @@ wikipedia:
   summary: "Skyscraper is a musical that ran on Broadway in 1965 and 1966.  The book was written by Peter Stone, and the music by Jimmy Van Heusen with lyrics by Sammy Cahn.  Based on the 1945 Elmer Rice play Dream Girl, the Broadway production starred Julie Harris in her first musical."
   plot: "The story is of Georgina, an antiques dealer who is determined to save her midtown Manhattan brownstone from the bulldozer. The girders of a new skyscraper are stalking her, and she has been offered $165,000 for her Rutherford B. Hayes-era building. When she can manage to stay on track, Georgina is bright in her thinking and staunch in her beliefs. But far too often she strays into a Walter Mitty-like dream world full of funny fantasies with her effete shop assistant."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actress-musical-02"
+    award: "tony"
+    year: 1966
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "Skyscraper"
+    production_ids:
+      - "bway-7201"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-choreographer-02"
+    award: "tony"
+    year: 1966
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Michael Kidd"
+    recipient_type: "person"
+    person_id: "78848"
+    productions:
+      - "Skyscraper"
+    production_ids:
+      - "bway-7201"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-director-musical-01"
+    award: "tony"
+    year: 1966
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Cy Feuer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Skyscraper"
+    production_ids:
+      - "bway-7201"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-musical-02"
+    award: "tony"
+    year: 1966
+    category: "Musical"
+    result: "nominated"
+    recipient: "Skyscraper"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Skyscraper"
+    production_ids:
+      - "bway-7201"
+    note: "Book by Peter Stone, music by James Van Heusen, lyrics by Sammy Cahn. Produced by Cy Feuer and Ernest M. Martin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-scenic-designer-03"
+    award: "tony"
+    year: 1966
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robert Randolph"
+    recipient_type: "person"
+    person_id: "94704"
+    productions:
+      - "Anya, Skyscraper"
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7201"
+      - "bway-7427"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -405,7 +482,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -419,6 +496,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Skyscraper
@@ -560,7 +640,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actress (Musical) | Julie Harris | nominated |
+| 1966 | Choreographer | Michael Kidd | nominated |
+| 1966 | Director (Musical) | Cy Feuer | nominated |
+| 1966 | Musical | Skyscraper | nominated |
+| 1966 | Scenic Designer | Robert Randolph | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -577,7 +667,7 @@ The story is of Georgina, an antiques dealer who is determined to save her midto
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -585,3 +675,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skyscraper (musical)](https://en.wikipedia.org/wiki/Skyscraper_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

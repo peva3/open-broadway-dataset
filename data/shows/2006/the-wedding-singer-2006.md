@@ -585,7 +585,82 @@ wikipedia:
   summary: "The Wedding Singer is a musical with music by Matthew Sklar, lyrics by Chad Beguelin, and a book by Beguelin and Tim Herlihy. It is based on the 1998 film of the same name. The musical revolves around Robbie, who sings at weddings, his failed relationship with his former fiancée, and his romance with a new love, Julia.\nThe musical premiered on Broadway in 2006 and had several US tours starting in 2007. It was nominated for the 2006 Tony Award for Best Musical. It subsequently has had many international productions."
   plot: "Robbie Hart, a wedding singer, lives with his Grandma Rosie in Ridgefield, New Jersey. He and his band play a great wedding gig (\"It’s Your Wedding Day\"). During his usual \"warm-up-the-crowd routine,\" Robbie proudly announces that he will be married to his beloved fiancée Linda the next day. At the wedding gig, Robbie meets a waitress named Julia Sullivan, who can't wait to get married (\"Someday\"). Afterward, Robbie tries to write a sweet (eventually corny) love song to Linda, with help from Julia, whom he had just met during the previous wedding (\"Awesome\"). The following day, however, Linda dumps Robbie at the altar, with only a note claiming that she wants to be the wife of a rock star and not just a wedding singer (\"A Note from Linda\"). Meanwhile, an anxious Julia goes out to dinner with her Wall Street banker boyfriend, Glen Guglia, hoping he will pop the question, which he does (\"Pop!\").\nRobbie falls into a deep depression (\"Somebody Kill Me\"), but is urged by his bandmates Sammy and George, and even his grandmother (\"A Note from Grandma\"), to use that intense emotion to get back on his feet. However, the angry Robbie does nothing but enrage the guests at the next wedding gig (\"Casualty of Love\"), and he is soon thrown into the dumpster by the groom and an angry crowd of wedding guests. With some convincing from his friend Julia, Robbie does \"Come Out of the Dumpster,\" but changes his singing gigs strictly to bar mitzvahs (\"Today You Are a Man\"). After the Shapiro bar mitzvah (\"George’s Prayer\"), Julia convinces Robbie to help her register for her wedding, as her fiancé Glen is, as usual, busy with business-related affairs (\"Not That Kind of Thing\").\nWhile at the mall, Robbie and Julia meet up with Julia's cousin and best friend Holly, who convinces the \"faux duo\" that Julia needs to practice her wedding kiss. Robbie and Julia awkwardly and lovingly kiss, only to be interrupted by the reality that Julia is marrying Glen. After seeing the kiss, Holly decides that she should go out with Robbie. Julia, still shocked by the kiss, hastily agrees with Holly. Much later that night, Robbie, Holly, Julia, Glen, Sammy, and George go to a club in New York City (\"Saturday Night in the City\"). Here Robbie finally realizes that Glen is a cheater and that he, Robbie, loves Julia. Holly realizes this too and tells Robbie that Julia is marrying Glen because of his money and security. Upon hearing this, Robbie says, \"Well, I‘m in big trouble, then. But maybe I could change.\"\n\nThe next morning, Robbie visits Glen at his Wall Street office to get a job and learn how to be like him in order to secretly impress Julia (\"All About the Green\"). Later, Julia and Holly recall the events of the night before and Julia begins to question if rich men are truly better people (\"Someday - Reprise\"). Sammy arrives and tries to woo Holly, but is given the cold shoulder, but Holly can't help but feel that despite his flaws, there is no other man who could replace Sammy (\"Right in Front of Your Eyes\"). Later in the evening, a \"Glenified\" Robbie finds Julia at his doorstep and tries to woo her. When that doesn't work, he accuses her of marrying Glen for his material possessions. Julia is stung and walks away from Robbie, throwing a present in his face: personalized blank sheet music. After all, Julia truly cares about Robbie and wants him to sing at weddings again, especially her own.\nRobbie realizes what he's done and drinks his sorrows away at a local bar (\"All About the Green - Reprise\"). Sammy and George go to the bar and try to convince Robbie that staying \"Single\" is the right thing to do. Inadvertently, Sammy and George end up persuading Robbie into going to Julia's house to tell her how he really feels. Meanwhile, at Julia's house, Julia is with her mother, Angie, trying on her wedding dress, but is having doubts about marrying Glen because of recent events with her and Robbie. Julia's mother reassures her that Glen really is \"Mr. Right\" and …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actor-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Stephen Lynch"
+    recipient_type: "person"
+    person_id: "101328"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-book-musical-01"
+    award: "tony"
+    year: 2006
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Chad Beguelin and Tim Herlihy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-choreographer-01"
+    award: "tony"
+    year: 2006
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-musical-03"
+    award: "tony"
+    year: 2006
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Wedding Singer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: "Producers: Margo Lion, New Line Cinema, The Araca Group, Roy Furman, Douglas L. Meyer/James D. Stern, Rick Steiner/The Staton Bell Osher Mayerson Group, Jam Theatricals, Jujamcyn Theaters, Jay Furman, Michael Gill, Dr. Lawrence Horowitz, Rhoda Mayerson, Marisa Sechrest, Gary Winnick, Dancap Productions, Inc., Élan V. McAllister/Allan S. Gordon/Adam Epstein"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-original-musical-score-02"
+    award: "tony"
+    year: 2006
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Wedding Singer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: "Music: Matthew Sklar Lyrics: Chad Beguelin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -599,7 +674,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -617,6 +692,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Wedding Singer
@@ -788,7 +866,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actor (Musical) | Stephen Lynch | nominated |
+| 2006 | Book (Musical) | Chad Beguelin and Tim Herlihy | nominated |
+| 2006 | Choreographer | Rob Ashford | nominated |
+| 2006 | Musical | The Wedding Singer | nominated |
+| 2006 | Original Musical Score | The Wedding Singer | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -809,7 +897,7 @@ Robbie realizes what he's done and drinks his sorrows away at a local bar ("All 
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -819,3 +907,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wedding Singer (musical)](https://en.wikipedia.org/wiki/The_Wedding_Singer_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

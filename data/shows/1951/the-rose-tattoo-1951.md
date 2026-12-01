@@ -251,7 +251,86 @@ wikipedia:
   summary: "The Rose Tattoo  is a three-act play written by Tennessee Williams in 1949 and 1950; after its Chicago premiere on December 29, 1950, he made further revisions to the play for its Broadway premiere on February 2, 1951, and its publication by New Directions the following month. A film adaptation was released in 1955. The Rose Tattoo tells the story of an Italian-American widow in Mississippi who has withdrawn from the world after her husband's death and expects her daughter to do the same.\nThe setting is a place in proximity to Biloxi. Jacob Adler stated that the story is disconnected from the culture of the Southern United States as the plot \"has almost no Southern connections\"."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1951-actor-featured-role-play-00"
+    award: "tony"
+    year: 1951
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Eli Wallach"
+    recipient_type: "person"
+    person_id: "29303"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-322794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "tony-1951-actress-featured-role-play-00"
+    award: "tony"
+    year: 1951
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Maureen Stapleton"
+    recipient_type: "person"
+    person_id: "77092"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-322794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "tony-1951-play-00"
+    award: "tony"
+    year: 1951
+    category: "Play"
+    result: "won"
+    recipient: "The Rose Tattoo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-322794"
+    note: "by Tennessee Williams. Produced by Cheryl Crawford"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "tony-1951-producer-play-00"
+    award: "tony"
+    year: 1951
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Cheryl Crawford"
+    recipient_type: "person"
+    person_id: "17495"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-322794"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "tony-1951-scenic-designer-00"
+    award: "tony"
+    year: 1951
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "The Rose Tattoo"
+      - "The Country Girl"
+      - "Season In The Sun"
+    production_ids:
+      - "bway-322794"
+      - "bway-322787"
+      - "bway-322781"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -266,7 +345,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -280,6 +359,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Rose Tattoo
@@ -398,7 +480,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Actor (Featured Role – Play) | Eli Wallach | won |
+| 1951 | Actress (Featured Role – Play) | Maureen Stapleton | won |
+| 1951 | Play | The Rose Tattoo | won |
+| 1951 | Producer (Play) | Cheryl Crawford | won |
+| 1951 | Scenic Designer | Boris Aronson | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -415,7 +507,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -423,3 +515,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -206,7 +206,82 @@ wikipedia:
   summary: "Philadelphia, Here I Come! is a 1964 play by Irish dramatist Brian Friel. Set in the fictional town of Ballybeg, County Donegal, the play launched Friel onto the international stage. The play was first staged at the Gaiety Theatre, Dublin on September 28, 1964.\nIn 1966, in the United States, it ran for 326 performances, and received several Tony Award nominations, including for Best Play and Best Director. The play has since been produced and performed numerous times throughout the years."
   plot: "Philadelphia, Here I Come! centres on Gareth (Gar) O'Donnell's move to America, specifically Philadelphia. The play takes place on the night before and morning of Gar's departure to America. Gar is portrayed by two characters, Gar Public (\"the Gar that people see, talk to, talk about\") and Gar Private (\"the unseen man, the man within, the conscience\"). Gareth lives with his father, S. B. O'Donnell (\"a responsible, respectable citizen\") with whom he has never connected. Gar works for his father in his shop and their relationship is no different from that of Boss and Employee. Private often makes fun of S.B. calling him \"Screwballs\" and parodying his nightly routine as a fashion show.\nEssentially, this play is a tragicomedy. It contains many comical scenes, especially the scene with Lizzy Sweeney, Gar's aunt, in which Gar decides to go to America.  Despite the fact that Gar seems to have a relationship with his father no different from that of Boss and Employee, there are indications that there is love between them. In episode 1, Madge says \"It must have been near daybreak when he (SB O'Donnell) got to sleep last night. I could hear the bed creaking.\"  Other indications that SB is secretly devastated by his son's imminent departure, include his remembrance of Gar in a sailor suit proudly declaring he need not go to school, he'll work in his father's shop – a memory of an event that may not have happened, and the scene when he pretends to read the paper, but fails to notice that it has been upside-down.\nGar's reasons for going to America (he wanted to prove to Aunt Lizzie that he was not \"cold like the O'Donnells\"), along with his secret love for his uncommunicative father, and their desperate final, pathetic attempts to communicate make this play quite tragic.\nAll of the action in this play takes place within a period of a few hours on the evening of Gar's departure, but it also includes flashbacks to Gar's relationship with local girl Kate Doogan, and the visit from his Aunt Lizzie.\n\nI've stuck around this hole far too long. I'm telling you, it's a bloody quagmire, a backwater, a dead-end! And everybody in it goes crazy sooner or later! Everybody!"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actor-play-02"
+    award: "tony"
+    year: 1966
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Donal Donnelly and Patrick Bedford"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actor-featured-role-play-03"
+    award: "tony"
+    year: 1966
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Eamon Kelly"
+    recipient_type: "person"
+    person_id: "26338"
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actress-featured-role-play-02"
+    award: "tony"
+    year: 1966
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mairin D. O'Sullivan"
+    recipient_type: "person"
+    person_id: "71708"
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-director-play-01"
+    award: "tony"
+    year: 1966
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Hilton Edwards"
+    recipient_type: "person"
+    person_id: "47075"
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-play-02"
+    award: "tony"
+    year: 1966
+    category: "Play"
+    result: "nominated"
+    recipient: "Philadelphia, Here I Come!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: "By Brian Friel. Produced by the David Merrick Arts Foundation"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -221,7 +296,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -235,6 +310,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Philadelphia, Here I Come!
@@ -340,7 +418,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actor (Play) | Donal Donnelly and Patrick Bedford | nominated |
+| 1966 | Actor (Featured Role – Play) | Eamon Kelly | nominated |
+| 1966 | Actress (Featured Role – Play) | Mairin D. O'Sullivan | nominated |
+| 1966 | Director (Play) | Hilton Edwards | nominated |
+| 1966 | Play | Philadelphia, Here I Come! | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -362,7 +450,7 @@ I've stuck around this hole far too long. I'm telling you, it's a bloody quagmir
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -370,3 +458,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Philadelphia, Here I Come!](https://en.wikipedia.org/wiki/Philadelphia%2C_Here_I_Come%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

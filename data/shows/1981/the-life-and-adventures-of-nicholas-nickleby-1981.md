@@ -393,7 +393,127 @@ wikipedia:
   summary: "The Life and Adventures of Nicholas Nickleby is an 8+1⁄2-hour-long adaptation of Charles Dickens' 1839 novel, performed in two parts. Part 1 was 4 hours in length with one interval of 15 minutes. Part 2 was 4+1⁄2 hours in length with two intervals of 12 minutes. It was originally presented onstage over two evenings, or in its entirety from early afternoon with a dinner break. Later it was presented on television over four evenings.\nThe opening night was on 5 June 1980. The show ran for an 8-week season at the Aldwych Theatre, playing Part 1 on some nights and Part 2 on others with both parts playing together on matinée and evening performances. It was revived for two further 8-week runs at the Aldwych in the autumn season of 1980 and the spring season of 1981 before being filmed for Primetime TV at the Old Vic Theatre and transferring to Broadway for the autumn season of 1981. A further revival with a substantially different cast played at the Royal Shakespeare Theatre in Stratford and toured to Los Angeles and Broadway in 1985.\nThe play was adapted by David Edgar from the Charles Dickens novel The Life and Adventures of Nicholas Nickleby. Directed by John Caird and Trevor Nunn, …"
   plot: null
   awards_text: "Awards\n1980 Laurence Olivier Awards: Play of the year; Director of the year; Designer of the year; Actor of the year in a new play: Roger Rees; Actor of the Year in a Supporting Role: David Threlfall; Actress of the Year in a Supporting Role: Suzanne Bertish.\n1982 Tony Awards: Best Play; Best Performance by a Leading Actor in a Play: Roger Rees\n1982 New York Drama Critics' Circle Award for Best Play\nNominations\n1987 Tony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-1982-actor-play-00"
+    award: "tony"
+    year: 1982
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Roger Rees"
+    recipient_type: "person"
+    person_id: "95455"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actor-featured-role-play-02"
+    award: "tony"
+    year: 1982
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Edward Petherbridge"
+    recipient_type: "person"
+    person_id: "28205"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actor-featured-role-play-03"
+    award: "tony"
+    year: 1982
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "David Threlfall"
+    recipient_type: "person"
+    person_id: "22345"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-costume-designer-03"
+    award: "tony"
+    year: 1982
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-director-play-00"
+    award: "tony"
+    year: 1982
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Trevor Nunn/John Caird"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-lighting-designer-02"
+    award: "tony"
+    year: 1982
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-play-00"
+    award: "tony"
+    year: 1982
+    category: "Play"
+    result: "won"
+    recipient: "The Life and Adventures of Nicholas Nickleby"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: "by David Edgar. Produced by James M. Nederlander, The Shubert Organization, Elizabeth I. McCann, and Nelle Nugent"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-scenic-designer-00"
+    award: "tony"
+    year: 1982
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "John Napier/Dermot Hayes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -409,7 +529,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -423,6 +543,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Life and Adventures of Nicholas Nickleby
@@ -564,7 +687,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actor (Play) | Roger Rees | won |
+| 1982 | Actor (Featured Role – Play) | Edward Petherbridge | nominated |
+| 1982 | Actor (Featured Role – Play) | David Threlfall | nominated |
+| 1982 | Costume Designer | John Napier | nominated |
+| 1982 | Director (Play) | Trevor Nunn/John Caird | won |
+| 1982 | Lighting Designer | David Hersey | nominated |
+| 1982 | Play | The Life and Adventures of Nicholas Nickleby | won |
+| 1982 | Scenic Designer | John Napier/Dermot Hayes | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -582,7 +718,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -590,3 +726,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

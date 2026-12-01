@@ -370,7 +370,82 @@ wikipedia:
   summary: "On Your Toes (1936) is a musical with a book by Richard Rodgers, George Abbott, and Lorenz Hart, music by Rodgers, and lyrics by Hart. It was adapted into a film in 1939.\nWhile teaching music at Knickerbocker University, Phil \"Junior\" Dolan III tries to persuade Sergei Alexandrovich, the director of the Russian Ballet, to stage the jazz ballet Slaughter on Tenth Avenue. After becoming involved with the company's prima ballerina Vera Barnova, Junior is forced to assume the male lead in Slaughter. Trouble ensues when he becomes the target of two thugs hired by Vera's lover and dance partner to kill him.\nOn Your Toes marked the first time a Broadway musical made dramatic use of classical dance and incorporated jazz into its score."
   plot: "Act I\nOn a vaudeville stage, Phil Dolan II, his wife Lili, and his son Junior perform their nightly routine, but afterwards in the dressing room, the parents tell Junior that he must go to school—his mother is worried that the chorus girls taking an interest in him will corrupt him, since he has an exceptionally strong libido. Fifteen years later, as predicted, Junior is a music teacher at Knickerbocker University. He has two talented students: Sidney Cohn and Frankie Frayne. Sidney has written a promising jazz ballet which Frankie catches Junior dancing to alone in the classroom (uncovering his \"secret past\"), and she trades an introduction to the Russian Ballet's manager in return for his listening to her song.\nIn the apartment of Vera Baranova, star of the Russian Ballet, Peggy, the manager, enthusiastically tells Sergei, the company's director, about the new jazz ballet. He is not interested in anything new - he doesn't even recognise that the Revolution has happened! Junior arrives as Vera and co-star/unfaithful lover Konstantine Morrosine are having a Russian screaming match. The others leave, so that Vera and Junior can discuss the new ballet.  Liking what she sees, Vera pulls a very confused Junior into bed with her, and in spite of his growing love for Frankie, he succumbs to her siren seduction.\nBack in the classroom, Frankie is jealous of Junior's stories about Vera and the Russians (Peggy has promised him a chance to dance in the corps de ballet).  Now it's Frankie's turn to play seductress, even the score, and they find a small hotel with a wishing well. At the opening of the ballet, La Princesse Zenobia, Junior is told that one of the dancers is in jail and he must take his place, but onstage he gets all his steps, rhythms and positions cock-eyed and makes a laughing-stock of the ballet. But the audience loves it, nevertheless.\n\nAct II\nSergei, Peggy, Vera, Morrosine and Junior have listened to the jazz ballet. Opinions are mixed, and Vera and Morrosine are still arguing, as he becomes increasingly jealous of Junior. Poor Junior has got love problems, too: he upsets Frankie by going to lunch with Vera (for business reasons) instead of her, but she is \"Glad to Be Unhappy\".\nThen Peggy, Sergei, and some of the company visit Junior's school. Sergei has come to break the bad news that he will not be doing the jazz ballet, but Peggy persuades him by threatening to pull out the million dollars she has put into the company. After Sergei's announcement that the next production will be Slaughter on Tenth Avenue, the class stages the title number \"On Your Toes\", in which the students' jazz and the company's classical routines are deftly combined.\nAt a rehearsal, Morrosine's jealousy of Junior escalates, he fights with Sergei and is knocked–out, suddenly making Junior the new star. The humiliated Morrosine plots with his gangster friend, Louie, to shoot Junior at the end of the performance. Joe, the stage doorman, overhears and warns Frankie. On-stage, Junior is tipped–off by her, and signals to the conductor to avoid the final loud climax which would cover the shot, so he keeps the orchestra playing the last few bars of the music over and over as Junior dances frantically to keep the shooter from firing until the police arrest him. After the curtain call, Frankie embraces Junior and is startled to see his parents waiting to congratulate him. Junior chooses Frankie over Vera, asks her never to leave him.  The music-teacher has made it back to his home-ground - the stage."
   awards_text: "Tony Award for Best Revival (winner)\nTony Award for Best Actress in a Musical (Natalia Makarova, winner)\nTony Award for Best Featured Actor in a Musical (Lara Teeter, nominee)\nTony Award for Best Featured Actress in a Musical (Christine Andreas, nominee)\nTony Award for Best Choreography (nominee)\nTheatre World Award (Natalia Makarova, winner)\nDrama Desk Award for Outstanding Revival (winner)\nDrama Desk Award for Outstanding Actress in a Musical (Natalia Makarova, winner)\nDrama Desk Award for Outstanding Choreography (nominee)\nDrama Desk Award for Outstanding Director of a Musical (winner)\nDrama Desk Award for Outstanding Orchestrations (winner)\nDrama Desk Award for Outstanding Costume Design (nominee)"
-awards: []
+awards:
+  - id: "tony-1983-actress-musical-00"
+    award: "tony"
+    year: 1983
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Natalia Makarova"
+    recipient_type: "person"
+    person_id: "83777"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1983
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lara Teeter"
+    recipient_type: "person"
+    person_id: "64614"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1983
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christine Andreas"
+    recipient_type: "person"
+    person_id: "17886"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-choreographer-03"
+    award: "tony"
+    year: 1983
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-revival-00"
+    award: "tony"
+    year: 1983
+    category: "Revival"
+    result: "won"
+    recipient: "On Your Toes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: "Produced by Alfred de Liagre, Jr., Roger L. Stevens, John Mauceri, Donald R. Seawell and Andre Pastoria"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -385,7 +460,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -399,6 +474,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # On Your Toes
@@ -541,7 +619,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actress (Musical) | Natalia Makarova | won |
+| 1983 | Actor (Featured Role – Musical) | Lara Teeter | nominated |
+| 1983 | Actress (Featured Role – Musical) | Christine Andreas | nominated |
+| 1983 | Choreographer | Donald Saddler | nominated |
+| 1983 | Revival | On Your Toes | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -566,7 +654,7 @@ At a rehearsal, Morrosine's jealousy of Junior escalates, he fights with Sergei 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -574,3 +662,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Toes](https://en.wikipedia.org/wiki/On_Your_Toes) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -235,7 +235,22 @@ wikipedia:
   summary: "The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.\nMiller stated that he wrote the play as a response to the Vietnam War and the \"avant-garde plays that to one or another degree fit the absurd styles.\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2000-revival-play-03"
+    award: "tony"
+    year: 2000
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Price"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-311866"
+    note: "Produced by David Richenthal"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -249,7 +264,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -266,6 +281,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Price
@@ -382,7 +400,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Revival (Play) | The Price | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -399,7 +423,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -408,3 +432,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -229,7 +229,37 @@ wikipedia:
   summary: "Dividing the Estate is a play by Horton Foote. The play premiered at the McCarter Theatre in 1989 and Off-Broadway in 2007, winning the Outer Critics Circle Award for Outstanding New Off-Broadway Play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actress-featured-role-play-01"
+    award: "tony"
+    year: 2009
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Hallie Foote"
+    recipient_type: "person"
+    person_id: "42993"
+    productions:
+      - "Dividing the Estate"
+    production_ids:
+      - "bway-311668"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-play-01"
+    award: "tony"
+    year: 2009
+    category: "Play"
+    result: "nominated"
+    recipient: "Dividing the Estate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dividing the Estate"
+    production_ids:
+      - "bway-311668"
+    note: "Author: Horton Foote; Producers: Lincoln Center Theater, Bernard Gersten, André Bishop, Primary Stages"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -243,7 +273,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -260,6 +290,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dividing The Estate
@@ -370,7 +403,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actress (Featured Role – Play) | Hallie Foote | nominated |
+| 2009 | Play | Dividing the Estate | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -387,7 +427,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -396,3 +436,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dividing the Estate](https://en.wikipedia.org/wiki/Dividing_the_Estate) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

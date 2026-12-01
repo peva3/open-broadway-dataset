@@ -143,7 +143,37 @@ wikipedia:
   summary: "A Hatful of Rain is a 1957 American drama film directed by Fred Zinnemann and starring Eva Marie Saint, Don Murray, Anthony Franciosa and Lloyd Nolan. It is adapted by Michael V. Gazzo, Alfred Hayes, and Carl Foreman from Gazzo's 1955 play. The film is about the effects of morphine addiction on a family in New York City. It was released by 20th Century Fox on July 17, 1957.  \nOn release, the film received positive reviews from critics. At the 18th Venice International Film Festival, A Hatful of Rain was nominated for the Golden Lion and Saint won the Volpi Cup for Best Actress and Franciosa won the Volpi Cup for Best Actor. Franciosa was also nominated for the Academy Award and Golden Globe for Best Actor, and the film also received Golden Globe nominations for Best Actress (for Saint) and Best Director."
   plot: "In a housing project apartment in New York City, Johnny Pope lives with his pregnant wife Celia and his brother Polo. Johnny is a veteran who recently returned from the Korean War, in which he sustained an injury while surviving for days trapped in a cave. His survival made him a hero in the newspapers, but his ensuing recuperation in a military hospital left him secretly addicted to the painkiller morphine, with Polo his only family member aware of his condition.\nJohnny and Polo's father John Sr. arrives in New York from his home in Florida to visit his sons and collect $2,500 that Polo had saved and promised to him whenever he wanted it. John Sr. has just fulfilled his dream of quitting his job and buying his own bar and needs the money to pay for repairs and remodeling. Polo tells his father that he spent the money but refuses to say what he purchased. John Sr. becomes angry and refuses to speak to Polo, continuing his usual pattern of praising Johnny and belittling Polo.\nJohn Sr. expresses his pride in Johnny's war service and that he has married a fine wife, is starting a family and lives in a nice apartment, while Polo is renting a room from his brother, is unmarried and works in a bar that his father considers low-class. John Sr. and Celia do not know that Polo gave the money to Johnny, who spent it all on his $40-a-day drug habit. John Sr. is also unaware that Johnny has lost four jobs in a row because of his habit and that Johnny and Celia are on the verge of divorce because Johnny ignores her and often leaves for hours, sometimes for a full night. Celia thinks that he is seeing another woman, but he is actually seeking drugs, which are becoming harder to find as the police are arresting many dealers.\nWhile John Sr. is visiting, Johnny's dealer \"Mother\" comes to the Popes' apartment with his henchmen Apples and Church, ready to beat Johnny badly because he owes Mother $500 and has no money to pay. Johnny begs for enough dope to last him until his father returns to Florida the next day, and Mother gives him one dose but warns him that he needs to pay at least $300 by the next day or they will put him in the hospital. Mother gives Johnny a gun and suggests that he commit robbery to acquire the money. After arguing with Celia, Johnny leaves and spends the night walking the streets. He tries to rob several people at gunpoint but is unable to commit the crime. At the apartment, a drunk Polo confesses his love for Celia, who in her loneliness and desperation is almost ready to return his love. Despite their mutual feelings, they fall asleep in separate rooms.\nWhen Johnny returns in the morning, he is feeling withdrawal symptoms and needs to meet a dealer for a fix, but his father expects to spend the day with him. Johnny tries to convince his father to spend the day with Polo instead. but John Sr. does not want to talk to Polo, causing an emotional confrontation. John Sr. finally agrees to attend the football game with Polo. Johnny coerces Polo into driving him to meet the dealer by threatening to throw himself out of the car in traffic, but when Johnny arrives at the meeting place, the dealer is being arrested. Johnny goes into severe withdrawal and begins to hallucinate just as Mother and his gang arrive to collect Johnny's payment. Upon learning that Johnny does not have the money, they give him one dose in exchange for the $12 that Polo has in his wallet and tell Polo to sell his car to cover Johnny's $500 debt. Polo pleads with Johnny to tell Celia that he is a junkie.\nThe fix temporarily cures Johnny's withdrawal, and he tries to reconcile with Celia by preparing a romantic dinner. However, she tells Johnny that she no longer loves him and wants a divorce. When he confesses that he is a junkie and that his habit has caused his absence and inattention, she reacts supportively. John Sr. and Polo arrive for dinner and Johnny informs his father that he is a junkie and that Polo's $2,500 was spent on drugs for him. His …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actor-play-01"
+    award: "tony"
+    year: 1956
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Ben Gazzara"
+    recipient_type: "person"
+    person_id: "9187"
+    productions:
+      - "A Hatful of Rain"
+    production_ids:
+      - "bway-322916"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actor-featured-role-play-01"
+    award: "tony"
+    year: 1956
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anthony Franciosa"
+    recipient_type: "person"
+    person_id: "6169"
+    productions:
+      - "A Hatful of Rain"
+    production_ids:
+      - "bway-322916"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -158,7 +188,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -172,6 +202,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Hatful of Rain
@@ -270,7 +303,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actor (Play) | Ben Gazzara | nominated |
+| 1956 | Actor (Featured Role – Play) | Anthony Franciosa | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -292,7 +332,7 @@ The fix temporarily cures Johnny's withdrawal, and he tries to reconcile with Ce
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -300,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Hatful of Rain](https://en.wikipedia.org/wiki/A_Hatful_of_Rain) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

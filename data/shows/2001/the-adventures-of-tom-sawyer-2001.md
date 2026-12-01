@@ -468,7 +468,37 @@ wikipedia:
   summary: "The Adventures of Tom Sawyer is a musical comedy based on the 1876 novel by Mark Twain conceived and written by Ken Ludwig, with music and lyrics by Don Schlitz.\nThe musical is the story of a fourteen-year-old boy growing up in the heartland of America. This Broadway musical version of Mark Twain's novel is set in 1840 in St. Petersburg, Missouri, a bustling town on the banks of the Mississippi River. In the course of the story, Tom matches wits with his stern Aunt Polly, falls in love with the beautiful, feisty Becky Thatcher, and goes on the adventure of his life with Becky and Huckleberry Finn. Along the way he meets a terrifying villain named Injun Joe, Tom's bratty half-brother Sid, and all the other boys and girls in the village."
   plot: "In 1840, Tom Sawyer is fishing outside St. Petersburg, Missouri as his friends arrive, and the children play a game of Robin Hood (\"Hey, Tom Sawyer\"). Tom's Aunt Polly sends him to school, where he tricks the schoolmaster, Mr. Dobbins, into letting the class have the day off. Aunt Polly, Mr. Dobbins and the preacher, Reverend Sprague, lament that they \"can’t do a thing about the boy.\"\nThat Saturday, Aunt Polly orders Tom to whitewash a fence in front of their house, and Tom's half-brother, Sid, is happy. Frustrated, Tom plans to run away (\"Here's My Plan\").\nAs Tom procrastinates, he meets beautiful newcomer Becky Thatcher, and they are mutually attracted. The town's outcast and Tom's best friend Huckleberry Finn appears and arranges for the two of them to meet at the local graveyard that night so that Huck can \"cure his warts.\" Huck remarks that painting the fence looks like fun, and Tom then swindles his friends into painting the fence for him after having them trade their valuables. (\"Smart Like That\").\nThat night, Tom and Huck visit the local graveyard and see Doc Robinson, Muff Potter, and Injun Joe, a \"half-breed\" troublemaker, robbing a man's grave (\"Hands All Clean\"). After a scuffle about ownership of the dead man's watch, Joe murders Doc Robinson and frames Muff for it. The boys run away and swear in blood to \"keep mum forever\" about what they saw (\"The Vow\"). \nOn the way to church, single parents Aunt Polly and Judge Thatcher lament about \"Raising A Child By Yourself.\" In church, Tom tries to impress Becky by fooling Reverend Sprague into giving him the \"Bible Prize\" (\"It’s In The Bible\").\nTom tries to convince a fearful Huck to learn to read. When Huck saves old Widow Douglas from the advances of the town drunk, she offers to teach him to read and to live in her home. However, Huck declines (\"It Just Ain’t Me\").\nThat day in school, the girls are gossiping over a book of poetry that Becky found belonging to Mr. Dobbins, the teacher. When Mr. Dobbins enters, the girls panic and drop the book. When Mr. Dobbins is teaching, he discovers the book on the ground and angrily interrogates the students about who took it. When he is about to get Becky to confess, Tom lies and says he took the book. Before Tom can be punished, the Sheriff calls Dobbins away, needing a coroner after discovering Doc Robinson's body. Tom and Becky proclaim their undying love for each other (\"To Hear You Say My Name\").\nMuff Potter is arrested for murder, and he pleads with Injun Joe to save him from hanging. Joe agrees to help, but in return, he wants a map that Muff has found: a map leading to a treasure, Murrell's Gold (\"Murrel's Gold\"). After Joe leaves and Muff is taken away, Tom expresses his wish to tell everyone what really happened in the graveyard, but Huck says that if he does, they'll both surely be killed by Injun Joe, and Tom would be breaking their vow (\"Murrell's Gold (Reprise)\").\nAt Muff Potter's trial, Tom goes through with his plan to testify. He tells the truth and swears that Injun Joe committed the murder. Injun Joe yells \"You are dead, boy!\", throws a knife at Tom, and runs from the courtroom chased by the Sheriff (\"The Testimony\").\n\nAs school ends for the summer, the children celebrate, but their parents remind them that they have chores and that they \"can't just sit and twiddle [their] thumbs\" (\"Ain’t Life Fine\"). Huck tells Tom that Injun Joe has returned, and Tom tells Aunt Polly that he won't be attending the annual town picnic. Aunt Polly tries to convince him to go, and then tells him she'll still love him (\"This Time Tomorrow\"). After weeks of secret tutoring by Widow Douglas, Huck finally learns how to read and they celebrate (\"I Can Read\").\nAt the annual town picnic the festivities start with the exploration of McDougal's Cave. As the town people go to the cave, Injun Joe makes his presence known to Muff, wanting to know where he found the map. After a violent interrogation, Muff reveals to Joe that the map came …"
   awards_text: "Theatre World Award Winner\n2001 Outstanding New Performer (Joshua Park)\nTony Award Nominees\nLighting Designer (Kenneth Posner)\nScenic Designer (Heidi Ettinger)\nDrama Desk Award nominees\nOutstanding Orchestrations (Michael Starobin)\nOutstanding Set Design of a Musical (Heidi Ettinger)\nOutstanding Costume Design (Anthony Powell)\nOutstanding Lighting Design (Kenneth Posner)"
-awards: []
+awards:
+  - id: "tony-2001-lighting-designer-03"
+    award: "tony"
+    year: 2001
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-scenic-designer-02"
+    award: "tony"
+    year: 2001
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Heidi Ettinger"
+    recipient_type: "person"
+    person_id: "44926"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -480,7 +510,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -497,6 +527,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Adventures of Tom Sawyer
@@ -678,7 +711,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Lighting Designer | Kenneth Posner | nominated |
+| 2001 | Scenic Designer | Heidi Ettinger | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -704,7 +744,7 @@ At the annual town picnic the festivities start with the exploration of McDougal
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -713,3 +753,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Adventures of Tom Sawyer (musical)](https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

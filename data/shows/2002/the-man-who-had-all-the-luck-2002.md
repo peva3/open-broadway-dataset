@@ -266,7 +266,22 @@ wikipedia:
   summary: "The Man Who Had All the Luck is a play by Arthur Miller, his second major play (after No Villain).\nThe Man Who Had All the Luck follows protagonist David Beeves’ existential exploration into the enigmatic question of how fate and the human will interact with each other. The play takes on a fantastical, parable-like architecture in its plot construction and character development as it follows Beeves into three and a half of the luckiest years of his life. The story begins during an evening in April at an undisclosed Midwestern town, evoking a feel of nostalgia and Americana in the process.\nThe Man Who Had All the Luck failed on Broadway, lasting only four performances. Afterwards,  Miller wrote All My Sons as a final attempt at writing a commercially successful play; he had vowed to \"find some other line of work\" if the play did not find an audience."
   plot: "David Beeves is a young Midwestern automobile mechanic, who discovers he is blessed with what appears to be almost supernatural good fortune that allows him to overcome every seemingly insurmountable obstacle that crosses his path, while those around him fall in defeat. Like Midas, everything he touches is tinged with gold, leaving him to wonder if and when his luck will change, and he, too, will be forced to deal with life's tragedies, until he eventually realizes that his good heart, hard work, and quick thought have been responsible for his success far more than luck.\nDavid Beeves works as a self-taught auto mechanic in a barn that doubles as a repair station, where the entire first act takes place. The scene unfolds as David tells J.B., a local shop owner, that he plans to confront his girlfriend Hester’s father about their intention to marry. This, of course, is not as easy as it seems; her father, Andrew Falk, has resented David for over seven years and still controls every aspect of Hester’s life. After receiving conflicting advice on how to mediate the situation from J.B., Hester, his father Pat, and Shory (a disabled veteran who manages the feed and grain store adjacent to the barn), a rich farm owner named Dan Dibble brings his Marmon over for repair after a competing mechanic informs him that the engine will have to be taken apart. J.B. then notes to David in secrecy that getting the Marmon to run properly might cement his place in the tractor business, despite David’s lack of prowess in tractor repair. David agrees to the job with brisk charm, though is filled with doubt about his ability to diagnose the Marmon properly.\nShortly thereafter, Mr. Falk arrives in a bitter frustration, ordering Hester to return home and confronting David Beeves directly. David, restraining himself from rash emotion and violence, bluntly tells Falk that Hester and he are marrying. Falk subsequently threatens to kill Beeves if he sees him again, and pushes his stalled car away. Only moments later, Dan Dibble returns with Hester, admitting in a stunned confession that he accidentally hit and killed her father with the front of his vehicle. David, feeling an ambivalent combination of sympathy for Hester, elation now that his obstacles have been removed, and a skeptical notion that what just happened was unreal, stays in the barn to work on the Marmon. As time presses on, Beeves gets progressively more tired and frustrated with his incompetence in diagnosing the Marmon’s mechanical issues. At the brink of his exhaustion, an Austrian mechanic named Gus enters the barn and offers to fix the Marmon at no charge while David rests. When he awakes in the morning, Gus has disappeared and Dibble has returned. Assuming that David was the one who repaired the automobile, Dibble promises to bring all of his tractors that need work done to David in the future, and guarantees the forming of other business connections along the way. In utter disbelief of his luck, David is unable to accept the money for restoring the Marmon.\nThe play resumes following a three-year lapse at the farmhouse David and Hester have inherited after Andrew Falk’s death. David’s close friends and family have gathered at the house, eagerly awaiting his brother Amos’s baseball game. Pat is later revealed to have received a telegram from Augie Belfast, a talent scout for the Detroit Tigers, notifying the family that he will be watching the game tonight specifically for Amos. After they return from the game, the crowd awaits Belfast’s arrival and the verdict on whether Amos has the skill to be drafted into the major league at the Beeves’ residence. During this brief interim, David decides to invest in a mink farm at the persuasion of Dan Dibble. Spirits are high within the group initially, but as time passes without any sign of Belfast, Beeves starts to doubt the value of man’s hard work and determination. When the man ultimately does show, he lauds Amos’s talent as a pitcher, but …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actor-featured-role-play-03"
+    award: "tony"
+    year: 2002
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sam Robards"
+    recipient_type: "person"
+    person_id: "98178"
+    productions:
+      - "The Man Who Had All the Luck"
+    production_ids:
+      - "bway-311695"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -279,7 +294,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -296,6 +311,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Man Who Had All The Luck
@@ -424,7 +442,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Featured Role – Play) | Sam Robards | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -443,7 +467,7 @@ The play resumes following a three-year lapse at the farmhouse David and Hester 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -452,3 +476,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Had All the Luck](https://en.wikipedia.org/wiki/The_Man_Who_Had_All_the_Luck) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

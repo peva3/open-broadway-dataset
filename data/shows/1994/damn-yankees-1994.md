@@ -711,7 +711,67 @@ wikipedia:
   summary: "Damn Yankees is a 1955 musical comedy with a book by George Abbott and Douglass Wallop, and music and lyrics by Richard Adler and Jerry Ross.  The story is a modern retelling of the Faust legend set during the 1950s in Washington, D.C., during a time when the New York Yankees dominated Major League Baseball. It is based on Wallop's 1954 novel The Year the Yankees Lost the Pennant.\nThe show ran for 1,019 performances in its original Broadway production. Adler and Ross's success with it and The Pajama Game seemed to point to a bright future for them, but Ross suddenly died of chronic bronchiectasis at age 29, several months after Damn Yankees opened."
   plot: "Note: The synopsis for the 1994 Broadway revival differed from the original 1955 production. The plot of the 1958 film adaptation is closer to the original stage version.\nMiddle-aged real estate agent Joe Boyd is a long-suffering fan of the pathetic Washington Senators baseball team. His wife Meg laments this (\"Six Months Out Of Every Year\"). After she has gone to bed, he sits up late, grumbling that if the Senators just had a \"long ball hitter\" they could beat \"those damn Yankees\". Suddenly, the smooth-talking, subtly demonic Mr. Applegate appears. He offers Joe the chance to become \"Joe Hardy\", the young slugger the Senators need. He accepts, even though he must leave Meg (\"Goodbye Old Girl\"). However, his business sense makes him insist on an escape clause. The Senators' last game is on September 25, and if he plays in it, he is to stay as Joe Hardy forever. If not, he has until 9:00 the night before to walk away from the deal and return to his normal life.\nAt the ballpark, the hapless Senators vow to play their best despite their failings (\"Heart\"). Then Joe Hardy is suddenly discovered and joins the team. Gloria Thorpe, a sports reporter, praises him (\"Shoeless Joe from Hannibal, Mo\"). His hitting prowess enables the team to move up in the standings.\nThough Joe is increasingly successful, he truly misses Meg and moves into her house as a boarder in his Joe Hardy persona. They begin to bond, especially over her \"lost\" husband (\"A Man Doesn't Know\"). Fearful of losing his deal, Applegate calls Lola, \"the best homewrecker on [his] staff\", to seduce Joe and ensure he loses the bet. She promises to deliver (\"A Little Brains, A Little Talent\"), and Applegate introduces her as a sultry South American dancer named \"Señorita Lolita Banana\". She sings a seductive song (\"Whatever Lola Wants\"), but Joe's devotion to Meg proves too strong, even for her. Applegate punishes her by firing her, where she performs with other past workers for Applegate (\"Who's Got the Pain\").\nApplegate decides to switch tactics to ensure Joe's failure. He releases false information about Joe's true identity being \"Shifty McCoy\", an escaped criminal and con artist. When Gloria discovers this information, she presses charges, and he is forced into court.\nThe Senators prepare for the final game against the Yankees for the pennant and worry about Joe, but they vow to think of nothing but winning (\"The Game\"). Meanwhile, angry fans are seeking him out, so he decides to leave home. As he does so, he hints to Meg that her old husband is nearby (\"Near to You\"). Meanwhile, Applegate is exhausted by the work he has put into winning one bet and recalls the \"simpler\" times in his long history (\"Those Were the Good Old Days\").\nJoe's trial is held on September 24, the last day he can back out of his deal. As he technically does not exist, he cannot produce any kind of identification. The owner of the Senators, their coach, and even Lola (disguised as \"Señora McCoy\") testify, but their opinions carry no weight. Gloria suggests that Applegate take the stand, but he is unable to take the oath since it requires him to tell the truth. Joe realizes that Applegate is simply stalling to keep him from meeting his 9:00 deadline. Applegate claims that Joe \"just needs time to think\" and sends him to where Lola is, where history's most famous lovers wait. Lola meets him there and realizes that he truly loves Meg. She helps him by sending him into the final game and delays Applegate by coercing him into a duet (\"Two Lost Souls\").\nWhen Applegate finally arrives at the game, it is 8:55, and Joe is at bat. As time runs out, Meg, her friends, and even Lola begin cheering for him. Applegate uses his powers to give Joe two strikes. The clock strikes nine, and Applegate claims victory, but at the last second, Joe cries, \"Let me go!\" The deal is broken, and he reverts to his old self but is still able to hit a home run, winning the pennant for the Senators.\nBack at home, Joe rushes into …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-actor-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Victor Garber"
+    recipient_type: "person"
+    person_id: "107161"
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1994
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Jarrod Emick"
+    recipient_type: "person"
+    person_id: "53089"
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-choreographer-02"
+    award: "tony"
+    year: 1994
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-revival-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Damn Yankees"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: "Produced by Mitchell Maxwell, PolyGram Diversified Entertainment, Dan Markley, Kevin McCollum, Victoria Maxwell, Fred H. Krones, Andrea Nasher, The Frankel-Viertel-Baruch Group, Paula Heil Fisher, Julie Ross, Jon B. Platt, Alan Schuster and Peter Breger"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -723,7 +783,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -740,6 +800,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Damn Yankees
@@ -911,7 +974,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actor (Musical) | Victor Garber | nominated |
+| 1994 | Actor (Featured Role – Musical) | Jarrod Emick | won |
+| 1994 | Choreographer | Rob Marshall | nominated |
+| 1994 | Revival (Musical) | Damn Yankees | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -934,7 +1006,7 @@ Back at home, Joe rushes into …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -943,3 +1015,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Damn Yankees](https://en.wikipedia.org/wiki/Damn_Yankees) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

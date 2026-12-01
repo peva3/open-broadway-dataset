@@ -183,7 +183,37 @@ wikipedia:
   summary: "Black Picture Show is a play written by Bill Gunn at the height of the Black Arts Movement, in 1975. Clive Barnes of The New York Times described it as having \"brilliant writing\". The play deals with the conversations between an aging, mentally ill Black screenwriter, playwright, and poet and his son, also an artist. It was also published as a book."
   plot: "Alexander, the father, is trying to create artwork that is both politically and artistically meaningful, while also being commercially successful. His son, J.D., is focused on making bold, unconventional art.\nThe clash between the father and son's approaches drives the story of Black Picture Show. The play has a poetic, absurdist style and uses techniques from film, turning a family drama into an avant-garde theatrical piece. The way Gunn's play is structured also explores the challenge Black artists face in deciding whether to make experimental or more mainstream work."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1975-actor-featured-role-play-05"
+    award: "tony"
+    year: 1975
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dick Anthony Williams"
+    recipient_type: "person"
+    person_id: "23437"
+    productions:
+      - "Black Picture Show"
+    production_ids:
+      - "bway-2787"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-actress-featured-role-play-01"
+    award: "tony"
+    year: 1975
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Linda Miller"
+    recipient_type: "person"
+    person_id: "67799"
+    productions:
+      - "Black Picture Show"
+    production_ids:
+      - "bway-2787"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -198,7 +228,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -212,6 +242,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Black Picture Show
@@ -314,7 +347,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actor (Featured Role – Play) | Dick Anthony Williams | nominated |
+| 1975 | Actress (Featured Role – Play) | Linda Miller | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -332,7 +372,7 @@ The clash between the father and son's approaches drives the story of Black Pict
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -340,3 +380,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black Picture Show](https://en.wikipedia.org/wiki/Black_Picture_Show) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

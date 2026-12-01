@@ -838,7 +838,112 @@ wikipedia:
   summary: "Legally Blonde is a 2007 musical with music and lyrics by Laurence O'Keefe and Nell Benjamin and a book by Heather Hach. It is based on the novel Legally Blonde by Amanda Brown and the 2001 film of the same name.\nThe show tells the story of Elle Woods, a sorority girl who enrolls at Harvard Law School to win back her ex-boyfriend Warner. She discovers how her knowledge of the law can help others, and she successfully defends exercise queen Brooke Wyndham in a murder trial. Throughout the show, very few characters have faith in Elle, with the exception of her aesthetician Paulette, but she manages to surprise them when she defies expectations while staying true to herself.\nLegally Blonde premiered in pre-Broadway tryouts in San Francisco, California. In April 2007 the show moved to Broadway, opening to mixed reviews and disappointing sales. Jerry Mitchell directed and choreographed. The original cast starred Laura Bell Bundy as Elle, Christian Borle as Emmett, and Richard H. Blake as Warner. It received seven Tony nominations and ten Drama Desk nominations but did not win any. The West End production opened in January 2010 at the Savoy Theatre. The West End production was nominated …"
   plot: "The members of UCLA's sorority Delta Nu congratulate their president, Elle Woods; Elle is expecting her boyfriend, Warner Huntington III, to propose marriage to her later that night. Led by Margot, Serena, and Pilar, the girls help Elle find the perfect dress for the occasion (\"Omigod You Guys\"). However, when Elle goes on her dinner date with Warner, he tells her that he needs to date someone more \"serious\" to boost his reputation and achieve his dream of becoming a Senator, and breaks up with her (\"Serious\"). He also tells her that his brother is at Yale Law along with his new wife, who is a Vanderbilt.\nElle is devastated and stays in her room for twelve days (\"Daughter of Delta Nu\"), but decides to follow Warner to Harvard Law School to prove that she can be serious. With help from her Delta Nu sister Kate, Elle studies for the LSAT. Instead of writing a personal essay, Elle bursts into the Harvard admission offices backed up by a squad of cheerleaders and frat boys. She is accepted after revealing she is motivated by love (\"What You Want\").\nAt Harvard, Elle's highly achieved classmates disapprove of her attire and personality, and the only person who is willing to help her is teaching assistant Emmett Forrest (\"The Harvard Variations\"). Following a suggestion from Elle's classmate, Vivienne Kensington, the conniving Professor Callahan kicks Elle out of his class because she did not read the case he assigned, and Emmett is unable to help her (\"Blood in the Water\"). Afterwards, Elle finds out that Vivienne is Warner's new girlfriend. This \"tragedy\" summons the apparitions of the sisters of Delta Nu who, acting as a Greek chorus visible and audible only to Elle, encourage her to stay positive (\"Positive\").\nElle, believing that being blonde is the problem, decides to become a brunette. At the nearby Hair Affair salon, Elle meets beautician and Hair Affair owner, Paulette Buonufonte. Paulette tells Elle that all bad hair decisions are motivated by love and reveals her dreams of meeting a handsome Irishman. Paulette encourages Elle not to give up or downplay her personal qualities (\"Ireland\"). At the salon, Vivienne, who is discussing a party planned for next Friday, unexpectedly gives Elle an invitation, telling her it is a costume party. Paulette gives Elle a costume for the party and more words of encouragement (\"Ireland (Reprise)\").\nWalking into the party dressed as a Playboy Bunny, Elle soon realizes that she was tricked by Vivienne, as no one else is wearing a costume. Despite this, she still seeks out Warner in an effort to win him back, but he remains unimpressed, only caring about her looks (\"Serious (Reprise)\"). Elle runs from the party, only to meet Emmett, who struggles to understand Elle's romantic problems. Emmett helps Elle assess her priorities, and she realizes her obsession with Warner is preventing her from gaining his respect. Freed from her need to please Warner, she defeats him in a classroom debate (\"Chip On My Shoulder\"). Elle helps Paulette get custody of her dog back from her ex-boyfriend, using legal jargon and demonstrating that she is beginning to understand law (\"Run Rufus Run / Elle Reflects\").\nWarner, Vivienne, and Enid win three of Callahan's four coveted internship positions. Warner proposes to Vivienne on the spot in front of Elle, and Vivienne accepts. Elle is devastated, but Emmett shows her the internship list, revealing Elle got an internship position as well. Elle realizes that she does not need a man to feel accepted in the world, and that all she needs is to believe in herself. Overjoyed, she celebrates, and eagerly anticipates the trial (\"So Much Better\").\n\nCallahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by fitness queen Brooke Wyndham and her fitness team, while Callahan tells the legal team that Brooke is accused of murdering her billionaire husband (\"Whipped Into Shape\"). At the jail, the legal team is unable to get Brooke to tell them her alibi and she …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actress-musical-01"
+    award: "tony"
+    year: 2007
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Laura Bell Bundy"
+    recipient_type: "person"
+    person_id: "64855"
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Orfeh"
+    recipient_type: "person"
+    person_id: "86125"
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-book-musical-03"
+    award: "tony"
+    year: 2007
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Heather Hach"
+    recipient_type: "person"
+    person_id: "44860"
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-choreographer-03"
+    award: "tony"
+    year: 2007
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-costume-design-musical-01"
+    award: "tony"
+    year: 2007
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-original-musical-score-03"
+    award: "tony"
+    year: 2007
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Legally Blonde The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Legally Blonde The Musical"
+    production_ids:
+      - "bway-5556"
+    note: "Music & Lyrics: Laurence O'Keefe and Nell Benjamin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -850,7 +955,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -867,6 +972,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Legally Blonde
@@ -1057,7 +1165,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actress (Musical) | Laura Bell Bundy | nominated |
+| 2007 | Actor (Featured Role – Musical) | Christian Borle | nominated |
+| 2007 | Actress (Featured Role – Musical) | Orfeh | nominated |
+| 2007 | Book (Musical) | Heather Hach | nominated |
+| 2007 | Choreographer | Jerry Mitchell | nominated |
+| 2007 | Costume Design (Musical) | Gregg Barnes | nominated |
+| 2007 | Original Musical Score | Legally Blonde The Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1079,7 +1199,7 @@ Callahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1088,3 +1208,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Legally Blonde (musical)](https://en.wikipedia.org/wiki/Legally_Blonde_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

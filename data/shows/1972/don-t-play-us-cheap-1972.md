@@ -190,7 +190,37 @@ wikipedia:
   summary: "Don't Play Us Cheap is a musical play with music, lyrics, and a musical book by Melvin Van Peebles. The musical is based on Van Peebles' 1967 French-language novel La fête à Harlem (1967). Set in Harlem, the musical premiered in November 1970 at San Francisco State College.\nThe musical was staged on Broadway at the Ethel Barrymore Theatre in 1972; making its New York City debut at that theatre on May 16 of that year where it ran for a total of 164 performances; closing on September 30, 1972. Staged by Van Peebles, the production used scenic designs by Kert F. Lundell, costume designs by Bernard Johnson, and lighting designs by Martin Aronstein. The original cast included Esther Rolle as Miss Maybell, Thomas Anderson as Mr. Percy, Rhetta Hughes as Earnestine, Avon Long as Brother Dave, Mabel King as Mrs. Bower, and Joshie Jo Armstead as Mrs. Washington. \nThe musical was adapted into a 1973 film of the same name. The film features much of the same cast as the Broadway production; and the film, although released after the Broadway run, was made prior to the Broadway production in 1971."
   plot: null
   awards_text: "The musical was nominated for two Tony Awards at the 27th Tony Awards; Van Peebles for the Tony Award for Best Book of a Musical and Avon Long for the Tony Award for Best Featured Actor in a Musical."
-awards: []
+awards:
+  - id: "tony-1973-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1973
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Avon Long"
+    recipient_type: "person"
+    person_id: "7851"
+    productions:
+      - "Don't Play Us Cheap"
+    production_ids:
+      - "bway-2751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-book-musical-02"
+    award: "tony"
+    year: 1973
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Don't Play Us"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Don't Play Us"
+    production_ids:
+      - "bway-2751"
+    note: "by Melvin Van Peebles"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -205,7 +235,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -219,6 +249,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Don't Play Us Cheap!
@@ -320,7 +353,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Featured Role – Musical) | Avon Long | nominated |
+| 1973 | Book (Musical) | Don't Play Us | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -337,7 +377,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -345,3 +385,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Play Us Cheap](https://en.wikipedia.org/wiki/Don%27t_Play_Us_Cheap) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

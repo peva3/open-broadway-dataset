@@ -1799,7 +1799,82 @@ wikipedia:
   summary: "Rock of Ages is a jukebox musical built around classic rock songs from the 1980s, especially from the famous glam metal bands of that decade. The musical features songs from Styx, Journey, Bon Jovi, Pat Benatar, Twisted Sister, Steve Perry, Poison and Europe, among other well-known rock bands. It was written by Chris D'Arienzo, directed by Kristin Hanggi and choreographed by Kelly Devine with music supervision, arrangements and orchestrations by Ethan Popp.\nDuring the show, the performers frequently break the \"fourth wall\", directly addressing the audience and seemingly forgetting (or perhaps reminding the audience) that they are actors in a musical. Despite the musical's title, the Def Leppard song of the same name was not included in the musical during its original Broadway incarnation, though it now often appears in revivals, tours, and regional productions.\nThe original Broadway production ran for 2,328 performances, closing on January 18, 2015 tied as the 34th-longest running show in Broadway history. Since debuting in 2009, it has spawned replica productions in Japan, Australia and the United Kingdom, as well as several touring productions."
   plot: "Lonny Barnett, who serves as the show's narrator, sets up the story: In 1987, an aspiring rocker named Drew Boley works as a busboy in the Hollywood bar/club called the Bourbon Room, owned by Dennis Dupree and assisted by Lonny (\"Just Like Paradise/Nothin' But a Good Time\"). He falls instantly for a girl, Sherrie Christian, who just arrived from Paola, Kansas, hoping to make it big in acting (\"Sister Christian\"). Drew convinces Dennis to hire Sherrie as a waitress.\nA pair of German developers, Hertz Klinemann and his son Franz, persuade the city's mayor to abandon the \"sex, drugs and rock-n-roll\" lifestyle of the Sunset Strip and introduce \"clean living\" into the area, much to the anger of the City Planner, Regina (\"We Built This City\"). When Dennis learns that part of the plan involves demolishing The Bourbon Room, he believes the club can generate more money by having rock star Stacee Jaxx and his band Arsenal, who recently announced their break-up, perform their last show at the Bourbon (\"Too Much Time on My Hands\"). He calls Stacee and convinces him to play the band's last show in the club where he had begun. As Drew struggles to write new lyrics, Sherrie urges him to go after his dreams (\"I Wanna Rock\"). Regina begins protesting Hertz and Franz's redevelopment plans (\"We're Not Gonna Take It\").\nLater, after arguing with her parents during a phone call, Sherrie begins to discover feelings for Drew, who supports her dream. Also, Drew, auditioning to open for Arsenal, finds the lyrics he has been searching for and realizes that they have come from his feelings for Sherrie (\"More Than Words/Heaven/To Be with You\"). After obtaining the opening slot for Arsenal, Drew invites Sherrie to have a picnic in the hills overlooking Los Angeles (\"Waiting For a Girl Like You\"). There, he suggests that the two are merely friends to calm their nerves, disappointing both of them and ruining the date.\nStacee Jaxx arrives at the Bourbon and gives an interview about his life (\"Wanted Dead or Alive\"). Sherrie is immediately smitten with him, and believing she means nothing to Drew, has sex with Stacee in the men's room (\"I Want to Know What Love Is\"). While Stacee and Sherrie are copulating, Drew opens for Stacee and Arsenal, not knowing a record producer is in the audience. After their tryst, Stacee tells Dennis to dismiss Sherrie before the concert begins. His guitarist realizes what Stacee did and knocks him out. A record producer, Ja'Keith Gill, in the club was impressed with Drew's performance and suggests he take over for Stacee. He then offers Drew a contract, which he accepts. Sherrie seeks comfort from Drew after she is fired, but having seen her go into the men's room with Stacee, he dismisses her (\"Cum on Feel the Noize\"). In the midst of these events, Regina continues her protest (\"We're Not Gonna Take It [Reprise]\").\nAn upset and unemployed Sherrie meets Justice Charlier, the owner of the nearby Venus Club, which Justice prefers to call a \"gentleman's club.\" She relates to Sherrie's story, saying that many of the small-town girls hoping to hit it big in LA end up making a living as strippers. Grudgingly, Sherrie accepts Justice's offer to work in her club (\"Harden My Heart/Shadows of the Night\"). As the act closes, everyone is alone – Drew, as a soon-to-be rock star; Sherrie, fending for herself as an exotic dancer; Regina protesting the redevelopment; and Dennis, trying to save his club (\"Here I Go Again\").\n\nHertz and Franz begin demolition on the Sunset Strip, alienating them from each other as Franz falls for Regina and sees \"the error of their ways.\" Dennis and Lonny join the fight with little success (\"The Final Countdown\"). Drew's rocker image is upsetting Ja'Keith, and Sherrie is learning how things work at the Venus Club (\"Any Way You Want It/I Wanna Rock [Reprise]\"). When they meet on the street, Sherrie is embarrassed about her job and Drew is upset that his record company is attempting to reshape him into part of a …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Constantine Maroulis"
+    recipient_type: "person"
+    person_id: "19632"
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-costume-design-musical-01"
+    award: "tony"
+    year: 2009
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Gregory Gale"
+    recipient_type: "person"
+    person_id: "41967"
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-director-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Kristin Hanggi"
+    recipient_type: "person"
+    person_id: "64154"
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Musical"
+    result: "nominated"
+    recipient: "Rock of Ages"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: "Producers: Matthew Weaver, Carl Levin, Jeff Davis, Barry Habib, Scott Prisand, Relativity Media, Corner Store Fund, Janet Billig Rich, Hillary Weaver, Toni Habib, Paula Davis, Simon and Stefany Bergson/Jennifer Maloney, Charles Rolecek, Susanne Brook, Israel Wolfson, Sara Katz/Jayson Raitt, Max Gottlieb/John Butler, David Kaufman/Jay Franks, Mike Wittlin, Prospect Pictures, Laura Smith/Bill Bodna…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-sound-design-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1811,7 +1886,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1828,6 +1903,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rock of Ages
@@ -1994,7 +2072,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Musical) | Constantine Maroulis | nominated |
+| 2009 | Costume Design (Musical) | Gregory Gale | nominated |
+| 2009 | Director (Musical) | Kristin Hanggi | nominated |
+| 2009 | Musical | Rock of Ages | nominated |
+| 2009 | Sound Design (Musical) | Peter Hylenski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2015,7 +2103,7 @@ Hertz and Franz begin demolition on the Sunset Strip, alienating them from each 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2024,3 +2112,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rock of Ages (musical)](https://en.wikipedia.org/wiki/Rock_of_Ages_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

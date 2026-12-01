@@ -159,7 +159,22 @@ wikipedia:
   summary: "On Golden Pond is a 1979 play by Ernest Thompson. It opened on February 28, 1979 at the New Apollo Theatre, where it ran for 126 performances.The plot focuses on an aging couple, Ethel and Norman Thayer, who spend each summer at their home on a lake called Golden Pond. During the year the story takes place, they are visited by their daughter, Chelsea, her fiancé, Billy Ray, and his son, Billy Ray Jr. The play explores Chelsea and Norman's turbulent relationship, and the difficulties faced by a couple in the twilight years of a long marriage.\nThe play was adapted into the 1981 award-winning film of the same name starring Henry Fonda, Katharine Hepburn, and Jane Fonda."
   plot: "May\nNorman and Ethel arrive at the summer house, finding it in need of repairs. There are hints that Norman is having problems with his memory.\n\nJune\nTo Ethel's chagrin, Norman makes a nominal effort to find a job in the classified ads. The mailman, Charlie, stops by and reminisces about the Thayers' daughter, Chelsea, whom he used to date. A letter arrives from Chelsea saying that she is coming from California with her boyfriend, Bill Ray, to celebrate Norman's 80th birthday. It becomes clearer that Norman is struggling with memory loss, as he continues to forget names and places that should be familiar.\n\nJuly\nChelsea arrives with Bill and his 13-year-old son, Billy Ray Jr. Chelsea asks her parents if Billy Jr. can stay with them while she and Bill go to Europe. Ethel and a reluctant Norman agree to house Billy Jr. for the summer.\n\nAugust\nNorman and Billy Jr. have become friends, and spend much of their time fishing. Chelsea returns, and reveals that she and Bill are now married. Ethel shows her impatience with Chelsea's habit of bitterly harping on the past. Chelsea confronts her father about their troubled relationship, and the two have a reconciliation.\n\nSeptember\nNorman and Ethel are packing to leave for the winter. Chelsea calls, and they agree to go visit her in California. Norman seems to suffer a heart attack while picking up a box of his mother-in-law's heavy china, but recovers, and the pair leave their home on Golden Pond."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actress-play-03"
+    award: "tony"
+    year: 1979
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Frances Sternhagen"
+    recipient_type: "person"
+    person_id: "34832"
+    productions:
+      - "On Golden Pond"
+    production_ids:
+      - "bway-11550"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -174,7 +189,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -188,6 +203,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # On Golden Pond
@@ -290,7 +308,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actress (Play) | Frances Sternhagen | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -320,7 +344,7 @@ Norman and Ethel are packing to leave for the winter. Chelsea calls, and they ag
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -328,3 +352,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

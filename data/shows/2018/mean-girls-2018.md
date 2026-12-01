@@ -845,7 +845,187 @@ wikipedia:
   summary: "Mean Girls is a rock musical with a book by Tina Fey, lyrics by Nell Benjamin, and music by Jeff Richmond. It is based on the 2004 film by Mark Waters, which was also written by Fey and was in turn inspired by Rosalind Wiseman's 2002 book Queen Bees and Wannabes. The musical focuses on Cady Heron, a teenage girl who transfers to a public high school after being homeschooled her whole life in Africa. At school, she befriends outsiders Janis Sarkisian and Damian Hubbard who persuade her to infiltrate the \"Plastics\", a clique consisting of wealthy but insecure Gretchen Wieners, sweet but dimwitted Karen Smith, and \"queen bee\" Regina George.\nDirected and choreographed by Casey Nicholaw, and produced by Lorne Michaels, the original production of Mean Girls premiered on Broadway at the August Wilson Theatre in 2018, after completing pre-Broadway tryouts in Washington, D.C. at the National Theatre in 2017. The show received positive to mixed reviews from critics and was nominated for twelve awards at the 72nd Tony Awards, including Best Musical. A recording featuring the original Broadway cast was released in 2018 by Atlantic Records. The show closed after 833 performances on Broadway on …"
   plot: "Janis Sarkisian and Damian Hubbard introduce the audience to Cady Heron, breaking the fourth wall (\"A Cautionary Tale\"). Cady and her parents have moved to a Chicago suburb from Kenya, but Cady soon realizes that her high school classmates do not readily accept others who differ from them. She accepts the challenge of fitting in at the high school (\"It Roars\"), only to find that no one seems to like her or even acknowledge her (\"It Roars\" (reprise)). Janis and Damian decide to help her find her social group (\"Where Do You Belong?\"), describing the school's clique of social royalty dubbed \"the Plastics\". The clique consists of Regina George, the \"Queen Bee\"; Gretchen Wieners, Regina's eager-to-please second-in-command; and Karen Smith, a stereotypical dumb blonde. The Plastics invite Cady to eat lunch with them for the rest of the week (\"Meet the Plastics\"). Janis urges Cady to accept and report back.\nIn calculus class, Cady falls for dreamy Aaron Samuels (\"Stupid with Love\"). Kevin, head of the Mathletes, is impressed with Cady's performance in class and asks her to join the team, but Gretchen warns Cady that joining the Mathletes is social suicide; Regina makes Kevin leave. Cady thinks Regina is protecting her, but Janis warns her that Regina is dangerous. Amazed and intoxicated by her newfound power, Cady ignores Janis's words (\"Apex Predator\"). Cady tells Gretchen and Karen about her feelings for Aaron; horrified, they declare him \"off limits\", as he is Regina's ex-boyfriend. At Regina's house, Cady meets Regina's \"cool mom\" and the Plastics show Cady their old Burn Book, where they write mean comments under classmates' photos. Under Janis' photo are homophobic comments. Regina says that she and Janis and were best friends until they argued in middle school. Regina claims Janis freaked out at not being invited to Regina's thirteenth birthday party and ended up in art therapy. Later, Gretchen tells Cady that her friendship with Regina has left her deeply insecure (\"What's Wrong with Me?\").\nThe next day, Aaron tells Cady that his relationship with Regina made him feel unlike himself; he has sworn off dating. Cady pretends to need help with math to get closer to Aaron (\"Stupid with Love\" (reprise)). Aaron invites Cady to his Halloween party. Karen mentions that Halloween in high school is all about looking sexy (\"Sexy\"), but Cady fails to understand and is embarrassed to arrive at the party in a \"scary\" costume. At the party, Gretchen tells Regina about Cady's crush on Aaron. Regina flirts with Aaron to spite Cady (\"Someone Gets Hurt\"). Cady is devastated when Aaron kisses Regina.\nFurious, Cady tells Damian and Janis what happened. Damian reveals that Regina's and Janis's friendship ended in 6th grade when Regina accused Janis of being a lesbian. Janis did not deny it, and classmates bullied her until she left school. The three get revenge on Regina by giving her high calorie protein bars to make her gain weight. They also trick Gretchen by sending a fake gift to Cady from \"Regina\" saying that the two are now best friends. Gretchen then reveals Regina cheated on Aaron with a football player; Cady tells Aaron (\"Revenge Party\"). After the Plastics' disastrous dance at the school's talent show, people start noticing Regina's weight gain. Later, when she breaks one of the Plastics' arbitrary clothing rules, Cady stands up to her, banning her from sitting at their table; everyone is relieved to be freed from Regina's rule (\"Fearless\").\n\nAfter the winter break, Cady is the new \"Queen Bee\", leading Karen and Gretchen (\"A Cautionary Tale\" (reprise)), though Damian and Janis disapprove of this. Cady says that she cannot attend Janis's art show. Damian and other girls in school try to forestall Cady's growing social obsessions (\"Stop\"). Gretchen and Karen persuade Cady to throw a party while her parents are away. Gretchen starts to feel that Cady treats her like Regina did. Meanwhile, Mrs. George wonders why her daughter refuses to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2018-actress-musical-04"
+    award: "tony"
+    year: 2018
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Taylor Louderman"
+    recipient_type: "person"
+    person_id: "103140"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Grey Henson"
+    recipient_type: "person"
+    person_id: "42111"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ashley Park"
+    recipient_type: "person"
+    person_id: "7486"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-book-musical-02"
+    award: "tony"
+    year: 2018
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Tina Fey"
+    recipient_type: "person"
+    person_id: "105127"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-choreographer-04"
+    award: "tony"
+    year: 2018
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-costume-design-musical-01"
+    award: "tony"
+    year: 2018
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-director-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-musical-02"
+    award: "tony"
+    year: 2018
+    category: "Musical"
+    result: "nominated"
+    recipient: "Mean Girls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: "Producers: Lorne Michaels, Stuart Thompson, Sonia Friedman, Paramount Pictures, Marisa Sechrest, Ars Nova Entertainment, Berlind Productions, Steve Burke, Scott M. Delman, Roy Furman, Robert Greenblatt, Ruth Hendel, Jam Theatricals, The John Gore Organization, The Lowy Salpeter Company, James L. Nederlander, Christine Schwarzman, Universal Theatrical Group, David Turner"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-orchestrations-01"
+    award: "tony"
+    year: 2018
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "John Clancy"
+    recipient_type: "person"
+    person_id: "57126"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-original-musical-score-03"
+    award: "tony"
+    year: 2018
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Mean Girls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: "Music: Jeff Richmond Lyrics: Nell Benjamin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-scenic-design-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Scott Pask, Finn Ross & Adam Young"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-sound-design-musical-03"
+    award: "tony"
+    year: 2018
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -858,7 +1038,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -875,6 +1055,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mean Girls
@@ -1018,7 +1201,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 12 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actress (Musical) | Taylor Louderman | nominated |
+| 2018 | Actor (Featured Role – Musical) | Grey Henson | nominated |
+| 2018 | Actress (Featured Role – Musical) | Ashley Park | nominated |
+| 2018 | Book (Musical) | Tina Fey | nominated |
+| 2018 | Choreographer | Casey Nicholaw | nominated |
+| 2018 | Costume Design (Musical) | Gregg Barnes | nominated |
+| 2018 | Director (Musical) | Casey Nicholaw | nominated |
+| 2018 | Musical | Mean Girls | nominated |
+| 2018 | Orchestrations | John Clancy | nominated |
+| 2018 | Original Musical Score | Mean Girls | nominated |
+| 2018 | Scenic Design (Musical) | Scott Pask, Finn Ross & Adam Young | nominated |
+| 2018 | Sound Design (Musical) | Brian Ronan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1039,7 +1239,7 @@ After the winter break, Cady is the new "Queen Bee", leading Karen and Gretchen 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1048,3 +1248,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mean Girls (musical)](https://en.wikipedia.org/wiki/Mean_Girls_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -266,7 +266,22 @@ wikipedia:
   summary: "Rumple is a comedy-musical with a book by Irving Phillips, music by Ernest G. Schweikert, and lyrics by Frank Reardon. The story, based on Phillips' 1955 play The Funnyman, concerns a comic strip creator and his character, Rumple, who resists the discontinuation of the strip.\nIt was produced on Broadway in 1957."
   plot: "Nelson Crandal, a cartoonist, has been traumatized by an accident and is unable to draw. He decides to discontinue his newspaper feature called Mr. Rumple, but the Rumple character comes to life and objects to being canceled and condemned to Oblivia (the land of forgotten cartoon characters). Rumple has 48 hours to persuade his creator to continue his existence and uses magical tricks on the humans. Anna is another character in the comic strip, Rumple's dumb-blonde girlfriend, who is trying to avoid Oblivia. The humans other than Nelson cannot see Rumple or Anna (so that when Nelson is talking to them, he appears insane), but the comic strip characters can see and hear the humans. Judy is Nelson's fiancé; Kate is a man-hunting gag writer who pens the stories for Crandal's strip. Dr. Winslow is an understanding psychiatrist. When Rumple is forced by the police to draw a picture of his girl for the missing-person investigation, the two comic strip characters are saved from Oblivia."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-actor-musical-02"
+    award: "tony"
+    year: 1958
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Eddie Foy, Jr."
+    recipient_type: "person"
+    person_id: "26731"
+    productions:
+      - "Rumple"
+    production_ids:
+      - "bway-6986"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -281,7 +296,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -295,6 +310,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rumple
@@ -403,7 +421,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Actor (Musical) | Eddie Foy, Jr. | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -420,7 +444,7 @@ Nelson Crandal, a cartoonist, has been traumatized by an accident and is unable 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -428,3 +452,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rumple (musical)](https://en.wikipedia.org/wiki/Rumple_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

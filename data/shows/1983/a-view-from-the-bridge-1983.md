@@ -213,7 +213,37 @@ wikipedia:
   summary: "A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.\nThe play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject."
   plot: "The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the \"Bridge\" between the two cultures."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-actor-play-03"
+    award: "tony"
+    year: 1983
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tony Lo Bianco"
+    recipient_type: "person"
+    person_id: "105918"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311809"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-revival-02"
+    award: "tony"
+    year: 1983
+    category: "Revival"
+    result: "nominated"
+    recipient: "A View From the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View From the Bridge"
+    production_ids:
+      - "bway-311809"
+    note: "Produced by Zev Bufman and Sidney Schlenker"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -228,7 +258,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -242,6 +272,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A View From the Bridge
@@ -359,7 +392,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actor (Play) | Tony Lo Bianco | nominated |
+| 1983 | Revival | A View From the Bridge | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -376,7 +416,7 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -384,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

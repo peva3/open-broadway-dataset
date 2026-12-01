@@ -157,7 +157,22 @@ wikipedia:
   summary: "Too True to Be Good (1932) is a comedy written by playwright George Bernard Shaw at the age of 76. Subtitled \"A Collection of Stage Sermons by a Fellow of the Royal Society of Literature\", it moves from surreal allegory to the \"stage sermons\" in which characters discuss political, scientific and other developments of the day. The second act of the play contains a character based on Shaw's friend T. E. Lawrence."
   plot: "A talking Microbe complains that he is beginning to feel ill, since he has become infected by the sick Patient whom he himself infects. The Patient is the daughter of Mrs Mopply, whose children have been dying of the illness one by one. The Patient feels that her life is empty and pointless. When her nurse Susan and the nurse's boyfriend Aubrey are  discovered attempting to steal the Patient's jewels, the Patient is delighted. She suggests that they should sell the jewels and pretend to kidnap her so that she can experience life away from her stifling home. The three leave. The Microbe tells the audience that the actual plot of the play is now over, and that the rest will just be a lot of talking.\nThe three escapees arrive at a fort in a jungle, at an outpost of the British Empire governed by Colonel Tallboys. Susan pretends to be a Countess, arriving with her brother and maid. They soon discover that the real ruler of the area is the seemingly diffident Private Napoleon Alexander Trotsky Meek. When rebellious natives attack the fort, the Colonel merely paints a watercolour, leaving Meek to confront them. The trio now find that they too are infected by boredom, as life in the wild tropics is as empty as it was back in Britain.\nMrs Mopply and Aubrey's father, The Elder, come to the fort looking for the missing trio. The characters engage in lengthy philosophical discussions about science, religion and politics. The Elder, an atheist, debates religion with Sergeant Fielding, a soldier undergoing a crisis of faith. After the Colonel hits Mrs Mopply on the head with an umbrella, she fails to recognise her own daughter. As a result, she and the Patient become friends for the first time and leave together. Left alone, Aubrey concludes that \"we have outgrown our religion, outgrown our political system, outgrown our own strength of mind and character”."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-producer-play-03"
+    award: "tony"
+    year: 1963
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "Paul Vroom, Buff Cobb, and Burry Fredrik"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Too True To Be Good"
+    production_ids:
+      - "bway-323506"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -174,7 +189,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -188,6 +203,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Too True to Be Good
@@ -289,7 +307,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Producer (Play) | Paul Vroom, Buff Cobb, and Burry Fredrik | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -309,7 +333,7 @@ Mrs Mopply and Aubrey's father, The Elder, come to the fort looking for the miss
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
@@ -317,3 +341,4 @@ Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Too True to Be Good](https://en.wikipedia.org/wiki/Too_True_to_Be_Good) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

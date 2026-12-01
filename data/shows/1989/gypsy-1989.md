@@ -819,7 +819,82 @@ wikipedia:
   summary: "Gypsy: A Musical Fable is a musical with music by Jule Styne, lyrics by Stephen Sondheim, and a book by Arthur Laurents. It is loosely based on the 1957 memoirs of striptease artist Gypsy Rose Lee, and focuses on her mother, Rose, whose name has become synonymous with \"the ultimate show business mother.\" It follows the dreams and efforts of Rose to raise two daughters to perform onstage and casts an affectionate eye on the hardships of show business life. The character of Louise is based on Lee, and the character of June is based on Lee's sister, the actress June Havoc.\nThe musical contains many songs that became popular standards, including \"Everything's Coming Up Roses\", \"Rose's Turn\", \"Small World\", \"Together (Wherever We Go)\", \"You Gotta Get a Gimmick\", and \"Let Me Entertain You\".\nIt is frequently considered one of the crowning achievements of the mid-twentieth century's conventional musical theatre art form, often called the book musical. Gypsy has been referred to as the greatest American musical by numerous critics and writers, among them Ben Brantley (\"what may be the greatest of all American musicals...\") and Frank Rich. Rich wrote that \"Gypsy is nothing if not Broadway's …"
   plot: "Baby June and Louise, the two daughters of Rose Hovick, play the vaudeville circuit around the United States in the early 1920s. Rose, the archetype of a stage mother, is aggressive and domineering, pushing her children to perform. While June is an extroverted, talented child star, the older girl, Louise, is shy. Their act has one song, \"May We Entertain You\", with June always as the centerpiece and Louise in the background. Rose has big dreams for the girls but encounters setbacks when her father refuses to lend her money for those dreams (\"Some People\"). When Rose meets a former agent, Herbie, she persuades him to become their manager using her seductive and feminine wiles (\"Small World\"). Through Herbie's efforts, \"Baby June and Her Newsboys\" becomes a top vaudeville act.\nAs the girls grow into adolescents, June and her act have a chance to perform for Mr. Goldstone of the Orpheum Circuit (\"Mr. Goldstone, I Love You\"). Meanwhile, Louise celebrates her birthday alone and wonders how old she is (\"Little Lamb\"). Rose rejects Herbie's marriage proposal and he considers leaving, but she asserts that he could never get away from her (\"You'll Never Get Away From Me\"). After an audition for T.T. Grantziger (\"Dainty June and Her Farmboys/Broadway\"), June is offered a place at a Performing Arts school. However, Rose turns this down, refusing to break up the act. Louise and June fantasize what life would be like if Rose were married and finished with show business (\"If Momma Was Married\").\nA few months later, still on the road from show to show, Tulsa, one of the boys from the act, confides to Louise that he has been working on his own act and Louise fantasizes that she and he could do the act together (\"All I Need Is the Girl\"). Shortly after this, June is missing, and she explains in a note that she has grown sick of her mother and the endless tour and has eloped with Tulsa, with whom she will do a new act. Rose is hurt, but she optimistically vows that she will make Louise a star, proclaiming that \"Everything's Coming Up Roses\".\n\nLouise is an adult and Rose has created an act based on the Dainty June act for her. Using an all-female cast, Rose and Herbie attempt to book \"Madame Rose's Toreadorables\" in vaudeville. They remain together (\"Together, Wherever We Go\").\nWith no vaudeville venues left, Louise and her second-rate act wind up accidentally booked at a burlesque house in Wichita, Kansas, as a means to deter police raids. Rose is anguished, as she sees what a booking in burlesque means to her dreams of success, but Louise persuades her that two weeks' pay for the new act is better than unemployment. Backstage, Rose proposes marriage to Herbie. He asks her to break up the act and let Louise have a normal life, and she reluctantly accepts, agreeing to marry the day after their show closes. As they are introduced to Louise, three of the strippers on the bill advise her on what it takes to be a successful stripper, a \"gimmick,\" something that \"makes your strip special\" (\"You Gotta Get a Gimmick\").\nOn the last day of the booking, the star stripper in the burlesque show is arrested for solicitation. Desperate, Rose cannot resist the urge to give Louise another nudge toward stardom, and she volunteers Louise to do the striptease as a last-minute replacement. Herbie is disgusted at how low Rose has stooped and he finally walks out on her (\"Small World\" (Reprise)). Although reluctant, Louise goes on, assured by Rose that she needn't actually strip but simply walk elegantly and tease by dropping a single shoulder strap. Shy and hesitant, she sings a titillating version of the old vaudeville song \"May We Entertain You\". She removes only her glove, but she speaks directly to her audience, which becomes her \"gimmick\". Louise becomes secure, always following her mother's advice to \"Make 'em beg for more, and then don't give it to them!\" With each performance, the song becomes brasher and brassier, and Louise removes more articles of …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1990-actress-musical-00"
+    award: "tony"
+    year: 1990
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1990
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jonathan Hadary"
+    recipient_type: "person"
+    person_id: "59144"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1990
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Crista Moore"
+    recipient_type: "person"
+    person_id: "20047"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-costume-designer-01"
+    award: "tony"
+    year: 1990
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-revival-00"
+    award: "tony"
+    year: 1990
+    category: "Revival"
+    result: "won"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: "Produced by Barry and Fran Weissler, Kathy Levin, and Barry Brown"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -831,7 +906,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -848,6 +923,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Gypsy
@@ -1024,7 +1102,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actress (Musical) | Tyne Daly | won |
+| 1990 | Actor (Featured Role – Musical) | Jonathan Hadary | nominated |
+| 1990 | Actress (Featured Role – Musical) | Crista Moore | nominated |
+| 1990 | Costume Designer | Theoni V. Aldredge | nominated |
+| 1990 | Revival | Gypsy | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1045,7 +1133,7 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1054,3 +1142,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

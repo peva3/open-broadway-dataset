@@ -247,7 +247,67 @@ wikipedia:
   summary: "Travesties is a 1974 play by Tom Stoppard. It centres on the figure of Henry Carr, an old man who reminisces about Zürich in 1917 during the First World War, and his interactions with James Joyce when he was writing Ulysses, Tristan Tzara during the rise of Dada, and Lenin leading up to the Russian Revolution, all of whom were living in Zürich at that time."
   plot: "The play is set in Zürich, Switzerland during the First World War and in the 1970s. In 1917, three historically important figures were living in Zürich: the modernist author James Joyce, the communist revolutionary Lenin, and the Dada founder Tristan Tzara. The play centres on the less notable Henry Carr, a British consular official, as he recalls his encounters with these three. As he reminisces, Carr's memory becomes prone to distraction, and the narrative veers away from historical accuracy.\nThe young Carr spies on Lenin, argues with Tzara about the nature of true art, is persuaded by Joyce to play Algernon and later quarrels over the cost of buying new trousers for the role. The old Carr concludes the first act:\n\nI dreamed about him, dreamed I had him in the witness box, a masterly cross-examination, case practically won, admitted it all, the whole thing, the trousers, everything, and I flung at him – \"And what did you do in the Great War?\" \"I wrote Ulysses,\" he said. \"What did you do?\"Bloody nerve.\nAfter further confused memories and mix-ups in the second act, the old Carr concludes the play:\n\nGreat days ... Zurich during the war. Refugees, spies, exiles, painters, poets, writers, radicals of all kinds. I knew them all. Used to argue far into the night – at the Odeon, the Terrasse – I learned three things in Zurich during the war. I wrote them down. Firstly, you're either a revolutionary or you're not, and if you're not you might as well be an artist as anything else. Secondly, if you can't be an artist, you might as well be a revolutionary …I forget the third thing."
   awards_text: "Awards\n1976 Broadway production\n1976 New York Drama Critics' Circle Award for Best Play\n1976 Tony Award for Best Play\n1976 Evening Standard Award for Best Comedy\n1976 Tony Award for Best Actor in a Play – John Wood\nNominations\n2017 West End production\nLaurence Olivier Award for Best Revival\nLaurence Olivier Award for Best Actor – Tom Hollander\nLaurence Olivier Award for Best Actor in a Supporting Role – Freddie Fox\nLaurence Olivier Award for Best Actress in a Supporting Role – Claire Foster\nLaurence Olivier Award for Best Sound Design – Adam Cork\nWhatsOnStage Award for Best Play Revival\nWhatsOnStage Award for Best Supporting Actor in a Play – Freddie Fox\n2018 Broadway revival\nTony Award for Best Revival of a Play\nTony Award for Best Actor in a Leading Role in a Play – Tom Hollander\nTony Award for Best Sound Design of a Play – Adam Cork\nTony Award for Best Direction of a Play – Patrick Marber\nDrama Desk Award for Best Revival of a Play\nDrama Desk Award for Outstanding Actor in a Play – Tom Hollander\nOuter Critics Circle Award for Outstanding Revival of a Play (Broadway or Off-Broadway)\nOuter Critics Circle Award for Outstanding Actor in a Play – Tom Hollander\nOuter Critics Circle Award for Outstanding Director of a Play – Patrick Marber\nDrama League Award for Outstanding Revival of a Broadway or Off-Broadway Play\nDistinguished Performance Award – Tom Hollander and Seth Numrich"
-awards: []
+awards:
+  - id: "tony-2018-actor-play-01"
+    award: "tony"
+    year: 2018
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tom Hollander"
+    recipient_type: "person"
+    person_id: "105445"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-director-play-03"
+    award: "tony"
+    year: 2018
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-revival-play-04"
+    award: "tony"
+    year: 2018
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Travesties"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: "Producers: Roundabout Theatre Company, Todd Haimes, Julia C. Levy, Sydney Beers, Steve Dow, Chocolate Factory Productions, Sonia Friedman Productions, David Babani"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "tony-2018-sound-design-play-01"
+    award: "tony"
+    year: 2018
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Adam Cork"
+    recipient_type: "person"
+    person_id: "766"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -260,7 +320,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -277,6 +337,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Travesties
@@ -393,7 +456,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Actor (Play) | Tom Hollander | nominated |
+| 2018 | Director (Play) | Patrick Marber | nominated |
+| 2018 | Revival (Play) | Travesties | nominated |
+| 2018 | Sound Design (Play) | Adam Cork | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -415,7 +487,7 @@ Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -424,3 +496,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Travesties](https://en.wikipedia.org/wiki/Travesties) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

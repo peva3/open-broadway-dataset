@@ -316,7 +316,52 @@ wikipedia:
   summary: "Having Our Say: The Delany Sisters' First 100 Years is a 1993 New York Times bestselling book that was compiled by Amy Hill Hearth and contains the oral history of Sarah \"Sadie\" L. Delany and A. Elizabeth \"Bessie\" Delany, two civil rights pioneers who were born in the late 19th century to a former slave. Their stories were largely unknown until The New York Times reporter Amy Hill Hearth interviewed them for a feature story in 1991, and the popular story was expanded into book form.\nPublished by Kodansha America in New York in September 1993, the book was on the New York Times bestseller lists for 105 weeks. In all editions combined, the book has sold more than five million copies, according to Hearth. The book went on to inspire a Broadway play in 1995 and a CBS television film in 1999.\nThe book has been translated into six languages. In 1995, the book was recognized as one of the \"Best Books of 1994\" by the American Library Association. The book was also presented with the Christopher Award for Literature and an American Booksellers Book of the Year (ABBY) Honor Award."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actress-play-01"
+    award: "tony"
+    year: 1995
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Mary Alice"
+    recipient_type: "person"
+    person_id: "75512"
+    productions:
+      - "Having Our Say"
+    production_ids:
+      - "bway-324050"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-director-play-01"
+    award: "tony"
+    year: 1995
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Emily Mann"
+    recipient_type: "person"
+    person_id: "30739"
+    productions:
+      - "Having Our Say"
+    production_ids:
+      - "bway-324050"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-play-02"
+    award: "tony"
+    year: 1995
+    category: "Play"
+    result: "nominated"
+    recipient: "Having Our Say"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Having Our Say"
+    production_ids:
+      - "bway-324050"
+    note: "by Emily Mann. Produced by Camille O. Cosby and Judith Rutherford James"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -330,7 +375,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -347,6 +392,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Having Our Say
@@ -463,7 +511,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actress (Play) | Mary Alice | nominated |
+| 1995 | Director (Play) | Emily Mann | nominated |
+| 1995 | Play | Having Our Say | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -480,7 +536,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -489,3 +545,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Having Our Say: The Delany Sisters' First 100 Years](https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

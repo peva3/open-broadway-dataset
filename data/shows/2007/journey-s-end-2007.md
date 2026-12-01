@@ -260,7 +260,97 @@ wikipedia:
   summary: "Journey's End is a 1928 dramatic play by English playwright R. C. Sherriff, set in the trenches near Saint-Quentin, Aisne, towards the end of the First World War. The story plays out in the officers' dugout of a British Army infantry company from 18 to 21 March 1918, providing a glimpse of the officers' lives in the last few days before Operation Michael.\nThe play was first performed at the Apollo Theatre in London by the Incorporated Stage Society on 9 December 1928, starring a young Laurence Olivier, and soon moved to other West End theatres for a two-year run. It was included in Burns Mantle's The Best Plays of 1928–1929. The piece quickly became internationally popular, with numerous productions and tours in English and other languages. A 1930 film version was followed by other adaptations, and the play set a high standard for other works dealing with similar themes, and influenced playwrights including Noël Coward. It was Sherriff's seventh play. He considered calling it Suspense or Waiting, but eventually found a title in the closing line of a chapter of an unidentified book, \"It was late in the evening when we came at last to our journey's end.\""
   plot: "Monday, 18 March 1918: evening. In the British trenches facing Saint-Quentin, Captain Hardy converses with Lieutenant Osborne, an older man and public school master, who has come to relieve him. Hardy jokes about the behaviour of Captain Stanhope, who has turned to alcohol to cope with the stress that the war has caused him. While Hardy jokes, Osborne defends Stanhope and describes him as \"the best company commander we've got\".\nPrivate Mason, a servant cook, often forgets about ingredients and key parts of the food that he prepares for the officers. He is really part of the infantry but the company has let him be a part-time cook.\nSecond Lieutenant Trotter is an overweight officer commissioned from the ranks who likes his food; he cannot stand the war and counts down each hour that he serves in the front line by drawing circles onto a piece of paper and then colouring them in.\nSecond Lieutenant James \"Jimmy\" Raleigh is a young and naive officer who joins the company. Raleigh knew Stanhope from school, where Stanhope was skipper at rugby; Raleigh refers to Stanhope as Dennis. He also has a sister whom Stanhope is dating.\nRaleigh admits that he requested to be sent to Stanhope's company. Osborne hints to Raleigh that Stanhope will not be the same person he knew from school, as the experiences of war have changed him; however, Raleigh does not seem to understand.\nStanhope is angry that Raleigh has been allowed to join him and describes the boy as a hero-worshipper. As Stanhope is in a relationship with Raleigh's sister Madge, he is concerned that Raleigh will write home and inform his sister of Stanhope's drinking. Stanhope tells Osborne that he will censor Raleigh's letters so this will not happen; Osborne does not approve.\nStanhope has a keen sense of duty and feels that he must continue to serve rather than take leave to which he is entitled. He criticises another soldier, Second Lieutenant Hibbert, whom he thinks is faking neuralgia in the eye so that he can be sent home instead of continuing fighting.\nOsborne puts a tired and somewhat drunk Stanhope to bed. Stanhope, as well as the other officers, refers to Osborne as \"Uncle\".\n\nTuesday, 19 March 1918: morning. Trotter and Mason converse about the bacon rashers which the company has to eat. Trotter talks about how the start of spring makes him feel youthful; he also talks about the hollyhocks which he has planted. These conversations are a way of escaping the trenches and the reality of the war.\nOsborne and Raleigh discuss how slowly time passes at the front, and the fact that both of them played rugby before the war and that Osborne was a schoolmaster before he signed up to fight. While Raleigh appears interested, Osborne points out that it is of little use now.\nOsborne describes the madness of war when describing how German soldiers allowed the British to rescue a wounded soldier in no man's land, while the next day the two sides shelled each other heavily. He describes the war as \"silly\".\nStanhope announces that the barbed wire around the trenches needs to be mended. Information gathered from a captured German indicates that an enemy attack is planned to begin on Thursday morning, only two days away.\nStanhope confiscates a letter from Raleigh, insisting on his right to censor it. Stanhope is in a relationship with Raleigh's sister and is worried that, in the letter, Raleigh will reveal Stanhope's growing alcoholism. Full of self-loathing, Stanhope accedes to Osborne's offer to read the letter for him. The letter is, in fact, full of praise for Stanhope. The scene ends with Stanhope quietly demurring from Osborne's suggestion to re-seal the envelope.\n\nTuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is announced that the attack is taking place on Thursday. Stanhope and the Sergeant-Major discuss battle plans. The Colonel relays orders that the General wants a raid to take place on the German trench prior to the attack, \"a surprise daylight raid\", …"
   awards_text: "Awards\nDrama Desk Award for Outstanding Revival of a Play\nTony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-2007-actor-play-01"
+    award: "tony"
+    year: 2007
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actor-featured-role-play-04"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Stark Sands"
+    recipient_type: "person"
+    person_id: "100994"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-director-play-02"
+    award: "tony"
+    year: 2007
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "David Grindley"
+    recipient_type: "person"
+    person_id: "21797"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-lighting-design-play-03"
+    award: "tony"
+    year: 2007
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Jason Taylor"
+    recipient_type: "person"
+    person_id: "53201"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-revival-play-00"
+    award: "tony"
+    year: 2007
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Journey's End"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: "Producers: Boyett Ostar Productions, Stephanie P. McClelland, Bill Rollnick, James D'Orta, Philip Geier"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-scenic-design-play-01"
+    award: "tony"
+    year: 2007
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Jonathan Fensom"
+    recipient_type: "person"
+    person_id: "59128"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -273,7 +363,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -290,6 +380,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Journey's End
@@ -412,7 +505,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Play) | Boyd Gaines | nominated |
+| 2007 | Actor (Featured Role – Play) | Stark Sands | nominated |
+| 2007 | Director (Play) | David Grindley | nominated |
+| 2007 | Lighting Design (Play) | Jason Taylor | nominated |
+| 2007 | Revival (Play) | Journey's End | won |
+| 2007 | Scenic Design (Play) | Jonathan Fensom | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -443,7 +547,7 @@ Tuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is an
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -452,3 +556,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Journey's End](https://en.wikipedia.org/wiki/Journey%27s_End) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

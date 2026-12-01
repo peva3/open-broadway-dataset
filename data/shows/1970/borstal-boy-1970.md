@@ -296,7 +296,52 @@ wikipedia:
   summary: "Borstal Boy is a play adapted by Frank McMahon from the 1958 autobiographical novel of Irish nationalist Brendan Behan of the same title. The play debuted in 1967 at the Abbey Theatre in Dublin, with Frank Grimes as the young Behan.  McMahon won a New York Drama Critics' Circle Award in 1970 and Tony Award in 1970 for his adaptation."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1970-actor-play-02"
+    award: "tony"
+    year: 1970
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Frank Grimes"
+    recipient_type: "person"
+    person_id: "35510"
+    productions:
+      - "Borstal Boy"
+    production_ids:
+      - "bway-323225"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-director-play-02"
+    award: "tony"
+    year: 1970
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Tomas MacAnna"
+    recipient_type: "person"
+    person_id: "105688"
+    productions:
+      - "Borstal Boy"
+    production_ids:
+      - "bway-323225"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-play-00"
+    award: "tony"
+    year: 1970
+    category: "Play"
+    result: "won"
+    recipient: "Borstal Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Borstal Boy"
+    production_ids:
+      - "bway-323225"
+    note: "by Frank McMahon. Produced by Michael McAloney and Burton C. Kaiser"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -312,7 +357,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -326,6 +371,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Borstal Boy
@@ -450,7 +498,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Actor (Play) | Frank Grimes | nominated |
+| 1970 | Director (Play) | Tomas MacAnna | nominated |
+| 1970 | Play | Borstal Boy | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -468,7 +524,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -476,3 +532,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Borstal Boy (play)](https://en.wikipedia.org/wiki/Borstal_Boy_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

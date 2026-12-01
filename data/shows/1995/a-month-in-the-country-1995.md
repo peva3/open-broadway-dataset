@@ -283,7 +283,22 @@ wikipedia:
   summary: "A Month in the Country (Russian: Месяц в деревне, romanized: Mesiats v derevne) is a play in five acts by Ivan Turgenev, his only well-known work for the theatre. Originally titled The Student, it was written in France between 1848 and 1850 and first published in 1855 as Two Women. The play was not staged until 1872, when it was given as A Month in the Country at a benefit performance for the Moscow actress Ekaterina Vasilyeva (1829–1877), who was keen to play the leading role of Natalya Petrovna."
   plot: "The setting is the Islaev country estate in the 1840s. Natalya Petrovna, a headstrong 29-year-old, is married to Arkadi Islaev, a rich landowner seven years her senior. Bored with life, she welcomes the attentions of Mikhail Rakitin as her devoted but resentful admirer, without ever letting their friendship develop into a love affair.\nThe arrival of the handsome 21-year-old student Aleksei Belyaev as tutor to her son Kolya ends her boredom. Natalya falls in love with Aleksei, but so does her ward Vera, the Islaevs' 17-year-old foster daughter. To rid herself of her rival, Natalya proposes that Vera should marry a rich old neighbour, but the rivalry remains unresolved.\nRakitin struggles with his love for Natalya, and she wrestles with hers for Aleksei, while Vera and Aleksei draw closer. Misunderstandings arise, and when Arkadi begins to have his suspicions, both Rakitin and Aleksei are obliged to leave. As other members of the household drift off to their own worlds, Natalya's life returns to a state of boredom."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actress-play-03"
+    award: "tony"
+    year: 1995
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "A Month in the Country"
+    production_ids:
+      - "bway-311791"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -296,7 +311,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -313,6 +328,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Month in the Country
@@ -441,7 +459,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actress (Play) | Helen Mirren | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -459,7 +483,7 @@ Rakitin struggles with his love for Natalya, and she wrestles with hers for Alek
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -468,3 +492,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Month in the Country (play)](https://en.wikipedia.org/wiki/A_Month_in_the_Country_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

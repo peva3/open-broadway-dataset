@@ -214,7 +214,112 @@ wikipedia:
   summary: "Gary: A Sequel to Titus Andronicus is a play written by Taylor Mac. The play is set in the aftermath of William Shakespeare's Titus Andronicus. The play premiered on Broadway in April 2019 starring Nathan Lane and received seven Tony Award nominations."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Gary: A Sequel to Titus Andronicus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: "Author: Taylor Mac"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-featured-role-in-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Kristine Nielsen"
+    recipient_type: "person"
+    person_id: "64183"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-featured-role-in-a-play-03"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Julie White"
+    recipient_type: "person"
+    person_id: "61253"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-scenic-design-of-a-play-03"
+    award: "tony"
+    year: 2019
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-costume-design-of-a-play-03"
+    award: "tony"
+    year: 2019
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-play-01"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Jules Fisher + Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-direction-of-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -228,7 +333,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -245,6 +350,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Gary: A Sequel to Titus Andronicus
@@ -353,7 +461,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Play | Gary: A Sequel to Titus Andronicus | nominated |
+| 2019 | Best Performance by an Actress in a Featured Role in a Play | Kristine Nielsen | nominated |
+| 2019 | Best Performance by an Actress in a Featured Role in a Play | Julie White | nominated |
+| 2019 | Best Scenic Design of a Play | Santo Loquasto | nominated |
+| 2019 | Best Costume Design of a Play | Ann Roth | nominated |
+| 2019 | Best Lighting Design of a Play | Jules Fisher + Peggy Eisenhauer | nominated |
+| 2019 | Best Direction of a Play | George C. Wolfe | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -370,7 +490,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -379,3 +499,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gary: A Sequel to Titus Andronicus](https://en.wikipedia.org/wiki/Gary%3A_A_Sequel_to_Titus_Andronicus) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

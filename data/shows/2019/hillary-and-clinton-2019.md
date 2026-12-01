@@ -185,7 +185,22 @@ wikipedia:
   summary: "Hillary and Clinton is a stage play written by Lucas Hnath that premiered in 2016 at the Victory Gardens Theater in Chicago. The play is set in an alternate universe and tells a story centering on Hillary Clinton's 2008 presidential campaign.\nAfter one month of previews, the play opened on Broadway on April 18, 2019, at the John Golden Theatre. The Broadway production starred Laurie Metcalf as Hillary Clinton and John Lithgow as Bill Clinton."
   plot: "The play takes place in an alternate universe and centers on a woman named Hillary Clinton who is running for President of the United States in 2008. A few days before the New Hampshire primary, Clinton is in her hotel room trying to turn her struggling campaign around. Her campaign manager Mark advises her to concede the primary race and accept her opponent's offer to be his running mate. Against Mark's advice, Clinton turns to her husband Bill for assistance, but the two disagree on how much vulnerability Clinton must show to win over voters."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Hillary and Clinton"
+    production_ids:
+      - "bway-332891"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -198,7 +213,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -215,6 +230,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hillary and Clinton
@@ -317,7 +335,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Performance by an Actress in a Leading Role in a Play | Laurie Metcalf | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -333,7 +357,7 @@ The play takes place in an alternate universe and centers on a woman named Hilla
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -342,3 +366,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hillary and Clinton](https://en.wikipedia.org/wiki/Hillary_and_Clinton) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -247,7 +247,82 @@ wikipedia:
   summary: "The Rink is a musical with a book by Terrence McNally, lyrics by Fred Ebb, and music by John Kander, the tenth Kander and Ebb collaboration.\nThe musical focuses on Anna, the owner of a dilapidated roller skating rink on the boardwalk of a decaying seaside resort, who has decided to sell it to developers. Complicating her plans are her prodigal daughter Angel, who returns to town seeking to reconnect with the people and places she long ago left behind. Through a series of flashbacks, revelations, and minimal forward-moving plot development, the two deal with their pasts in their attempt to reconcile and move on with their lives."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actress-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-musical-02"
+    award: "tony"
+    year: 1984
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Liza Minnelli"
+    recipient_type: "person"
+    person_id: "68158"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-choreographer-02"
+    award: "tony"
+    year: 1984
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-original-musical-score-02"
+    award: "tony"
+    year: 1984
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Rink"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: "Music by John Kander, lyrics by Fred Ebb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-scenic-designer-02"
+    award: "tony"
+    year: 1984
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: "89287"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -263,7 +338,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -277,6 +352,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Rink
@@ -411,7 +489,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actress (Musical) | Chita Rivera | won |
+| 1984 | Actress (Musical) | Liza Minnelli | nominated |
+| 1984 | Choreographer | Graciela Daniele | nominated |
+| 1984 | Original Musical Score | The Rink | nominated |
+| 1984 | Scenic Designer | Peter Larkin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -429,7 +517,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -437,3 +525,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rink (musical)](https://en.wikipedia.org/wiki/The_Rink_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -267,7 +267,82 @@ wikipedia:
   summary: "The Normal Heart is a largely autobiographical play by Larry Kramer. It focuses on the rise of the HIV/AIDS epidemic in New York City between 1981 and 1984, as seen through the eyes of writer/activist Ned Weeks, the gay founder of a prominent HIV advocacy group. The play's title comes from W. H. Auden's poem, \"September 1, 1939\".\nAfter a successful 1985 off-Broadway production at The Public Theater, the play was staged in Los Angeles and London. It was revived off-Broadway in 2004, and finally made its Broadway debut in 2011. The play was first published by Plume in the US, and by Drama Editor Nick Hern for Methuen in the UK to coincide with the 1986 British première at London's Royal Court Theatre. He then reissued it in his own imprint Nick Hern Books in 2011 when first staged on Broadway, and again in a tie-in edition alongside the National Theatre revival in 2021."
   plot: "During the early 1980s, Jewish-American writer and gay activist Ned Weeks struggles to pull together an organization focused on raising awareness about the fact that an unidentified disease is killing off a specific group of people: gay men, largely in New York City. Dr. Emma Brookner, a physician and survivor of polio (as a consequence of which she is using a wheelchair), has the most experience with this strange new disease. She bemoans the lack of medical knowledge about the illness, and encourages gay men to practice abstinence for their own safety, since it is still unknown how the disease is spread. Ned, a patient and friend of Brookner's, calls upon his lawyer brother, Ben, to help fund his crisis organization; however, Ben's attitude toward his brother is one of merely passive support, which ultimately exposes his homophobia. For the first time in his life, meanwhile, Ned falls in love, beginning a relationship with New York Times writer Felix Turner.\nThe increasing death toll raises the unknown illness, by this time correctly believed to be caused by a virus, to the status of an epidemic, though the press remains largely silent on the issue. A sense of urgency guides Ned, who realizes that Ben is more interested in buying a two-million-dollar house than in backing Ned's activism. Ned explosively breaks off ties with his brother, not wanting further interaction until Ben can fully accept Ned's homosexuality. Ned next looks to Mayor Ed Koch's administration for help in financing research about the epidemic, which has now killed hundreds of gay men, including some of Ned's personal friends.\nNed's organization elects as its president Bruce Niles, who is described as the \"good cop\" of gay activism in implicit comparison to Ned: while Bruce is cautious, polite, deferential, and closeted, Ned is vociferous, confrontational, incendiary, openly gay, and supportive only of direct action. Tensions between the two are clear, though they must work together to effectively promote their organization. Felix, meanwhile, reveals to Ned his belief that he is now infected with the mysterious virus.\nAlthough he continues to try to strengthen interactions with the mayor, Ned ruins his chances when his relentless and fiery personality appalls a representative sent by the mayor. Dr. Brookner gradually takes on the role of activist herself, and notes the epidemic's appearance in other countries and among heterosexuals. Although she desperately seeks government funding for further research, her request is denied; the rejection prompts her to unleash a passionate tirade against those who allow the persistence of an epidemic that is taking the lives of homosexuals, who are already marginalized by the government. In the meantime, Ned's conflict with Bruce comes to a head, and their organization's board of directors ultimately expels Ned from the group, believing his unstable vehemence to be a threat to the group's attempts to engage in calmer diplomacy.\nAs Felix's condition worsens, he visits Ben in order to make his will, and in the hope of effecting a reconciliation between Ben and his brother. All of them, along with Emma, meet at Felix's deathbed. Emma unofficially weds Felix and Ned, and Felix dies immediately after. Ned blames himself for his lover's death, lamenting that he did not fight hard enough to make his voice heard. The play ends with Ned and Ben embracing. As the stage fades to black, the rate of mortality from HIV/AIDS is shown to be continuing to increase."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-play-03"
+    award: "tony"
+    year: 2011
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-play-00"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "John Benjamin Hickey"
+    recipient_type: "person"
+    person_id: "56887"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actress-featured-role-play-00"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Ellen Barkin"
+    recipient_type: "person"
+    person_id: "29896"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-director-play-01"
+    award: "tony"
+    year: 2011
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Joel Grey & George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-revival-play-00"
+    award: "tony"
+    year: 2011
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "The Normal Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: "Producers: Daryl Roth, Paul Boskind, Martian Entertainment, Gregory Rae, Jayne Baron Sherman/Alexander Fraser"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -279,7 +354,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -296,6 +371,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Normal Heart
@@ -424,7 +502,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Play) | Joe Mantello | nominated |
+| 2011 | Actor (Featured Role – Play) | John Benjamin Hickey | won |
+| 2011 | Actress (Featured Role – Play) | Ellen Barkin | won |
+| 2011 | Director (Play) | Joel Grey & George C. Wolfe | nominated |
+| 2011 | Revival (Play) | The Normal Heart | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -443,7 +531,7 @@ As Felix's condition worsens, he visits Ben in order to make his will, and in th
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -452,3 +540,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Normal Heart](https://en.wikipedia.org/wiki/The_Normal_Heart) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

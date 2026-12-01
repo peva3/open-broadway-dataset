@@ -188,7 +188,67 @@ wikipedia:
   summary: "A Majority of One is a play by Leonard Spigelgass. The 1958-59 Broadway production was directed by Dore Schary and ran for three previews and 556 performances, with Gertrude Berg, Cedric Hardwicke, and Ina Balin."
   plot: "The play is a comedy concerning racial prejudice involving Mrs. Jacoby, a Jewish widow from Brooklyn, New York, and Koichi Asano, a millionaire widower from Tokyo. Mrs. Jacoby is sailing to Japan with her daughter and foreign service officer son-in-law who is being posted to the U.S. Embassy in Tokyo. She still considers the country the enemy responsible for the death of her son during World War II, but her feelings change when she meets Mr. Asano on board the ship. When she advises her family of Mr. Asano's desire to court her, Mrs. Jacoby's daughter, whose loyalty is to her mother rather than her husband, objects to the possibility of an interracial marriage."
   awards_text: "Tony Award for Best Actor in Play (Cedric Hardwicke, nominee)\nTony Award for Best Actress in a Play (Gertrude Berg, winner)\nTony Award for Best Scenic Design (Donald Oenslager, winner)\nTony Award for Best Direction (Dore Schary, nominee)\nTheatre World Award (Ina Balin, winner)"
-awards: []
+awards:
+  - id: "tony-1959-actor-play-01"
+    award: "tony"
+    year: 1959
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Cedric Hardwicke"
+    recipient_type: "person"
+    person_id: "15686"
+    productions:
+      - "A Majority of One"
+    production_ids:
+      - "bway-322982"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actress-play-00"
+    award: "tony"
+    year: 1959
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Gertrude Berg"
+    recipient_type: "person"
+    person_id: "40171"
+    productions:
+      - "A Majority of One"
+    production_ids:
+      - "bway-322982"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-director-play-or-musical-06"
+    award: "tony"
+    year: 1959
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Dore Schary"
+    recipient_type: "person"
+    person_id: "24571"
+    productions:
+      - "A Majority of One"
+    production_ids:
+      - "bway-322982"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-scenic-designer-00"
+    award: "tony"
+    year: 1959
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Donald Oenslager"
+    recipient_type: "person"
+    person_id: "24343"
+    productions:
+      - "A Majority of One"
+    production_ids:
+      - "bway-322982"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -203,7 +263,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -217,6 +277,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Majority of One
@@ -323,7 +386,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Actor (Play) | Cedric Hardwicke | nominated |
+| 1959 | Actress (Play) | Gertrude Berg | won |
+| 1959 | Director [Play or Musical] | Dore Schary | nominated |
+| 1959 | Scenic Designer | Donald Oenslager | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -340,7 +412,7 @@ The play is a comedy concerning racial prejudice involving Mrs. Jacoby, a Jewish
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -348,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Majority of One](https://en.wikipedia.org/wiki/A_Majority_of_One) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

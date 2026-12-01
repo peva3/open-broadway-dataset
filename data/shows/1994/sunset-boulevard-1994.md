@@ -1015,7 +1015,172 @@ wikipedia:
   summary: "Sunset Boulevard is a musical with music by Andrew Lloyd Webber, and lyrics and libretto by Don Black and Christopher Hampton, based on the 1950 film. The plot follows Norma Desmond, a faded star of the silent-screen era, living in her decaying mansion on Sunset Boulevard in 1949 Los Angeles. When young screenwriter Joe Gillis accidentally crosses her path, she sees an opportunity to make her return to the big screen, with romance and tragedy to follow.\nOpening first in London in 1993, the musical has had several long runs internationally and enjoyed extensive tours. However, it has been the subject of several legal battles and ultimately lost money due to its extraordinary running costs. The 1994 Broadway production was nominated for 11 Tony Awards, winning 7, including best musical.  The 2023 West End revival was nominated for 11 Olivier Awards, winning 7, including best musical revival. The 2024 Broadway revival was nominated for 7 Tony Awards and won 3, including Best Revival of a Musical."
   plot: "The place: A mansion on Sunset Boulevard, Los Angeles, 5 a.m. A homicide has been reported. Joe Gillis sets the scene (\"Prologue\"), noting that \"an old-time movie star is involved / Maybe the biggest star of all\", and that, if you want to know the \"real facts\", \"you've come to the right party.\"\nFlashback to... Hollywood, 1949 – where a down-on-his-luck screenwriter, Joe Gillis, is trying to hustle up some work at Paramount Studios (\"Let's Have Lunch\"). His appointment with a producer goes poorly when the executive rejects both Joe's proposed script and a loan to bring his car payments up to date. Joe does, however, meet Betty Schaefer, a pretty, young script editor who suggests they collaborate to rework one of his earlier screenplays (\"Every Movie's a Circus\"). As they chat, car repossession agents spot Joe, who quickly escapes.\nDuring the ensuing chase, Joe evades his pursuers by pulling in to the garage of a palatial but dilapidated mansion on Sunset Boulevard. Beckoned inside the house, Joe encounters Norma Desmond (\"Surrender\"), a star actress of the silent-film era. Taken aback, Joe comments, \"You used to be in pictures; you used to be big,\" to which Norma retorts, \"I am big – it's the pictures that got small!\" (\"With One Look\")\nThe gloomy estate is inhabited only by Norma and Max von Mayerling, her loyal butler and chauffeur. Although decades past her prime and mostly forgotten by the public, Norma is convinced she is as beautiful and popular as ever. Max perpetuates this illusion by shielding her from the realities of life out of the limelight and by writing her letters purportedly from still-devoted fans. Norma informs Joe that she plans to make her comeback with Salome, a script she has written for Cecil B. DeMille to direct with her in the starring role as the teenage biblical temptress (\"Salome\"). Dubious but sensing opportunity, Joe accepts her offer to work on editing the script. Norma insists that Joe stay in her home while they collaborate on Salome (\"The Greatest Star of All\").\nJoe immediately realizes the script is incoherent, but because Norma won't allow a major rewrite, the revision drags on for months. During this time Joe is virtually imprisoned within the house, but he does break away to fulfill his commitment to Betty. Their working relationship blossoms into a romance that has her reconsidering her engagement to Joe's best friend, Artie Green (\"Girl Meets Boy\").\nBlind to Joe's opportunism, Norma lavishes him with gifts that include a wardrobe makeover and he becomes her kept man (\"The Lady's Paying\"). She declares her love for him and turns quite possessive (\"The Perfect Year\"); when he leaves her to attend Artie's New Year's Eve party (\"This Time Next Year\"), she is distraught and attempts suicide. As a conciliatory gesture, Joe reluctantly returns to work on Salome.\n\nJoe is now living in luxury at Norma Desmond's mansion, for reasons he bluntly states are mercenary (\"Sunset Boulevard\"). A cryptic message from Paramount has Norma certain that DeMille is eager to discuss her script (\"There's Been A Call\"). She drops in on the set of his current film and is greeted warmly by former colleagues and the famed director himself, but he is non-committal about Salome (\"As If We Never Said Goodbye\"). Meanwhile, Max discovers the studio had called to ask about Norma's Isotta Fraschini, not her screenplay. However, a delusional Norma leaves the lot convinced she'll soon be back in front of the cameras and begins to prepare for the role (\"Eternal Youth Is Worth a Little Suffering\").\nIncreasingly paranoid, Norma deduces that Joe and Betty are more than just friends (\"Too Much in Love to Care\"). Max tells Joe of the depth of his commitment to protecting Norma from discovering the truth, revealing that he was Norma's first husband and has stayed with her all these years (\"New Ways to Dream\" (reprise)). She calls Betty to reveal Joe's secret life at the mansion, but he overhears and grabs the phone to tell Betty to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actor-musical-01"
+    award: "tony"
+    year: 1995
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Alan Campbell"
+    recipient_type: "person"
+    person_id: "1779"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actress-musical-00"
+    award: "tony"
+    year: 1995
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1995
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-book-musical-00"
+    award: "tony"
+    year: 1995
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: "by Don Black and Christopher Hampton"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-choreographer-01"
+    award: "tony"
+    year: 1995
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Bob Avian"
+    recipient_type: "person"
+    person_id: "11920"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-costume-designer-03"
+    award: "tony"
+    year: 1995
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Anthony Powell"
+    recipient_type: "person"
+    person_id: "6241"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-director-musical-02"
+    award: "tony"
+    year: 1995
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-lighting-designer-00"
+    award: "tony"
+    year: 1995
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-musical-00"
+    award: "tony"
+    year: 1995
+    category: "Musical"
+    result: "won"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: "Produced by The Really Useful Company"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-original-musical-score-00"
+    award: "tony"
+    year: 1995
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: "Music by Andrew Lloyd Webber, Lyrics by Don Black and Christopher Hampton"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-scenic-designer-00"
+    award: "tony"
+    year: 1995
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1027,7 +1192,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1044,6 +1209,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sunset Boulevard
@@ -1215,7 +1383,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actor (Musical) | Alan Campbell | nominated |
+| 1995 | Actress (Musical) | Glenn Close | won |
+| 1995 | Actor (Featured Role – Musical) | George Hearn | won |
+| 1995 | Book (Musical) | Sunset Boulevard | won |
+| 1995 | Choreographer | Bob Avian | nominated |
+| 1995 | Costume Designer | Anthony Powell | nominated |
+| 1995 | Director (Musical) | Trevor Nunn | nominated |
+| 1995 | Lighting Designer | Andrew Bridge | won |
+| 1995 | Musical | Sunset Boulevard | won |
+| 1995 | Original Musical Score | Sunset Boulevard | won |
+| 1995 | Scenic Designer | John Napier | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1238,7 +1422,7 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1247,3 +1431,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

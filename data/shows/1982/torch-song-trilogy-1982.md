@@ -184,7 +184,37 @@ wikipedia:
   summary: "Torch Song Trilogy is a collection of three plays by Harvey Fierstein rendered in three acts: International Stud, Fugue in a Nursery, and Widows and Children First! The story centers on Arnold Beckoff, a Jewish homosexual, drag queen, and torch singer who lives in New York City in the late 1970s and early 1980s. The four-hour play begins with a soliloquy in which he explains his cynical disillusionment with love."
   plot: null
   awards_text: "1983 Drama Desk Award for Outstanding New Play\n1983 Drama Desk Award for Outstanding Actor in a Play (Harvey Fierstein)\n1983 Tony Award for Best Play (Harvey Fierstein)\n1983 Tony Award for Best Performance by a Leading Actor in a Play (Harvey Fierstein)\n\n1982 Drama Critics' Circle Award Runner-Up Best American Play"
-awards: []
+awards:
+  - id: "tony-1983-actor-play-00"
+    award: "tony"
+    year: 1983
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-play-00"
+    award: "tony"
+    year: 1983
+    category: "Play"
+    result: "won"
+    recipient: "Torch Song Trilogy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: "by Harvey Fierstein. Produced by Kenneth Waissman, Martin Markinson, Lawrence Lane, John Glines, BetMar, and Donald Tick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -200,7 +230,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -214,6 +244,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Torch Song Trilogy
@@ -323,7 +356,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actor (Play) | Harvey Fierstein | won |
+| 1983 | Play | Torch Song Trilogy | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -341,7 +381,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -349,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Torch Song Trilogy](https://en.wikipedia.org/wiki/Torch_Song_Trilogy) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

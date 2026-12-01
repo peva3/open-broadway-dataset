@@ -288,7 +288,157 @@ wikipedia:
   summary: "Barnum is an American musical with a book by Mark Bramble, lyrics by Michael Stewart, and music by Cy Coleman. It is based on the life of showman P. T. Barnum, covering the period from 1835 through 1880 in America and major cities of the world where Barnum took his performing companies. The production combines elements of traditional musical theater with the spectacle of the circus. The characters include jugglers, trapeze artists and clowns, as well as such real-life personalities as Jenny Lind and General Tom Thumb.\nThe original Broadway production ran for 854 performances and was followed by a London production, among others."
   plot: "In the middle of the 19th century, Phineas Taylor (P.T.) Barnum introduces his circus acts as he stands in front of a tent, proclaiming (\"There Is a Sucker Born Ev'ry Minute\"). He loves spectacle and excitement, using hype and \"humbug\" to promote his exhibits. His wife Charity disagrees with his use of \"humbug\" but loves him and aims to keep him grounded. Barnum then introduces the oldest woman alive, Joice Heth, and thanks to some Barnum humbug she becomes a success (\"Thank God I'm Old\"). His wife Charity (\"Chairy\") urges him to get a job in a factory, but Barnum refuses (\"The Colors of My Life [Part One]\") and Charity wryly admits and accepts the disparity between their views (\"The Colors of My Life [Part Two]\"). Barnum enlists clowns to help in building a museum to house his attractions (with expected comical results) and it's up to Charity to encourage him to keep going (\"One Brick at a Time\"), with the result that \"everything about [his] museum was spectacular\" (\"Museum Song\"); however, the museum burns down accidentally. Barnum finds two new star attractions, Tom Thumb, who appears to advise that \"Bigger Isn't Better\", and Jumbo the elephant. Barnum then becomes manager of the famous Swedish opera singer Jenny Lind (\"Love Makes Such Fools of Us All\"). Barnum becomes enamored of her and sees the attraction of going on tour with her (\"Out There\"). He accompanies Jenny on tour, leaving Charity behind, as a marching band greets them (\"Come Follow the Band\"). Although all seems to be going well for Barnum, he finds that without Charity in his life he is miserable, and he decides to break ties with Jenny and return home to the woman he loves (\"Love Makes Such Fools of Us All [Reprise]\"). Upon his return to Charity, he promises to live the more sedate life she desires for him, in \"Black and White.\" After a failed stint running a clockworks factory and a failed attempt to build his own city, he turns to politics; when his campaign looks doomed to fail due to lack of interest, Charity realizes how important his talents and passion are in his life and allows him to inject color and life into his campaign. He is elected Mayor of Bridgeport, and the two of them recognize the value in each other's approach to life and how they complement one another (\"The Colors of My Life [Reprise]\"). Barnum is prepared to run for Senator, but his beloved Charity dies suddenly, leaving Barnum bereft and alone. When Barnum finds himself cheated of the Senatorial nomination by his political party, he laments his position, realizes that his talent for Humbug will never leave him and wishes to \"make it right, shoot a rocket, shine a light\" (\"Prince of Humbug\"). James Anthony Bailey arrives and offers him the chance to \"Join the Circus\". Initially resisting, he relents (thanks in part to Charity's two-headed coin, which she has used to humbug him throughout the show) and joins Bailey, and they form the famous circus Barnum and Bailey.\nIn \"a princely final attraction\", Barnum appears before the audience (\"The Final Event: There is a Sucker Born Ev'ry Minute\" [Reprise]\") and reflects on his past:\n\nOf course, that was a long time ago...and Joice Heth is gone and forgotten. And so's the American Museum...and the Living Whale...and Jennie Lind...and my poor Tom Thumb. And them reubens that came over on the Mayflower have gone to dust...and Tom Jefferson's a memory...and old Franklin's flown his last kite.  So my kind of Humbug's disappeared. Pity."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1980-actor-musical-00"
+    award: "tony"
+    year: 1980
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1980
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-book-musical-02"
+    award: "tony"
+    year: 1980
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Barnum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: "by Mark Bramble"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-choreographer-03"
+    award: "tony"
+    year: 1980
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-costume-designer-00"
+    award: "tony"
+    year: 1980
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-director-musical-02"
+    award: "tony"
+    year: 1980
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-lighting-designer-02"
+    award: "tony"
+    year: 1980
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Craig Miller"
+    recipient_type: "person"
+    person_id: "19981"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-musical-02"
+    award: "tony"
+    year: 1980
+    category: "Musical"
+    result: "nominated"
+    recipient: "Barnum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: "Produced by Judy Gordon, Cy Coleman, Lois Rosenfield, and Maurice Rosenfield"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-original-musical-score-02"
+    award: "tony"
+    year: 1980
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Barnum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: "Music by Cy Coleman, lyrics by Michael Stewart"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "tony-1980-scenic-designer-01"
+    award: "tony"
+    year: 1980
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "David Mitchell"
+    recipient_type: "person"
+    person_id: "22071"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -303,7 +453,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -317,6 +467,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Barnum
@@ -446,7 +599,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Actor (Musical) | Jim Dale | won |
+| 1980 | Actress (Featured Role – Musical) | Glenn Close | nominated |
+| 1980 | Book (Musical) | Barnum | nominated |
+| 1980 | Choreographer | Joe Layton | nominated |
+| 1980 | Costume Designer | Theoni V. Aldredge | won |
+| 1980 | Director (Musical) | Joe Layton | nominated |
+| 1980 | Lighting Designer | Craig Miller | nominated |
+| 1980 | Musical | Barnum | nominated |
+| 1980 | Original Musical Score | Barnum | nominated |
+| 1980 | Scenic Designer | David Mitchell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -466,7 +634,7 @@ Of course, that was a long time ago...and Joice Heth is gone and forgotten. And 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -474,3 +642,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barnum (musical)](https://en.wikipedia.org/wiki/Barnum_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

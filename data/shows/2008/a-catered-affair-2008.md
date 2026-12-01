@@ -369,7 +369,52 @@ wikipedia:
   summary: "The article is about the stage musical. For the 1956 film, see The Catered Affair.\n\nA Catered Affair is a musical with a book by Harvey Fierstein and music and lyrics by John Bucchino. It is based on both the 1956 film The Catered Affair written by Gore Vidal and the original 1955 teleplay from Goodyear Television Playhouse by Paddy Chayefsky, set in 1953 in the Bronx. This is the first of Bucchino's scores produced on Broadway."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-musical-04"
+    award: "tony"
+    year: 2008
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Tom Wopat"
+    recipient_type: "person"
+    person_id: "105682"
+    productions:
+      - "A Catered Affair"
+    production_ids:
+      - "bway-11391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-musical-03"
+    award: "tony"
+    year: 2008
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Faith Prince"
+    recipient_type: "person"
+    person_id: "33387"
+    productions:
+      - "A Catered Affair"
+    production_ids:
+      - "bway-11391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-orchestrations-03"
+    award: "tony"
+    year: 2008
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "A Catered Affair"
+    production_ids:
+      - "bway-11391"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -382,7 +427,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -399,6 +444,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Catered Affair
@@ -555,7 +603,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Musical) | Tom Wopat | nominated |
+| 2008 | Actress (Musical) | Faith Prince | nominated |
+| 2008 | Orchestrations | Jonathan Tunick | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -571,7 +627,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -580,3 +636,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Catered Affair](https://en.wikipedia.org/wiki/A_Catered_Affair) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

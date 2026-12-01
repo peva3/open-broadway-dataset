@@ -271,7 +271,187 @@ wikipedia:
   summary: "Slave Play is a three-act play by Jeremy O. Harris  about race, sex, power relations, trauma, and interracial relationships. It follows three interracial couples undergoing \"Antebellum Sexual Performance Therapy\" because the black partners have begun struggling to feel arousal or pleasure when engaging sexually with their white partners. The title refers both to the history of slavery in the United States and to sexual slavery role-play.\nHarris originally wrote the play in his first year at the Yale School of Drama, and it debuted on a major stage on November 19, 2018, in an Off-Broadway New York Theatre Workshop staging directed by Robert O'Hara. It opened on Broadway at the John Golden Theatre on October 6, 2019. In 2019, Slave Play was nominated for Best Play in the Lucille Lortel Awards, and Claire Warden won an Outstanding Fight Choreography Drama Desk Award for her work in the play. The play has been the center of controversy due to its themes and content. At the 74th Tony Awards, Slave Play received 12 nominations, breaking the record set by the 2018 revival of Angels in America for most nominations for a non-musical play, though it did not receive any awards. The record …"
   plot: "At McGregor Plantation, a southern cotton plantation in pre-Civil War Virginia, the song \"Work\" by Rihanna plays in the overseer cottage. Kaneisha, a slave, begins to twerk to the song when Jim, a white slave owner, walks in holding a whip. Jim is repeatedly uncomfortable when Kaneisha calls him \"Master,\" but berates her for not cleaning the room better and throws a cantaloupe on the ground and tells Kaneisha to eat it. As Kaneisha eats the cantaloupe, she begins to dance again, which confuses and arouses Jim. The overseer then initiates sex with Kaneisha. When she asks to be called a \"nasty, lazy negress,\" he instead proceeds to perform cunnilingus.\nAt her boudoir, Madame McGregor, the wife of Master McGregor, or Alana, calls upon Phillip, her mulatto servant, and asks him to play the fiddle. Phillip begins to play Beethoven's Op. 132. Alana stops him, calling European music boring, and asks him to play \"negro\" music. Phillip plays \"Pony\" by Ginuwine and Alana dances, then initiates sex, saying she is under Phillip's mulatto spell. She then uses a dildo to penetrate him, asking him if he likes being in the woman's position. Phillip replies that he is unsure.\nIn the McGregor's barn, Gary, a black slave, is in charge of Dustin, a white indentured servant. Gary taunts Dustin, finding their allocation of power amusing. Gary kicks Dustin down, calling him lesser than other white people. The song “Multi-Love” by Unknown Mortal Orchestra begins to play. The two fight before they engage in sexual intimacy. Gary has Dustin lick Gary's boot clean; this causes Gary to orgasm. He starts crying and cannot be comforted by Dustin.\nMeanwhile, Phillip keeps playing music that Alana does not like on his fiddle and Kaneisha and Jim are engaged in sex. Kaneisha asks again to be called a \"negress.\" Even as Kaneisha nears orgasm, Jim stops participating when Kaneisha calls him \"Masta Jim\". Jim then switches to speaking in a British accent and tells Kaneisha that he is not comfortable with the situation. Jim uses his safeword, \"Starbucks,\" to end the encounter.\nNew characters in modern clothing, Patricia and Teá (also an interracial couple) then come into the room. They recommend for the three couples to meet back at the main house soon. It is revealed that in reality the characters are modern couples participating in a role-playing exercise meant to improve intimacy between white and black partners.\n\nThere is a contemporary group therapy session among the three couples to treat their inability to experience sexual pleasure. The therapists, Patricia and Teá, speak through affirmations and academic jargon for most of the session. They are on Day Four of the therapy, which focuses on fantasy play.\nDustin begins by noting that Gary came, which he could not do before, but Gary counters that Dustin was uncomfortable in making his whiteness hyper-visible. Alana enjoyed the release of the fantasy and asks Phillip if he enjoyed it too, noting that he got an erection when he had trouble before. Jim keeps interrupting speakers with laughter; Teá asks him to share, especially since he was the one who said the safeword. Jim is confused and overwhelmed by the therapy. Teá clarifies that the therapy, titled Antebellum Sexual Performance Therapy, was designed to help black partners feel pleasure again with their white partners. Jim is uncomfortable playing the role of the slave overseer and demeaning his wife, and believes the experience is traumatizing and ruining his relationship with Kaneisha. Kaneisha feels frustrated and betrayed that Jim did not give what she asked of him.\nAfter Patricia and Teá read back to the group what they have said, Alana points out that mostly white men are speaking. Dustin insists that he is not white. Dustin and Gary get back into an old argument over Dustin wanting to move into a more gentrified neighborhood. Dustin refuses to label himself as white, and Gary feels that through this he erases Gary's identity. Phillip, who has not …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Slave Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: "Author: Jeremy O. Harris"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-original-score-music-and-or-lyrics-written-for-the-theatre-03"
+    award: "tony"
+    year: 2020
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "Slave Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: "Music: Lindsay Jones"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-leading-role-in-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Joaquina Kalukango"
+    recipient_type: "person"
+    person_id: "56153"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Ato Blankson-Wood"
+    recipient_type: "person"
+    person_id: "7545"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "James Cusati-Moyer"
+    recipient_type: "person"
+    person_id: "51378"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Chalia La Tour"
+    recipient_type: "person"
+    person_id: "15786"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Annie McNamara"
+    recipient_type: "person"
+    person_id: "6064"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Clint Ramos"
+    recipient_type: "person"
+    person_id: "19145"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-costume-design-of-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Dede Ayite"
+    recipient_type: "person"
+    person_id: "22756"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-play-01"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Jiyoun Chang"
+    recipient_type: "person"
+    person_id: "55736"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Lindsay Jones"
+    recipient_type: "person"
+    person_id: "67855"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-play-04"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Play"
+    result: "nominated"
+    recipient: "Robert O'Hara"
+    recipient_type: "person"
+    person_id: "94612"
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -284,7 +464,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -301,6 +481,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Slave Play
@@ -414,7 +597,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 12 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Play | Slave Play | nominated |
+| 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Slave Play | nominated |
+| 2020 | Best Performance by an Actress in a Leading Role in a Play | Joaquina Kalukango | nominated |
+| 2020 | Best Performance by an Actor in a Featured Role in a Play | Ato Blankson-Wood | nominated |
+| 2020 | Best Performance by an Actor in a Featured Role in a Play | James Cusati-Moyer | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Play | Chalia La Tour | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Play | Annie McNamara | nominated |
+| 2020 | Best Scenic Design of a Play | Clint Ramos | nominated |
+| 2020 | Best Costume Design of a Play | Dede Ayite | nominated |
+| 2020 | Best Lighting Design of a Play | Jiyoun Chang | nominated |
+| 2020 | Best Sound Design of a Play | Lindsay Jones | nominated |
+| 2020 | Best Direction of a Play | Robert O'Hara | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -438,7 +638,7 @@ After Patricia and Teá read back to the group what they have said, Alana points
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -447,3 +647,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Slave Play](https://en.wikipedia.org/wiki/Slave_Play) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

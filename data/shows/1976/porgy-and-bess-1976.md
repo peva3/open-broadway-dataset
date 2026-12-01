@@ -510,7 +510,97 @@ wikipedia:
   summary: "Porgy and Bess ( PORG-ee) is an English-language opera by American composer George Gershwin, with a libretto written by author DuBose Heyward and lyricist Ira Gershwin. It was adapted from Dorothy Heyward and DuBose Heyward's play Porgy, itself an adaptation of DuBose Heyward's 1925 novel Porgy.\nPorgy and Bess was first performed in Boston on September 30, 1935, before it moved to Broadway in New York City. It featured a cast of classically trained African-American singers—a daring artistic choice at the time. A 1976 Houston Grand Opera production gained it a renewed popularity, and it is now one of the best known and most frequently performed operas.\nThe libretto of Porgy and Bess tells the story of Porgy, a disabled black street beggar living in the slums of Charleston. It deals with his attempts to rescue Bess from the clutches of Crown, her violent and possessive lover, and Sportin' Life, her drug dealer. The opera plot generally follows the stage play.\nIn the years following Gershwin's death, Porgy and Bess was adapted for smaller-scale performances. It was adapted as a film in 1959. Some of the songs in the opera, such as \"Summertime\", became popular and are frequently …"
   plot: "Place: Catfish Row, a fictitious large black tenement based on Cabbage Row, on the waterfront of Charleston, South Carolina.\nTime: The early 1920s."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actress-musical-01"
+    award: "tony"
+    year: 1977
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Clamma Dale"
+    recipient_type: "person"
+    person_id: "18441"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Larry Marshall"
+    recipient_type: "person"
+    person_id: "64748"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-costume-designer-03"
+    award: "tony"
+    year: 1977
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Nancy Potts"
+    recipient_type: "person"
+    person_id: "83569"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-director-musical-03"
+    award: "tony"
+    year: 1977
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-revival-00"
+    award: "tony"
+    year: 1977
+    category: "Revival"
+    result: "won"
+    recipient: "Porgy and Bess"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: "Produced by Sherwin M. Goldman and Houston Grand Opera"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-scenic-designer-03"
+    award: "tony"
+    year: 1977
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robert Randolph"
+    recipient_type: "person"
+    person_id: "94704"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -525,7 +615,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -539,6 +629,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Porgy and Bess
@@ -698,7 +791,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actress (Musical) | Clamma Dale | nominated |
+| 1977 | Actor (Featured Role – Musical) | Larry Marshall | nominated |
+| 1977 | Costume Designer | Nancy Potts | nominated |
+| 1977 | Director (Musical) | Jack O'Brien | nominated |
+| 1977 | Revival | Porgy and Bess | won |
+| 1977 | Scenic Designer | Robert Randolph | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -716,7 +820,7 @@ Time: The early 1920s.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -724,3 +828,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

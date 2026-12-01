@@ -230,7 +230,187 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2026-best-musical-00"
+    award: "tony"
+    year: 2026
+    category: "Best Musical"
+    result: "won"
+    recipient: "Schmigadoon!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-book-of-a-musical-00"
+    award: "tony"
+    year: 2026
+    category: "Best Book of a Musical"
+    result: "won"
+    recipient: "Schmigadoon!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: "Book: Cinco Paul"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-original-score-music-and-or-lyrics-written-for-the-theatre-00"
+    award: "tony"
+    year: 2026
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "won"
+    recipient: "Schmigadoon!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: "Music & Lyrics: Cinco Paul"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-performance-by-an-actress-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2026
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Sara Chase"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-performance-by-an-actress-in-a-featured-role-in-a-musical-03"
+    award: "tony"
+    year: 2026
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Ana Gasteyer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-scenic-design-of-a-musical-04"
+    award: "tony"
+    year: 2026
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-costume-design-of-a-musical-02"
+    award: "tony"
+    year: 2026
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Linda Cho"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-lighting-design-of-a-musical-04"
+    award: "tony"
+    year: 2026
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-sound-design-of-a-musical-04"
+    award: "tony"
+    year: 2026
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Walter Trarbach"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-direction-of-a-musical-03"
+    award: "tony"
+    year: 2026
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-choreography-01"
+    award: "tony"
+    year: 2026
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "tony-2026-best-orchestrations-00"
+    award: "tony"
+    year: 2026
+    category: "Best Orchestrations"
+    result: "won"
+    recipient: "Doug Besterman and Mike Morris"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -253,7 +433,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
   - id: "playbill-weekly"
@@ -264,6 +444,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Schmigadoon!
@@ -341,7 +524,24 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2026 | Best Musical | Schmigadoon! | won |
+| 2026 | Best Book of a Musical | Schmigadoon! | won |
+| 2026 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Schmigadoon! | won |
+| 2026 | Best Performance by an Actress in a Leading Role in a Musical | Sara Chase | nominated |
+| 2026 | Best Performance by an Actress in a Featured Role in a Musical | Ana Gasteyer | nominated |
+| 2026 | Best Scenic Design of a Musical | Scott Pask | nominated |
+| 2026 | Best Costume Design of a Musical | Linda Cho | nominated |
+| 2026 | Best Lighting Design of a Musical | Donald Holder | nominated |
+| 2026 | Best Sound Design of a Musical | Walter Trarbach | nominated |
+| 2026 | Best Direction of a Musical | Christopher Gattelli | nominated |
+| 2026 | Best Choreography | Christopher Gattelli | nominated |
+| 2026 | Best Orchestrations | Doug Besterman and Mike Morris | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -362,7 +562,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
 Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
@@ -371,3 +571,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

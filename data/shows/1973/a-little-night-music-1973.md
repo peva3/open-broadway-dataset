@@ -235,7 +235,187 @@ wikipedia:
   summary: "A Little Night Music is a musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. Inspired by the 1955 Ingmar Bergman film Smiles of a Summer Night, it involves the romantic lives of several couples. Its title is a literal English translation of the German name for Mozart's Serenade No. 13, K. 525, Eine kleine Nachtmusik. The musical includes the popular song \"Send In the Clowns\", written for Glynis Johns.\nSince its original 1973 Broadway production, the musical has enjoyed professional productions in the West End, by opera companies, in a 2009 Broadway revival, and elsewhere, and it is a popular choice for regional groups. It was adapted for film in 1977, with Harold Prince directing and Elizabeth Taylor, Len Cariou, Lesley-Anne Down, and Diana Rigg starring."
   plot: "The setting is Sweden, around the turn of the 20th century. One by one, the Quintet – five singers who comment like a Greek chorus throughout the show – enter, tuning up. Gradually, their vocalizing becomes an overture blending fragments of \"Remember,\" \"Soon,\" and \"The Glamorous Life.\" The other characters enter waltzing, each uncomfortable with their partner (\"Night Waltz\"). After they drift back off, the aging and sardonic Madame Leonora Armfeldt, a wealthy former courtesan, and her solemn granddaughter, Fredrika, enter. Madame Armfeldt tells Fredrika that the summer night \"smiles\" three times: first on the young, second on fools, and third on the old. Fredrika vows to watch the smiles occur.\nMiddle-aged, successful lawyer Fredrik Egerman has recently married an 18-year-old trophy wife, Anne, a naive girl who loves Fredrik but is not attracted to him. The two have been married for eleven months, and Anne still protects her virginity. Upon coming home from work, Fredrik surprises Anne with tickets to a play, starring Desiree Armfeldt, a glamorous actress whom Anne greatly admires. Anne giddily fantasizes about what it would be like to be as beautiful and beloved as Desiree, and starts talking at Fredrik about her day. Fredrik, distracted by his lust, considers various ways he might seduce his wife but ultimately rules each one out and elects to take a nap instead (\"Now\"). Meanwhile, his son Henrik, a seminary student a year older than his stepmother, is frustrated and ignored (\"Later\"). Anne promises her husband that shortly she will consent to have sex even though she can't help recoiling at his touch (\"Soon\"), and all three of them lament at once. The number concludes with Fredrik sighing Desiree's name in his sleep, which Anne overhears. Anne's maidservant Petra, an experienced and forthright girl, slightly older than the teen herself, offers her worldly but crass advice.\nDesiree Armfeldt, although once prominent, is now a fading flower clinging onto what's left of her past fame. Desiree tours in small, obscure towns with her theatre troupe. Madame Armfeldt, Desiree's mother, has taken over the care of Desiree's daughter Fredrika. Fredrika misses her mother, but Desiree continually delays seeing her, preferring, somewhat ironically, her life on tour (\"The Glamorous Life\"). As Fredrik and Anne take their seats at Desiree's play, Anne's previous excitement quickly devolves into anxiety, suspicious that Fredrik and Desiree have a romantic history that he never disclosed to her. The play begins and Desiree immediately notices Fredrik in the audience, and the Quintet reveals their shared memories and passionate relationship (\"Remember\"). Desiree, ironically playing a sexually irresistible countess, exchanges amorous glances with Fredrik and delivers her lines in an overtly suggestive tone, confirming Anne's suspicions as true. Anne, upset and overwhelmed, demands that Fredrik take her home. Meanwhile, Petra tries to seduce a nervous and petulant Henrik.\nThat night, as Fredrik remembers his past with Desiree, he sneaks out to see her. The two have a happy but strained reunion, reflecting on their new lives. Desiree sarcastically boasts of her own adultery, as she has been seeing the married dragoon, Count Carl-Magnus Malcolm. Following, Fredrik tries to explain how much he loves Anne, fending off Desiree's interjecting quips, but he ultimately reveals his sexual frustration (\"You Must Meet My Wife\"). Upon learning that Fredrik has gone for eleven months without sex, she agrees to accommodate him as a favor for an old friend.\nMadame Armfeldt offers advice to young Fredrika. The elderly woman reflects poignantly on her own checkered past and wonders what happened to prior refined styles of living (\"Liaisons\"). In Desiree's apartment, Count Carl-Magnus Malcolm proclaims his unannounced arrival in his usual booming tones. Fredrik and Desiree fool the Count with an innocent explanation for their disheveled appearance, but he is …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actor-musical-01"
+    award: "tony"
+    year: 1973
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Len Cariou"
+    recipient_type: "person"
+    person_id: "65919"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actress-musical-00"
+    award: "tony"
+    year: 1973
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Glynis Johns"
+    recipient_type: "person"
+    person_id: "41178"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1973
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Laurence Guittard"
+    recipient_type: "person"
+    person_id: "65120"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1973
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Patricia Elliott"
+    recipient_type: "person"
+    person_id: "86973"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1973
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Hermione Gingold"
+    recipient_type: "person"
+    person_id: "46876"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-book-musical-00"
+    award: "tony"
+    year: 1973
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "A Little Night Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: "by Hugh Wheeler"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-costume-designer-00"
+    award: "tony"
+    year: 1973
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-musical-03"
+    award: "tony"
+    year: 1973
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-lighting-designer-03"
+    award: "tony"
+    year: 1973
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-musical-00"
+    award: "tony"
+    year: 1973
+    category: "Musical"
+    result: "won"
+    recipient: "A Little Night Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: "Produced by Harold Prince"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-original-musical-score-00"
+    award: "tony"
+    year: 1973
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "A Little Night Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-scenic-designer-01"
+    award: "tony"
+    year: 1973
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -252,7 +432,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -267,6 +447,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Little Night Music
@@ -397,7 +580,24 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Musical) | Len Cariou | nominated |
+| 1973 | Actress (Musical) | Glynis Johns | won |
+| 1973 | Actor (Featured Role – Musical) | Laurence Guittard | nominated |
+| 1973 | Actress (Featured Role – Musical) | Patricia Elliott | won |
+| 1973 | Actress (Featured Role – Musical) | Hermione Gingold | nominated |
+| 1973 | Book (Musical) | A Little Night Music | won |
+| 1973 | Costume Designer | Florence Klotz | won |
+| 1973 | Director (Musical) | Harold Prince | nominated |
+| 1973 | Lighting Designer | Tharon Musser | nominated |
+| 1973 | Musical | A Little Night Music | won |
+| 1973 | Original Musical Score | A Little Night Music | won |
+| 1973 | Scenic Designer | Boris Aronson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -419,7 +619,7 @@ Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poig
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -428,3 +628,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

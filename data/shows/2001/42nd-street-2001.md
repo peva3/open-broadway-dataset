@@ -1543,7 +1543,142 @@ wikipedia:
   summary: "42nd Street is a 1980 stage musical with a book by Michael Stewart and Mark Bramble, lyrics by Al Dubin and Johnny Mercer and music by Harry Warren. The 1980 Broadway production won the Tony Awards for Best Musical and Best Choreography and it became a long-running hit. The show was also produced in London in 1984 (winning the Olivier Award for Best Musical) and its 2001 Broadway revival won the Tony Award for Best Revival.\nBased on the 1932 novel by Bradford Ropes and the subsequent 1933 Hollywood film adaptation, this backstage musical follows the rehearsal process of a Broadway show staged during the height of the Great Depression.\nThe show is a jukebox musical of sorts, in that, in addition to songs from the 1933 film 42nd Street, it includes songs that Dubin and Warren wrote for many other films at around the same time, including Gold Diggers of 1933, Roman Scandals, Dames, Gold Diggers of 1935, Go into Your Dance, Gold Diggers of 1937 and The Singing Marine. It also includes \"There's a Sunny Side to Every Situation\", written by Warren and Johnny Mercer for Hard to Get. A 2017 revival added the song \"Boulevard of Broken Dreams\", written by Warren and Dubin for Moulin Rouge."
   plot: "Act I\nAuditions for 1933's newest show, Pretty Lady, are nearly over when Peggy Sawyer, fresh off the bus from Allentown, Pennsylvania, arrives in New York City with valise in hand. Billy Lawlor, already cast as one of the juvenile leads, notices her and hopes to charm her into accepting a date with him (\"Young and Healthy\"). He informs her she has missed the audition but he can help her bypass that process, but choreographer Andy Lee has no time for Billy's latest conquest and tells her, \"Amscray, toots.\" Embarrassed and flustered, she rushes off, only to run into director Julian Marsh. One-time star Dorothy Brock, indignant at being asked to audition for a role, is reassured by co-writer and producer Bert Barry that he merely wants to make sure the songs are in her key (\"Shadow Waltz\"). Despite feeling she is a prima donna past her prime, Marsh agrees to cast her in order to get financial backing from her wealthy beau, Abner Dillon. Outside the theatre, co-writer and producer Maggie Jones and chorus girls Ann \"Anytime Annie\" Reilly, Phyllis Dale, and Lorraine Flemming take pity on Peggy and invite her to join them for lunch and some advice. They encourage her to show them a dance routine that is witnessed by Julian, who decides there might be room for one more chorus girl after all (\"Go Into Your Dance\").\nDorothy and Billy rehearse a kissing scene, but Abner refuses to put money into a show where he has to watch Dorothy kiss someone else. The kiss is removed from Pretty Lady (\"You're Getting to be a Habit With Me\"). Peggy faints and is taken to Dorothy's dressing room. Pat Denning (Dorothy's secret long-term boyfriend and former vaudeville partner) is there and tries to help her. Dorothy finds them there together and, assuming they are having an affair, blows up at them. Julian overhears the argument and, fearing that Abner will pull funding for the show, decides to end the affair between them. A phone call to an unsavory acquaintance brings Pat a visit from a couple of thugs who convince him to break it off with her. The show's cast then departs to Arch Street Theatre in Philadelphia, for the out-of-town tryout (\"Getting Out of Town\").\nThe scenery and costumes will not arrive on time, but the cast begins their dress rehearsal regardless (\"Dames/Keep Young and Beautiful/Dames (Reprise)\"). Peggy asks Julian if he will be attending a planned party, and he accepts because he is attracted to her. At the party, a drunk Dorothy, who misses Pat, tells Abner she was only with him because of his money and breaks up with him. Abner wants to close the show, but he is convinced to keep it running. Dorothy finds Pat, but he is once again driven off by Julian at the hands of the gangsters. Peggy tries to warn Pat, and Dorothy catches them together, becoming greatly upset (\"I Only Have Eyes For You\" and \"Boulevard of Broken Dreams\").\n\"Pretty Lady\" finally opens (\"We're in the Money\"), but someone bumps into Peggy, which causes her to knock over Dorothy. When Dorothy cannot get up, an angered Julian immediately fires Peggy, and tells the audience that the show is canceled.\n\nAct II\nDorothy's ankle is broken, and the show may close, but the chorus kids will not give up (\"Sunny Side to Every Situation\"). The chorus kids, certain Peggy could fill the lead role, find Julian and tell him that she's a fresh young face who can sing and dance circles around Dorothy. He decides it is worth a shot and rushes off to the train station to catch her before she departs. At Philadelphia's Broad Street Station, Julian apologizes to Peggy and asks her to stay and star in the show, but she responds that she has had enough of show business and wants to go home to Allentown. Dumbfounded, he tries to coax her with the words \"Come on along and listen to the lullaby of Broadway...\" After the cast joins him in the serenade, she decides to accept his offer (\"Lullaby of Broadway\"). Forced to learn the part in two days, Peggy is about to mentally collapse when …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actress-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kate Levering"
+    recipient_type: "person"
+    person_id: "62070"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Mary Testa"
+    recipient_type: "person"
+    person_id: "76296"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-choreographer-03"
+    award: "tony"
+    year: 2001
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-costume-designer-02"
+    award: "tony"
+    year: 2001
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Roger Kirk"
+    recipient_type: "person"
+    person_id: "95406"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-musical-02"
+    award: "tony"
+    year: 2001
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Mark Bramble"
+    recipient_type: "person"
+    person_id: "74590"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-lighting-designer-02"
+    award: "tony"
+    year: 2001
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-revival-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "42nd Street"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: "Producers: Dodger Theatricals, Joop van den Ende, Stage Holding"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-scenic-designer-03"
+    award: "tony"
+    year: 2001
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: "25760"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1555,7 +1690,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1572,6 +1707,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # 42nd Street
@@ -1769,7 +1907,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actress (Musical) | Christine Ebersole | won |
+| 2001 | Actress (Featured Role – Musical) | Kate Levering | nominated |
+| 2001 | Actress (Featured Role – Musical) | Mary Testa | nominated |
+| 2001 | Choreographer | Randy Skinner | nominated |
+| 2001 | Costume Designer | Roger Kirk | nominated |
+| 2001 | Director (Musical) | Mark Bramble | nominated |
+| 2001 | Lighting Designer | Paul Gallo | nominated |
+| 2001 | Revival (Musical) | 42nd Street | won |
+| 2001 | Scenic Designer | Douglas W. Schmidt | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1791,7 +1943,7 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1800,3 +1952,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [42nd Street (musical)](https://en.wikipedia.org/wiki/42nd_Street_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

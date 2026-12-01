@@ -173,7 +173,52 @@ wikipedia:
   summary: "The Sunshine Boys is an original two-act play written by Neil Simon that premiered December 20, 1972, on Broadway starring Jack Albertson as Willie Clark and Sam Levene as Al Lewis and later adapted for film and television."
   plot: "The play's protagonists are Al Lewis and Willie Clark.  Lewis and Clark were once a successful vaudevillian comedy duo known as the Sunshine Boys.  During the later years of their 43-year run, animosity between the partners grew to the point where they ceased to speak with each other. Eleven years prior to the events of the play, Al retired from show business, leaving Willie struggling to keep his career afloat.\nWillie, now an old man struggling with memory loss, reluctantly accepts an offer from his nephew Ben, a talent agent, to reunite with Al for a CBS special on the history of comedy.  Willie and Al meet in Willie's apartment to rehearse their classic doctor and tax collector sketch.  The reunion gets off to a bad start, with the two getting into heated arguments over various aspects of the performance.  However, thanks to the urging of Al's daughter, the two decide to go through with the performance.\nWillie and Al's dress rehearsal at CBS' studio is derailed by Al's aggressive habit of poking Willie's chest with his index finger and spitting at him every time he says a word that has a \"T\" in it. One of the running gags in \"The Sunshine Boys\" involves Willie's resentment over having been constantly poked in the chest by his partner's all‐too‐emphatic forefinger in the course of their countless routines on stage. Willie cries, \"I had a black and blue hole in my chest. He gave me the finger for 43 years!\"  As Al walks off the stage in regret, Willie has a heart attack as a result of his agitated state.\nTwo weeks later, Willie is recovering under the care of a nurse.  Upon Ben's recommendation, he decides to move into an actors' retirement home in New Jersey.  Al, concerned about Willie's well-being, makes a visit. When the two talk, it is revealed that Al will be moving into the same home as Willie.\nNeil Simon was inspired by two venerable vaudeville teams. The longevity of \"Lewis and Clark\" was inspired by Smith and Dale who, unlike their theatrical counterparts, were inseparable lifelong friends. The undercurrent of backstage hostility between \"Lewis and Clark\" was inspired by the team of Gallagher and Shean, who were successful professionally but argumentative personally. Other sources say this is based on Weber and Fields."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actor-play-01"
+    award: "tony"
+    year: 1973
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Jack Albertson"
+    recipient_type: "person"
+    person_id: "50041"
+    productions:
+      - "The Sunshine Boys"
+    production_ids:
+      - "bway-323259"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-play-02"
+    award: "tony"
+    year: 1973
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Alan Arkin"
+    recipient_type: "person"
+    person_id: "1751"
+    productions:
+      - "The Sunshine Boys"
+    production_ids:
+      - "bway-323259"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-play-03"
+    award: "tony"
+    year: 1973
+    category: "Play"
+    result: "nominated"
+    recipient: "The Sunshine Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sunshine Boys"
+    production_ids:
+      - "bway-323259"
+    note: "by Neil Simon. Produced by Emanuel Azenberg and Eugene V. Wolsk"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -188,7 +233,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -202,6 +247,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Sunshine Boys
@@ -307,7 +355,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Play) | Jack Albertson | nominated |
+| 1973 | Director (Play) | Alan Arkin | nominated |
+| 1973 | Play | The Sunshine Boys | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -328,7 +384,7 @@ Neil Simon was inspired by two venerable vaudeville teams. The longevity of "Lew
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -336,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sunshine Boys](https://en.wikipedia.org/wiki/The_Sunshine_Boys) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

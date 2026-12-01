@@ -292,7 +292,97 @@ wikipedia:
   summary: "Becket or The Honour of God (French: Becket ou l'honneur de Dieu), often shortened to Becket, is a 1959 stage play written in French by Jean Anouilh. It is a depiction of the conflict between Thomas Becket and King Henry II of England leading to Becket's assassination in 1170. It contains many historical inaccuracies, which the author acknowledged."
   plot: "The play is a re-enactment of the conflicts between King Henry II and Thomas Becket, which take place as the latter (Henry's best friend) ascends to power. Becket begins as a clever, but hedonistic, companion; as a result of being created Archbishop of Canterbury, he is transformed into an ascetic who does his best to preserve the rights of the church against the king's power.\nUltimately, Becket is slaughtered by several of the king's nobles; and lastly we find the king thrust into penance for the episcopicide."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-actor-play-03"
+    award: "tony"
+    year: 1961
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Anthony Quinn"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Becket"
+    production_ids:
+      - "bway-323045"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-costume-design-play-00"
+    award: "tony"
+    year: 1961
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Motley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Becket"
+    production_ids:
+      - "bway-323045"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-play-00"
+    award: "tony"
+    year: 1961
+    category: "Play"
+    result: "won"
+    recipient: "Becket"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Becket"
+    production_ids:
+      - "bway-323045"
+    note: "by Jean Anouilh, translated by Lucienne Hill. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-producer-play-00"
+    award: "tony"
+    year: 1961
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "David Merrick"
+    recipient_type: "person"
+    person_id: "22057"
+    productions:
+      - "Becket"
+    production_ids:
+      - "bway-323045"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-scenic-design-play-00"
+    award: "tony"
+    year: 1961
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: "85993"
+    productions:
+      - "Becket"
+    production_ids:
+      - "bway-323045"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-stage-technician-00"
+    award: "tony"
+    year: 1961
+    category: "Stage Technician"
+    result: "won"
+    recipient: "Teddy Van Bemmel"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Becket"
+    production_ids:
+      - "bway-323045"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -307,7 +397,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -321,6 +411,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Becket
@@ -442,7 +535,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actor (Play) | Anthony Quinn | nominated |
+| 1961 | Costume Design (Play) | Motley | won |
+| 1961 | Play | Becket | won |
+| 1961 | Producer (Play) | David Merrick | won |
+| 1961 | Scenic Design (Play) | Oliver Smith | won |
+| 1961 | Stage Technician | Teddy Van Bemmel | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -460,7 +564,7 @@ Ultimately, Becket is slaughtered by several of the king's nobles; and lastly we
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -468,3 +572,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Becket](https://en.wikipedia.org/wiki/Becket) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

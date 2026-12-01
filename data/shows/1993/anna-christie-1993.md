@@ -207,7 +207,82 @@ wikipedia:
   summary: "Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V."
   plot: "Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-play-02"
+    award: "tony"
+    year: 1993
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Liam Neeson"
+    recipient_type: "person"
+    person_id: "67111"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-play-03"
+    award: "tony"
+    year: 1993
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-featured-role-play-03"
+    award: "tony"
+    year: 1993
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anne Meara"
+    recipient_type: "person"
+    person_id: "5876"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-play-01"
+    award: "tony"
+    year: 1993
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "David Leveaux"
+    recipient_type: "person"
+    person_id: "21986"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-revival-00"
+    award: "tony"
+    year: 1993
+    category: "Revival"
+    result: "won"
+    recipient: "Anna Christie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: "Produced by Roundabout Theater Co., and Todd Haimes"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -220,7 +295,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -237,6 +312,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Anna Christie
@@ -355,7 +433,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Play) | Liam Neeson | nominated |
+| 1993 | Actress (Play) | Natasha Richardson | nominated |
+| 1993 | Actress (Featured Role – Play) | Anne Meara | nominated |
+| 1993 | Director (Play) | David Leveaux | nominated |
+| 1993 | Revival | Anna Christie | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -371,7 +459,7 @@ Anna Christie is the story of a former prostitute who falls in love, but runs in
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -380,3 +468,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

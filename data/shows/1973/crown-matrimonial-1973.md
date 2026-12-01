@@ -172,7 +172,22 @@ wikipedia:
   summary: "Crown Matrimonial is a 1972 play by Royce Ryton about the 1936 abdication crisis.\nThe play is set in Marlborough House, the residence of the Dowager Queen Mary, between 1936 and 1945. It dramatises the private effects of the abdication on the Royal Family.\nThe debut production at the Haymarket Theatre was notable for being the first time a living member of the Royal Family – Queen Elizabeth the Queen Mother – was portrayed on stage in the UK. Queen Mary was played by Wendy Hiller, and King Edward by Peter Barkworth; Peter Dews directed.\nThe play was an unexpected hit and was subsequently produced in many countries. Barkworth reprised his role in a television adaptation in 1974; Queen Mary was played by Greer Garson.\nReviewing the 1973 Broadway production, Clive Barnes called it \"a strongly conceived historical drama of variable impact.\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-costume-designer-02"
+    award: "tony"
+    year: 1974
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Finlay James"
+    recipient_type: "person"
+    person_id: "33768"
+    productions:
+      - "Crown Matrimonial"
+    production_ids:
+      - "bway-323267"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -188,7 +203,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -202,6 +217,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Crown Matrimonial
@@ -307,7 +325,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Costume Designer | Finlay James | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -325,7 +349,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -333,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crown Matrimonial (play)](https://en.wikipedia.org/wiki/Crown_Matrimonial_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

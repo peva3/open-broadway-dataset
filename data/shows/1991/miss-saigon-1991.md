@@ -3109,7 +3109,172 @@ wikipedia:
   summary: "Miss Saigon is a sung-through stage musical by Claude-Michel Schönberg and Alain Boublil, with lyrics by Boublil and Richard Maltby Jr. It is based on Giacomo Puccini's 1904 opera Madama Butterfly, and similarly tells the tragic tale of a doomed romance involving an Asian woman abandoned by her American lover. The setting of the plot is relocated to 1970s Saigon during the Vietnam War, and Madama Butterfly's story of marriage between an American lieutenant and a geisha is replaced by a romance between a United States Marine and a seventeen-year-old South Vietnamese bargirl.\nThe musical premiered at the Theatre Royal, Drury Lane, London, on 20 September 1989, closing after 4,092 performances on 30 October 1999. It opened on Broadway at the Broadway Theatre on April 11, 1991, with a record advance of over $39 million, and was later staged in many other cities and embarked on tours. Opening day ticket-sales for the 2014 London revival of more than £4m were said to set a world record.\nThe musical was Schönberg and Boublil's second major success, following Les Misérables in 1985. As of January 2026, Miss Saigon remains Broadway's fifteenth longest-running show."
   plot: "In April 1975 at \"Dreamland\", a Saigon bar and brothel, shortly before the end of the Vietnam War, it is Kim's first day as a bargirl. The seventeen-year-old peasant girl is hauled in by the Engineer, a French-Vietnamese hustler who owns the joint. Backstage, the girls ready themselves for the night's show, jeering at Kim's inexperience (\"Overture / Backstage Dreamland\"). The U.S. Marines, aware that they will soon be leaving Vietnam, party with the Vietnamese sex workers (\"The Heat Is on in Saigon\"). Chris Scott, a sergeant disenchanted by the club scene, is encouraged by his friend John Thomas to go with a girl.\nThe girls compete for the title of \"Miss Saigon\", and the winner is raffled to a Marine. Kim's guilelessness strikes Chris. Gigi Van Tranh wins the crown for the evening and begs the marine who won the raffle to take her back to America, annoying him. The showgirls reflect on their dreams of a better life (\"The Movie in My Mind\"). John buys a room for Chris and the virgin Kim (\"The Transaction\"). Kim is reluctant and shy, but dances with Chris, who tries to pay her to leave the nightclub. When the Engineer interferes, thinking that Chris does not like Kim, Chris allows himself to be led to her room (\"The Dance\").\nChris, watching Kim sleep, asks God why he met her just as he was about to leave Vietnam (\"Why, God, Why?\"). When Kim wakes up, Chris tries to give her money, but she refuses, saying that it is her first time sleeping with a man (\"This Money's Yours\"). Touched to learn that Kim is an orphan, Chris offers to take her to America with him, and the two fall in love (\"Sun and Moon\"). Chris tells John that he is taking leave to spend time with Kim. John warns him that the Viet Cong will soon take Saigon, but then reluctantly agrees to cover for Chris (\"The Telephone Song\"). Chris meets with the Engineer to trade for Kim, but the Engineer tries to include an American visa in the deal. Threatening the Engineer at gunpoint, Chris forces him to honor the original arrangement for Kim (\"The Deal\").\nThe bargirls hold a \"wedding ceremony\" for Chris and Kim (\"Dju Vui Vai\"), with Gigi toasting Kim as the \"real\" Miss Saigon. Thuy, Kim's cousin, to whom she was betrothed at thirteen, arrives to take her home. He has since become an officer in the North Vietnamese Army and is disgusted to find her with a white man (\"Thuy's Arrival\"). The two men confront each other, drawing their firearms. Kim tells Thuy that their arranged marriage is now nullified because her parents are dead, and she no longer harbors any feelings for him because of his betrayal. Thuy curses them all and storms out (\"What's This I Find?\"). Chris promises to take Kim with him when he leaves Vietnam. Chris and Kim dance to the same song as on their first night (\"Last Night of The World\").\nThree years later, in 1978, a street parade is taking place in Saigon (since renamed Ho Chi Minh City) to celebrate the third anniversary of the reunification of Vietnam and the defeat of the Americans (\"The Morning of The Dragon\"). Thuy, now a commissar in the new Communist government, has ordered his soldiers to look for the still-corrupt Engineer. For the Communist Party, he goes by the name \"Tran Van Dinh\" and has spent the past three years working in the rice fields as part of a re-education program. Thuy orders the Engineer to find Kim and bring her to him. Although the intervening period is not shown, it is apparent that Kim and Chris have become separated in the three year time jump. Kim has been hiding in an impoverished area, still in love with Chris and steadfastly believing that Chris will return to Vietnam and rescue her. Meanwhile, Chris is in bed with his new American wife, Ellen, when he wakes from a dream shouting Kim's name. Ellen and Kim both swear their devotion to Chris from opposite ends of the world (\"I Still Believe\").\nThe Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed offer of marriage, unaware that his men are waiting …"
   awards_text: "Though the show has received awards and acclaim, it lost the Best Musical Award at the 1989/1990 Laurence Olivier Awards to Return to the Forbidden Planet in London.\nUpon its Broadway opening in 1991 the musical was massively hyped as the best musical of the year, both critically and commercially. It broke several Broadway records, including a record advance-ticket sales at $24 million, highest priced ticket at $100, and repaying investors in fewer than 39 weeks.\nMiss Saigon and The Will Rogers Follies led the 1991 Tony Award nominations with eleven nominations. According to The New York Times, \"Will Rogers and Miss Saigon had both earned 11 nominations and were considered the front-runners for the Tony as best musical. But many theatre people predicted that Miss Saigon, an import from London, would be the victim of a backlash. There is lingering bitterness against both the huge amount of publicity Miss Saigon has received and the battle by its producer, Cameron Mackintosh, to permit its two foreign stars, Mr. Pryce and the Filipina actress Lea Salonga, to re-create on Broadway their number one award-winning roles.\"\nThe show lost to The Will Rogers Follies for several major awards, though Lea Salonga, Jonathan Pryce and Hinton Battle all won awards for their respective performances."
-awards: []
+awards:
+  - id: "tony-1991-actor-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Lea Salonga"
+    recipient_type: "person"
+    person_id: "65479"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Hinton Battle"
+    recipient_type: "person"
+    person_id: "47080"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1991
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Willy Falk"
+    recipient_type: "person"
+    person_id: "111826"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-book-musical-01"
+    award: "tony"
+    year: 1991
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Miss Saigon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: "by Alain Boublil and Claude-Michel Schönberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-choreographer-01"
+    award: "tony"
+    year: 1991
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Bob Avian"
+    recipient_type: "person"
+    person_id: "11920"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-musical-02"
+    award: "tony"
+    year: 1991
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-lighting-designer-01"
+    award: "tony"
+    year: 1991
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-musical-01"
+    award: "tony"
+    year: 1991
+    category: "Musical"
+    result: "nominated"
+    recipient: "Miss Saigon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: "Produced by Cameron Mackintosh"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-original-musical-score-01"
+    award: "tony"
+    year: 1991
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Miss Saigon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: "Music by Claude-Michel Schönberg, lyrics by Richard Maltby, Jr. and Alain Boublil"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-scenic-designer-02"
+    award: "tony"
+    year: 1991
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -3121,7 +3286,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -3138,6 +3303,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Miss Saigon
@@ -3331,7 +3499,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Musical) | Jonathan Pryce | won |
+| 1991 | Actress (Musical) | Lea Salonga | won |
+| 1991 | Actor (Featured Role – Musical) | Hinton Battle | won |
+| 1991 | Actor (Featured Role – Musical) | Willy Falk | nominated |
+| 1991 | Book (Musical) | Miss Saigon | nominated |
+| 1991 | Choreographer | Bob Avian | nominated |
+| 1991 | Director (Musical) | Nicholas Hytner | nominated |
+| 1991 | Lighting Designer | David Hersey | nominated |
+| 1991 | Musical | Miss Saigon | nominated |
+| 1991 | Original Musical Score | Miss Saigon | nominated |
+| 1991 | Scenic Designer | John Napier | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -3351,7 +3535,7 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -3360,3 +3544,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

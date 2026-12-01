@@ -345,7 +345,97 @@ wikipedia:
   summary: "Walking Happy is a musical with music by Jimmy Van Heusen, lyrics by Sammy Cahn and book by Roger O. Hirson and Ketti Frings. The story is based on the 1916 play Hobson's Choice by Harold Brighouse. The musical was nominated for six Tony Awards, including Best Musical."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1967-actor-musical-03"
+    award: "tony"
+    year: 1967
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Norman Wisdom"
+    recipient_type: "person"
+    person_id: "85527"
+    productions:
+      - "Walking Happy"
+    production_ids:
+      - "bway-7750"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-musical-03"
+    award: "tony"
+    year: 1967
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Louise Troy"
+    recipient_type: "person"
+    person_id: "69644"
+    productions:
+      - "Walking Happy"
+    production_ids:
+      - "bway-7750"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1967
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gordon Dilworth"
+    recipient_type: "person"
+    person_id: "41266"
+    productions:
+      - "Walking Happy"
+    production_ids:
+      - "bway-7750"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-choreographer-02"
+    award: "tony"
+    year: 1967
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Danny Daniels"
+    recipient_type: "person"
+    person_id: "21155"
+    productions:
+      - "Walking Happy and Annie Get Your Gun"
+    production_ids:
+      - "bway-7750"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-musical-03"
+    award: "tony"
+    year: 1967
+    category: "Musical"
+    result: "nominated"
+    recipient: "Walking Happy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Walking Happy"
+    production_ids:
+      - "bway-7750"
+    note: "Book by Roger O. Hirson and Ketti Frings, music by James Van Heusen, lyrics by Sammy Cahn. Produced by Cy Feuer and Ernest M. Martin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-original-musical-score-02"
+    award: "tony"
+    year: 1967
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Sammy Cahn and James Van Heusen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Walking Happy"
+    production_ids:
+      - "bway-7750"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -361,7 +451,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -375,6 +465,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Walking Happy
@@ -502,7 +595,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Actor (Musical) | Norman Wisdom | nominated |
+| 1967 | Actress (Musical) | Louise Troy | nominated |
+| 1967 | Actor (Featured Role – Musical) | Gordon Dilworth | nominated |
+| 1967 | Choreographer | Danny Daniels | nominated |
+| 1967 | Musical | Walking Happy | nominated |
+| 1967 | Original Musical Score | Sammy Cahn and James Van Heusen | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -520,7 +624,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -528,3 +632,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Walking Happy](https://en.wikipedia.org/wiki/Walking_Happy) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -463,7 +463,22 @@ wikipedia:
   summary: "The Woman in White is a musical with music by Andrew Lloyd Webber, lyrics by David Zippel, and a book by Charlotte Jones. It is based on the 1860 novel by Wilkie Collins, as well as on elements of the 1866 short story \"The Signal-Man\" by Charles Dickens. \nIt ran for nineteen months in the West End and three months on Broadway, making it one of Lloyd Webber's shortest-running shows."
   plot: "On a midnight train trip on the way to Limmeridge House as a drawing teacher, Walter Hartright sees a strange woman dressed entirely in white, apparently fleeing from someone and desperate to share a terrible secret with him. The signalman is scared because although he saw no-one, it was predicted a year earlier that in a 'year to this day', someone would be found dead on the railway track (\"Prologue\").\nWalter meets his new students: Marian Halcombe and her pretty half-sister Laura Fairlie, who is heir to the estate which includes Limmeridge House (\"I Hope You Like It Here\"). He tells them about his encounter, and they resolve to solve the mystery (\"Perspective\"). \nA love triangle develops as Walter and Laura quickly fall in love but Marian also falls for Walter and those feelings are not reciprocated (\"I’m Trying Not To Notice It\"/\"I Believe My Heart\"). The peasants on the Limmeridge Estate sing and dance to celebrate the harvest. A girl is excluded from the festival because her mother believes her to be 'telling tales'. She tells Hartright of a ghost of a woman in all white (\"Lammastide\"). Hartright goes to the graveyard where the child saw the 'ghost' and meets Anne Catherick, who tells him her name and the name of the man who she is scared of: \"Sir Percival Glyde\". Marian tells Walter that Laura is engaged to a man of 'titled property': Sir Percival Glyde. Later Glyde arrives at Limmeridge, pretending to be a long-standing friend to Marian. He suggests that they move the wedding up from spring to Christmas and Laura eventually agrees.\nCount Fosco, Glyde's friend and best man for the wedding, arrives and becomes attracted to Marian (\"You See I Am No Ghost\").\nWhen questioned by Walter about Anne Catherick, Glyde tells him that she is mad. He mentions that he tried to help her, and she thinks that he is her enemy. Laura is reluctant to marry Glyde, but Marian encourages her to honor her father's dying wish. Walter receives all this news angrily and leaves for London, but not before Laura returns a picture he drew of her (\"Gift For Living Well\"). Laura and Glyde are married. Anne Catherick decides to travel to Laura's side to help her, because she insists that Glyde 'knows no mercy'.\nMarian moves into Blackwater House, Glyde's estate. Laura becomes angry and distrustful of Marian because her advice led her to marry a man whom she discovers to be a physically abusive husband; he only wants her for her money, to pay off his debt (\"The Holy and the Ivy\"). Marian is determined to free Laura from this ill-fated marriage (\"All For Laura\").\nThe next day, Glyde presents Laura with a document to sign, but he will not tell her its contents. Laura is immediately suspicious, and refuses to sign something she knows nothing about. Glyde is furious, but cannot force her to sign the document (\"The Document\"). The girls go for a walk to calm down, and meet Anne Catherick. They witness Anne being taken back to the Asylum. They are then completely convinced that Glyde and his friend Fosco are villains. Laura and Anne realize how similar they are to each other (\"Act 1 Finale\").\nMarian eavesdrops on Sir Percival and Count Fosco, and overhears their evil plans to steal the Limmeridge Estate. She also overhears their plans for Anne Catherick, but Count Fosco figures out that he is being watched before he reveals anything important about the madwoman. He leaves the library to put Marian to bed (\"If I Could Only Dream This World Away\"). Marian, having gone to bed, starts to dream a montage of events that have occurred recently, mixed in with some noises. The noises, though not apparent to Marian, are actually Laura arguing and screaming (\"The Nightmare\").\nMarian shortly is woken up by Count Fosco, who tells her that Laura was walking in her sleep and fell out the window. Marian is quite shaken by the tragic news. Fosco, avoiding drama, heads off to his house in London. However, being infatuated with Marian, he gives her his address in case she needs …"
   awards_text: "Olivier Award (2005)\nBest New Musical (Nominated)\nBest Actress in a Musical - Maria Friedman  (Nominated)\nBest Performance in a Supporting Role in a Musical - Michael Crawford  (Nominated)\nBest Set Design - William Dudley (Nominated)\nBest Sound Design (Win)\nWhats On Stage Awards (2005)\nBest Actress in a Musical - Maria Friedman (Win)\nBest Actor in a Musical - Martin Crewes (Nominated - Second place)\nBest Supporting Actress in a Musical - Angela Christian (Win)\nBest Supporting Actor in a Musical - Michael Crawford (Win)\nBest New Musical (Nominated - Second place)\nBest Director - London Calling - Trevor Nunn (Win)\nBest Set Designer - William Dudley (Win)\nPlanet Hollywood Theatrical Event of the Year (Nominated)\nTony Award\nBest Original Score (Nominated)\nOuter Critics Circle Award\nOutstanding New Broadway Musical (Nominated)\nOutstanding Costume Design - William Dudley (Nominated)\nOutstanding Featured Actor in a Musical - Michael Ball (Nominated)\nOutstanding Lighting Design - Paul Pyant (Nominated)\nOutstanding Set Design - William Dudley (Nominated)\nTheatre World Award\nMaria Friedman—Winner"
-awards: []
+awards:
+  - id: "tony-2006-original-musical-score-03"
+    award: "tony"
+    year: 2006
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Woman in White"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: "Music: Andrew Lloyd Webber Lyrics: David Zippel"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -475,7 +490,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -492,6 +507,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Woman in White
@@ -661,7 +679,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Original Musical Score | The Woman in White | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -684,7 +708,7 @@ Marian shortly is woken up by Count Fosco, who tells her that Laura was walking 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -693,3 +717,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Woman in White (musical)](https://en.wikipedia.org/wiki/The_Woman_in_White_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

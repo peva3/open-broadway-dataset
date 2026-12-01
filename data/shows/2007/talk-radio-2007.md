@@ -305,7 +305,37 @@ wikipedia:
   summary: "Talk Radio is a 1987 Pulitzer Prize-nominated play written by Eric Bogosian, based on a concept by Bogosian and Tad Savinar. The play centering around a shock jock originated off-Broadway at The Public Theater in 1987 where it became a finalist for the Pulitzer Prize for Drama. It made its Broadway debut in 2007 which earned two Tony Award nominations for Best Revival of a Play and Best Actor in a Play for Liev Schreiber. The play was adapted into a 1988 film of the same name directed by Oliver Stone."
   plot: "The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of his radio show's national syndication."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actor-play-04"
+    award: "tony"
+    year: 2007
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-revival-play-02"
+    award: "tony"
+    year: 2007
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Talk Radio"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: "Producers: Jeffrey Richards, Jerry Frankel, Jam Theatricals, Francis Finlay, Ronald Frankel, James Fuld, Jr., Steve Green, Judith Hansen, Patty Ann Lacerte, James Riley, Mary Lu Roffe/Mort Swinsky, Sheldon Stein, Terri & Timothy Childs/Stylefour Productions, Irving Welzer/Herb Blodgett"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -318,7 +348,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -335,6 +365,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Talk Radio
@@ -466,7 +499,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Play) | Liev Schreiber | nominated |
+| 2007 | Revival (Play) | Talk Radio | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -482,7 +522,7 @@ The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of hi
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -491,3 +531,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talk Radio (play)](https://en.wikipedia.org/wiki/Talk_Radio_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

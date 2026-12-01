@@ -207,7 +207,22 @@ wikipedia:
   summary: "The Other Place is a play by American playwright Sharr White. The play premiered Off-Broadway in 2011 and then ran on Broadway."
   plot: "Juliana is fifty two years old and a brilliant drug-company scientist.  She is giving a speech to a neurological convention.  As she speaks we cut away to scenes with her doctor, phone calls from her estranged daughter, and arguments with her husband who may or may not be divorcing her.  Through it all she constantly refers to \"the other place\", a cottage on Cape Cod that the family once owned, and a place where Juliana feels she may reunite with her missing daughter and find some peace of mind.  Juliana becomes argumentative with everyone around her and appears increasingly confused.  The phone calls from the missing daughter may be a delusion.  Juliana believes that she has a brain tumor and says that her mother and other relatives all died of brain tumors at an early age.\nEventually Juliana actually visits the other place and encounters the current owner whom she mistakenly believes to be her daughter.  The woman is initially hostile and has problems of her own.  But soon the two women find mutual comfort as Juliana's husband arrives to take her home.  In a poignant closing monologue she finally confronts what is really going on."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actress-play-01"
+    award: "tony"
+    year: 2013
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "The Other Place"
+    production_ids:
+      - "bway-330393"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -221,7 +236,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -238,6 +253,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Other Place
@@ -348,7 +366,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actress (Play) | Laurie Metcalf | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -366,7 +390,7 @@ Eventually Juliana actually visits the other place and encounters the current ow
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -375,3 +399,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Other Place (play)](https://en.wikipedia.org/wiki/The_Other_Place_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

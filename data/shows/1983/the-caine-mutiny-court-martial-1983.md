@@ -225,7 +225,22 @@ wikipedia:
   summary: "The Caine Mutiny Court-Martial is a play dramatized for the stage by Herman Wouk, from his own 1951 novel, The Caine Mutiny. It was first staged in 1953, with Henry Fonda, John Hodiak, and Lloyd Nolan, directed by Charles Laughton and produced by Paul Gregory.\nWouk's novel covered a long stretch of time aboard United States Navy destroyer minesweeper USS Caine in the Pacific. It begins with Willis Keith's assignment to Caine, chronicles the mismanagement of the ship under Philip Francis Queeg, explains how Steve Maryk relieved Lt. Commander Philip Francis Queeg of command, gives an account of Maryk's court-martial, and describes the aftermath of the mutiny for all involved.\nThe play covers only the court-martial itself. Like jurors at a trial, the audience knows only what various witnesses tell of the events aboard Caine."
   plot: "The action takes place in The General Court-Martial Room of the Twelfth Naval District, San Francisco and in the banquet room of the Fairmont Hotel, San Francisco in February, 1945."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-revival-03"
+    award: "tony"
+    year: 1983
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Caine Mutiny Court-Martial"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-324326"
+    note: "Produced by Circle in the Square Theatre and The Kennedy Center"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -240,7 +255,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -254,6 +269,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Caine Mutiny Court-Martial
@@ -367,7 +385,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Revival | The Caine Mutiny Court-Martial | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -384,7 +408,7 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -392,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

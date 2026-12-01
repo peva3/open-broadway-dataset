@@ -333,7 +333,22 @@ wikipedia:
   summary: "An American Daughter is a play written by Wendy Wasserstein. The play takes place in a living room in Georgetown, Washington, D.C."
   plot: "Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be headed for nomination as the U.S. Surgeon General until a background check reveals she once neglected to return a jury duty notice. Then, she makes a faux pas in comments about her homemaker mother that leaves her open to a media blitz and her certain nomination suddenly appears to be in doubt. She is supported by her best friend, Judith Kaufman, an \"African American Jewish feminist\" physician, who has her own set of troubles."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1997-actress-featured-role-play-00"
+    award: "tony"
+    year: 1997
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Lynne Thigpen"
+    recipient_type: "person"
+    person_id: "70520"
+    productions:
+      - "An American Daughter"
+    production_ids:
+      - "bway-311797"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -346,7 +361,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -363,6 +378,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # An American Daughter
@@ -493,7 +511,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Actress (Featured Role – Play) | Lynne Thigpen | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -509,7 +533,7 @@ Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be heade
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -518,3 +542,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An American Daughter](https://en.wikipedia.org/wiki/An_American_Daughter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

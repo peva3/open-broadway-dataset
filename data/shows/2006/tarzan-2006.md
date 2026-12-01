@@ -801,7 +801,22 @@ wikipedia:
   summary: "Tarzan is a musical based on the Walt Disney Animation Studios 1999 film of the same name, with music and lyrics by Phil Collins, and a book by David Henry Hwang. The musical follows Tarzan, who is raised by gorillas in West Africa. He meets Jane, a young English naturalist, and falls in love, unknowing that Jane's entourage plans to kill the gorillas.\nThe original Broadway production opened in 2006, directed and designed by Bob Crowley with choreography by Meryl Tankard. The production ran for 35 previews and 486 performances. Subsequently, the show has been staged in several other countries and by regional theatres."
   plot: "Off the West African coast, a young English couple and their newborn son barely survive a shipwreck and land in Africa. They construct a tree house for their son before being killed by a leopard named Sabor. In the African Jungle, Kerchak, the leader of a tribe of gorillas admires his new infant son with his mate, Kala (\"Two Worlds\"). Sabor suddenly appears and kidnaps the newborn baby gorilla. Kala goes off to find her son but finds the human boy instead and names him Tarzan. She mothers him and raises him despite Kerchak's refusal to treat Tarzan as his son (\"You'll Be In My Heart\").\nAs a young child, Tarzan finds that he cannot keep up with the tribe, while Kerchak views him as a threat. Despite this, Tarzan is befriended by the lighthearted Terk, a young gorilla who teaches him the ways of the gorillas (\"Who Better Than Me\"). However, Kerchak finds Tarzan constructing a spear, and assuming he intends to hurt the gorillas, he holds Kala accountable (\"No Other Way\"). Kala worries for him and goes off to find him. She discovers him despairing by the water's edge (\"I Need To Know\"). Kala tells him that even though they look different, underneath the skin, they are just the same, reigniting Tarzan's desire to become the best ape ever.\nYears pass, and Tarzan grows into a young man, athletic and resourceful (\"Son of Man\"), accepted by many of the gorillas as one of their own, except for Kerchak. Kala tries to convince Kerchak to accept Tarzan (\"Sure As Sun Turns To Moon\"). Kerchak won't change his mind until Tarzan kills Sabor to avenge his parents and prevent him from terrorizing the tribe any longer. Suddenly, gunshots are heard throughout the jungle, causing the tribe to scatter while Tarzan investigates what scared them away. Deep in the jungle, Jane Porter, a young English naturalist, is overwhelmed by the thrillingly diverse jungle life (\"Waiting For This Moment\"). While exploring, she is attacked by a giant spider but is rescued by Tarzan. Tarzan and Jane carefully assess each other as they realize their similar qualities (\"Different\").\n\nAt the Porter expedition site, Terk and the other gorillas discover the site and all of its unique features, and do some redecorating (\"Trashin' The Camp\"). Jane returns to the site with Tarzan, and she is thrilled by the tribe of gorillas. Kerchak arrives and scares the gorillas off. Jane tries to convince her father, Professor Porter, and their guide, Clayton, that she discovered a wild man and a tribe of apes. Kerchak forbids contact with the humans, but Tarzan and Jane grow to love each other and Jane tells her father more about the wild ape man (\"Like No Man I've Ever Seen\"). Tarzan soon visits the humans and becomes properly acquainted with them, especially Jane, though Clayton becomes jealous of their love.\nJane tries to teach Tarzan more about humans and human life, while Tarzan shows her his jungle world, too (\"Strangers Like Me\"); all the while, Jane tries to cope with her emotions (\"For The First Time\"). She tries to tell her father to stop Clayton's plans of killing the gorillas, but Clayton, wanting to achieve his goal, tricks Tarzan into taking the humans to the gorilla nesting grounds. Tarzan asks Terk to help him by keeping Kerchak away, and Terk agrees (\"Who Better Than Me (Reprise)\"). As Tarzan shows the humans his gorilla family, Kerchak arrives anyway, scattering the humans and demanding that Tarzan choose who he is. Realizing her son is torn between his loyalty to his gorilla family and his need to be with humans, Kala shows Tarzan the treehouse his parents built and he discovers all of their belongings (\"Everything That I Am\"). He decides to go to England with Jane and live as a human and he tells Kala his decision (\"You'll Be In My Heart (Reprise)\").\nTarzan approaches Jane and Porter, announcing his intention to leave the jungle and be with Jane. At the same time, however, Clayton seizes the opportunity to capture the gorillas once and for all, and manages to shoot …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-lighting-design-musical-02"
+    award: "tony"
+    year: 2006
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Tarzan"
+    production_ids:
+      - "bway-9948"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -813,7 +828,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -830,6 +845,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Tarzan
@@ -1022,7 +1040,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Lighting Design (Musical) | Natasha Katz | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1043,7 +1067,7 @@ Tarzan approaches Jane and Porter, announcing his intention to leave the jungle 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1052,3 +1076,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tarzan (musical)](https://en.wikipedia.org/wiki/Tarzan_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

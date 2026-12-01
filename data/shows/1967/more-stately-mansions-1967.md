@@ -179,7 +179,37 @@ wikipedia:
   summary: "More Stately Mansions is a play by Eugene O'Neill.\nOriginally intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed, Mansions was an incomplete rough draft written between 1936 and 1939 that O'Neill did not want posthumously finished or produced. A sequel to A Touch of the Poet, it picks up four years later in 1832 Massachusetts, with Simon Harford, now married to Sara Melody, finding himself the pawn in a battle between his wife and his mother to control him through love.  Played out against the background of an industrial revolution, the struggle ultimately leads to tragedy and despair.\nThe title of the play was derived from the line \"Build thee more stately mansions, O my soul\" in the poem The Chambered Nautilus by Oliver Wendell Holmes.\nAgainst his wishes, O'Neill's widow, Carlotta Monterey, authorized Karl Ragnar Gierow of the Swedish Royal Dramatic Theatre to turn the unfinished work into an acting version. The play had its American premiere at the Ahmanson Theatre in Los Angeles, where it opened as the Center Theatre Group's first production at that theatre on September 12, 1967, in a production by Elliot Martin, with Ingrid Bergman, …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actress-play-01"
+    award: "tony"
+    year: 1968
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Colleen Dewhurst"
+    recipient_type: "person"
+    person_id: "19352"
+    productions:
+      - "More Stately Mansions"
+    production_ids:
+      - "bway-323175"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-costume-designer-01"
+    award: "tony"
+    year: 1968
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "More Stately Mansions"
+    production_ids:
+      - "bway-323175"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -195,7 +225,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -209,6 +239,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # More Stately Mansions
@@ -315,7 +348,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actress (Play) | Colleen Dewhurst | nominated |
+| 1968 | Costume Designer | Jane Greenwood | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -333,7 +373,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -341,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [More Stately Mansions](https://en.wikipedia.org/wiki/More_Stately_Mansions) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

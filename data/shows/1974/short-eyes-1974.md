@@ -207,7 +207,22 @@ wikipedia:
   summary: "Short Eyes is a 1974 drama written by playwright Miguel Piñero. The play premiered at the Theater of the Riverside Church, was then produced off-Broadway at the Joseph Papp Public Theater on February 28, 1974, and transferred after 54 performances to the Vivian Beaumont Theater on Broadway on May 23, 1974. Short Eyes, prison slang for a child molester, was written for a prisoners' writing workshop during Piñero's incarceration for armed robbery."
   plot: "The play is set in an unnamed House of Detention in New York City, the inmates of which are predominantly black or Latino. One day, a new prisoner is brought in: Clark Davis, a young, middle-class white man accused of raping a young girl. His fellow prisoners immediately turn on him — child molesters are considered the lowest form of prison life — except for Juan, one of the institution's older prisoners, who treats him with dignity. While Davis insists he doesn't remember raping the girl, he admits that he has molested several other children.\nIt is eventually revealed that the police's case against Davis is weak, and he will likely be released. This puts Juan in a difficult position: on one hand, he feels a grudging pity for Davis, and \"snitching\" on another prisoner, even one as despised as Davis, could get him killed; on the other, there is no doubt in his mind that Davis will \"scar up some more little girls' minds\" if released. Before he can decide what to do, however, Davis is attacked and killed by the other prisoners.\nThe play also revolves around other features of prison life, such as the day-to-day attempts to accumulate privileges from the guards and \"rap sessions\" in which prisoners joke, flirt, and threaten each other."
   awards_text: "Awards\n1974 New York Drama Critics' Circle Award for Best American Play\n1974 Obie Award Best American Play\nNominations\n1975 Tony Award for Best Play"
-awards: []
+awards:
+  - id: "tony-1975-play-03"
+    award: "tony"
+    year: 1975
+    category: "Play"
+    result: "nominated"
+    recipient: "Short Eyes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Short Eyes"
+    production_ids:
+      - "bway-323278"
+    note: "by Miguel Pinero. Produced by Joseph Papp, New York Shakespeare Festival"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -222,7 +237,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -236,6 +251,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Short Eyes
@@ -348,7 +366,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Play | Short Eyes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -367,7 +391,7 @@ The play also revolves around other features of prison life, such as the day-to-
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -375,3 +399,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Short Eyes (play)](https://en.wikipedia.org/wiki/Short_Eyes_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

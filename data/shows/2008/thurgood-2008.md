@@ -228,7 +228,22 @@ wikipedia:
   summary: "Thurgood is a one-man play depicting the life and career of Thurgood Marshall. Written by George Stevens, Jr., the play premiered on Broadway in 2008. It was later adapted for television and broadcast on HBO, with Laurence Fishburne receiving nominations for both a Tony Award and a Primetime Emmy Award for his performance."
   plot: "The one-man play follows Marshall from his childhood in Baltimore to his work as a U.S. Supreme Court Justice, which included arguing Brown v. Board of Education in 1954, and serving as the first African-American Supreme Court justice."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-play-02"
+    award: "tony"
+    year: 2008
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Laurence Fishburne"
+    recipient_type: "person"
+    person_id: "65116"
+    productions:
+      - "Thurgood"
+    production_ids:
+      - "bway-11389"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -241,7 +256,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -258,6 +273,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Thurgood
@@ -373,7 +391,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Play) | Laurence Fishburne | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -389,7 +413,7 @@ The one-man play follows Marshall from his childhood in Baltimore to his work as
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -398,3 +422,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thurgood (play)](https://en.wikipedia.org/wiki/Thurgood_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

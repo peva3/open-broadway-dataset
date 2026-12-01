@@ -693,7 +693,82 @@ wikipedia:
   summary: "Lost in Yonkers is a play by Neil Simon. The play won the 1991 Pulitzer Prize for Drama."
   plot: "In Brooklyn in 1942, Evelyn Kurnitz has just died following a lengthy illness. Her husband, Eddie Kurnitz, needs to take a job as a traveling salesman to pay the medical bills incurred, so he decides to ask his stern and straight-talking mother (from whom he is slightly estranged) if his two early-teen sons, Jay and Arty (whom she insists on calling by their full given names, Jacob and Arthur, which she pronounces \"Yakob\" and \"Artur\"), can live with her and their Aunt Bella Kurnitz in Yonkers. She refuses. After a threat by Bella, she lets them stay without ever saying they could stay. Despite their grandmother owning and operating a candy store, Jay and Arty do not like their new living situation.  They are afraid of their grandmother and find it difficult to relate to their crazy Aunt Bella, whose slow mental state is manifested by perpetual excitability and a short attention span, which outwardly comes across as a childlike demeanor.\nInto their collective lives returns one of Eddie and Bella's other siblings, Louie Kurnitz, a henchman for some gangsters. He is hiding out from Hollywood Harry, who wants what Louie stole and is hiding in his small black bag. Jay and Arty's mission becomes how to make money fast so that they can help their father and move back in together, which may entail stealing the $15,000 their grandmother has hidden somewhere. Bella's mission is to find a way to tell the family that she wants to marry Johnny, her equally slow movie theater usher boyfriend; the two could also use $5,000 of Grandma's hidden money to open their dream restaurant. And Louie's mission is to survive the next couple of days."
   awards_text: "Source: Playbill Vault\n\nAwards\nDrama Desk Award for Outstanding Actress in a Play (Mercedes Ruehl)\nDrama Desk Award for Outstanding Featured Actor in a Play (Kevin Spacey)\nDrama Desk Award for Outstanding Featured Actress in a Play (Irene Worth)\nDrama Desk Award for Outstanding Play\nPulitzer Prize for Drama\nTony Award for Best Actress in a Play (Mercedes Ruehl)\nTony Award for Best Featured Actor in a Play (Kevin Spacey)\nTony Award for Best Featured Actress in a Play (Irene Worth)\nTony Award for Best Play\nNominations\nTony Award for Best Direction of a Play (Gene Saks)\nDrama Desk Award for Outstanding Costume Design (Santo Loquasto)"
-awards: []
+awards:
+  - id: "tony-1991-actress-play-00"
+    award: "tony"
+    year: 1991
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Mercedes Ruehl"
+    recipient_type: "person"
+    person_id: "78215"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actor-featured-role-play-00"
+    award: "tony"
+    year: 1991
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Kevin Spacey"
+    recipient_type: "person"
+    person_id: "63721"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-featured-role-play-00"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-director-play-03"
+    award: "tony"
+    year: 1991
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-play-00"
+    award: "tony"
+    year: 1991
+    category: "Play"
+    result: "won"
+    recipient: "Lost in Yonkers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: "by Neil Simon. Produced by Emanuel Azenberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -706,7 +781,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -723,6 +798,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lost in Yonkers
@@ -846,7 +924,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actress (Play) | Mercedes Ruehl | won |
+| 1991 | Actor (Featured Role – Play) | Kevin Spacey | won |
+| 1991 | Actress (Featured Role – Play) | Irene Worth | won |
+| 1991 | Director (Play) | Gene Saks | nominated |
+| 1991 | Play | Lost in Yonkers | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -863,7 +951,7 @@ Into their collective lives returns one of Eddie and Bella's other siblings, Lou
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -872,3 +960,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in Yonkers](https://en.wikipedia.org/wiki/Lost_in_Yonkers) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

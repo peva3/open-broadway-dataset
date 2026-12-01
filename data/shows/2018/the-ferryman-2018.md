@@ -500,7 +500,142 @@ wikipedia:
   summary: "The Ferryman is a 2017 play by Jez Butterworth. Set during the Troubles, it tells the story of the family of a former IRA volunteer, living in their farmhouse in rural County Armagh, Northern Ireland in 1981."
   plot: "The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is harvest day in 1981 and a multi-generational Irish Catholic farming family consisting of Quinn,  Mary, and their seven children share their rural home with Uncle Pat, Aunt Mary, Aunt Pat, Quinn's sister-in-law Caitlin, and her son Oisin. Caitlin's husband 'disappeared' in 1971 and his remains have been uncovered at a politically sensitive time for the Republican Movement."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Play"
+    result: "won"
+    recipient: "The Ferryman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: "Author: Jez Butterworth"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-play-01"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Paddy Considine"
+    recipient_type: "person"
+    person_id: "86544"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Laura Donnelly"
+    recipient_type: "person"
+    person_id: "64890"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actress-in-a-featured-role-in-a-play-01"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actress in a Featured Role in a Play"
+    result: "nominated"
+    recipient: "Fionnula Flanagan"
+    recipient_type: "person"
+    person_id: "33780"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-scenic-design-of-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Scenic Design of a Play"
+    result: "won"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-costume-design-of-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Costume Design of a Play"
+    result: "won"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-play-02"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Peter Mumford"
+    recipient_type: "person"
+    person_id: "89348"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-sound-design-of-a-play-03"
+    award: "tony"
+    year: 2019
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Nick Powell"
+    recipient_type: "person"
+    person_id: "84699"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-direction-of-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Direction of a Play"
+    result: "won"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -513,7 +648,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -530,6 +665,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Ferryman
@@ -661,7 +799,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Play | The Ferryman | won |
+| 2019 | Best Performance by an Actor in a Leading Role in a Play | Paddy Considine | nominated |
+| 2019 | Best Performance by an Actress in a Leading Role in a Play | Laura Donnelly | nominated |
+| 2019 | Best Performance by an Actress in a Featured Role in a Play | Fionnula Flanagan | nominated |
+| 2019 | Best Scenic Design of a Play | Rob Howell | won |
+| 2019 | Best Costume Design of a Play | Rob Howell | won |
+| 2019 | Best Lighting Design of a Play | Peter Mumford | nominated |
+| 2019 | Best Sound Design of a Play | Nick Powell | nominated |
+| 2019 | Best Direction of a Play | Sam Mendes | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -677,7 +829,7 @@ The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -686,3 +838,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ferryman (play)](https://en.wikipedia.org/wiki/The_Ferryman_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

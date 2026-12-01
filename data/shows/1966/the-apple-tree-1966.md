@@ -241,7 +241,112 @@ wikipedia:
   summary: "The Apple Tree is a series of three musical playlets with music by Jerry Bock, lyrics by Sheldon Harnick, and a book by Bock and Harnick with contributions from Jerome Coopersmith. Each act has its own storyline, but all three are tied together by a common theme (be careful what you wish for) and common references, such as references to the color brown. The first act is based on Mark Twain's The Diaries of Adam and Eve; the second act is based on Frank R. Stockton's \"The Lady, or the Tiger?\"; the third act is based on Jules Feiffer's Passionella. The working title for the evening of three musicals was Come Back! Go Away! I Love You!"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1967-actor-musical-01"
+    award: "tony"
+    year: 1967
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Alan Alda"
+    recipient_type: "person"
+    person_id: "1743"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-actress-musical-00"
+    award: "tony"
+    year: 1967
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Barbara Harris"
+    recipient_type: "person"
+    person_id: "8245"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-choreographer-03"
+    award: "tony"
+    year: 1967
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Lee Theodore"
+    recipient_type: "person"
+    person_id: "65748"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-costume-designer-02"
+    award: "tony"
+    year: 1967
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-director-musical-02"
+    award: "tony"
+    year: 1967
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-musical-02"
+    award: "tony"
+    year: 1967
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Apple Tree"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: "Book by Sheldon Harnick and Jerry Bock, music by Jerry Bock, lyrics by Sheldon Harnick. Produced by Stuart Ostrow"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-original-musical-score-01"
+    award: "tony"
+    year: 1967
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Jerry Bock and Sheldon Harnick"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-3255"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -257,7 +362,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -271,6 +376,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Apple Tree
@@ -391,7 +499,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Actor (Musical) | Alan Alda | nominated |
+| 1967 | Actress (Musical) | Barbara Harris | won |
+| 1967 | Choreographer | Lee Theodore | nominated |
+| 1967 | Costume Designer | Tony Walton | nominated |
+| 1967 | Director (Musical) | Mike Nichols | nominated |
+| 1967 | Musical | The Apple Tree | nominated |
+| 1967 | Original Musical Score | Jerry Bock and Sheldon Harnick | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -409,7 +529,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -417,3 +537,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Apple Tree](https://en.wikipedia.org/wiki/The_Apple_Tree) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

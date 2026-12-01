@@ -299,7 +299,22 @@ wikipedia:
   summary: "Leader of the Pack is a 1984 American jukebox musical based on the life and music of singer/songwriter Ellie Greenwich. The musical tells the story of Greenwich's career and personal life from the 1950s to the 1980s, using songs written or co-written by Greenwich, along with Jeff Barry, Phil Spector, George \"Shadow\" Morton, Jeff Kent, and Ellen Foley. The musical was based on an original concept by Melanie Mintz, and the book (referred to as the \"liner notes\") was written by Anne Beatts, with additional material by Jack Heifner.\nThe musical had a brief off-Broadway run in 1984, followed by a 120-performance Broadway run in 1985. The Broadway production had a lengthy preview period, during which the musical was retooled and much of the spoken dialogue was cut, turning Leader of the Pack into more of a revue. In both productions, the young Ellie was played by Dinah Manoff, while Greenwich herself appeared as the older Ellie. Annie Golden and Darlene Love, both of them Greenwich's real-life friends and collaborators, also appeared as themselves; Love was the original 1960s recording artist of some of the songs heard in the musical."
   plot: "Darlene Love, serving as a narrator, welcomes us to the 1980s and the still-present popularity of songs from the 1960s (\"Be My Baby\"). Darlene then takes us back to a simpler time, the 1960s, and the music of that period as well (\"Wait 'til My Bobby Gets Home\"). Enter Ellie Greenwich, a teenage girl living in Levittown, New York. She dreams of her own musical success, but is sidelined by her mother who wishes for her to pursue a degree in education. (\"A…My Name Is Ellie\"). In Ellie's spare time, she formed a trio with her two best friends, Shelley and Mickey, called the Jivettes. The Jivettes are given a chance to record a single at the Brill Building, which they believe could be their big break. (\"Jivette Boogie Beat\") Fast forward a few years later where Ellie, now finished with school, attempts to get job writing at the Brill Building. There she meets a fellow writer, Jeff Barry, and Gus Sharkey, a music producer (in the vein of Phil Spector). Despite skepticism from Gus, Ellie writes and records her first hit single. (\"Why Do Lovers Break Each Other's Hearts?\") At an office party celebrating her hit single, Ellie and Jeff meet again and begin flirting with each other. (\"Today I Met The Boy I'm Gonna Marry\") The office party culminates into a huge dance party, with each side singing about the opposite sex (\"I Wanna Love Him So Bad/Do Wah Diddy\"). Ellie and her friends reflect on Ellie's first date with Jeff and what their future holds. (\"And Then He Kissed Me\") On their second date, Ellie believes her and Jeff are going all the way, but Jeff's intention was only to co-write music with her. (\"Hanky Panky\") Jeff and Ellie get engaged despite objections, (\"Not Too Young To Get Married\") and they elope a few months later. (\"Chapel Of Love\").\nJeff and Ellie are now romantically involved as well as professionally, and they are an unstoppable team of songwriters. They continue to crank out hit songs for Darlene Love, The Crystals, The Shangri-Las, and Connie Francis, with much success. (\"Songwriting Medley\") and produce a new song for The Ronettes that nets the pair much acclaim. (\"Baby, I Love You\"). Jeff and Ellie are enjoying their newfound fame and wealth, but things begin to take a rocky turn when Jeff begins to venture off and working solo and not with Ellie, and tensions rise between the two. (\"Leader Of The Pack\")\n\nJeff and Ellie are in the midst of receiving numerous awards for their work, but it has become obvious their marriage is on the rocks. Jeff wishes to settle down while they are at the top and start a family, while Ellie wishes to continue working. This culminates into Jeff breaking off the marriage since he and Ellie want different things. (\"Look Of Love\") Ellie, still in love with Jeff and heartbroken over the separation, refuses to let anybody know that the marriage dissolved. (\"Christmas (Baby, Please Come Home)\"). A few years have passed and Ellie is still writing music. She happens upon Jeff in the Brill Building one day when he arrives from Los Angeles on business. Ellie candidly admits how she misses him and wants to reconcile. However, Jeff is already engaged and settled in Los Angeles, much to Ellie’s shock. (\"I Can Hear Music\") Not being able to cope with her personal tragedies, Ellie spirals into a nervous breakdown. (\"Rock Of Rages\")\nAfter a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwich who is in control of her life. (\"Keep It Confidential\") As she teaches a master class, she reflects back on some of her most famous work. (\"Da Doo Ron Ron\") However, she is also reminded of her former life and husband when telling about another one of her works. (\"What A Guy\")  Ellie realizes that she and Jeff's issues are a thing of the past and that her life is more successful than ever before. (\"Maybe I Know\") Ellie reunites with her equally successful friends, Darlene Love and Annie Golden, and gives Darlene a chance to sing a song that was originally hers, but reassigned to Tina …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-musical-02"
+    award: "tony"
+    year: 1985
+    category: "Musical"
+    result: "nominated"
+    recipient: "Leader of the Pack"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Leader of the Pack"
+    production_ids:
+      - "bway-2907"
+    note: "Produced by Elizabeth I. McCann, Nelle Nugent, Francine LeFrak, Clive Davis, John Hart Associates, Inc., Rodger Hess, and Richard Kagan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -312,7 +327,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -329,6 +344,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Leader of the Pack
@@ -471,7 +489,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Musical | Leader of the Pack | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -491,7 +515,7 @@ After a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwi
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -500,3 +524,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leader of the Pack (musical)](https://en.wikipedia.org/wiki/Leader_of_the_Pack_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

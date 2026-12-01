@@ -227,7 +227,52 @@ wikipedia:
   summary: "Golden Child is a play by American playwright David Henry Hwang. Produced off-Broadway in 1996, it was produced on Broadway in 1998. It explores an early twentieth-century Chinese family being faced with Westernization. It was nominated for a Tony Award for Best Play."
   plot: "In the present, Andrew Kwong is visited in his sleep by his dead grandmother, Eng Ahn. Andrew's wife Elizabeth is pregnant and Andrew is conflicted about it.\nAhn tells him about his great-grandfather, Eng Tieng-Bin, who was a Chinese businessman in 1918. After spending time in the Philippines with Westerners, Tieng-Bin desires a modern life. He has returned to his home in rural China, where he has three wives—Eng Siu-Yong, Eng Luan, and Eng Eling—and a daughter, Eng Ahn, who calls herself the \"Golden Child.\" Tieng-Bin, who has been meeting with a Christian missionary, Rev. Anthony Baines, wishes to convert to Christianity and adopt a more Westernized lifestyle, but that puts him at odds against his family and traditions. After arguing about it with his wives, Tieng-Bin orders that Ahn's feet be unbound, considering it to be a backward and inhumane practice.\nIn Act II, Tieng-Ban has Ahn and his wives meeting with Rev. Baines to learn about Christianity. Eng Luan embraces the religion as she hopes to become Tieng-Ban's only wife when he converts and has to choose among the three. Tieng-Bin feels most fondly for Eling, who is now pregnant, but she is conflicted about leaving the old traditions behind. Siu-Yong, addicted to opium, rejects Tieng-Bin's wishes to convert, and has Ahn spy on her husband's sessions with the reverend. When Tieng-Bin learns this, he destroys Siu-Yong's family altar. Luan and Eling are baptized along with Tieng-Bin, but Siu-Yong dies of an opium overdose. The ghost of Siu-Yong visits Eling and convinces her she will never be able to become fully Western like Tieng-Bin wants, and so Eling sacrifices herself and her unborn child. Ahn confronts a devastated Tieng-Bin and encourages him to continue pursuing a Western life for the benefit of the family.\nBack in the present, Andrew is afraid he'll fail as a father and husband like Tieng-Bin, but Ahn explains that despite his suffering, Tieng-Bin did bring his family into the future. His actions allowed her to come to America, become educated, choose her own husband and be a Christian. Andrew resolves to write about his family history and finally starts to feel a fondness for his unborn child."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-actress-featured-role-play-03"
+    award: "tony"
+    year: 1998
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Julyana Soelistyo"
+    recipient_type: "person"
+    person_id: "61370"
+    productions:
+      - "Golden Child"
+    production_ids:
+      - "bway-324085"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-costume-designer-03"
+    award: "tony"
+    year: 1998
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Golden Child"
+    production_ids:
+      - "bway-324085"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-play-02"
+    award: "tony"
+    year: 1998
+    category: "Play"
+    result: "nominated"
+    recipient: "Golden Child"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golden Child"
+    production_ids:
+      - "bway-324085"
+    note: "by David Henry Hwang. Produced by Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, John F. Kennedy Center for the Performing Arts, South coast Repertory, The Joseph Papp Public Theater/New York Shakespeare Festival, American Conservatory Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -240,7 +285,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -257,6 +302,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Golden Child
@@ -381,7 +429,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actress (Featured Role – Play) | Julyana Soelistyo | nominated |
+| 1998 | Costume Designer | Martin Pakledinaz | nominated |
+| 1998 | Play | Golden Child | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -400,7 +456,7 @@ Back in the present, Andrew is afraid he'll fail as a father and husband like Ti
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -409,3 +465,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Child (play)](https://en.wikipedia.org/wiki/Golden_Child_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -320,7 +320,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-play-04"
+    award: "tony"
+    year: 2008
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Patrick Stewart"
+    recipient_type: "person"
+    person_id: "100354"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-play-03"
+    award: "tony"
+    year: 2008
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Kate Fleetwood"
+    recipient_type: "person"
+    person_id: "62029"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-lighting-design-play-01"
+    award: "tony"
+    year: 2008
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Howard Harrison"
+    recipient_type: "person"
+    person_id: "47427"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-revival-play-03"
+    award: "tony"
+    year: 2008
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Macbeth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: "Producers: Duncan C. Weldon & Paul Elliott, Jeffrey Archer, Bill Ballard, Terri & Timothy Childs, Rodger Hess, David Mirvish, Adriana Mnuchin, Emanuel Azenberg, BAM, The Chichester Festival Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-scenic-design-play-03"
+    award: "tony"
+    year: 2008
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-sound-design-play-02"
+    award: "tony"
+    year: 2008
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Adam Cork"
+    recipient_type: "person"
+    person_id: "766"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -335,7 +425,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -347,6 +437,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Macbeth
@@ -480,7 +573,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Play) | Patrick Stewart | nominated |
+| 2008 | Actress (Play) | Kate Fleetwood | nominated |
+| 2008 | Lighting Design (Play) | Howard Harrison | nominated |
+| 2008 | Revival (Play) | Macbeth | nominated |
+| 2008 | Scenic Design (Play) | Anthony Ward | nominated |
+| 2008 | Sound Design (Play) | Adam Cork | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -497,7 +601,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -505,3 +609,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

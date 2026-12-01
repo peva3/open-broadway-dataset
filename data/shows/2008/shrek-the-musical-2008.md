@@ -639,7 +639,112 @@ wikipedia:
   summary: "Shrek the Musical is a musical with music by Jeanine Tesori and book and lyrics by David Lindsay-Abaire. It is based on the 2001 DreamWorks Animation film Shrek, along with elements of its sequels: Shrek 2, Shrek Forever After and William Steig's 1990 book Shrek!. After a trial run in Seattle, the original Broadway production opened in December 2008 and closed after a run of over 12 months in January 2010. It was followed by a tour of the United States which opened in 2010, and a re-vamped West End production from June 2011 to February 2013.\nA high definition filming of the Broadway production, shot by RadicalMedia, was released on DVD, Blu-ray, and digital download on October 15, 2013, in North America and December 2, 2013, in the United Kingdom. The digital version of the film was made available to stream beginning in December 2013."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christopher Sieber"
+    recipient_type: "person"
+    person_id: "18151"
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-book-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: "21994"
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Musical"
+    result: "nominated"
+    recipient: "Shrek The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: "Producers: Dreamworks Theatricals, Neal Street Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-orchestrations-03"
+    award: "tony"
+    year: 2009
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Danny Troob and John Clancy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-original-musical-score-03"
+    award: "tony"
+    year: 2009
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Shrek The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shrek The Musical"
+    production_ids:
+      - "bway-11552"
+    note: "Music: Jeanine Tesori Lyrics: David Lindsay-Abaire"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -655,7 +760,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -673,6 +778,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Shrek the Musical
@@ -813,7 +921,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Musical) | Brian d'Arcy James | nominated |
+| 2009 | Actress (Musical) | Sutton Foster | nominated |
+| 2009 | Actor (Featured Role – Musical) | Christopher Sieber | nominated |
+| 2009 | Book (Musical) | David Lindsay-Abaire | nominated |
+| 2009 | Musical | Shrek The Musical | nominated |
+| 2009 | Orchestrations | Danny Troob and John Clancy | nominated |
+| 2009 | Original Musical Score | Shrek The Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -831,7 +951,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -841,3 +961,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shrek the Musical](https://en.wikipedia.org/wiki/Shrek_the_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

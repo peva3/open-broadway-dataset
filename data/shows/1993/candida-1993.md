@@ -191,7 +191,22 @@ wikipedia:
   summary: "Candida (Shavian: 𐑒𐑩𐑯𐑛𐑦𐑛𐑳), a comedy by playwright George Bernard Shaw, was written in 1894 and first published in 1898, as part of his Plays Pleasant.  The central characters are clergyman James Morell, his wife Candida and a youthful poet, Eugene Marchbanks, who tries to win Candida's affections. The play questions Victorian notions of love and marriage, asking what a woman really desires from her husband. The cleric is a Christian Socialist, allowing Shaw (who was a Fabian Socialist) to weave political issues, current at the time, into the story.\nShaw attempted but failed to have a London production of the play put on in the 1890s, but there were two small provincial productions. However, in late 1903 actor Arnold Daly had such a great success with the play that Shaw would write by 1904 that New York was seeing \"an outbreak of Candidamania\". The Royal Court Theatre in London performed the play in six matinees in 1904. The same theatre staged several of Shaw's other plays from 1904 to 1907, including further revivals of Candida."
   plot: "The play is set in the northeast suburbs of London in the month of October. It tells the story of Candida, the wife of a famous clergyman, the Reverend James Mavor Morell.  Morell is a Christian Socialist, popular in the Church of England, but Candida is responsible for much of his success. Candida returns home briefly from a trip to London with Eugene Marchbanks, a young poet who wants to rescue her from what he presumes to be her dull family life.\nMarchbanks is in love with Candida and believes she deserves something more than just complacency from her husband. He considers her divine, and his love eternal. In his view, it is quite improper and humiliating for Candida to have to attend to petty household chores. Morell believes Candida needs his care and protection, but the truth is quite the contrary. Ultimately, Candida must choose between the two gentlemen. She reasserts her preference for the \"weaker of the two\" who, after a momentary uncertainty, turns out to be her husband Morell."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-featured-role-play-01"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Robert Sean Leonard"
+    recipient_type: "person"
+    person_id: "94791"
+    productions:
+      - "Candida"
+    production_ids:
+      - "bway-324402"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -204,7 +219,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -221,6 +236,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Candida
@@ -336,7 +354,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Featured Role – Play) | Robert Sean Leonard | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -353,7 +377,7 @@ Marchbanks is in love with Candida and believes she deserves something more than
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -362,3 +386,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -166,7 +166,37 @@ wikipedia:
   summary: "Frankie and Johnny in the Clair de Lune is a two-character play by Terrence McNally that was first performed off-Broadway in 1987."
   plot: "The play opens in the dark with a couple making love in her one-room walk-up apartment in the west side of Manhattan.  They are Johnny (originated by F. Murray Abraham), a short order cook, and Frankie (originated by Kathy Bates), a waitress.  Johnny is certain he has found his soul mate in Frankie. She, on the other hand, is far more cautious and disinclined to jump to conclusions and at first has written off the encounter as a one night stand. As the night unfolds, they slowly reveal themselves to each other as they take tentative steps towards the possible start of a new relationship. Describing the scene from which the play gets its name, David Finkle wrote, \"Johnny calls the radio station to request the most beautiful music ever written...Claude Debussy's 'Clair de lune'...floats onto the night air... Johnny, buoyant with love, beckons Frankie to join him at the window and to bask...in the clair de lune. It's a lovely moment...\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-revival-of-a-play-02"
+    award: "tony"
+    year: 2020
+    category: "Best Revival of a Play"
+    result: "nominated"
+    recipient: "Frankie and Johnny in the Clair de Lune"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frankie and Johnny in the Clair de Lune"
+    production_ids:
+      - "bway-333020"
+    note: "Author: Terrence McNally"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-leading-role-in-a-play-03"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Frankie and Johnny in the Clair de Lune"
+    production_ids:
+      - "bway-333020"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -178,7 +208,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -195,6 +225,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Frankie and Johnny in the Clair de Lune
@@ -292,7 +325,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Revival of a Play | Frankie and Johnny in the Clair de Lune | nominated |
+| 2020 | Best Performance by an Actress in a Leading Role in a Play | Audra McDonald | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -307,7 +347,7 @@ The play opens in the dark with a couple making love in her one-room walk-up apa
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -316,3 +356,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frankie and Johnny in the Clair de Lune](https://en.wikipedia.org/wiki/Frankie_and_Johnny_in_the_Clair_de_Lune) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

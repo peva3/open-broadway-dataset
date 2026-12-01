@@ -779,7 +779,187 @@ wikipedia:
   summary: "An American in Paris is a musical play inspired by the 1951 film of the same name and adapted for the stage by Christopher Wheeldon. It first opened at the Théâtre du Châtelet in Paris in December 2014 and then at the Palace Theatre on Broadway in April 2015. Incorporating songs from George and Ira Gershwin, the book is by Craig Lucas. The musical won four Tony Awards.\nThe Broadway production closed in October 2016. A US national tour opened in the autumn of 2016 in Boston, Massachusetts, and a London West End production opened at the Dominion Theatre in March 2017. The Italian premiere took place in Genoa in Teatro Carlo Felice in October 2018."
   plot: "This synopsis reflects the American version of the musical play, which was revised after its premiere 2014 run in Paris.\nSetting:  Paris, 1945, at the end of the Second World War.\nAct I\nAdam Hochberg walks on stage and downs a cup of liquor. He sits at a piano and recounts the story of the day his friend, Jerry Mulligan, came to Paris. Just after the liberation of France, US Army Lieutenant Jerry Mulligan is struck by a mysterious girl after seeing her on the maze-like streets of Paris (\"Concerto in F\").  Ready to rebuild his life after the war, he deliberately misses his train home and decides to stay in Paris to nurture his passion for painting. He makes his way to a cafe/lodging house, where he meets Adam Hochberg, a fellow veteran and pianist, whose war injuries have left him with a permanent limp. Recognizing a kindred spirit, Adam helps Jerry find a place to live and helps him get started in Paris. Henri Baurel, the son of wealthy French industrialists, enters to rehearse the nightclub act he is putting together with Adam. Henri reveals his plans to run his family's American branch while becoming a nightclub star in secret, fearing his parents' disapproval of his dreams of being an entertainer. Both Henri and Jerry berate Adam for making his new song too dark when what Paris needs is light. Adam retorts that as artists, they have a duty to show the horrible things they've seen, and teases Henri about his fear of proposing to his girlfriend, whose name he will not tell Adam. The three bond in friendship as they imagine a brighter future (\"I Got Rhythm\").\nAdam takes Jerry to the Paris ballet, where he is accompanying auditions, to sketch the dancers. Jerry bumps into headstrong American philanthropist, Milo Davenport, who, struck by his talent and good looks, invites him to a party to introduce him to gallery owners. Henri's mother, Madame Baurel, arrives with Ballet Director Maestro Z, and introduces Milo to him as a potential donor. Dancers arrive for the audition, and the audition has begun when to Jerry's shock, the mysterious girl arrives, apologizing for being late. She is told to leave, but Adam convinces her to dance in the back. As the audition continues, the girl dances beautifully, impressing the Ballet Director, Milo and both Jerry and Adam (\"Second Prelude\"). The girl introduces herself as Lise Dassin, and Maestro Z recognizes her as the daughter of the famed ballerina Arielle Dassin. In gratitude for his help, she gives Adam a flower and a kiss on the cheek before hurriedly leaving for her job. Milo, charmed by Lise and her mysterious demeanor, tells the maestro she will fund his season only if he commissions a piece just for Lise with a score written by Adam. She then takes it a step further, demanding it be designed by the 'noted painter' Jerry Mulligan. Helpless at her charismatic hands, the maestro agrees, except for allowing Jerry to design the ballet—he has his own stable of designers. Immediately infatuated with Lise, Adam sits down, thrilled with the prospect of writing a ballet that joins French and American culture.\nJerry interrupts Lise at her job at a perfume counter to tell her that she got the job. Lise is reserved, and but Jerry will not be dissuaded as he tries to get her to agree to meet with him at the Seine that evening, causing a ruckus in the store until he is thrown out (\"I've Got Beginners' Luck\"). Madame Baurel enters and congratulates Lise she is to be the prima ballerina of the Théâtre du Châtelet Ballet. It is revealed Lise lives with the Baurel family, which they have not disclosed to the Ballet in order to avoid charges of nepotism.\nAt the Baurel home, Henri attempts to write a letter proposing to his girlfriend, who is revealed to be Lise. Meanwhile, Lise sits down at a cafe and writes a letter to her mother; although presumed dead, she still hopes they are alive and writes a letter every day. She begs for advice: whether to marry Henri as expected, or try for true love (\"The …"
   awards_text: "An American in Paris won four Tony Awards, three Outer Critics Circle Awards, a Drama League Award, two Theatre World Awards, four Drama Desk Awards, three Fred and Adele Astaire Awards, and an Actors Equity Association \"ACCA\" Award."
-awards: []
+awards:
+  - id: "tony-2015-actor-musical-01"
+    award: "tony"
+    year: 2015
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Robert Fairchild"
+    recipient_type: "person"
+    person_id: "94084"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Leanne Cope"
+    recipient_type: "person"
+    person_id: "65523"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: "12674"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Max von Essen"
+    recipient_type: "person"
+    person_id: "77447"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-book-musical-01"
+    award: "tony"
+    year: 2015
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Craig Lucas"
+    recipient_type: "person"
+    person_id: "19977"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-choreographer-00"
+    award: "tony"
+    year: 2015
+    category: "Choreographer"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-costume-design-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-musical-04"
+    award: "tony"
+    year: 2015
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-lighting-design-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-musical-01"
+    award: "tony"
+    year: 2015
+    category: "Musical"
+    result: "nominated"
+    recipient: "An American in Paris"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: "Producers: Stuart Oken, Van Kaplan, Roy Furman, Stephanie P. McClelland, Darren Bagert, Carole L. Haber, James Nederlander, Five Cent Productions, Michael Leavitt, Apples and Oranges Studios/Dominion Pictures, Roger Berlind/Arch Road, Simone Genatt Haft/Marc Routh, Triptyk Studios/Spencer Ross, Ed Walson/Peter May, Adam Zotovich/Celia Atkin, Eugene Beard/Julie Boardman/Kallish-Weinstein, Stuart D…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-orchestrations-00"
+    award: "tony"
+    year: 2015
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Christopher Austin, Don Sebesky, Bill Elliott"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-scenic-design-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Bob Crowley, 59 Productions"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -791,7 +971,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -808,6 +988,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # An American in Paris
@@ -961,7 +1144,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Musical) | Robert Fairchild | nominated |
+| 2015 | Actress (Musical) | Leanne Cope | nominated |
+| 2015 | Actor (Featured Role – Musical) | Brandon Uranowitz | nominated |
+| 2015 | Actor (Featured Role – Musical) | Max von Essen | nominated |
+| 2015 | Book (Musical) | Craig Lucas | nominated |
+| 2015 | Choreographer | Christopher Wheeldon | won |
+| 2015 | Costume Design (Musical) | Bob Crowley | nominated |
+| 2015 | Director (Musical) | Christopher Wheeldon | nominated |
+| 2015 | Lighting Design (Musical) | Natasha Katz | won |
+| 2015 | Musical | An American in Paris | nominated |
+| 2015 | Orchestrations | Christopher Austin, Don Sebesky, Bill Elliott | won |
+| 2015 | Scenic Design (Musical) | Bob Crowley, 59 Productions | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -982,7 +1182,7 @@ At the Baurel home, Henri attempts to write a letter proposing to his girlfriend
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -991,3 +1191,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An American in Paris (musical)](https://en.wikipedia.org/wiki/An_American_in_Paris_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

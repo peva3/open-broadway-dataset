@@ -701,7 +701,82 @@ wikipedia:
   summary: "The Boy from Oz is an Australian jukebox musical based on the life of singer and songwriter Peter Allen, featuring songs written by him. The book commissioned for the musical is by Nick Enright, based on Stephen MacLean's 1996 biography of Allen.\nPremiering in Australia in 1998 starring Todd McKenney, a revised version of the musical, written by Martin Sherman, opened on Broadway in 2003, with Hugh Jackman in the title role.\nAt the ARIA Music Awards of 1998 the cast recording won the ARIA Award for Best Original Soundtrack, Cast or Show Album."
   plot: "This synopsis applies to the North American production.\n\nAct I\nThe musical begins with Australian performer Peter Allen recalling his life story, coming to terms with who he was (\"The Lives of Me\"). Afterwards, we go back to Allen's childhood in Tenterfield, Australia, where a young boy named Peter Woolnough is performing in local bars for money (\"When I Get My Name in Lights\"). Peter grows up and joins with Chris Bell to become the Allen Brothers, and they perform in Australian Bandstand (\"Love Crazy\"). After great success in Australia, the Allen Brothers perform in a Hong Kong Hilton hotel to Chinese businessmen. One evening, another person is watching them from the bar: the legendary The Wizard of Oz star Judy Garland. Peter convinces Judy to perform with them (\"All I Wanted Was the Dream\"), and Judy takes Peter to be the opening act in her concert in New York (\"Only an Older Woman\").\nWhile in New York, Peter is introduced to Judy's daughter, Liza Minnelli, and they fall in love (\"Best That You Can Do\"). There are rumors of Peter's homosexuality, and Judy warns Liza (\"Don't Wish Too Hard\"). Liza gives no attention to her warning and marries Peter (\"Come Save Me\").\nPeter makes some mistakes, and at one of his all night parties, Liza walks in on him (\"Continental American\"), further fueling her suspicions that he is gay. Liza is working hard to get her career going (\"She Loves to Hear the Music\"), in contrast to Peter's excessive lifestyle. Judy dies, and Peter honors her (\"Quiet Please, There's a Lady on Stage\"). Liza's world comes crashing down as a result of her mother's death.\nLiza confronts Peter on his alleged homosexuality, and their marriage ends (\"I'd Rather Leave While I'm in Love\"). Peter returns to Australia but realizes that he is not who people thought he was (\"Not the Boy Next Door\").\n\nAct II\nBack in the US, Peter has gone solo and comes to terms with his bisexuality (\"Bi-Coastal\"). He meets the hardworking fashion model Gregory Connell. Greg does not want to be a part of Peter's life in show business, but he falls in love with Peter (\"If You Were Wondering\"). They soon get discovered by music producer Dee Anthony, and he gets them a gig at the Copacabana in New York (\"Sure Thing Baby\"). Peter's career takes off, and he wins an Oscar for \"Best That You Can Do\", in addition to writing songs that were covered by artists Olivia Newton-John and Frank Sinatra. Peter gives his best performance in the Radio City Music Hall with The Rockettes (\"Everything Old is New Again\"), and is surprised to know his mother is also in love.\nGreg becomes stricken with advanced HIV, (then known as AIDS defining illness), and even though Peter tries to help him carry on, he succumbs to his illness (\"Love Don't Need a Reason\"). Peter also becomes sick with advanced HIV, but Greg's spirit urges him to carry on (\"I Honestly Love You\"). Liza offers her support to Peter, and they both realize they had successful lives and careers without each other (\"You and Me\").\nPeter returns to Australia and tries to tell his mother about his illness, but ultimately can't find a way to tell her. He then performs one last magnificent concert for Australia (\"I Still Call Australia Home\"), and witnesses a last flashback of his mother's love for him (\"Don't Cry Out Loud\"). Peter reflects on his life, realizing he has no regrets, before he ultimately succumbs to his disease (\"Once Before I Go\"), but not before going out in style with a farewell performance (\"I Go to Rio\"), joined by the entire cast."
   awards_text: "The original Australian production was also received six Melbourne Green Room Awards for 1999, including Outstanding Contribution by a Music Theatre Management.  It was also nominated for the Green Room Award for Best New Australian Play."
-awards: []
+awards:
+  - id: "tony-2004-actor-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Hugh Jackman"
+    recipient_type: "person"
+    person_id: "47684"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2004
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Beth Fowler"
+    recipient_type: "person"
+    person_id: "10295"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2004
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Isabel Keating"
+    recipient_type: "person"
+    person_id: "48910"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-book-musical-02"
+    award: "tony"
+    year: 2004
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Martin Sherman/Nick Enright"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-musical-02"
+    award: "tony"
+    year: 2004
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Boy from Oz"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: "Producers: Ben Gannon, Robert Fox"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -713,7 +788,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -730,6 +805,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Boy From Oz
@@ -915,7 +993,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Musical) | Hugh Jackman | won |
+| 2004 | Actress (Featured Role – Musical) | Beth Fowler | nominated |
+| 2004 | Actress (Featured Role – Musical) | Isabel Keating | nominated |
+| 2004 | Book (Musical) | Martin Sherman/Nick Enright | nominated |
+| 2004 | Musical | The Boy from Oz | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -941,7 +1029,7 @@ Peter returns to Australia and tries to tell his mother about his illness, but u
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -950,3 +1038,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boy from Oz](https://en.wikipedia.org/wiki/The_Boy_from_Oz) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

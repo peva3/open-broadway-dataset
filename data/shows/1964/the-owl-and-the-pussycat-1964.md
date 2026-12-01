@@ -118,7 +118,22 @@ wikipedia:
   summary: "The Owl and the Pussycat is a 1970 American romantic comedy film directed by Herbert Ross from a screenplay by Buck Henry, based on the 1964 play of the same name by Bill Manhoff. The film follows Doris (Barbra Streisand), a somewhat uneducated actress, model, and part-time sex worker who moves in temporarily with her neighbor Felix (George Segal), an intellectual aspiring writer. Despite their many obvious differences, the two begin to admire each other over time. Comedian and actor Robert Klein appears in a supporting role."
   plot: "Felix Sherman, a meek book clerk and aspiring novelist, struggles to maintain peace and quiet in his walkup New York City apartment. When he reports to his landlord that his brash, uneducated neighbor Doris is working as a prostitute, she is suddenly evicted. Doris immediately confronts Felix in the middle of the night. Felix, who had not intended for Doris to be evicted, reluctantly allows her to stay at his apartment temporarily.\nLater that same night, Doris dares Felix to disrobe, to which she reacts with a laughing fit that gives her a furious case of the hiccups. She asks Felix to scare her so that she stop hiccuping. He obliges, dressing up in a skeleton Halloween costume and jumping at her suddenly. She instinctively acts in self-defense, and the noise of their scuffle causes the landlord (and several neighbors) to barge in and evict both.\nIn the middle of the night, Felix and Doris relocate to the apartment of Felix's friend and co-worker, Barney. The two very different personalities continue to clash throughout the night as Felix tries in vain to maintain his routine and to try to get some sleep. The TV-loving Doris becomes upset after Felix reads her an excerpt from his novel, which she vehemently dislikes, and the noise from their argument causes Barney and his girlfriend to leave. Nevertheless, as Felix and Doris get to know each other better, discussing topics such as Doris' various stage names, they grow to like each other and they have sex. However, in the morning, their fighting resumes and Doris leaves in anger.\nFelix and Doris return to their separate lives and both struggle in their careers. Felix passes a theater showing an adult film starring Doris and decides to watch it out of curiosity. He becomes uncomfortable and leaves midway through the film. Now a week after Doris had left, one of Doris' friends, Eleanor, goes to the bookstore where Felix works and mistakenly confronts Barney instead of him. Eleanor then tells Felix that Doris is at a cafe, where Felix goes to meet her. They two walk around the city near Lincoln Center, now clearly drawn to each other and Felix is impressed by how Doris has been working on expanding her vocabulary. However, their night is interrupted when they have to run away from a group of violent youths.\nThey then go to an upscale townhouse where Felix is staying, and discovers more details about Doris' past that make him uncomfortable, while Doris discovers that Felix is actually engaged to be married. When Felix is feverish, Doris puts him in bed and tells him that she is planning to move to Los Angeles and that she has thought about the excerpt from his novel that he had read to her before and now really likes it. He kisses her and they have sex again. They then get stoned and continue to bond. Suddenly, Felix's fiancée and her parents return and discover Felix and Doris both stoned in the bathtub.\nKicked out of the townhouse and no longer high, Doris and a frustrated Felix, carrying his typewriter, walk together in Central Park that morning. They start to argue and Felix cruelly ridicules Doris on top of Cedar Hill. She starts to cry and a regretful Felix kisses her hand before she smacks him. Felix admits to her that his actual name is Fred and he tosses his typewriter down the hill. Doris reveals that her full name is Doris Wilgus. Without any pretensions between each other, they walk away together as a happy couple."
   awards_text: "Barbra Streisand received a nomination for the Golden Globe Award for Best Actress – Motion Picture Musical or Comedy, her 3rd in this category. She also ranked 2nd place in Laurel Award for Best Comedy Performance, Female. George Segal also ranked 2nd place in National Society of Film Critics Award for Best Actor. Buck Henry was also nominated for Writers Guild of America Award for Best Comedy Adapted from Another Medium."
-awards: []
+awards:
+  - id: "tony-1965-actress-play-03"
+    award: "tony"
+    year: 1965
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Diana Sands"
+    recipient_type: "person"
+    person_id: "23316"
+    productions:
+      - "The Owl and the Pussycat"
+    production_ids:
+      - "bway-323119"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -132,7 +147,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -146,6 +161,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Owl and the Pussycat
@@ -241,7 +259,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actress (Play) | Diana Sands | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -262,7 +286,7 @@ Kicked out of the townhouse and no longer high, Doris and a frustrated Felix, ca
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -270,3 +294,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Owl and the Pussycat (film)](https://en.wikipedia.org/wiki/The_Owl_and_the_Pussycat_%28film%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

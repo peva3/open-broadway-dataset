@@ -749,7 +749,52 @@ wikipedia:
   summary: "Young Frankenstein (promoted as The New Mel Brooks Musical: Young Frankenstein) is a musical with a book by Mel Brooks and Thomas Meehan, and music and lyrics by Brooks. It is based on the 1974 comedy film of the same name written by Gene Wilder and Brooks who also directed and has described it as his best film. It is a parody of the horror film genre, especially the 1931 Universal Pictures adaptation of Mary Shelley's Frankenstein and its 1935 and 1939 sequels, Bride of Frankenstein and Son of Frankenstein.\nAfter tryouts in Seattle and four weeks of previews, the musical opened on Broadway on November 8, 2007 to mixed reviews. The Broadway production closed on January 4, 2009, after 29 previews and 485 performances. A U.S. tour started on September 29, 2009, in Providence, Rhode Island.\nA revised version of the show opened in London's West End at the Garrick Theatre on October 10, 2017 (after a tryout at the Theatre Royal, Newcastle) to positive reviews."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2008
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "The New Mel Brooks Musical Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2008
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "The New Mel Brooks Musical Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-scenic-design-musical-03"
+    award: "tony"
+    year: 2008
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "The New Mel Brooks Musical Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -764,7 +809,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -782,6 +827,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Young Frankenstein
@@ -971,7 +1019,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
+| 2008 | Actress (Featured Role – Musical) | Andrea Martin | nominated |
+| 2008 | Scenic Design (Musical) | Robin Wagner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -988,7 +1044,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -998,3 +1054,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Young Frankenstein (musical)](https://en.wikipedia.org/wiki/Young_Frankenstein_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

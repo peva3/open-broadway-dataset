@@ -365,7 +365,82 @@ wikipedia:
   summary: "Hand to God is a play written by Robert Askins. The play was produced Off-Broadway in 2011 and 2014 and on Broadway in 2015. The Broadway production received five Tony Award nominations, including for Best New Play."
   plot: "In the empty basement of a church \"Somewhere in Texas where the country meets the city\", a sock puppet emerges from an empty puppet stage and proceeds to tell the story of mankind and the origins of the devil. The puppet describes the devil as a creation made up by someone as a way to explain away all of the bad things people do. It leaves with a remark that all it takes for a person who has committed bad to be accepted by others is the excuse: \"the devil made me do it.\"\n\nThe same church basement is the setting of a puppet class, taught by the recently widowed Margery and attended by three disinterested teenagers: the nerdy and deadbeat Jessica, the hormonal and expletive-spouting Timothy, and Margery's introverted son Jason. Of the three, only Jason and Jessica have brought their puppets, and Jason is the only one who has finished his––a sock puppet named Tyrone, the same one from the opening monologue. Despite his repeated rude interruptions of the class, Timothy is romantically infatuated with Margery, which she gently tries to reject. The church's leader Pastor Greg ropes Margery into directing a performance of the puppet class in front of the congregation. While hanging out after class, Jason impresses Jessica by performing an  excerpt from \"Who's on First?\" with Tyrone. When Jason tries to lie he came up with the skit, Tyrone interrupts to call him out and crassly tells Jessica about Jason's crush on her. Although Jessica at first appears to reciprocate, they are interrupted by Tyrone further claiming that Jason \"touches himself\" thinking about her, scaring her off. In the car on the way home, Jason tells his mother he no longer wants to do the puppet class as he is scared of Tyrone, but Margery refuses to listen, insisting that she needs the performance to go well as they need a win since the death of Jason's father early in the year from a heart attack. Jason tries to get her attention by ripping his puppet's head in half, prompting Margery to hysterically kick him out of the car.\nWhen none of the students show up for puppet class the next day, Pastor Greg tries to comfort Margery and reveals his feelings for her. Margery gently turns him down, claiming it is too soon since her husband's death. As the rejected Pastor Greg leaves, he insists that they perform in front of the next Sunday's service. Frustrated, Margery starts destroying parts of the classroom just as Timothy enters with his puppet. Seeing her rampage, he joins in on her command, their actions becoming increasingly sexual before they give in to their urges and engage in violent intercourse. At home, Jason is woken up in the morning by Tyrone, who has been sewn back together and had teeth added to his mouth. Tyrone, angered by Jason tearing him in half, harasses Jason for his naïveté, claiming his father was miserable and ate himself to death because he resented his child. He convinces Jason to return to the church and tell everyone exactly what he thinks of them, and to act rude to Jessica so she will like him.\nThe next day, Pastor Greg finds the classroom in shambles. As Margery and the students enter, she denies any knowledge, though Timothy is insistent on reminding Margery of their dalliance. While waiting for Margery to find her scripts, Tyrone starts harassing Timothy and bluntly flirts with Jessica when she arrives. When Timothy starts bullying Jessica again, Tyrone comes to her defense and calls out Timothy for his behavior, accusing him of being pathetic. Timothy retorts by revealing he had sex with Margery, to Jason and Jessica's disbelief. An enraged Tyrone attacks Timothy, biting off his ear seemingly against Jason's will. Margery and Pastor Greg run in to see the commotion: when Tyrone calls out Margery with what he knows, Margery insists “the devil’s got him.” Tyrone responds by causing an overhead lamp to abruptly burn out, and the congregation flees from the classroom, leaving Jason alone with Tyrone.\n\nThe rest of the group gathers in …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-actor-play-01"
+    award: "tony"
+    year: 2015
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Steven Boyer"
+    recipient_type: "person"
+    person_id: "101630"
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-play-01"
+    award: "tony"
+    year: 2015
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Geneva Carr"
+    recipient_type: "person"
+    person_id: "38068"
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-featured-role-play-03"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sarah Stiles"
+    recipient_type: "person"
+    person_id: "98812"
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-play-04"
+    award: "tony"
+    year: 2015
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Moritz von Stuelpnagel"
+    recipient_type: "person"
+    person_id: "81827"
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-play-02"
+    award: "tony"
+    year: 2015
+    category: "Play"
+    result: "nominated"
+    recipient: "Hand to God"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: "Author: Robert Askins Producers: Kevin McCollum, Broadway Global Ventures, CMC, Morris Berchard, Mariano V. Tolentino Jr., Stephanie Kramer, LAMS Productions, DeSimone/Winkler, Joan Raffe & Jhett Tolentino, Timothy Laczynski, Lily Fan, Ayal Miodovnik, Jam Theatricals, Ensemble Studio Theatre, MCC Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -378,7 +453,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -395,6 +470,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hand to God
@@ -505,7 +583,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Play) | Steven Boyer | nominated |
+| 2015 | Actress (Play) | Geneva Carr | nominated |
+| 2015 | Actress (Featured Role – Play) | Sarah Stiles | nominated |
+| 2015 | Director (Play) | Moritz von Stuelpnagel | nominated |
+| 2015 | Play | Hand to God | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -527,7 +615,7 @@ The rest of the group gathers in …
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -536,3 +624,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hand to God (play)](https://en.wikipedia.org/wiki/Hand_to_God_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

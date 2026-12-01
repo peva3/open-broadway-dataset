@@ -169,7 +169,37 @@ wikipedia:
   summary: "Mrs Warren's Profession is a 1893 play by George Bernard Shaw, first performed in London in 1902. It was included in Shaw's 1898 collection Plays Unpleasant, alongside The Philanderer and Widowers' Houses. The story concerns a former prostitute, now a madam (brothel proprietor), who attempts to come to terms with her disapproving daughter. It is a problem play, offering social commentary to argue that prostitution was not caused by moral failure but by economic necessity. Shaw borrowed several elements from his own 1882 novel Cashel Byron's Profession, about a man who becomes a boxer due to limited employment opportunities."
   plot: "Vivie Warren, a thoroughly modern young woman, has just graduated from the University of Cambridge with high honours in Mathematics (equal Third Wrangler). Her mother, Mrs Warren, who has been a distant figure during Vivie's childhood in boarding schools and college, arranges for her to meet her friend Mr Praed, a middle-aged, handsome architect, at the house where Vivie is staying. Mrs Warren arrives with her business partner, Sir George Crofts, who is attracted to Vivie despite their 25-year age difference. Vivie flirts with the youthful waster Frank Gardner. Frank's father, the Reverend Samuel Gardner, has a past history with Vivie's mother; indeed, he may be Vivie's out-of-wedlock father, making Vivie and Frank half-siblings. \nMrs Warren tells her daughter that following a destitute childhood she had gone into her profession due to absolute economic necessity. Having eventually saved enough money to buy into a business, she helped develop and run a chain of brothels across Europe. By her self-respect and self-control, she says, she pulled herself out of the gutter and lived a life of independence, able to provide her daughter with a first-rate education. Vivie is at first repulsed by the revelation of her mother's past, but then lauds her as a wonderful woman, \"stronger than all England\".\nHowever, her opinion changes when Vivie discovers that her mother continues to own and operate the business with Sir George Crofts, despite now being wealthy and no longer in financial need. She is appalled to learn that her mother takes pleasure in her work and has no intention of giving it up. Vivie takes an office job in the city and breaks off her relationship with Frank, vowing she will never marry. She disowns her mother, leaving Mrs Warren heartbroken."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-actress-play-03"
+    award: "tony"
+    year: 1976
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Lynn Redgrave"
+    recipient_type: "person"
+    person_id: "70465"
+    productions:
+      - "Mrs. Warren's Profession"
+    production_ids:
+      - "bway-323566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-actor-featured-role-play-00"
+    award: "tony"
+    year: 1976
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Edward Herrmann"
+    recipient_type: "person"
+    person_id: "27968"
+    productions:
+      - "Mrs. Warren's Profession"
+    production_ids:
+      - "bway-323566"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -184,7 +214,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -198,6 +228,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mrs. Warren's Profession
@@ -300,7 +333,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actress (Play) | Lynn Redgrave | nominated |
+| 1976 | Actor (Featured Role – Play) | Edward Herrmann | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -319,7 +359,7 @@ However, her opinion changes when Vivie discovers that her mother continues to o
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -327,3 +367,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mrs. Warren's Profession](https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

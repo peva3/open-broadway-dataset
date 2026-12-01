@@ -276,7 +276,112 @@ wikipedia:
   summary: "Dancin' is a musical revue created, directed, and choreographed by Bob Fosse and originally produced on Broadway in 1978. The plotless, dance-driven revue is a tribute to the art of dance, matched with a wide variety of music styles, from classical to jazz to American pop songs. The original production received seven 1978 Tony Award nominations, with Fosse winning for best choreography.\nOriginal cast member Wayne Cilento helmed the first Broadway revival in 2023."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1978
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Wayne Cilento"
+    recipient_type: "person"
+    person_id: "109592"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1978
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-choreographer-00"
+    award: "tony"
+    year: 1978
+    category: "Choreographer"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-costume-designer-03"
+    award: "tony"
+    year: 1978
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-director-musical-01"
+    award: "tony"
+    year: 1978
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-lighting-designer-00"
+    award: "tony"
+    year: 1978
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-musical-01"
+    award: "tony"
+    year: 1978
+    category: "Musical"
+    result: "nominated"
+    recipient: "Dancin'"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: "Produced by Jules Fisher, The Shubert Organization, and Columbia Pictures"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -291,7 +396,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -305,6 +410,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dancin'
@@ -440,7 +548,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actor (Featured Role – Musical) | Wayne Cilento | nominated |
+| 1978 | Actress (Featured Role – Musical) | Ann Reinking | nominated |
+| 1978 | Choreographer | Bob Fosse | won |
+| 1978 | Costume Designer | Willa Kim | nominated |
+| 1978 | Director (Musical) | Bob Fosse | nominated |
+| 1978 | Lighting Designer | Jules Fisher | won |
+| 1978 | Musical | Dancin' | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -457,7 +577,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -465,3 +585,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancin'](https://en.wikipedia.org/wiki/Dancin%27) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

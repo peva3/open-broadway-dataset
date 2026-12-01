@@ -484,7 +484,67 @@ wikipedia:
   summary: "Take Me Out is a play by American playwright Richard Greenberg. After a staging at the Donmar Warehouse in London, it premiered Off-Broadway on September 5, 2002, at the Joseph Papp Public Theater. It made its Broadway debut on February 27, 2003, at the Walter Kerr Theatre, where it ran for 355 performances and won the 2003 Tony Award for Best Play. A Broadway revival opened at the Hayes Theater on April 4, 2022."
   plot: "Much of the play is set in the locker room of a professional baseball team, and as such has an all-male cast that explores themes of homophobia, racism, class, and masculinity in sports."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-actor-featured-role-play-00"
+    award: "tony"
+    year: 2003
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Denis O'Hare"
+    recipient_type: "person"
+    person_id: "22947"
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "bway-11503"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actor-featured-role-play-04"
+    award: "tony"
+    year: 2003
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Daniel Sunjata"
+    recipient_type: "person"
+    person_id: "21073"
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "bway-11503"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-director-play-00"
+    award: "tony"
+    year: 2003
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "bway-11503"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-play-00"
+    award: "tony"
+    year: 2003
+    category: "Play"
+    result: "won"
+    recipient: "Take Me Out"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Take Me Out"
+    production_ids:
+      - "bway-11503"
+    note: "by Richard Greenberg. Producers: Carole Shorenstein Hays, Frederick DeMann, The Donmar Warehouse and The Public Theater"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -497,7 +557,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -514,6 +574,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Take Me Out
@@ -649,7 +712,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actor (Featured Role – Play) | Denis O'Hare | won |
+| 2003 | Actor (Featured Role – Play) | Daniel Sunjata | nominated |
+| 2003 | Director (Play) | Joe Mantello | won |
+| 2003 | Play | Take Me Out | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -665,7 +737,7 @@ Much of the play is set in the locker room of a professional baseball team, and 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -674,3 +746,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Out (play)](https://en.wikipedia.org/wiki/Take_Me_Out_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

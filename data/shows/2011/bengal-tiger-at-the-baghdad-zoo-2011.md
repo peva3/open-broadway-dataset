@@ -279,7 +279,52 @@ wikipedia:
   summary: "Bengal Tiger at the Baghdad Zoo is a play by Rajiv Joseph. The show is about \"a tiger that haunts the streets of present-day Baghdad seeking the meaning of life. As he witnesses the puzzling absurdities of war, the tiger encounters Americans and Iraqis who are searching for friendship, redemption, and a toilet seat made of gold.\"\nThe back of the book gives a synopsis: \"The lives of two American Marines and an Iraqi translator are forever changed by an encounter with a quick-witted tiger who haunts the streets of war-torn Baghdad attempting to find meaning, forgiveness and redemption amidst the city's ruins. Rajiv Joseph's groundbreaking play exposes both the power and peril of human nature.\""
   plot: "A Bengal tiger lives in Baghdad Zoo. He tells the audience that most of the animals have fled to \"freedom\" because of the Iraq invasion, only to be shot dead by soldiers. That night, United States soldiers come to guard the zoo. Two soldiers are stationed in front of the tiger's den. One soldier, Tom, teases the tiger with food. The tiger, driven by fear and hunger, bites off Tom's hand. Kev, another soldier, shoots the tiger, mortally wounding him. The tiger slowly dies.\nKev finds himself haunted by the ghost of the tiger, who wanders about Baghdad. Due to an outburst while searching an Iraqi's home, Kev is sent to the hospital. Kev has seen the tiger's ghost and in turn people think he is going crazy. Back in Baghdad with a prosthetic hand, Tom pays a visit to Kev, less out of compassion for a broken-minded buddy than for a more practical purpose.\nIt is revealed that the gold-plated gun Tom was showing Kev when the tiger bit Tom's hand off was taken from the palace of the late Uday Hussein, the son of overthrown Iraqi dictator Saddam Hussein. Tom contacted Kev after he got his hand fixed because he wants the gold gun back. He can start a new life in the United States by selling not only the gold-plated gun, but also a solid gold toilet seat that was also Uday Hussein's. However, during Kev's episode in the home in Iraq when he saw the tiger's ghost, Kev dropped the gun and it fell into the hands of Uday's former gardener, Musa. Musa is also working as a translator for the United States soldiers. Musa is visited repeatedly by Uday's ghost. This is why Kev can't give Tom the gold gun back even if he wanted to.\nKev continues to see the tiger's ghost and he believes that the tiger is haunting him because of his previous actions. Kev tries to cut off his own hand to give to the tiger, believing this action will make the tiger's ghost go away. Instead, Kev ends up killing himself while trying to cut his hand off. He then ends up haunting Tom throughout the rest of the story.\nThe rest of the play goes on with the ghosts of the dead characters haunting and talking to the characters who are still alive."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-featured-role-play-03"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Arian Moayed"
+    recipient_type: "person"
+    person_id: "6520"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-lighting-design-play-01"
+    award: "tony"
+    year: 2011
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "David Lander"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-play-01"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Acme Sound Partners and Cricket S. Myers"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -291,7 +336,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -308,6 +353,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bengal Tiger at the Baghdad Zoo
@@ -435,7 +483,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Featured Role – Play) | Arian Moayed | nominated |
+| 2011 | Lighting Design (Play) | David Lander | nominated |
+| 2011 | Sound Design (Play) | Acme Sound Partners and Cricket S. Myers | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -454,7 +510,7 @@ The rest of the play goes on with the ghosts of the dead characters haunting and
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -463,3 +519,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bengal Tiger at the Baghdad Zoo](https://en.wikipedia.org/wiki/Bengal_Tiger_at_the_Baghdad_Zoo) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

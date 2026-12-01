@@ -580,7 +580,142 @@ wikipedia:
   summary: "She Loves Me is a musical with a book by Joe Masteroff, music by Jerry Bock, and lyrics by Sheldon Harnick. The plot revolves around Budapest shop employees Georg and Amalia, who, despite being consistently at odds with each other at work, are unaware that each is the other's secret pen pal met through lonely-hearts ads. It was the third adaptation of the 1937 play Parfumerie by Hungarian playwright Miklós László, following the 1940 film The Shop Around the Corner and the 1949 musical version In the Good Old Summertime. It was followed by the 1998 movie You've Got Mail. \nThe musical premiered on Broadway in 1963 and ran for 301 performances, was produced in the West End in 1964, and received award-winning revivals on each side of the Atlantic in the 1990s as well as numerous regional productions. Although the original Broadway run was not a financial success, She Loves Me slowly became a cult classic, and the very successful 2016 Broadway revival became the first Broadway show ever to be live-streamed."
   plot: "On a beautiful summer day in Budapest in 1934, the employees of Maraczek's Parfumerie arrive at work (\"Good Morning, Good Day\"). Working at the shop are Ladislav Sipos, a fretful middle-aged salesman with a family; teenage delivery boy Arpad Laszlo; thirty-something Ilona Ritter, who is having an affair with suave Steven Kodaly; and Georg Nowack, the shy assistant manager. Mr. Maraczek arrives to open the store, and soon business is under way (\"Sounds While Selling\"/\"Thank You, Madam\"). Georg has been exchanging letters with an anonymous woman he knows only as \"Dear Friend\", and he shares today's romantic letter with Sipos. Maraczek advises Georg to get married and recalls being a bachelor (\"Days Gone By\").\nArpad begins stocking the shelves with a new musical cigarette case. Mr. Maraczek bets Georg that they will manage to sell one within an hour. A nervous young woman, Amalia Balash, enters, hoping to obtain a job at the Parfumerie. When Georg tells her they are not hiring, she demands to speak with Maraczek. Amalia takes one of the cigarette cases and convinces a customer that it is really a musical candy box that plays each time it is opened to gently tell the owner \"no more candy\" (\"No More Candy\"). Maraczek is impressed and immediately hires Amalia.\nAs summer turns into autumn and then into the early days of winter, tension grows in the shop. Ilona and Kodaly are at odds, Mr. Maraczek is increasingly short-tempered with Georg, and Georg and Amalia bicker constantly. Georg finds solace in his anonymous romantic pen pal, not suspecting that his correspondent is none other than Amalia (\"Three Letters\"). Their fellow employees observe their bickering, and Sipos explains to Arpad that they argue because they unknowingly like each other very much. Arpad naively suggests they tell Georg and Amalia this, and Sipos retorts that they'd never believe it. Finally, in early December, the two \"Dear Friends\" arrange to meet in person.\nMaraczek humiliatingly dresses down Georg for a minor problem. Georg tells Sipos that tonight he will finally meet his \"dear friend\" (\"Tonight At Eight\"). Meanwhile, Amalia explains to Ilona that even though she has not met her \"dear friend\" yet, she knows him very well from his letters (\"I Don't Know His Name\").\nMr. Maraczek and Georg argue, and when it becomes obvious that Maraczek is about to fire Georg, Sipos knocks over the stack of musical cigarette boxes to distract him. Maraczek reprimands Sipos and leaves. Sipos tells Georg that no replacement would treat him as well as Georg does (\"Perspective\"). Maraczek insists that everyone stay late to decorate for Christmas, but Amalia says she must leave early for her date. Georg asks to leave too, but Mr. Maraczek refuses to let him go. Georg angrily quits, and the other employees sadly say goodbye to Georg (\"Goodbye Georg\").  Amalia leaves clutching a copy of Anna Karenina with a rose in it so that her \"dear friend\" will be able to identify her. She wonders if \"dear friend\" will like her (\"Will He Like Me?\") Meanwhile, inside the shop, Kodaly begins seducing Ilona (\"Ilona\"). They make a date, but when Mr. Maraczek insists they must close the store early, Kodaly realizes that he has time for a 9:30 date that he previously scheduled. He postpones his date with Ilona, and she angrily declares that she will never fall for a man like him again (\"I Resolve\"). Georg is nervous and asks Sipos to give \"dear friend\" a note explaining that Georg could not come.\nMr. Maraczek's private investigator enters the shop and tells him that Kodaly is having an affair with his wife. Maraczek had assumed it was Georg. The investigator leaves, and Maraczek's wife calls to say she'll be out late. Maraczek points a gun at his own head and pulls the trigger as Arpad enters the shop. Meanwhile, in the Cafe Imperiale, the head waiter is trying to maintain a romantic atmosphere as Amalia waits with her book and rose (\"Romantic Atmosphere\"). Georg and Sipos enter and are shocked to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-actor-musical-00"
+    award: "tony"
+    year: 1994
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actress-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jonathan Freeman"
+    recipient_type: "person"
+    person_id: "59132"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Sally Mayes"
+    recipient_type: "person"
+    person_id: "97957"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-choreographer-03"
+    award: "tony"
+    year: 1994
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-costume-designer-01"
+    award: "tony"
+    year: 1994
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "David Charles and Jane Greenwood"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-director-musical-01"
+    award: "tony"
+    year: 1994
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-revival-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "She Loves Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: "Produced by Roundabout Theater Co., Todd Haimes, James M. Nederlander, Elliott Martin, Herbert Wasserman, Freddy Beinstock, and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-scenic-designer-03"
+    award: "tony"
+    year: 1994
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -592,7 +727,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -609,6 +744,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # She Loves Me
@@ -771,7 +909,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actor (Musical) | Boyd Gaines | won |
+| 1994 | Actress (Musical) | Judy Kuhn | nominated |
+| 1994 | Actor (Featured Role – Musical) | Jonathan Freeman | nominated |
+| 1994 | Actress (Featured Role – Musical) | Sally Mayes | nominated |
+| 1994 | Choreographer | Rob Marshall | nominated |
+| 1994 | Costume Designer | David Charles and Jane Greenwood | nominated |
+| 1994 | Director (Musical) | Scott Ellis | nominated |
+| 1994 | Revival (Musical) | She Loves Me | nominated |
+| 1994 | Scenic Designer | Tony Walton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -791,7 +943,7 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -800,3 +952,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

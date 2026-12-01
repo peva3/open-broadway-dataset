@@ -332,7 +332,52 @@ wikipedia:
   summary: "Lend Me a Tenor is a comedy by Ken Ludwig.  The play was produced on both the West End (1986) and Broadway (1989).  It received nine Tony Award nominations and won for Best Actor (Philip Bosco) and Best Director (Jerry Zaks).  A Broadway revival opened in 2010.  Lend Me a Tenor has been translated into sixteen languages and produced in twenty-five countries. The title is a pun on \"Lend me a tenner\" (i.e., a ten-dollar bill)."
   plot: "The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room set has a sitting room with a sofa and chairs at right and a bedroom at left. A center \"stage wall\" divides the two rooms, with a door leading from one room to the other. (Throughout the play, the audience can see what's happening in both rooms at the same time.)"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-featured-role-play-04"
+    award: "tony"
+    year: 2010
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-costume-design-play-01"
+    award: "tony"
+    year: 2010
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-revival-play-01"
+    award: "tony"
+    year: 2010
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: "Producers: The Araca Group, Stuart Thompson, Carl Moellenberg, Rodney Rigby, Olympus Theatricals, Broadway Across America, The Shubert Organization, Wendy Federman/Jamie deRoy/Richard Winkler, Lisa Cartwright, Spring Sirkin, Scott and Brian Zeilinger"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -345,7 +390,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -362,6 +407,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lend Me a Tenor
@@ -496,7 +544,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Featured Role – Play) | Jan Maxwell | nominated |
+| 2010 | Costume Design (Play) | Martin Pakledinaz | nominated |
+| 2010 | Revival (Play) | Lend Me a Tenor | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -512,7 +568,7 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -521,3 +577,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lend Me a Tenor](https://en.wikipedia.org/wiki/Lend_Me_a_Tenor) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

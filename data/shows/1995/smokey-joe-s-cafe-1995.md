@@ -1565,7 +1565,112 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1995-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1995
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Victor Trent Cook"
+    recipient_type: "person"
+    person_id: "107254"
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1995
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brenda Braxton"
+    recipient_type: "person"
+    person_id: "12704"
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1995
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "B.J. Crosby"
+    recipient_type: "person"
+    person_id: "7998"
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1995
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "DeLee Lively"
+    recipient_type: "person"
+    person_id: "22530"
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-choreographer-03"
+    award: "tony"
+    year: 1995
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Joey McKneely"
+    recipient_type: "person"
+    person_id: "56662"
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-director-musical-03"
+    award: "tony"
+    year: 1995
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "tony-1995-musical-01"
+    award: "tony"
+    year: 1995
+    category: "Musical"
+    result: "nominated"
+    recipient: "Smokey Joe's Cafe"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Smokey Joe's Cafe"
+    production_ids:
+      - "bway-7216"
+    note: "Produced by Richard Frankel, Thomas Viertel, Steven Baruch, Jujamcyn Theaters/Jack Viertel, Rick Steiner, Frederic H. Mayerson, Center Theatre Group/Ahmanson Theatre/Gordon Davidson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1579,7 +1684,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1591,6 +1696,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Smokey Joe's Cafe
@@ -1737,7 +1845,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Actor (Featured Role – Musical) | Victor Trent Cook | nominated |
+| 1995 | Actress (Featured Role – Musical) | Brenda Braxton | nominated |
+| 1995 | Actress (Featured Role – Musical) | B.J. Crosby | nominated |
+| 1995 | Actress (Featured Role – Musical) | DeLee Lively | nominated |
+| 1995 | Choreographer | Joey McKneely | nominated |
+| 1995 | Director (Musical) | Jerry Zaks | nominated |
+| 1995 | Musical | Smokey Joe's Cafe | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1753,7 +1873,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -1761,3 +1881,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -366,7 +366,22 @@ wikipedia:
   summary: "John Murray Anderson's Almanac is a musical revue, featuring the music of the songwriting team of Richard Adler and Jerry Ross, as well as other composers. It was conceived by John Murray Anderson.  An earlier version of the show had been produced in 1929 with the title Murray Anderson's Almanac. The earlier production included Henry Sullivan for composing the music and Noël Coward as part of the script writing team. Sullivan would go on to write music for the 1953 production mentioned here. The full title for the show was John Murray Anderson's Almanac: A Musical Harlequinade."
   plot: null
   awards_text: "Note: Hermione Gingold would go on to make a cameo in the film Around the World in 80 Days (1956)."
-awards: []
+awards:
+  - id: "tony-1954-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1954
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Harry Belafonte"
+    recipient_type: "person"
+    person_id: "43752"
+    productions:
+      - "John Murray Anderson's Almanac"
+    production_ids:
+      - "bway-5338"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -382,7 +397,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -396,6 +411,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # John Murray Anderson's Almanac
@@ -534,7 +552,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Actor (Featured Role – Musical) | Harry Belafonte | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -552,7 +576,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -560,3 +584,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Murray Anderson's Almanac](https://en.wikipedia.org/wiki/John_Murray_Anderson%27s_Almanac) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

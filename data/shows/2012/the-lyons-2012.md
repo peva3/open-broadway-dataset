@@ -200,7 +200,22 @@ wikipedia:
   summary: "The Lyons is a play by Nicky Silver. The play first ran Off-Broadway in 2011 and then premiered on Broadway in 2012. This marks the Broadway debut of a Nicky Silver play. The setting is mainly in a hospital where Ben, the husband and father, is dying from cancer."
   plot: "Ben Lyons is in a hospital where he is dying from cancer. His family gathers around him. They are his wife, Rita, and grown children, Curtis Lyons and Lisa Lyons. Also present is his nurse. Ben is no longer constrained by manners and says whatever he wishes, including expletives. Rita, trapped in a 40-year loveless marriage, now thinks of the future without Ben and plans to re-decorate. Lisa is an alcoholic, who has left an abusive marriage; Curtis, homosexual, has had little to do with his father, who is homophobic. In a getaway from the hospital, Curtis looks at an apartment with the help of an actor moonlighting as a real estate agent."
   awards_text: "The play received nominations for the Drama League Award for Distinguished Production Of A Play and Distinguished Performance Award, Linda Lavin.\nThe play received nominations for the Outer Critics Circle Award for Outstanding New Broadway Play; Mark Brokaw (Outstanding Director of a Play); and Linda Lavin (Outstanding Actress in a Play).\nNominations for the Drama Desk Award include: Outstanding Play and Outstanding Actress in a Play, Linda Lavin.\nLinda Lavin received a nomination for the 2012 Tony Award, Best Performance by an Actress in a Leading Role in a Play."
-awards: []
+awards:
+  - id: "tony-2012-actress-play-03"
+    award: "tony"
+    year: 2012
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -213,7 +228,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -230,6 +245,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Lyons
@@ -335,7 +353,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Play) | Linda Lavin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -351,7 +375,7 @@ Ben Lyons is in a hospital where he is dying from cancer. His family gathers aro
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -360,3 +384,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lyons](https://en.wikipedia.org/wiki/The_Lyons) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

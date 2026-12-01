@@ -666,7 +666,67 @@ wikipedia:
   summary: "Meet Me in St. Louis is a 1989 musical based on the 1944 film of the same name, which in turn is based on the 1942 novel of the same name by Sally Benson. The musical is about a wealthy lawyer's large family and household living in St. Louis, Missouri in a Victorian era style mansion and their excitement and anticipation of the family and the city on the eve of the 1904 World's Fair. (a.k.a. the Louisiana Purchase Exposition) celebrating the centennial of the Louisiana Purchase from France and Spain. As the year progresses leading up to the fair's opening, the family is distraught and upset over father's proposed promotion and move east to bigger New York City leaving behind all their friends and familiar surroundings.\nThe later musical varied from the earlier film with additional songs and some additional character development; the focus is not primarily on the character of Esther, as in the film. The musical play ran on Broadway in New York City in 1989, 45 years after the famous 1944 musical feature film starring Judy Garland. It was revived to be performed again Off-Broadway in 2004, / 2006 another 15 years later. Interest and audience continued in its hometown of St. Louis in …"
   plot: "The musical opens in the summer of 1903. The family is going about their daily businesses – Tootie is playing with her dolls, Agnes is practicing her stilt walking, Esther is playing tennis, Rose is relaxing, Lon received his Princeton catalog in the mail, Mrs. Smith and Katie, their maid, went shopping, Grandpa is playing with Agnes, and Mr. Smith was at work (\"Opening\" / \"Meet Me in St. Louis\"). Upon request from Esther, Katie asks Mrs. Smith if they could have dinner an hour earlier because her sister is having trouble with her husband. We soon learn that the real reason is that Warren Sheffield, a Yale scholar and heir to a grand fortune, is calling Rose long-distance at 6:30, when they usually eat dinner. Esther was trying to get dinner to be an hour earlier so the family would be out of the room when he called. Soon Rose enters and tells Esther that John Truitt, their neighbor and the boy that Esther has a crush on, is outside with his friend. They pretend to want to go to the pool, and try to attract the boys' attention. However, Agnes enters looking for her cat, and John leaves, causing Esther to lament about how John Truitt never notices her (\"The Boy Next Door\").\nA little later that day, Mr. Smith comes home in a bad mood, because he lost his case. He refuses to eat an hour earlier and storms offstage to go take his cool bath. Meanwhile, Tootie and Agnes begin to fight over a doll, causing the older siblings to have to break them up and remind them that they're all friends (Whenever I'm With You). Everyone exits except for Esther and Mrs. Smith. Esther asks if she is too young to fall in love, and her mother is shocked by the question. She proceeds to tell of how she fell in love with Mr. Smith (\"You'll Hear a Bell\").\nDinner is approaching, and by now everyone in the family knows about Warren's telephone call except for Mr. Smith. When he joins the family at the dinner table, everyone gulps down their food so they can leave before Warren calls. Unfortunately, they are not fast enough, and the telephone rings. Mr. Smith answers, but is confused when the operators tell him that someone is calling from New York. He hangs up, and Esther accidentally tells him everything out of anger. He soon figures out that he was the only one who didn't know about the call, and tries to put his foot down, but when the phone rings again he tells Rose to answer it. Her phone call turns out to be less than successful, because he was only calling to ask how she was, and he said if his parents knew he was calling, they would kill him. Katie tries to lighten the mood (\"Meet Me in St. Louis\" (Reprise)).\nA few months later, we are at Lon's going-away party, right before he leaves for Princeton. Warren tries to apologize to Rose, but she refuses to accept (\"Raving Beauty\"). At the party, Esther is formally introduced to John Truitt, pretending not to know who he is. She takes his hat and hides it in the piano. The guests then participate in a square dance called by Lon and Warren (\"Skip to My Lou\"). Agnes and Tootie have crept to the landing to see what was going on, and after being caught, perform a dance they do with Esther (\"Under the Bamboo Tree\"). Afterwards the guests leave, but Esther asks John if he would like to come with them to the Fairgrounds on Friday. He agrees, and then she asks him if he will help her turn off the lights, because she's afraid of the dark (\"Over the Bannister\"). He leaves, leaving Esther slightly disappointed.\nOn Friday, they get on the trolley to the fairgrounds, where John Truitt just barely makes it on (\"The Trolley Song\").\nAct II opens on Halloween, where Tootie and Agnes are getting ready to go trick or treating. After they leave, Katie asks the older sisters why they won't go out to the Halloween Social. They both respond that men are too bothersome and they'd rather not. Katie gives them some advice (\"Touch of the Irish\"). Immediately following the number, a scream is heard offstage. Tootie comes in with …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1990-book-musical-03"
+    award: "tony"
+    year: 1990
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Meet Me in St. Louis"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Meet Me in St. Louis"
+    production_ids:
+      - "bway-5965"
+    note: "by Hugh Wheeler"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-choreographer-01"
+    award: "tony"
+    year: 1990
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Joan Brickhill"
+    recipient_type: "person"
+    person_id: "55841"
+    productions:
+      - "Meet Me in St. Louis"
+    production_ids:
+      - "bway-5965"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-musical-03"
+    award: "tony"
+    year: 1990
+    category: "Musical"
+    result: "nominated"
+    recipient: "Meet Me in St. Louis"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Meet Me in St. Louis"
+    production_ids:
+      - "bway-5965"
+    note: "Produced by Brickhill-Burke Productions, Christopher Seabrooke, and EPI Products"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-original-musical-score-03"
+    award: "tony"
+    year: 1990
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Meet Me in St. Louis"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Meet Me in St. Louis"
+    production_ids:
+      - "bway-5965"
+    note: "Music and lyrics by Hugh Martin and Ralph Blaine"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -678,7 +738,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -695,6 +755,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Meet Me in St. Louis
@@ -879,7 +942,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Book (Musical) | Meet Me in St. Louis | nominated |
+| 1990 | Choreographer | Joan Brickhill | nominated |
+| 1990 | Musical | Meet Me in St. Louis | nominated |
+| 1990 | Original Musical Score | Meet Me in St. Louis | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -899,7 +971,7 @@ Act II opens on Halloween, where Tootie and Agnes are getting ready to go trick 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -908,3 +980,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Meet Me in St. Louis (musical)](https://en.wikipedia.org/wiki/Meet_Me_in_St._Louis_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

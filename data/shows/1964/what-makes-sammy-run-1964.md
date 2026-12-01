@@ -379,7 +379,37 @@ wikipedia:
   summary: "What Makes Sammy Run? is a musical with music and lyrics written by Ervin Drake and a book by Budd Schulberg and Stuart Schulberg. The story, based on Budd Schulberg's 1941 novel of the same name, centers on a ruthlessly ambitious young man who schemes his way to the top of the Hollywood studio food chain in the 1930s, betraying friends and lovers in his wake.\nThe musical premiered on Broadway in 1964 at the 54th Street Theater."
   plot: "At the New York Record, copy boy Sammy Glick eagerly darts around, collecting the day's new stories from the reporters, like Al Manhaim. He shows O'Brien, the Managing Editor, some typographical errors. Sammy is ambitious and enterprising: he earns money on the side, too. He buys \"A New Pair of Shoes\", fancy ones, the first chance he gets. Sammy asks AI for advice on his first radio column. Al notes that Sammy stole it from a book written by Kit Sargent. O’Brien publishes \"Sammy's\" article instead of Al's drama column. Al is amazed when Sammy protests that he was \"helping\" Al by making the entertainment page better (\"You Help Me\"). Sammy persuades a talented writer, Julian Blumberg, to let Sammy \"help\" him get his radio script produced. He uses Al's connections to get an agent to sell the script under Sammy's name to Hollywood producer Sidney Fineman.\nSoon Sammy is hired to write scripts for World-Wide Pictures in Los Angeles, where he meets rising star Rita Rio, tough-guy assistant director Sheik Orsini, and writer Kit Sargent. Kit has \"A Tender Spot\" for difficult men, so she falls for Sammy. Al shows up at the studio, looking to adapt a script for the movies, and Sammy takes the credit for finding him. Kit joins Al and Sammy to lampoon film plots (\"Lights! Camera! Platitude!\") Sidney sees that Sammy is a Hollywood natural — unsavory, duplicitous and glory-seeking (\"My Home Town\"). Sammy suggests a film plot to Sidney, stolen from the Joan Crawford movie Rain: Monsoon, written by Sammy's ghostwriter, Julian, stars Rita Rio. At an industry showing, Sammy and Kit continue their affair.\nInvestor H. R. Harrington, who might purchase control of the studio, and his spoiled daughter Laurette see the film. Sammy realizes that if he can win Laurette, he could eventually head the studio, but Laurette fantasizes about crushing Sammy (\"I See Something\"). Al hopes for romance with Kit, but she turns him down (\"Maybe Some Other Time\"). Monsoon is a hit, and Sidney gives Sammy his own film unit. A disappointed Al goes to the airport to fly east. Sammy suggests a sexy weekend with Kit in Mexico (\"You Can Trust Me: A Room Without Windows\"). Laurette calls Kit, wanting Sammy to take her out on the town. Sammy slinks away from Kit, but when he calls for Laurette, she acts uninterested. Everyone is unhappy (\"Kiss Me No Kisses\").\n\nSammy's new film, Paint a Rainbow, gives a red carpet premiere at Grauman's Chinese Theatre.  Sammy is interviewed about his success (\"I Feel Humble\"). Sammy wants Kit to write a new film, Sob Sister, but she will not speak to him. Sammy flies east to persuade Al to phone Kit in Los Angeles and propose marriage so that the two will write the screenplay together. Kit, not realizing the implications of the proposal, believes that she has \"Something to Live For\". Sammy's low-class brother Seymour arrives at the New York premiere of the film to demand that Sammy leave to see their mother for the anniversary of the death of their father; Sammy refuses. Laurette is impressed that Sammy's callousness is on a level with hers (\"You’re No Good\").\nBack in Hollywood, Kit is startled and disgruntled when she discovers Sammy's plan to get her to write for him. Al and Kit reluctantly write a series of films for Sammy. Laurette is now attracted to Sammy, but he plays hard-to-get (\"The Friendliest Thing\"). Sidney's production unit is failing, and Sammy will not assist him. Harrington fires Sidney. \nSammy has clawed his way to the top of the studio. At his ostentatious mansion, Sammy and Laurette present the \"Wedding of the Year\". At the ceremony, they learn that Sidney has committed suicide. Everyone is shaken; Kit and Al, Sammy's only friends, are so disgusted that they finally break away from him and flee Los Angeles.\nWhen Sammy discovers Laurette in bed with a young French movie star, his wife comments that he cannot do anything about it, or Harrington will dismiss him. Sammy knows: \"Some Days Everything Goes Wrong\"."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actor-musical-03"
+    award: "tony"
+    year: 1964
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Steve Lawrence"
+    recipient_type: "person"
+    person_id: "101539"
+    productions:
+      - "What Makes Sammy Run?"
+    production_ids:
+      - "bway-7800"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-conductor-and-musical-director-01"
+    award: "tony"
+    year: 1964
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Lehman Engel"
+    recipient_type: "person"
+    person_id: "65787"
+    productions:
+      - "What Makes Sammy Run?"
+    production_ids:
+      - "bway-7800"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -394,7 +424,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -408,6 +438,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # What Makes Sammy Run?
@@ -545,7 +578,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actor (Musical) | Steve Lawrence | nominated |
+| 1964 | Conductor and Musical Director | Lehman Engel | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -569,7 +609,7 @@ When Sammy discovers Laurette in bed with a young French movie star, his wife co
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -577,3 +617,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What Makes Sammy Run? (musical)](https://en.wikipedia.org/wiki/What_Makes_Sammy_Run%3F_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

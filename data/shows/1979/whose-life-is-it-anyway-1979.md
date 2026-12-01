@@ -196,7 +196,37 @@ wikipedia:
   summary: "Whose Life Is It Anyway may refer to:\n\nWhose Life Is It Anyway? (1972 television play), television play by English playwright Brian Clark, directed by Richard Everitt\nWhose Life Is It Anyway? (play), stage adaptation by Brian Clark, opened 1978 (London) and 1979 (New York)\nWhose Life Is It Anyway? (film), a 1981 adaptation directed by John Badham\nWhose Life is it Anyway? a novel adaptation by David Benedictus"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-director-play-03"
+    award: "tony"
+    year: 1979
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Lindsay-Hogg"
+    recipient_type: "person"
+    person_id: "78903"
+    productions:
+      - "Whose Life Is It Anyway?"
+    production_ids:
+      - "bway-323396"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-play-02"
+    award: "tony"
+    year: 1979
+    category: "Play"
+    result: "nominated"
+    recipient: "Whose Life Is It Anyway?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Whose Life Is It Anyway?"
+    production_ids:
+      - "bway-323396"
+    note: "by Brian Clark. Produced by Emanuel Azenberg, James Nederlander, and Ray Cooney"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -212,7 +242,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -226,6 +256,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Whose Life is it Anyway?
@@ -343,7 +376,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Director (Play) | Michael Lindsay-Hogg | nominated |
+| 1979 | Play | Whose Life Is It Anyway? | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -361,7 +401,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -369,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whose Life Is It Anyway?](https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

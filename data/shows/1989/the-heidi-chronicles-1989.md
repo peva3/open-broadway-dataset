@@ -181,7 +181,97 @@ wikipedia:
   summary: "The Heidi Chronicles is a 1988 play by Wendy Wasserstein. The play won the 1989 Pulitzer Prize for Drama."
   plot: "The plot follows Heidi Holland from high school in the 1960s to her career as a successful art historian more than twenty years later.\nThe play's main themes deal with the changing role of women during this time period, describing both Heidi's ardent feminism during the 1970s and her eventual sense of betrayal during the 1980s.\nThough most of the characters are women, there are two important male characters; Peter Patrone, a gay pediatrician who is arguably Heidi's best friend, and Scoop Rosenbaum, a magazine editor who marries and has many affairs, and with whom Heidi has a tense friendship. Heidi meets Scoop at a Eugene McCarthy rally where he tries to woo her with knowledge and wit. She seems unenthused, but she realizes Scoop is a very intelligent, attractive man despite his egotistical ways. Although their romantic relationship is unsuccessful, the chemistry between Scoop and Heidi is undeniable, and they become lifelong friends.\nHeidi realizes that remaining unmarried does not mean she cannot be a mother, and she chooses to adopt a child on her own."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actress-play-01"
+    award: "tony"
+    year: 1989
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Joan Allen"
+    recipient_type: "person"
+    person_id: "55811"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actor-featured-role-play-00"
+    award: "tony"
+    year: 1989
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-actress-featured-role-play-01"
+    award: "tony"
+    year: 1989
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Joanne Camp"
+    recipient_type: "person"
+    person_id: "56116"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-director-play-03"
+    award: "tony"
+    year: 1989
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-play-00"
+    award: "tony"
+    year: 1989
+    category: "Play"
+    result: "won"
+    recipient: "The Heidi Chronicles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: "by Wendy Wasserstein. Produced by The Shubert Organization, Suntory International Corp., James Walsh, and Playwrights Horizons"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "tony-1989-scenic-designer-01"
+    award: "tony"
+    year: 1989
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Thomas Lynch"
+    recipient_type: "person"
+    person_id: "104615"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -196,7 +286,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -210,6 +300,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Heidi Chronicles
@@ -320,7 +413,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actress (Play) | Joan Allen | nominated |
+| 1989 | Actor (Featured Role – Play) | Boyd Gaines | won |
+| 1989 | Actress (Featured Role – Play) | Joanne Camp | nominated |
+| 1989 | Director (Play) | Daniel Sullivan | nominated |
+| 1989 | Play | The Heidi Chronicles | won |
+| 1989 | Scenic Designer | Thomas Lynch | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -340,7 +444,7 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -348,3 +452,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

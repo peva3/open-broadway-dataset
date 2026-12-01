@@ -460,7 +460,22 @@ wikipedia:
   summary: "Fade Out – Fade In is a musical with a book and lyrics by Betty Comden and Adolph Green and music by Jule Styne. The story involves the movie industry in the 1930s. It starred Carol Burnett, returning to the Broadway stage for the first time in four years.\nComden and Green, who tackled the problems Hollywood players faced when the film industry transitioned from silent movies to sound films in Singin' in the Rain, now turn to Hollywood in the 1930s. The show spoofs some of the great film stars of the era, such as Shirley Temple and Bill \"Bojangles\" Robinson, and the character L.Z. Governor is based on MGM honcho Louis B. Mayer, known for his roving eye for pretty starlets and deep-seated nepotism."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1965
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jack Cassidy"
+    recipient_type: "person"
+    person_id: "50132"
+    productions:
+      - "Fade Out - Fade In"
+    production_ids:
+      - "bway-2652"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -478,7 +493,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -493,6 +508,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Fade Out - Fade In
@@ -639,7 +657,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actor (Featured Role – Musical) | Jack Cassidy | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -658,7 +682,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -667,3 +691,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fade Out – Fade In](https://en.wikipedia.org/wiki/Fade_Out_%E2%80%93_Fade_In) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

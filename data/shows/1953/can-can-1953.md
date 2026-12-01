@@ -395,7 +395,37 @@ wikipedia:
   summary: "Can-Can is a musical with music and lyrics by Cole Porter, and a book by Abe Burrows. The story concerns the showgirls of the Montmartre dance halls during the 1890s.\nThe original Broadway production ran for over two years beginning in 1953, and the 1954 West End production was also a success. Gwen Verdon, in only her second Broadway role, and choreographer Michael Kidd won Tony Awards and were praised, but both the score and book received tepid reviews, and revivals generally have not fared well."
   plot: "In Paris in 1893, the dance-hall in Montmartre owned by La Môme Pistache, Bal du Paradis, is being threatened with closing by a self-righteous judge, Aristide Forestier. He is offended by the scandalous but popular dance that the attractive dancers perform at the dance-hall, the \"Can-Can.\" The judge sends the police to harass the owner and dancers, but the police like the dancers so much that they are reluctant to testify against them in court. The judge decides to gather evidence himself, and takes a trip to the club. Once there, he and the owner, La Môme, fall in love. He tries to keep his identity a secret but the girls recognize him. He sees the Can-Can and gets photographic evidence of its scandalousness. La Môme and the dancers are sent to jail.\nOne of the dancers, Claudine, a laundry girl by day, has been pursued by Hilaire, an art critic, who plans to host an elaborate ball at the club. Claudine, who loves a sculptor, Boris, arranges to have dinner with Hilaire so that her sculptor will receive a favourable review. Now, with the proprietress and dancers locked up, the ball cannot go forward. The judge is struggling with the conflict between his moral scruples and his love for La Môme. Eventually, he concedes that \"obscenity is in the eye of the beholder\". He urges her to escape, but a journalist gets a photograph of him kissing her – a scandal for him!\nHilaire criticises Boris's sculptures, and the cowardly artist manages to challenge the critic to a duel before fainting. Eventually, Hilaire writes a gushing review of Boris's work. Judge Aristide loses his judgeship and is disbarred, but La Môme and the girls all go to court with him and all win their cases."
   awards_text: "Tony Awards\n\nBest Featured Actress in a Musical - Gwen Verdon [winner]\nBest Choreography - Michael Kidd [winner]\n\nTheatre World Award\n\nGwen Verdon [winner]\n\nTony Awards\n\nBest Scenic Design - David Mitchell [nominee]\nBest Costume Design - Franca Squarciapino [nominee]\nBest Choreography - Roland Petit [nominee]"
-awards: []
+awards:
+  - id: "tony-1954-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1954
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Gwen Verdon"
+    recipient_type: "person"
+    person_id: "42421"
+    productions:
+      - "Can-Can"
+    production_ids:
+      - "bway-3809"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "tony-1954-choreographer-00"
+    award: "tony"
+    year: 1954
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Kidd"
+    recipient_type: "person"
+    person_id: "78848"
+    productions:
+      - "Can-Can"
+    production_ids:
+      - "bway-3809"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -412,7 +442,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -427,6 +457,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Can-Can
@@ -572,7 +605,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Actress (Featured Role – Musical) | Gwen Verdon | won |
+| 1954 | Choreographer | Michael Kidd | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -592,7 +632,7 @@ Hilaire criticises Boris's sculptures, and the cowardly artist manages to challe
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -601,3 +641,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Can-Can (musical)](https://en.wikipedia.org/wiki/Can-Can_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

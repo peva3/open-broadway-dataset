@@ -1874,7 +1874,97 @@ wikipedia:
   summary: "Avenue Q is a musical comedy featuring puppets and human actors with music and lyrics by Robert Lopez and Jeff Marx and a book by Jeff Whitty. It won Best Musical, Book, and Score at the 2004 Tony Awards. The show's format is a parody of Sesame Street, but its content involves adult-oriented themes. It has been praised for its approach to themes of racism, homosexuality and internet pornography.\nThe musical premiered off-Broadway in 2003 at the Vineyard Theatre, co-produced by the Vineyard Theatre and The New Group. In July of that same year, the show moved to the John Golden Theatre on Broadway, where it ran until 2009, playing for over 2,500 performances. It transferred to the off-Broadway New World Stages within weeks of ending its Broadway run, where it played until 2019; together, the two productions played 6,569 performances. Major productions have been staged in Las Vegas and the West End, and the musical has been staged and toured in several countries around the world. A school-friendly script has been produced.\nThe principal cast includes four puppeteers and three human actors. The puppet characters, Princeton, Kate, Nicky, and others, are played by the unconcealed …"
   plot: "The show is set on a Sesame Street-like \"outer-outer borough\" of New York City."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actor-musical-04"
+    award: "tony"
+    year: 2004
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "John Tartaglia"
+    recipient_type: "person"
+    person_id: "58667"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actress-musical-02"
+    award: "tony"
+    year: 2004
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Stephanie D'Abruzzo"
+    recipient_type: "person"
+    person_id: "101129"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-book-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Jeff Whitty"
+    recipient_type: "person"
+    person_id: "54242"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-musical-02"
+    award: "tony"
+    year: 2004
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jason Moore"
+    recipient_type: "person"
+    person_id: "53166"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Musical"
+    result: "won"
+    recipient: "Avenue Q"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: "Producers: Kevin McCollum, Robyn Goodman, Jeffrey Seller, Vineyard Theatre, The New Group"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-original-musical-score-00"
+    award: "tony"
+    year: 2004
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Avenue Q"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: "Music & Lyrics: Robert Lopez and Jeff Marx"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1886,7 +1976,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1903,6 +1993,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Avenue Q
@@ -2053,7 +2146,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Musical) | John Tartaglia | nominated |
+| 2004 | Actress (Musical) | Stephanie D'Abruzzo | nominated |
+| 2004 | Book (Musical) | Jeff Whitty | won |
+| 2004 | Director (Musical) | Jason Moore | nominated |
+| 2004 | Musical | Avenue Q | won |
+| 2004 | Original Musical Score | Avenue Q | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2068,7 +2172,7 @@ The show is set on a Sesame Street-like "outer-outer borough" of New York City.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2077,3 +2181,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Avenue Q](https://en.wikipedia.org/wiki/Avenue_Q) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

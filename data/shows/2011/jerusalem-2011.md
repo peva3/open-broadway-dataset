@@ -360,7 +360,97 @@ wikipedia:
   summary: "Jerusalem (2009) is a play by Jez Butterworth; it opened in the Jerwood Theatre of the Royal Court Theatre in London. The production starred Mark Rylance as Johnny \"Rooster\" Byron and Mackenzie Crook as Ginger. After receiving rave reviews, its run was extended. In January 2010 it was transferred to the Apollo Theatre; it played on Broadway in the summer of 2011.\nThe play has achieved wide acclaim: it has been described as \"the greatest British play of the [21st] century\" and one of the \"best plays of all time\"."
   plot: "On St George's Day, morning of the local county fair in Wiltshire, Johnny \"Rooster\" Byron, local 'waster' and modern-day Pied Piper, is a wanted man. The council officials want to serve him an eviction notice, his young son wants him to take him to the fair, Troy Whitworth wants to give him a serious kicking, and a motley crew of mates want his ample supply of drugs and alcohol."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-play-00"
+    award: "tony"
+    year: 2011
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-play-01"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mackenzie Crook"
+    recipient_type: "person"
+    person_id: "71205"
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-lighting-design-play-03"
+    award: "tony"
+    year: 2011
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Mimi Jordan Sherin"
+    recipient_type: "person"
+    person_id: "80178"
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-play-02"
+    award: "tony"
+    year: 2011
+    category: "Play"
+    result: "nominated"
+    recipient: "Jerusalem"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: "Author: Jez Butterworth; Producers: Sonia Friedman Productions, Stuart Thompson, Scott Rudin, Roger Berlind, Royal Court Theatre Productions, Beverly Bartner/Alice Tulchin, Dede Harris/Rupert Gavin, Broadway Across America, Jon B. Platt, 1001 Nights/Stephanie P. McClelland, Carole L. Haber/Richard Willis, Jacki Barlia Florin/Adam Blanshay"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-scenic-design-play-02"
+    award: "tony"
+    year: 2011
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Ultz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-play-03"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Ian Dickinson for Autograph"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -372,7 +462,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -389,6 +479,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jerusalem
@@ -527,7 +620,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Play) | Mark Rylance | won |
+| 2011 | Actor (Featured Role – Play) | Mackenzie Crook | nominated |
+| 2011 | Lighting Design (Play) | Mimi Jordan Sherin | nominated |
+| 2011 | Play | Jerusalem | nominated |
+| 2011 | Scenic Design (Play) | Ultz | nominated |
+| 2011 | Sound Design (Play) | Ian Dickinson for Autograph | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -542,7 +646,7 @@ On St George's Day, morning of the local county fair in Wiltshire, Johnny "Roost
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -551,3 +655,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerusalem (play)](https://en.wikipedia.org/wiki/Jerusalem_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

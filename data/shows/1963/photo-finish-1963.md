@@ -165,7 +165,22 @@ wikipedia:
   summary: "A photo finish is a photo or video taken at the finish line of a sporting race when multiple competitors cross the finishing line at nearly the same time.\nPhoto finish may also refer to:\n\nPhoto-Finish, the seventh studio album by Irish musician Rory Gallagher\nPhoto Finish (novel), a detective novel by Ngaio Marsh\nPhoto Finish (Wednesday Theatre), a 1965 Australian play\nPhoto Finish Records, an independent record label located in New York City, United States\n\"Photo Finish\" (The Apprentice), a 2008 reality television episode\n\"Photo Finish\" (Dexter's Laboratory), a 1997 animated television episode\n\"Photo Finish\" (Press Gang), a 1989 children's television episode\n\"Photo Finish\" (Prison Break episode), a 2007 drama television episode\n\"Photo Finish\", an episode of the Indian web series Picasso\nPhoto Finish (play), a play by Peter Ustinov\nPhoto finishing, the chemical means by which photographic film and paper are treated after photographic exposure to produce a negative or positive image"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-actor-featured-role-play-02"
+    award: "tony"
+    year: 1963
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Paul Rogers"
+    recipient_type: "person"
+    person_id: "87951"
+    productions:
+      - "Photo Finish"
+    production_ids:
+      - "bway-312382"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -181,7 +196,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -195,6 +210,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Photo Finish
@@ -309,7 +327,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Actor (Featured Role – Play) | Paul Rogers | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -327,7 +351,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -335,3 +359,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Photo Finish](https://en.wikipedia.org/wiki/Photo_Finish) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

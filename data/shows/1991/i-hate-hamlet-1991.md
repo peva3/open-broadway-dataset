@@ -216,7 +216,22 @@ wikipedia:
   summary: "I Hate Hamlet is a comedy-drama written in 1991 by Paul Rudnick."
   plot: "Set in John Barrymore's old apartment in New York City – at the time, the author's real-life home – the play follows successful television actor Andrew Rally as he struggles with taking on the dream role of Hamlet, dealing with a girlfriend who is keeping a firm grip on her chastity, and playing host to the ghost of John Barrymore, who, clothed as Hamlet, has come back to earth for the sole purpose of convincing Rally to play the part. Real estate agent Felicia Dantine convinces Rally to stay in the apartment and hold a seance.\nBarrymore proves to be very convincing (challenging Andrew to a sword fight in the middle of the New York loft), and Andrew decides to play Hamlet.  But when a Hollywood friend shows up offering Andrew a new role in a television pilot, with a potentially large salary and fame, Andrew is forced to choose between Shakespeare, whom his girlfriend loves, or television, where he is loved by millions."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actor-featured-role-play-01"
+    award: "tony"
+    year: 1991
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Adam Arkin"
+    recipient_type: "person"
+    person_id: "753"
+    productions:
+      - "I Hate Hamlet"
+    production_ids:
+      - "bway-323974"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -229,7 +244,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -246,6 +261,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # I Hate Hamlet
@@ -362,7 +380,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Featured Role – Play) | Adam Arkin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -379,7 +403,7 @@ Barrymore proves to be very convincing (challenging Andrew to a sword fight in t
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -388,3 +412,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Hate Hamlet](https://en.wikipedia.org/wiki/I_Hate_Hamlet) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

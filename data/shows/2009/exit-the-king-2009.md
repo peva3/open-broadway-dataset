@@ -249,7 +249,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actor-play-00"
+    award: "tony"
+    year: 2009
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Geoffrey Rush"
+    recipient_type: "person"
+    person_id: "38219"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-costume-design-play-01"
+    award: "tony"
+    year: 2009
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Dale Ferguson"
+    recipient_type: "person"
+    person_id: "20516"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-scenic-design-play-01"
+    award: "tony"
+    year: 2009
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Dale Ferguson"
+    recipient_type: "person"
+    person_id: "20516"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-sound-design-play-02"
+    award: "tony"
+    year: 2009
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Russell Goldsmith"
+    recipient_type: "person"
+    person_id: "96949"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -262,7 +322,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -274,6 +334,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Exit The King
@@ -393,7 +456,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Play) | Geoffrey Rush | won |
+| 2009 | Costume Design (Play) | Dale Ferguson | nominated |
+| 2009 | Scenic Design (Play) | Dale Ferguson | nominated |
+| 2009 | Sound Design (Play) | Russell Goldsmith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -408,7 +480,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -416,3 +488,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

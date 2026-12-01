@@ -613,7 +613,97 @@ wikipedia:
   summary: "Aspects of Love is a musical with music and book by Andrew Lloyd Webber, and lyrics by Don Black and Charles Hart. It is based on the 1955 novel by David Garnett.\nThe piece focuses on the romantic entanglements of actress Rose Vibert, her admiring fan Alex Dillingham, his underage cousin Jenny, his uncle George, and George's mistress, sculptor Giulietta Trapani, over a period of 17 years. The \"aspects\" of the title refers to the many forms that love takes in the show: love between couples, both as romantic infatuation and as married people; children and their parents; and hints of same-sex attraction (Giulietta and Rose).\nMost of the musical is sung, making the show sung-through with only minor amounts of dialogue.\nLloyd Webber was introduced to Aspects of Love in 1979, when he and Tim Rice were approached to write a few songs for a proposed film version. When nothing came of it, he suggested to Trevor Nunn that they collaborate on a stage adaptation. In 1983, they presented a cabaret of numbers they had written, but it was not until five years later that they tackled the project in earnest. The musical features the song \"Love Changes Everything\".\nAs with many of his shows, Lloyd …"
   plot: "At a train station in Pau, France in 1964, 34-year-old Alex Dillingham reflects on his love life over the past 17 years (\"Love Changes Everything\"). A woman (Giulietta Trapani) replies to him that \"it's all in the past.\"\nFlashing to 1947, Rose Vibert, a 25-year-old actress, complains that their production of The Master Builder is a flop. The producer, Marcel, tries to placate Rose by introducing her to a fan, 17-year-old Alex (\"A Small Theatre in Montpellier\"). Alex and Rose have a brief tryst at his uncle George's villa in Pau (\"Seeing is Believing\", \"The House in Pau\"). George Dillingham, in Paris with his mistress, Giulietta Trapani, an Italian sculptor, returns to his villa to see for himself what Alex and Rose are doing (\"An Art Exhibition in Paris\", \"A Memory of a Happy Moment\"). Rose is attracted to George, who is overcome when he sees Rose dressed in a gown belonging to his beloved late wife, Delia, also an actress, and remarks how much Rose resembles Delia (\"In Many Rooms in the House at Pau\").\nHe advises Alex that all good things have to end, and that his interlude with Rose will be a memory. Alex insists that his relationship with Rose is real love (\"On the Terrace\"). George leaves, and Rose leaves to rejoin Marcel. Alex realizes that Rose had never taken him seriously (\"At the House at Pau\").\nTwo years later, Alex, now a soldier, visits his uncle in Paris, and is shocked to find that Rose is now George's mistress. He accuses her of chasing his uncle's money, but Rose protests that she really loves George. She admits that she did love Alex once, and the two, drawn to each other again, fall into bed (\"George's Flat in Paris\").\nThe next morning, an agitated Rose tells Alex to leave before George returns. Alex, enraged, pulls out his gun. Rose throws a candlestick at Alex, and the gun goes off, shooting Rose in the arm, and she faints (\"First Orchestral Interlude\"). After George arrives, he and Alex each try to convince the other that the other is the right man for Rose. George wins the debate, insisting that Alex should begin a new life with Rose, and Alex finally agrees (\"She'd Be Far Better Off With You\"). George then heads to Venice to see his former mistress, Giulietta. However, Rose orders Alex to leave, having chosen to stay with George. Alex leaves, and Rose and Marcel follow George to Venice. Rose intends to confront Giulietta and reclaim George. In Venice, Giulietta and Rose bond while discussing George's foibles. They both express surprise that the other woman is not at all what they'd imagined. George returns and says that he has lost most of his money (\"Stop. Wait. Please\").\nRose then asks George to marry her and he agrees. At the wedding, Giulietta shocks everyone by claiming her best man's rights and kissing Rose on the mouth. George, however, is delighted (\"A Registry Office\").\nAt \"A Military Camp in Malaya\", Alex receives a letter from Rose telling him that she married George, and they are expecting a child.\n\nTwelve years later at a theatre in Paris, Rose has risen to stardom and has a young lover, Hugo. Marcel and the rest of the cast celebrate the latest hit (A Month in the Country) (\"Leading Lady\"), but Rose insists that she must return to the villa at Pau and to her husband George and their 12-year-old daughter, Jenny. Marcel reintroduces her to the 32-year-old Alex (\"At the Stage Door\"). Rose is delighted and insists that he come with her to Pau. At the villa, Jenny is excited by the prospect of her mother's return. George is happy to see Alex, returning with Rose, and Jenny, who has heard much about him, meets him for the first time. Rose and George insist that Alex should stay with them (\"Other Pleasures\"). Meanwhile, in Venice, George's former mistress, Giulietta, ponders the meaning of stable, long-lasting love versus romantic infatuation (\"There Is More to Love\").\nTwo years later, Alex suggests that Jenny needs a Paris education, which upsets Rose, who suspects that her daughter has …"
   awards_text: "Original Broadway production"
-awards: []
+awards:
+  - id: "tony-1990-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1990
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kevin Colson"
+    recipient_type: "person"
+    person_id: "63614"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1990
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kathleen Rowe McAllen"
+    recipient_type: "person"
+    person_id: "62552"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-book-musical-01"
+    award: "tony"
+    year: 1990
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Aspects of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: "by Andrew Lloyd Webber"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-musical-02"
+    award: "tony"
+    year: 1990
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-musical-01"
+    award: "tony"
+    year: 1990
+    category: "Musical"
+    result: "nominated"
+    recipient: "Aspects of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: "Produced by The Really Useful Theater Co., Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-original-musical-score-01"
+    award: "tony"
+    year: 1990
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Aspects of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: "Music by Andrew Lloyd Webber, Lyrics by Don Black and Charles Hart"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -625,7 +715,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -642,6 +732,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Aspects of Love
@@ -808,7 +901,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actor (Featured Role – Musical) | Kevin Colson | nominated |
+| 1990 | Actress (Featured Role – Musical) | Kathleen Rowe McAllen | nominated |
+| 1990 | Book (Musical) | Aspects of Love | nominated |
+| 1990 | Director (Musical) | Trevor Nunn | nominated |
+| 1990 | Musical | Aspects of Love | nominated |
+| 1990 | Original Musical Score | Aspects of Love | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -832,7 +936,7 @@ Two years later, Alex suggests that Jenny needs a Paris education, which upsets 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -841,3 +945,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Aspects of Love](https://en.wikipedia.org/wiki/Aspects_of_Love) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -267,7 +267,82 @@ wikipedia:
   summary: "The Cherry Orchard (Russian: Вишнёвый сад, romanized: Vishnyovyi sad) is the last play by the Russian playwright Anton Chekhov. Written in 1903, it was first published by Znaniye (Book Two, 1904), and it appeared as a separate edition later that year in Saint Petersburg via A.F. Marks Publishers. On 17 January 1904, it opened at the Moscow Art Theatre in a production directed by Konstantin Stanislavski. Chekhov described the play as a comedy, with some elements of farce, though Stanislavski treated it as a tragedy. Since its first production, directors have struggled with its dual nature. It is often identified as one of the four outstanding plays by Chekhov, along with The Seagull, Three Sisters, and Uncle Vanya.\nThe play revolves around an aristocratic Russian landowner who returns to her family estate, which includes a large and well-known cherry orchard; she returns just before the estate is auctioned to pay the mortgage. Unresponsive to offers to save the estate, she allows its sale to the son of a former serf, and the family departs to the sound of the cherry orchard being cut down. The story presents themes of cultural futility – the attempts of the aristocracy to maintain …"
   plot: "The play opens on a May day in the nursery of Lyubov Andreyevna Ranevskaya's home in the provinces of Russia, at the start of the 20th century. Ranevskaya has been living in France since her young son drowned. After she tried to kill herself, Ranevskaya's 17-year-old daughter Anya and Anya's governess Charlotta Ivanovna have brought her home, accompanied by Yasha, Ranevskaya's valet. Upon returning, they are met by Lopakhin, Dunyasha, Varya (who has overseen the estate in Ranevskaya's absence), Ranevskaya's brother Gayev, Boris Simeonov-Pishchik, Semyon Yepikhodov, and Firs.\nLopakhin has come to remind Ranevskaya and Gayev that their estate, including the cherry orchard, will soon be auctioned to pay off the family's debts. Lopakhin proposes to save the estate by allowing part of it to be developed into summer cottages; however, this would require the destruction of the cherry orchard, which is nationally known for its size.\nRanevskaya is enjoying the view of the orchard as day breaks, when she is surprised by Peter Trofimov, a young student and former tutor of Ranevskaya's dead son, Grisha. Trofimov had insisted on seeing Ranevskaya upon her return, and she is grief-stricken at the reminder of this tragedy. After Ranevskaya retires for the evening, Anya confesses to Varya that their mother is heavily in debt. They retire for the night with the hope that the estate will be saved and the cherry orchard preserved. Trofimov gazes after the departing Anya in adoration.\n\nAct II takes place outdoors near the orchard. Yepikhodov and Yasha vie for Dunyasha's affection by singing and playing guitar, while Charlotta soliloquizes about her life. In Act I, it was revealed that Yepikhodov had proposed to Dunyasha at Easter; however, she has become infatuated with the more \"cultured\" Yasha. Charlotta departs so that Dunyasha and Yasha might have some time alone, but this is interrupted when they hear their employer coming. Yasha shoos Dunyasha away to avoid being caught; Ranevskaya, Gayev, and Lopakhin appear, once more discussing the uncertain fate of the cherry orchard. Soon Anya, Varya, and Trofimov arrive as well. Lopakhin teases Trofimov for being a perpetual student, and Trofimov espouses his philosophy of work and useful purpose, to the delight and humour of everyone around. During their conversations, a dishevelled beggar passes by; Ranevskaya gives him a gold coin (ten rubles), despite the protestations of Varya. Shaken by the disturbance, the family departs for dinner. Anya stays behind to talk with Trofimov, who disapproves of Varya, reassuring Anya that they are \"above love\". To impress Trofimov, Anya vows to leave the past behind and start a new life. The two depart for the river, as Varya calls in the background.\n\nAt the end of August, Ranevskaya's party is held. Musicians play while the family and guests drink and entertain themselves. It is also the day of the auction. Gayev has received a meager sum of money from his and Ranevskaya's aunt; the family members, despite the general merriment around them, are anxious while they await news. Varya worries about paying the musicians and scolds their neighbor Pishchik for drinking, Dunyasha for dancing, and Yepikhodov for playing billiards. Charlotta performs magic tricks. Ranevskaya scolds Trofimov for his teasing of Varya, whom he refers to as \"Madame Lopakhin\". She then urges Varya to marry Lopakhin, but Varya demurs, reminding her that it is Lopakhin's duty to ask for her hand in marriage, not the other way around. She says that if she had money, she would move as far away as possible. Alone with Ranevskaya, Trofimov insists that she finally face the fact that the house and orchard will be sold at auction. Ranevskaya shows him a telegram she has received, and she reveals that her former lover is ill and has begged her to return to Paris. She is seriously considering this, despite his cruel behaviour toward her in the past. Trofimov is stunned at this revelation; they argue …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actress-play-03"
+    award: "tony"
+    year: 1977
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-costume-designer-01"
+    award: "tony"
+    year: 1977
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-lighting-designer-00"
+    award: "tony"
+    year: 1977
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-revival-02"
+    award: "tony"
+    year: 1977
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Cherry Orchard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: "Produced by Joseph Papp"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-scenic-designer-02"
+    award: "tony"
+    year: 1977
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -282,7 +357,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -296,6 +371,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Cherry Orchard
@@ -417,7 +495,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actress (Play) | Irene Worth | nominated |
+| 1977 | Costume Designer | Santo Loquasto | won |
+| 1977 | Lighting Designer | Jennifer Tipton | won |
+| 1977 | Revival | The Cherry Orchard | nominated |
+| 1977 | Scenic Designer | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -440,7 +528,7 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -448,3 +536,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

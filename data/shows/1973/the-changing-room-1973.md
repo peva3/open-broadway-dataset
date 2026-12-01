@@ -270,7 +270,67 @@ wikipedia:
   summary: "The Changing Room is a 1971 play by David Storey, set in a men's changing room before, during and after a rugby league football game. It premiered at the Royal Court Theatre on 9 November 1971, directed by Lindsay Anderson. The 1973 Broadway production, directed by Michael Rudman, won several awards including the New York Drama Critics' Circle award for Best Play and the Tony Award for Best Featured Actor for John Lithgow. The technical director for the play was the former Great Britain Rugby League captain Bev Risman."
   plot: "At the play's core is a semi-pro Northern England rugby league team. During the week, its members are peaceable men toiling away at mindless, working class jobs. On Saturday, they prepare for gory combat on the playing field. The changing room is where they perform their pre-game initiation rites, strip down, loosen muscles, and get into their uniforms. After the match they return, often broken, muddy, and bloody, regretting their loss or giddy with victory in the communal shower. There is little in the way of plot, but Storey engages his audience with his ability to dissect his characters' hurts, hopes, desires, and fighting instincts."
   awards_text: "Tony Award for Best Play (nominee)\nTony Award for Best Featured Actor in a Play (Lithgow, winner)\nTony Award for Best Scenic Design (nominee)\nTony Award for Best Direction of a Play (nominee)\nDrama Desk Award for Outstanding Performance (Lithgow, winner)\nDrama Desk Award for Most Promising Performer (Atkins, winner)\nDrama Desk Award for Outstanding Director (winner)\nDrama Desk Award for Outstanding Set Design (winner)\nNew York Drama Critics' Circle Award for Best Play (winner)"
-awards: []
+awards:
+  - id: "tony-1973-actor-featured-role-play-00"
+    award: "tony"
+    year: 1973
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-director-play-03"
+    award: "tony"
+    year: 1973
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Rudman"
+    recipient_type: "person"
+    person_id: "79134"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-play-02"
+    award: "tony"
+    year: 1973
+    category: "Play"
+    result: "nominated"
+    recipient: "The Changing Room"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: "by David Storey. Produced by Charles Bowden, Lee Reynolds, and Isobel Robins"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-scenic-designer-02"
+    award: "tony"
+    year: 1973
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "David Jenkins"
+    recipient_type: "person"
+    person_id: "21887"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -285,7 +345,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -299,6 +359,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Changing Room
@@ -416,7 +479,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actor (Featured Role – Play) | John Lithgow | won |
+| 1973 | Director (Play) | Michael Rudman | nominated |
+| 1973 | Play | The Changing Room | nominated |
+| 1973 | Scenic Designer | David Jenkins | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -433,7 +505,7 @@ At the play's core is a semi-pro Northern England rugby league team. During the 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -441,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Changing Room](https://en.wikipedia.org/wiki/The_Changing_Room) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

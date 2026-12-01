@@ -2005,7 +2005,202 @@ wikipedia:
   summary: "Kinky Boots is a musical with music and lyrics by Cyndi Lauper and book by Harvey Fierstein.\nBased on the 2005 British film Kinky Boots, written by Geoff Deane and Tim Firth and mostly inspired by true events, the musical tells the story of Charlie Price. Having inherited a shoe factory from his father, Charlie forms an unlikely partnership with cabaret performer and drag queen Lola to produce a line of high-heeled boots and save the business. In the process, Charlie and Lola discover that they are not so different after all.\nFollowing the show's conception in 2006, the creative team was assembled by 2010. The original production of Kinky Boots premiered at the Bank of America Theatre in Chicago in October 2012, with both direction and choreography by Jerry Mitchell, and starring Stark Sands and Billy Porter as Charlie and Lola, respectively. It made its Broadway debut at the Al Hirschfeld Theatre on April 4, 2013, following previews that began on March 3, 2013. The musical began a US tour in 2014. The Broadway production ended its six-year run on April 7, 2019.\nHaving initially been less well received by theatre critics and at the box office than another 2013 Broadway production, …"
   plot: "Charlie Price grows up as the fourth-generation scion in the family business, Price & Son, a shoe manufacturing company with its factory in Northampton. Another young boy, growing up in London, is as fascinated by shoes as Charlie is bored by them. But in this case, it is a pair of red women's heels that have attracted his attention, aggravating his strict father. Years pass. Charlie's father is aging and hopes Charlie will take over the business. Still, Charlie is eager to move to London with his status-conscious fiancée, Nicola, and pursue a real estate career (\"The Most Beautiful Thing\").\nCharlie has barely made it into his new flat in London when his father dies suddenly. Charlie hurries home for the funeral, where he finds the factory near bankruptcy. The factory makes good quality men's shoes, but they're neither stylish nor affordable, and the market for them is drying up. Though Charlie has no desire to run Price & Sons, he is determined to save the factory and his father's legacy. The workers, many of whom have known Charlie his entire life, do not understand why Charlie moved away in the first place, and many are hostile and skeptical of the new management.\nReturning to London, Charlie meets friend and fellow shoe salesman, Harry, in a pub to ask for help. Harry can only offer a temporary solution and advises Charlie not to fight the inevitable (\"Take What You Got\"). Leaving the pub, Charlie witnesses a woman being accosted by two drunks. He intervenes and is knocked unconscious. He comes to in a seedy nightclub, where the woman he attempted to rescue is revealed to have been the club's drag queen headliner, Lola, who performs with his backup troupe, the \"angels\" (\"Land of Lola\"). Recuperating from his ordeal in Lola's dressing room, an uncomfortable Charlie notices that the performers' high-heeled boots are not designed to hold a man's weight. Lola explains that the costly and unreliable footwear is an essential part of any drag act.\nCharlie returns to the factory and begins reluctantly laying off his workers. Lauren, one of the women on the assembly line, explodes at Charlie when given her notice and stubbornly tells him that other struggling shoe factories have survived by entering an \"underserved niche market.\" This gives Charlie an idea (\"Land of Lola\" {Reprise}), and he invites Lola to come to the factory to help him design a women's boot that can be comfortable for a man (\"Charlie's Soliloquy\"/\"Step One\").\nLola and the angels arrive at the factory, and he is immediately dissatisfied with Charlie's first design of the boot. Quickly getting the women of the factory on his side, Lola draws a quick design of a boot, explaining that the most important factor is by far the heel (\"The Sex is in the Heel\"). George, the factory manager, realizes a way to make Lola's design practical. An impressed Charlie begs Lola to stay until a prestigious footwear show in Milan in three weeks, to design a new line of \"kinky boots\" that could save the factory. Lola is reluctant, as he is already receiving crass comments from Don, the foreman, and some of the other workers, but is flattered by Charlie's praise, and finally agrees.\nCharlie announces that the factory will be moving ahead with production of the boots. He thanks Lauren for giving him the idea and offers her a promotion. She accepts and is horrified but thrilled to realize that she is falling for him (\"The History of Wrong Guys\").\nThe next day, Lola shows up in men's clothes and is mocked by Don and his friends. An upset Lola takes refuge in the bathroom, and Charlie attempts to comfort him. Lola explains that his father trained him as a boxer but disowned him when he showed up for a match in drag. The two discover their similarly complex feelings toward their fathers, and Lola introduces himself by his birth name: Simon (\"Not My Father's Son\").\nNicola and her boss Richard Bailey arrive from London and present Charlie with a plan for the factory that Richard has drawn up: …"
   awards_text: "Matilda had been the pre-awards season favorite, but as the season progressed, it became clear that Kinky Boots and the revival of Pippin would provide serious competition. Early in the 2013 awards season, Kinky Boots did well, receiving Drama League Award nominations for Distinguished Production of a Musical and Distinguished Performance, for both Porter and Sands, and winning for Distinguished Production. The show received nine Outer Critics Circle Award nominations, winning three, including Outstanding New Broadway Musical, Outstanding New Score and Outstanding Actor in a Musical (Porter). The musical received only two Drama Desk Award nominations, however, and only one win: Porter for Outstanding Actor in a Musical.  New York Times theatre writer Patrick Healy, however, reported that some Tony voters found Matilda \"dark\" and \"a bit chilly\", and accurately predicted that \"while the cleverness of Matilda may be enough to win best book, the warmth of Kinky Boots will be enough to score an upset and take the top Tony for best musical.\"\nKinky Boots received a season-high 13 Tony Award nominations. Matilda, which The New York Times described as the \"unalloyed critical hit\" of the season, received 12 nominations, 11 of them in the same categories as Kinky Boots. In addition to its critical success, Matilda had won the Drama Desk Award for outstanding musical and had set a record by winning the most Olivier Awards in history. Nevertheless, Kinky Boots won a season-high six Tonys, including Best Musical, which the press described as an upset, and Lauper's win for Best Score made her the first woman to win alone in that category. The creative team are Americans, and reviewer David Cote, an American writing in The Guardian, judged that the show's win was a case of \"the balance of love going to a homegrown American musical, Kinky Boots, over the British import Matilda.\" The other Tony wins were for best actor (Porter), sound design (Shivers), choreography (Mitchell) and orchestrations (Oremus).  Fierstein, Sands, Ashford, Mitchell (as director) and the three other designers were all nominated but did not win. Kinky Boots also won the 2013 Artios Award for Outstanding Achievement in Casting in the Broadway musical category.\nThe West End production won the Evening Standard Radio 2 Audience Award for Best New Musical, which was based on voting by the public at the 2015 Evening Standard Theatre Awards. The show earned seven nominations for the 2016 Laurence Olivier Awards, which was second to a revival of Gypsy, which earned eight nominations. Kinky Boots won three Olivier Awards: Best New Musical, Best Actor in a Musical and Best Costume Design, trailing only Gypsy's four awards."
-awards: []
+awards:
+  - id: "tony-2013-actor-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Billy Porter"
+    recipient_type: "person"
+    person_id: "11600"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actor-musical-04"
+    award: "tony"
+    year: 2013
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Stark Sands"
+    recipient_type: "person"
+    person_id: "100994"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Annaleigh Ashford"
+    recipient_type: "person"
+    person_id: "5763"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-book-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-choreographer-00"
+    award: "tony"
+    year: 2013
+    category: "Choreographer"
+    result: "won"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-costume-design-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-director-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-lighting-design-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Musical"
+    result: "won"
+    recipient: "Kinky Boots"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: "Producers: Daryl Roth, Hal Luftig, James L. Nederlander, Terry Allen Kramer, Independent Presenters Network, CJ E&M, Jayne Baron Sherman, Just for Laughs Theatricals/Judith Ann Abrams, Yasuhiro Kawana, Jane Bergère, Allan S. Gordon & Adam S. Gordon, Ken Davenport, Hunter Arnold, Lucy & Phil Suarez, Bryan Bantry, Ron Fierstein & Dorsey Regal, Jim Kierstead/Gregory Rae, BB Group/Christina Papagjika…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-orchestrations-00"
+    award: "tony"
+    year: 2013
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Stephen Oremus"
+    recipient_type: "person"
+    person_id: "101358"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-original-musical-score-00"
+    award: "tony"
+    year: 2013
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Kinky Boots"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: "Music & Lyrics: Cyndi Lauper"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-scenic-design-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-sound-design-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Sound Design (Musical)"
+    result: "won"
+    recipient: "John Shivers"
+    recipient_type: "person"
+    person_id: "58553"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -2017,7 +2212,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2034,6 +2229,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Kinky Boots
@@ -2218,7 +2416,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Musical) | Billy Porter | won |
+| 2013 | Actor (Musical) | Stark Sands | nominated |
+| 2013 | Actress (Featured Role – Musical) | Annaleigh Ashford | nominated |
+| 2013 | Book (Musical) | Harvey Fierstein | nominated |
+| 2013 | Choreographer | Jerry Mitchell | won |
+| 2013 | Costume Design (Musical) | Gregg Barnes | nominated |
+| 2013 | Director (Musical) | Jerry Mitchell | nominated |
+| 2013 | Lighting Design (Musical) | Kenneth Posner | nominated |
+| 2013 | Musical | Kinky Boots | won |
+| 2013 | Orchestrations | Stephen Oremus | won |
+| 2013 | Original Musical Score | Kinky Boots | won |
+| 2013 | Scenic Design (Musical) | David Rockwell | nominated |
+| 2013 | Sound Design (Musical) | John Shivers | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2240,7 +2456,7 @@ Nicola and her boss Richard Bailey arrive from London and present Charlie with a
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2249,3 +2465,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kinky Boots (musical)](https://en.wikipedia.org/wiki/Kinky_Boots_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -196,7 +196,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-featured-role-play-01"
+    award: "tony"
+    year: 2010
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Maria Dizzia"
+    recipient_type: "person"
+    person_id: "73080"
+    productions:
+      - "In the Next Room or the vibrator play"
+    production_ids:
+      - "bway-324692"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-costume-design-play-03"
+    award: "tony"
+    year: 2010
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "In the Next Room or the vibrator play"
+    production_ids:
+      - "bway-324692"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-play-01"
+    award: "tony"
+    year: 2010
+    category: "Play"
+    result: "nominated"
+    recipient: "In the Next Room or the vibrator play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "In the Next Room or the vibrator play"
+    production_ids:
+      - "bway-324692"
+    note: "Author: Sarah Ruhl; Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -210,7 +255,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -222,6 +267,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # In the Next Room (or the vibrator play)
@@ -330,7 +378,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Featured Role – Play) | Maria Dizzia | nominated |
+| 2010 | Costume Design (Play) | David Zinn | nominated |
+| 2010 | Play | In the Next Room or the vibrator play | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -346,7 +402,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -354,3 +410,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -738,7 +738,172 @@ wikipedia:
   summary: "Jelly's Last Jam is a musical with a book by George C. Wolfe, lyrics by Susan Birkenhead, and music by Jelly Roll Morton and Luther Henderson.  Based on the life and career of Ferdinand Joseph LaMothe, known as Jelly Roll Morton and generally regarded as one of the primary driving forces behind the introduction of jazz to the American public in the early 20th century, it also serves as a social commentary on the African-American experience during the era. After a world premiere run in Los Angeles in 1991, Jelly's Last Jam first opened on Broadway in April 1992. It was nominated for 11 Tony Awards and took home three."
   plot: "The musical opens with the recently deceased Morton in a state of limbo, looking back on his life.  He is reluctantly guided by the mysterious 'Chimney Man,' who forces him to recall the more painful moments of his life when he attempts to ignore or embellish them.  Born into an old and wealthy mixed-race Creole family in New Orleans, the young Morton rebels against his upbringing by going into the streets and absorbing the rhythms of the vendors and poor blacks, meeting blues musician Buddy Bolden.  When his Creole grandmother discovers his new lifestyle, she disowns him.\nForced to go on the road, Morton becomes a prominent composer and musician, and the self-proclaimed creator of jazz.  His sadness over his family's rejection causes him to stress his Creole ancestry and claim that there are 'no black notes in my song.' Eventually his pride and racism cause him to betray his best friend and the woman he loves.  In his later years, as the Jazz culture continues to grow, Morton is largely forgotten and reduced to dealing with crooked music publishers and gangsters, eventually dying of a knife wound in the colored wing of a Los Angeles hospital.  At the moment of his death, Morton at last admits to his heritage - \"Ain't no black notes in my song/I was wrong/ I was wrong.\"  At this moment, the shadows of the people in his life surround him to congratulate him, and Morton takes his place in history among the other Jazz legends."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1992-actor-musical-00"
+    award: "tony"
+    year: 1992
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1992
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Keith David"
+    recipient_type: "person"
+    person_id: "62974"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1992
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-book-musical-03"
+    award: "tony"
+    year: 1992
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Jelly's Last Jam"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: "by George C. Wolfe"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-choreographer-03"
+    award: "tony"
+    year: 1992
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Hope Clarke, Ted L. Levy, and Gregory Hines"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-costume-designer-02"
+    award: "tony"
+    year: 1992
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Toni-Leslie James"
+    recipient_type: "person"
+    person_id: "105802"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-director-musical-03"
+    award: "tony"
+    year: 1992
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-lighting-designer-00"
+    award: "tony"
+    year: 1992
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-musical-03"
+    award: "tony"
+    year: 1992
+    category: "Musical"
+    result: "nominated"
+    recipient: "Jelly's Last Jam"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: "Produced by Margo Lion, Pamela Koslow, PolyGram Diversified Entertainment, 126 Second Avenue Corp./Hal Luftig, Roger Hess, Jujamcyn Theaters/TV Asahi, and Herb Alpert"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-original-musical-score-01"
+    award: "tony"
+    year: 1992
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Jelly's Last Jam"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: "Music by Jelly Roll Morton and Luther Henderson, lyrics by Susan Birkenhead"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-scenic-designer-03"
+    award: "tony"
+    year: 1992
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -751,7 +916,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -768,6 +933,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jelly's Last Jam
@@ -925,7 +1093,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actor (Musical) | Gregory Hines | won |
+| 1992 | Actor (Featured Role – Musical) | Keith David | nominated |
+| 1992 | Actress (Featured Role – Musical) | Tonya Pinkins | won |
+| 1992 | Book (Musical) | Jelly's Last Jam | nominated |
+| 1992 | Choreographer | Hope Clarke, Ted L. Levy, and Gregory Hines | nominated |
+| 1992 | Costume Designer | Toni-Leslie James | nominated |
+| 1992 | Director (Musical) | George C. Wolfe | nominated |
+| 1992 | Lighting Designer | Jules Fisher | won |
+| 1992 | Musical | Jelly's Last Jam | nominated |
+| 1992 | Original Musical Score | Jelly's Last Jam | nominated |
+| 1992 | Scenic Designer | Robin Wagner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -942,7 +1126,7 @@ Forced to go on the road, Morton becomes a prominent composer and musician, and 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -951,3 +1135,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jelly's Last Jam](https://en.wikipedia.org/wiki/Jelly%27s_Last_Jam) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

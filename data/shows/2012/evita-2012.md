@@ -578,7 +578,52 @@ wikipedia:
   summary: "Evita is a sung-through musical with music by Andrew Lloyd Webber and lyrics by Tim Rice. It covers the early life, rise to power, charity work, controversies and death of the Argentine political leader Eva Perón, the second wife of the Argentine president Juan Perón.\nThe musical began as a rock opera concept album released in 1976. Its success led to productions in London's West End in 1978, winning the Laurence Olivier Award for Best Musical, and on Broadway a year later, where it was the first British musical to receive the Tony Award for Best Musical.\nThis has been followed by a string of professional tours and worldwide productions and numerous cast albums, as well as a 1996 film adaptation. The musical was revived in London's West End in 2006, 2014, 2017, and 2025, and on Broadway in 2012, with a second revival scheduled for 2027."
   plot: "Act I\nOn 26 July 1952, a crowd in a Buenos Aires, Argentina theatre is watching a movie (\"A Cinema in Buenos Aires, 26 July 1952\") that is interrupted when news breaks of the death of First Lady Eva Perón. Both the crowd and the nation go into a period of public mourning (\"Requiem for Evita\") as Che, a member of the public, marvels at the spectacle and promises to show how Eva did \"nothing for years\" (\"Oh What a Circus\").\nIn 1934, 15-year-old Eva Duarte lives in the city of Junín, and longs to seek a better life in Buenos Aires. Eva takes up with a tango singer-songwriter, Agustín Magaldi, after she meets him at one of his shows (\"On This Night of a Thousand Stars\"). Eva persuades an initially resistant Magaldi to take her with him to Buenos Aires (\"Eva, Beware of the City\"). Upon her arrival in the city, Eva sings about her hopes and ambitions of glory (\"Buenos Aires\").\nAfter her arrival, Eva is quick to leave Magaldi and pursue other romantic connections to climb up the social ladder (\"Goodnight and Thank You\"). Che tells of both a coup in 1943 and Eva's success, implying that Argentine politics and Eva's career may soon coincide. Che also makes a point to introduce the figure of Colonel Juan Domingo Perón, an ambitious army colonel making his way up the Argentine political ladder (\"The Lady's Got Potential\"). Perón and other military figures compete for power and exhibit their political strategy, with Perón rising above the pack (\"The Art of the Possible\").\nAfter a massive earthquake hits the town of San Juan, Perón organizes a charity concert at Luna Park to provide aid to the earthquake's victims, which Eva attends. Perón's rousing speech is well-received by the crowd (\"Charity Concert\"). Eva introduces herself to Perón and they share a secret rendezvous following the charity concert, where Eva hints that she could help Perón rise to power (\"I'd Be Surprisingly Good For You\"). Eva dismisses Perón's unnamed mistress, who ponders the rejection and her fate (\"Another Suitcase in Another Hall\").\nUpon moving in with Perón, Eva is introduced to high society only to be met with disdain from the upper classes and the Argentine Army (\"Perón's Latest Flame\"). In 1946, after launching his presidential bid, Perón discusses his chances of winning the election with Eva. After reassuring him of their chances of winning, Eva organizes rallies for the descamisados (shirtless ones) and gives them hope for a better future while Perón and his allies plot to dispose of anyone who stands in their way (\"A New Argentina\").\nAct II\nPerón is elected President in a sweeping victory in 1946. He stands \"On The Balcony of the Casa Rosada\" addressing his descamisados. Eva speaks from the balcony of the Presidential Palace to her adoring supporters, where she proclaims that despite her elevated status, her heart remains with the people of her country (\"Don't Cry for Me Argentina\"). Che analyses the price of fame as Eva dances at the Inaugural Ball with Perón, now the president-elect (\"High Flying, Adored\").\nEva insists on a glamorous image to impress the people of Argentina and promote Peronism. She prepares to tour Europe as she is dressed for success by her fashion consultants (\"Rainbow High\"). Her famous 1947 tour meets with mixed results (\"Rainbow Tour\"); Spaniards adore her, but the Italians liken her husband to Benito Mussolini. France is impressed, and the British snub her by inviting her to a country estate, rather than Buckingham Palace. Eva affirms her disdain for the upper class, while Che asks her to start helping those in need as she made a promise (\"The Actress Hasn't Learned the Lines (You'd Like to Hear)\"). Eva begins the Eva Perón Foundation to direct her charity work. Che describes Eva's controversial charitable work and possible money laundering (\"And the Money Kept Rolling In (And Out)\").\nEva appears at a church to take the sacrament in front of her adoring supporters (\"Santa Evita\"), but passes out suddenly, and while unconscious, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-choreographer-01"
+    award: "tony"
+    year: 2012
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-revival-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: "Producers: Hal Luftig, Scott Sanders Productions, Roy Furman, Yasuhiro Kawana, Allan S. Gordon/Adam S. Gordon, James L. Nederlander, Terry Allen Kramer, Gutterman Fuld Chernoff/Pittsburgh CLO, Thousand Stars Productions, Adam Blanshay, Adam Zotovich, Robert Ahrens, Stephanie P. McClelland, Carole L. Haber, Richardo Hornos, Carol Fineman, Brian Smith, Warren & Jâlé Trepp"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -591,7 +636,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -608,6 +653,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Evita
@@ -749,7 +797,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Featured Role – Musical) | Michael Cerveris | nominated |
+| 2012 | Choreographer | Rob Ashford | nominated |
+| 2012 | Revival (Musical) | Evita | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -774,7 +830,7 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -783,3 +839,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

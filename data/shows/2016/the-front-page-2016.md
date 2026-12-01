@@ -390,7 +390,37 @@ wikipedia:
   summary: "The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times."
   plot: "The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2017-actor-featured-role-play-02"
+    award: "tony"
+    year: 2017
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-scenic-design-play-02"
+    award: "tony"
+    year: 2017
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: "25760"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -403,7 +433,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -420,6 +450,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Front Page
@@ -552,7 +585,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Featured Role – Play) | Nathan Lane | nominated |
+| 2017 | Scenic Design (Play) | Douglas W. Schmidt | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -568,7 +608,7 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -577,3 +617,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

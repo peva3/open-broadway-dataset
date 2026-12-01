@@ -182,7 +182,22 @@ wikipedia:
   summary: "Looped is a play by Matthew Lombardo about an event surrounding actress Tallulah Bankhead. It had a Broadway run in 2010, after two previous productions in 2008 and 2009, all three of them featuring Valerie Harper."
   plot: "Based on a real event, Looped takes place in the summer of 1965, when an inebriated Tallulah Bankhead needed eight hours to redub, or \"loop\", one line of dialogue for her last movie, Die! Die! My Darling!: \"And so Patricia, as I was telling you, that deluded rector has in literal effect closed the church to me.\" Though Bankhead's outsized personality dominates the play, the sub-story involves her battle of wills with a film editor named Danny Miller, who has been selected to work that particular sound editing session."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-play-01"
+    award: "tony"
+    year: 2010
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Valerie Harper"
+    recipient_type: "person"
+    person_id: "106598"
+    productions:
+      - "Looped"
+    production_ids:
+      - "bway-329646"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -195,7 +210,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -212,6 +227,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Looped
@@ -329,7 +347,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Play) | Valerie Harper | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -345,7 +369,7 @@ Based on a real event, Looped takes place in the summer of 1965, when an inebria
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -354,3 +378,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Looped](https://en.wikipedia.org/wiki/Looped) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

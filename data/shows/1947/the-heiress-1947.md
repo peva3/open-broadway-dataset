@@ -138,7 +138,37 @@ wikipedia:
   summary: "The Heiress is a 1947 play by American playwrights Ruth and Augustus Goetz adapted from the 1880 Henry James novel Washington Square. Two years later, the play was adapted into the film The Heiress starring Olivia de Havilland."
   plot: "In New York City, sometime in the 1850s, Catherine Sloper is a plain, painfully shy woman whose father, Dr. Austin Sloper, makes no secret of his disappointment in her. Catherine, as her father painfully reminds her, has limited talent and cannot \"hold a candle\" to her deceased mother. Catherine's gregarious Aunt Lavinia Penniman moves into the household after becoming widowed and attempts to prod Catherine into being more social and finding a husband.\nWhen she meets the handsome Morris Townsend at a ball, Catherine is taken by the attention he lavishes upon her. Catherine falls madly in love with Morris and they plan to marry. Dr. Sloper believes Morris, being far more attractive and charming than Catherine, but poor and with few prospects after he wasted his own inheritance, is courting Catherine only to get her sizable income. Aunt Lavinia favors the match regardless, being both romantic and pragmatic enough to view this as Catherine's chance at a happy married life. Morris is genuinely fond of Catherine's honesty and kindness despite his largely monetary motivations, and treats her with respect, unlike her father.\nA frank discussion with Morris's sister confirms Dr. Sloper's opinion of Morris as a gold digger. The doctor takes his daughter to Europe for an extended time to separate them. When they return to New York, Dr. Sloper threatens to disinherit his daughter if she marries Morris and they have a bitter argument in which Catherine realizes how poorly he views her.\nCatherine and Morris make plans to elope with the help of Aunt Lavinia. Catherine packs her bags and waits all night for Morris to come and take her away, but he never does. Catherine is heartbroken and grows cold.\nSoon afterward, Dr. Sloper reveals he is dying. He tells Catherine that he is proud she resisted Morris, but Catherine tells her father she still loves Morris and dares him to change his will if he is afraid they will waste his money after he dies. He does not alter the will and dies, leaving her his entire estate. Catherine refuses to see him on his deathbed.\nA few years later, Morris returns from California having made nothing of himself and having even fewer prospects. Aunt Lavinia arranges for Morris to visit Catherine, thinking this is Catherine's last chance. Catherine gives Morris a gift of ruby buttons that she had bought for him in Paris. Morris eagerly promises to come back for her that night and she tells him she will start packing her bags. After Morris leaves, Catherine informs her aunt that she has no intention of offering her love to him. Her aunt asks her if she can be so cruel, and Catherine coldly responds \"Yes, I can be very cruel. I have been taught by masters.\" When Morris arrives later that night with the promised carriage, he rings the bell, and Catherine orders the maid to bolt the door, leaving Morris locked outside, shouting her name and banging on the door."
   awards_text: "Original 1947\nTony Award for Best Actor in a Play – Basil Rathbone (winner)\nTony Award for Best Costume Design – Mary Percy Schenck (winner)\n1976 revival\nDrama Desk Award for Outstanding Actor in a Play – Richard Kiley (nominee)\nDrama Desk Award for Outstanding Featured Actress in a Play – Toni Darnay (nominee)\n1995 revival\nDrama Desk Award for Outstanding Revival of a Play (winner)\nTony Award for Best Revival of a Play (winner)\nTony Award for Best Direction of a Play – Gerald Gutierrez (winner)\nTony Award for Best Actress in a Play – Cherry Jones (winner)\nTony Award for Best Featured Actress in a Play – Frances Sternhagen (winner)\n2012 revival\nTony Award for Best Featured Actress in a Play – Judith Ivey (nominee)"
-awards: []
+awards:
+  - id: "tony-1948-actor-play-02"
+    award: "tony"
+    year: 1948
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Basil Rathbone"
+    recipient_type: "person"
+    person_id: "8678"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-321005"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "tony-1948-costume-designer-00"
+    award: "tony"
+    year: 1948
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Mary Percy Schenck"
+    recipient_type: "person"
+    person_id: "76173"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-321005"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -154,7 +184,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -168,6 +198,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Heiress
@@ -258,7 +291,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1948 | Actor (Play) | Basil Rathbone | won |
+| 1948 | Costume Designer | Mary Percy Schenck | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -281,7 +321,7 @@ A few years later, Morris returns from California having made nothing of himself
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -289,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heiress (1947 play)](https://en.wikipedia.org/wiki/The_Heiress_%281947_play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -391,7 +391,67 @@ wikipedia:
   summary: "110 in the Shade is a musical with a book by N. Richard Nash, lyrics by Tom Jones, and music by Harvey Schmidt.\nBased on Nash's 1954 play The Rainmaker, it focuses on Lizzie Curry, a spinster living on a ranch in the American southwest, and her relationships with local sheriff File, a cautious divorcé who fears being hurt again, and charismatic con man Bill Starbuck, posing as a rainmaker who promises the locals he can bring relief to the drought-stricken area. Nash's book is faithful to his original play, although all the interior scenes were moved outdoors to allow for the addition of townspeople for ensemble numbers and dances. Many of Jones' lyrics come directly from Nash's play."
   plot: "It's the Fourth of July in 1936, in the small town of Three Point in the Southwestern U.S., where a blistering heat wave has the local sheriff, File, and the other townsfolk forever eyeing the sky (\"Another Hot Day\"). Elsewhere in town, on the ranch of widower H.C. Curry, the air is also charged with anticipation, due to the imminent arrival of H.C.'s daughter (\"Lizzie's Coming Home\"), who's been off visiting friends of the family (pseudo-relatives \"Uncle\" Ned and \"Aunt\" Marabelle and their sons) in [Sweetwater]. The trip was designed to find Lizzie a husband, but to no avail: as at home, her intelligence, sharp wit, and insecurities proved her undoing. H.C. and his sons, Jim and Noah, hatch a plan to invite Sheriff File to the annual picnic lunch, where Lizzie can impress him with her prettiest party dress and tastiest picnic basket. Reluctant at first, but then allowing herself to dream just a bit, Lizzie agrees (\"Love Don't Turn Away\").\nSheriff File, unfortunately, proves immune to every enticement the Curry boys offer (\"Poker Polka\"). His mind is more on \"some sort of outlaw\" heading into town, a fellow named Tornado Johnson; besides, he knows a fix-up when he sees one, and as he puts it, \"I can mend my own shirts.\" Jim and Noah depart, but H.C. stays behind to tell File he knows the lie File's been living: that File's not a widower, as he claims to be—that his wife ran out on him. H.C. sees a man who's lonely and shut off, one who needs \"a lot more mendin' than shirts,\" but File grows angry and defensive, and H.C. leaves him be.\nAs the ladies at the picnic grounds await the arrival of \"The Hungry Men\", File is noticeably not among them, and although her father and brothers do their best to console her, Lizzie feels the sting of File's rejection. Jim suggests she'd have more luck if she flirted more—played down her intelligence and told men what they wanted to hear like Lily Ann Beasley, who has all the men in town weak in the knees. But Lizzie is resolute in her vision of a husband: \"I want him to stand up straight—and I want to be able to stand up straight to him!\"\nSuddenly, something sounds like a dry, rattling crack of summer thunder, and with it appears a handsome stranger who introduces himself as \"Starbuck—Rainmaker.\" His bold promises induce the town into a revivalist frenzy (\"The Rain Song\"), and H.C. plunks down a hundred dollars for the promise of rain within twenty-four hours. But Lizzie sees through Starbuck's pretenses, and he instantly sees through hers (\"You're Not Foolin' Me\"). His accusations touch a nerve, and as he exits, a childhood song runs through her head (\"Cinderella\") that darkens her mood further. Feeling a need to \"get out of me for a while,\" she imagines a different sort of Lizzie Curry (\"Raunchy\").\nFile appears unexpectedly at the picnic grounds and, still insistent that he has a right to be alone, nonetheless reaches out to Lizzie, coming clean about his past and, almost despite himself, revealing old wounds (\"A Man and a Woman\"). But as they start to open up to each other, Lizzie's candid comments—and her feeble attempts to retract them—drive File away in a fury. Her family appears instantly to grill her, and Noah lashes out at her father's efforts to console her, insisting she accept the reality that she's going to end up alone. Lizzie, with terror in her heart, faces her future (\"Old Maid\").\n\nAs twilight approaches, lovers still haunt the picnic grounds. Starbuck is there as well, alone and quiet, doing a bit of soul-searching (\"Evenin' Star\", added for the 2007 revival). The others merely admire the majesty of the night sky (\"Everything Beautiful Happens At Night\"). For Lizzie, though, twilight means putting an end to her daydreams, and yet, still in search of something she can't quite define, she finds herself drawn to Starbuck's camp. Sensing her discontent, he encourages her to dream again—this time far beyond her small-town horizons (\"Melisande\"). Instinctively defensive, as before, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actress-musical-03"
+    award: "tony"
+    year: 1964
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Inga Swenson"
+    recipient_type: "person"
+    person_id: "48277"
+    productions:
+      - "110 in the Shade"
+    production_ids:
+      - "bway-6412"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1964
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Will Geer"
+    recipient_type: "person"
+    person_id: "109957"
+    productions:
+      - "110 in the Shade"
+    production_ids:
+      - "bway-6412"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-director-musical-01"
+    award: "tony"
+    year: 1964
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Joseph Anthony"
+    recipient_type: "person"
+    person_id: "59389"
+    productions:
+      - "110 in the Shade"
+    production_ids:
+      - "bway-6412"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-original-musical-score-02"
+    award: "tony"
+    year: 1964
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Harvey Schmidt and Tom Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "110 in the Shade"
+    production_ids:
+      - "bway-6412"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -406,7 +466,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -420,6 +480,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # 110 in the Shade
@@ -569,7 +632,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actress (Musical) | Inga Swenson | nominated |
+| 1964 | Actor (Featured Role – Musical) | Will Geer | nominated |
+| 1964 | Director (Musical) | Joseph Anthony | nominated |
+| 1964 | Original Musical Score | Harvey Schmidt and Tom Jones | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -592,7 +664,7 @@ As twilight approaches, lovers still haunt the picnic grounds. Starbuck is there
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -600,3 +672,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [110 in the Shade](https://en.wikipedia.org/wiki/110_in_the_Shade) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

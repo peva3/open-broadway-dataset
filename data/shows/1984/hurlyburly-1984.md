@@ -179,7 +179,67 @@ wikipedia:
   summary: "Hurlyburly is a dark comedy play by David Rabe, first staged in 1984. The title refers to dialogue from Shakespeare's Macbeth."
   plot: "Hurlyburly depicts the intersecting lives of several low-to-mid-level Hollywood players in the 1980s. Fueled by large quantities of drugs, they attempt to find meaning in their isolated, empty lives."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-actor-featured-role-play-02"
+    award: "tony"
+    year: 1985
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "William Hurt"
+    recipient_type: "person"
+    person_id: "110888"
+    productions:
+      - "Hurlyburly"
+    production_ids:
+      - "bway-323851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-actress-featured-role-play-00"
+    award: "tony"
+    year: 1985
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Judith Ivey"
+    recipient_type: "person"
+    person_id: "60704"
+    productions:
+      - "Hurlyburly"
+    production_ids:
+      - "bway-323851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-actress-featured-role-play-03"
+    award: "tony"
+    year: 1985
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sigourney Weaver"
+    recipient_type: "person"
+    person_id: "100233"
+    productions:
+      - "Hurlyburly"
+    production_ids:
+      - "bway-323851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-play-02"
+    award: "tony"
+    year: 1985
+    category: "Play"
+    result: "nominated"
+    recipient: "Hurlyburly"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hurlyburly"
+    production_ids:
+      - "bway-323851"
+    note: "by David Rabe. Produced by Icarus Productions, Frederick M. Zollo, Ivan Bloch and ERB Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +254,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +268,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hurlyburly
@@ -317,7 +380,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actor (Featured Role – Play) | William Hurt | nominated |
+| 1985 | Actress (Featured Role – Play) | Judith Ivey | won |
+| 1985 | Actress (Featured Role – Play) | Sigourney Weaver | nominated |
+| 1985 | Play | Hurlyburly | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -334,7 +406,7 @@ Hurlyburly depicts the intersecting lives of several low-to-mid-level Hollywood 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -342,3 +414,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hurlyburly](https://en.wikipedia.org/wiki/Hurlyburly) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

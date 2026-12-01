@@ -457,7 +457,52 @@ wikipedia:
   summary: "Women on the Verge of a Nervous Breakdown is a musical with music and lyrics by David Yazbek and a book by Jeffrey Lane. Based on the Pedro Almodóvar film Women on the Verge of a Nervous Breakdown (1988), the musical tells the tale of a group of women in late 20th-century Madrid whose relationships with men lead to a tumultuous 48 hours of love, confusion and passion.\nThe original Broadway production opened at the Belasco Theatre in October 2010, but received mostly negative reviews and closed in January 2011 after 30 previews and 69 performances. It was nominated for 3 Tony Awards and 6 Drama Desk Awards. With new direction and production design, the musical transferred to London and opened at the Playhouse Theatre in January 2015, where it received mixed to positive reviews and 2 Laurence Olivier Award nominations. It closed in May of that year."
   plot: "Act I\nSpain, 1987. In an answering machine, a lover's voice in the night asks – ‘Pepa? Pepa, are you there? Is there any good way to say goodbye...’ A woman startles awake and rushes to the phone, ‘Ivan? Ivan?’ She's too late, he's gone.\nAs day breaks, the city and its inhabitants come to life, and the ubiquitous and philosophical Mambo Taxi Driver sings of  a place and time of joy and passion, a world where an entire life can be rewritten in one day (\"Madrid\"). Pepa, a working actress and singer, arrives at a film recording studio, where she is scheduled to dub a duet with Ivan. Still reeling from his message and hoping to get some answers, she is disappointed to learn he has already laid down his vocal tracks and gone. As she sings to his recorded voice, we hear her thoughts, the conversation she would have with Ivan if only he were there (\"Lie To Me\"), and she faints from the emotion of the song. A doctor is called, and Pepa admits she has been experiencing some morning sickness for the past few weeks. The doctor insists on running some tests just to be sure. Pepa protests. There's only one thing that's wrong with her, and it's an ailment that seems to be affecting every woman in town (\"Lovesick\"). Pepa sets off to find Ivan at his apartment and learns that he hasn't slept there in weeks. She leaves a card to let him know she was there, but it is quickly snatched away by a mysterious woman. Aided by the Mambo Taxi Driver, Pepa pursues her through the streets.\nThe woman is Lucia Beltran, Ivan's ex-wife, who is suing him for his desertion of her twenty years before and her resulting time in a mental facility. Back in her apartment, Lucia goes through a trunk full of memories - letters, clothes, and an old record (\"Time Stood Still\") which take her back to a happier time full of hope. Lucia is brought back to the present by the appearance by her shy, stammering son Carlos, and his unhappy, frustrated fiancée Marisa. They inform Lucia they will begin looking for apartments tomorrow in anticipation of their upcoming wedding. Furious at being abandoned once again, Lucia throws Carlos' suitcases out into the night. As Carlos and Marisa gather their things from the street below, they question their relationship and their future together (\"My Crazy Heart\"). The next morning, Pepa returns home to an answering machine full of messages from her best friend, the fashion model and eternal romantic Candela, who has finally found the perfect man, except for one small hitch: he just may be an international terrorist (\"Model Behavior\"). Pepa wanders her penthouse apartment and remembers the life she shared there with Ivan (\"Island\"). Meanwhile, back in his old studio, Ivan is packing to leave town, when he receives a visit from Carlos. Torn between his mother and his fiancée, the young man receives a lesson from his golden-voiced father about how to communicate with women (\"The Microphone\").\nPepa is about to reach the end of her rope. She prepares a batch of gazpacho laced with sedatives in anticipation of Ivan's return. She is interrupted by the arrival of Candela, seeking refuge from both the terrorists and the police, and by Carlos and Marisa, who through a series of mix-ups have found Pepa's address on their list of apartments for rent. As their disparate lives and stories begin to come together, the women are all starting to come apart. Pepa learns that Ivan is leaving town with another woman. Marisa realizes her future with Carlos is about to slip away. Candela, trapped, terrified (and, unable to get Pepa's attention in any other way) jumps off the penthouse terrace. Just as it seems things can't get any more complicated, the doctor announces Pepa's test results: she's pregnant (\"On The Verge\").\nAct II\nSometime during the intermission, Candela has changed her mind; she can't go through with it. Pepa and Carlos pull her back to safety. Shaken and upset, Candela tells them of her tormented infatuation with the wild and romantic Malik. …"
   awards_text: "Broadway Production\n\nWest End Production"
-awards: []
+awards:
+  - id: "tony-2011-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2011
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-original-musical-score-03"
+    award: "tony"
+    year: 2011
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Women on the Verge of a Nervous Breakdown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: "Music & Lyrics: David Yazbek"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -469,7 +514,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -486,6 +531,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Women On The Verge Of A Nervous Breakdown
@@ -664,7 +712,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Featured Role – Musical) | Laura Benanti | nominated |
+| 2011 | Actress (Featured Role – Musical) | Patti LuPone | nominated |
+| 2011 | Original Musical Score | Women on the Verge of a Nervous Breakdown | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -685,7 +741,7 @@ Sometime during the intermission, Candela has changed her mind; she can't go thr
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -694,3 +750,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Women on the Verge of a Nervous Breakdown (musical)](https://en.wikipedia.org/wiki/Women_on_the_Verge_of_a_Nervous_Breakdown_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

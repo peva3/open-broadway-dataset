@@ -389,7 +389,67 @@ wikipedia:
   summary: "The Merchant of Venice is a play by William Shakespeare, believed to have been written between 1596 and 1598. A merchant in Venice named Antonio defaults on a large loan taken out on behalf of his dear friend, Bassanio, and provided by a Jewish moneylender, Shylock, with seemingly inevitable fatal consequences.\nAlthough classified as a comedy in the First Folio and sharing certain aspects with Shakespeare's other romantic comedies, the play is most remembered for its dramatic scenes, and it is best known for the character Shylock and his famous demand for a \"pound of flesh\".\nThe play contains two famous speeches, that of Shylock, \"Hath not a Jew eyes?\" on the subject of humanity, and that of Portia on \"the quality of mercy\". Debate exists on whether the play is antisemitic, with Shylock's insistence on his legal right to the pound of flesh being in opposition to his seemingly universal plea for the rights of all people suffering discrimination."
   plot: "Bassanio, a young Venetian of noble rank, wishes to woo the beautiful and wealthy heiress of Belmont, Portia. Having squandered his estate, he needs 3,000 ducats to subsidise his expenditures as a suitor. Bassanio approaches his friend Antonio, a wealthy merchant of Venice, who has previously and repeatedly bailed him out. Antonio agrees, but has no liquid cash as his ships and merchandise are busy at sea to Tripolis, the Indies, Mexico and England – he promises to cover a bond if Bassanio can find a lender, so Bassanio turns to the Jewish moneylender Shylock and names Antonio as the loan's guarantor.\nAntonio has already antagonized Shylock through his outspoken antisemitism and because Antonio's habit of lending money without interest forces Shylock to charge lower rates. Shylock is at first reluctant to grant the loan, citing abuse he has suffered at Antonio's hand. He finally agrees to lend the sum to Bassanio without interest upon one condition: if Antonio were unable to repay it at the specified date, Shylock may take a pound of Antonio's flesh. Bassanio does not want Antonio to accept such a risky condition; Antonio is surprised by what he sees as the moneylender's generosity (no \"usance\" – interest – is asked for), and he signs the contract. With money in hand, Bassanio leaves for Belmont with his friend Gratiano, who has asked to accompany him. Gratiano is a likeable young man, but he is often flippant, overly talkative, and tactless. Bassanio warns his companion to exercise self-control, and the two leave for Belmont.\n\nMeanwhile, in Belmont, Portia is awash with suitors. Her father left a will stipulating that each of her suitors must choose correctly from one of three caskets, made of gold, silver and lead respectively. Whoever picks the right casket wins Portia's hand. The first suitor, the Prince of Morocco, chooses the gold casket, interpreting its slogan, \"Who chooseth me shall gain what many men desire\", as referring to Portia. The second suitor, the conceited Prince of Aragon, chooses the silver casket, which proclaims, \"Who chooseth me shall get as much as he deserves\", as he believes he is full of merit. Both suitors leave empty-handed, having rejected the lead casket because of the baseness of its material and the uninviting nature of its slogan, \"Who chooseth me must give and hazard all he hath\". The last suitor is Bassanio, whom Portia wishes to succeed, having met him before. As Bassanio ponders his choice, members of Portia's household sing a song that says that \"fancy\" (not true love) is \"It is engendered in the eye, / With gazing fed\"; Bassanio chooses the lead casket and wins Portia's hand.\n\nAt Venice, Antonio's ships are reported lost at sea, so the merchant cannot repay the bond. Shylock has become more determined to exact revenge from Christians because his daughter Jessica eloped with the Christian Lorenzo and converted. She took a substantial amount of Shylock's wealth with her, as well as a turquoise ring which Shylock had been given by his late wife, Leah. Shylock has Antonio brought before court.\nAt Belmont, Bassanio receives a letter telling him that Antonio has been unable to repay the loan from Shylock. Portia and Bassanio marry, as do Gratiano and Portia's handmaid Nerissa. Bassanio and Gratiano leave for Venice, with money from Portia, to save Antonio's life by offering the money to Shylock. Unknown to Bassanio and Gratiano, Portia sent her servant, Balthazar, to seek the counsel of Portia's cousin, Bellario, a lawyer, at Padua.\nThe climax of the play is set in the court of the Duke of Venice. Shylock refuses Bassanio's offer of 6,000 ducats, twice the amount of the loan. He demands his pound of flesh from Antonio. The Duke, wishing to save Antonio but unable to nullify a contract, refers the case to a visitor. He identifies himself as Balthazar, a young male \"doctor of the law\", bearing a letter of recommendation to the Duke from the learned lawyer Bellario. The doctor is Portia in …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1990-actor-play-02"
+    award: "tony"
+    year: 1990
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Dustin Hoffman"
+    recipient_type: "person"
+    person_id: "25953"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-324376"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-play-01"
+    award: "tony"
+    year: 1990
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Geraldine James"
+    recipient_type: "person"
+    person_id: "39990"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-324376"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-play-02"
+    award: "tony"
+    year: 1990
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-324376"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-revival-03"
+    award: "tony"
+    year: 1990
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Merchant of Venice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-324376"
+    note: "Produced by Duncan C. Weldon, Jerome Minskoff, Punch Productions and Peter Hall"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -402,7 +462,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -419,6 +479,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Merchant of Venice
@@ -565,7 +628,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actor (Play) | Dustin Hoffman | nominated |
+| 1990 | Actress (Play) | Geraldine James | nominated |
+| 1990 | Director (Play) | Peter Hall | nominated |
+| 1990 | Revival | The Merchant of Venice | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -588,7 +660,7 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -597,3 +669,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

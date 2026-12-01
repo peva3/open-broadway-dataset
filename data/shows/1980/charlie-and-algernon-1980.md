@@ -207,7 +207,22 @@ wikipedia:
   summary: "Charlie and Algernon is a musical with a book and lyrics by David Rogers and music by Charles Strouse. It is based on the 1966 novel Flowers for Algernon by Daniel Keyes. It received its premiere on December 21, 1978, at The Citadel Theater, in Edmonton, Canada."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-original-musical-score-01"
+    award: "tony"
+    year: 1981
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Charlie and Algernon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Charlie and Algernon"
+    production_ids:
+      - "bway-3929"
+    note: "Music by Charles Strouse, lyrics by David Rogers"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -223,7 +238,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -237,6 +252,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Charlie and Algernon
@@ -351,7 +369,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Original Musical Score | Charlie and Algernon | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -369,7 +393,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -377,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charlie and Algernon](https://en.wikipedia.org/wiki/Charlie_and_Algernon) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

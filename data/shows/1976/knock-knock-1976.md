@@ -142,7 +142,52 @@ wikipedia:
   summary: "Knock Knock is a play written by American author, cartoonist and playwright Jules Feiffer. It is a comedy, and was produced on Broadway in 1976, where it earned Tony Award nominations including Best Play. In Feiffer's signature style, he created the artwork for the poster and program, which shows figures peering out from behind a door to answer the knock."
   plot: "In a cabin in the woods, two bickering old Jewish recluses, Abe and Cohn, have retired, and haven't moved in two decades.  Abe is a former stockbroker, and Cohn is an unemployed musician. In fact Abe and Cohn represent one character, that has been split into two opposing sides of the same spirit: Cohn is the realist, who believing only in empirical reality, Abe is the romantic.  Miraculous events begin to happen.  When Cohn wishes for a new roommate, his wish is promptly granted by the arrival of a mad magus named Wiseman. This leads to another visitor who is none other than Joan of Arc, accompanied by her “Voices”. Though her arrival is at first greeted by a shotgun blast, Abe and Cohn are eventually charmed by the saint, and she gets them to re-consider many of their preconceived ideas to such an extent that Abe and Cohn eventually switch positions: Abe becomes the skeptical realist and Cohn becomes the true believer.  She calls Abe and Cohn to join her in a space ship on a pilgrimage to Heaven — before the coming holocaust. Cohn is willing to go along, but Abe refuses, so Joan remains and sets up housekeeping in the cabin. When Joan accidentally cuts her finger in the kitchen, she faints and dies, which gets her to heaven without the space ship. Abe and Cohn are left behind to argue with Joan's spiritual Voices.\nWhen Feiffer discussed Knock Knock, he considered that aspects of it can be a metaphor for the post-1960s era America.  “In the ‘60s there was an eruption of first rate social, political, cultural criticism that the country desperately needed.” He said, “The assumption was that all that had to be done was to show the people these things, and the country would change. … The full effect of all this exposure though was that instead of re-educating the country and making it ready for change, it terrified the country and made it withdraw from the idea of change.”  When Joan arrives in the play, he added, “she comes in as the life-giving figure to bring hope.  Because if those two men don’t change, they will die.”"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1976-actor-featured-role-play-03"
+    award: "tony"
+    year: 1976
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Daniel Seltzer"
+    recipient_type: "person"
+    person_id: "21058"
+    productions:
+      - "Knock Knock"
+    production_ids:
+      - "bway-323312"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-director-play-02"
+    award: "tony"
+    year: 1976
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Marshall W. Mason"
+    recipient_type: "person"
+    person_id: "75007"
+    productions:
+      - "Knock Knock"
+    production_ids:
+      - "bway-323312"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "tony-1976-play-02"
+    award: "tony"
+    year: 1976
+    category: "Play"
+    result: "nominated"
+    recipient: "Knock Knock"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Knock Knock"
+    production_ids:
+      - "bway-323312"
+    note: "by Jules Feiffer. Produced by Harry Rigby and Terry Allen Kramer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -157,7 +202,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -171,6 +216,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Knock Knock
@@ -274,7 +322,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Actor (Featured Role – Play) | Daniel Seltzer | nominated |
+| 1976 | Director (Play) | Marshall W. Mason | nominated |
+| 1976 | Play | Knock Knock | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -292,7 +348,7 @@ When Feiffer discussed Knock Knock, he considered that aspects of it can be a me
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -300,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Knock Knock (play)](https://en.wikipedia.org/wiki/Knock_Knock_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

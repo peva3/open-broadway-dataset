@@ -203,7 +203,37 @@ wikipedia:
   summary: "The Hostage is a 1958 English-language play, with songs, by Irish playwright Brendan Behan.  It consists of a much longer text, with songs, expanded from a one-act Irish language play An Giall also by Behan."
   plot: "The Hostage depicts the events leading up to the planned execution of an 18-year-old IRA member in a Belfast jail, accused of killing a Royal Ulster Constabulary policeman. Like the protagonist of The Quare Fellow, the audience never sees him. The action of the play is set in a very odd house of ill-repute on Nelson Street, Dublin, owned by a former IRA commandant. The hostage of the title is Leslie Williams, a young and innocent Cockney British Army soldier taken hostage at the border with Northern Ireland and held in the brothel, brought among the vibrant but desperately unorthodox combination of prostitutes, revolutionaries and general low characters inhabiting the place.\nDuring the course of the play, a love story develops between Leslie and Teresa, a young girl, resident of the house. Both are orphans living foreign to the city they find themselves in, Teresa being from Ballymahon, County Longford. During this Teresa promises never to forget him.\nThe play ends with news of the hanging in Belfast and armed Gardaí raid the brothel. Leslie is killed in the ensuing gunfight, by Garda bullets. In the finale his corpse rises and sings \"The Bells of Hell Go Ting-a-ling-a-ling\"."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1961-director-play-02"
+    award: "tony"
+    year: 1961
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Joan Littlewood"
+    recipient_type: "person"
+    person_id: "55957"
+    productions:
+      - "The Hostage"
+    production_ids:
+      - "bway-321379"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-play-03"
+    award: "tony"
+    year: 1961
+    category: "Play"
+    result: "nominated"
+    recipient: "The Hostage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Hostage"
+    production_ids:
+      - "bway-321379"
+    note: "by Brendan Behan. Produced by Leonard S. Field and Caroline Burke Swann"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -218,7 +248,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -232,6 +262,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Hostage
@@ -336,7 +369,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Director (Play) | Joan Littlewood | nominated |
+| 1961 | Play | The Hostage | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -355,7 +395,7 @@ The play ends with news of the hanging in Belfast and armed Gardaí raid the bro
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -363,3 +403,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hostage (play)](https://en.wikipedia.org/wiki/The_Hostage_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

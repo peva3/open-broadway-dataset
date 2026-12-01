@@ -429,7 +429,52 @@ wikipedia:
   summary: "Peter Pan is a 1954 musical based on J. M. Barrie's 1904 play Peter Pan and his 1911 novelization of it, Peter and Wendy. The music is by Moose Charlap and the lyrics by Carolyn Leigh.\nThe original Broadway production, starring Mary Martin as Peter and Cyril Ritchard as Captain Hook, earned Tony Awards for both stars. It was followed by NBC telecasts of it in 1955, 1956, and 1960 with the same stars, plus several rebroadcasts of the 1960 telecast. In 2014, the musical was broadcast on NBC featuring several new numbers, and starring Allison Williams and Christopher Walken. The show has enjoyed several revivals onstage.\nIn 2024, a national tour launched, directed by Lonny Price, with a new book by Larissa Fasthorse."
   plot: "The Darling nursery\nAs Mr. and Mrs. Darling prepare for an evening out, two of their children, Wendy and John, play at being their parents. When Mrs. Darling notices Michael is left out, she gets him into the game and joins in with all of them watched by the dog Nana,  their nursemaid. When Mr. Darling comes in to have his tie tied, he questions having a dog as a nursemaid, but Mrs. Darling defends her. The previous week, while the children slept, Nana saw a boy in the room who flew out of the window before she could catch him, leaving behind his shadow, which Mrs. Darling has put away in a drawer. In spite of this, Mr. Darling still insists on Nana spending the night downstairs tied up. Mrs. Darling and the children sing a lullaby (\"Tender Shepherd\").\n\nThe children fall asleep. A fairy, Tinker Bell, and Peter Pan fly in through the window to look for his shadow. Wendy is awakened by the boy's cries when he is unable to re-attach his shadow and helps him by sewing it back on. Peter is thrilled when his shadow is re-attached (\"I've Gotta Crow\") and tells her that he lives in Neverland (\"Never Never Land\") with the Lost Boys. Peter gives her a \"kiss\" (a button) that Wendy puts around her neck after giving him a \"kiss\" (a thimble). Wendy wakes her brothers up, and Peter invites them all to Neverland, and promises to teach them to fly. Peter happily launches himself into the air (\"I'm Flying\").\nPeter sprinkles the children with fairy dust and tells them to \"think lovely thoughts\" (\"I'm Flying – Reprise\"). The children follow Peter, but Michael goes back when the maid, Liza, comes into the room, giving her some of his fairy dust and inviting her to come to Neverland with them. In later Broadway revivals, the Liza scene is replaced with Peter and the Darling children flying over London on their way to Neverland.\n\nNeverland\nIn Neverland, Peter's \"Lost Boys\" are standing outside their underground lair, wondering when he will return, when they hear Captain Hook and his pirates (\"Pirate March\"). The boys hide. Hook tells Smee, his right-hand man, that he wants to kill Peter, because he cut off his hand and threw it to a crocodile, which has since then developed a taste for Hook and follows him around. He had to replace his hand with a hook. Luckily for Hook, the crocodile has swallowed a clock that ticks and alerts Hook to its presence. Hook accidentally stumbles upon the entrance to the hideout, and summons Smee and his men to provide background music while he plans the Boys' demise (\"Hook's Tango\"), a rich cake with poisonous icing. Hook suddenly hears a loud tick-tock; the crocodile appears but Hook escapes. The pirates flee, and the Boys reappear, thinking they are safe. Suddenly, a group of \"Indians\" appears, led by Tiger Lily (\"Indians\"). They leave the Boys alone, and go on hunting the pirates.\nThe Lost Boys suddenly spot Wendy in the sky and thinking she is a bird, one of them shoots an arrow. Peter, Michael and John land  and think that the arrow is lodged in her heart, but instead find it stuck in the button Peter gave her and she is not dead. The Lost Boys build a house around her, hoping that she will become their mother (\"Wendy\"), to which, when she wakes up, she agrees. Hook plants the cake, but Wendy doesn't let the children eat it as she knows it wouldn't be good for them; instead, she tells the Boys stories, including Cinderella. Hook is infuriated that the Boys have found a mother. He plots to kidnap Wendy and the Boys, while Smee and the pirates play another song \"Hook's Tarantella\". After the pirates leave for their ship, Liza arrives and dances with the animals of Neverland while Peter keeps watch outside the house.\nA few days pass with everyone having adventures. One day in the forest, after Peter leads the Boys in their anthem (\"I Won't Grow Up\"), they almost run into the pirates, who have captured Tiger Lily and tie her to a tree. Peter hides and mimics Hook's voice, ordering the men to release her. When Hook …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1955-actress-musical-00"
+    award: "tony"
+    year: 1955
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Mary Martin"
+    recipient_type: "person"
+    person_id: "76066"
+    productions:
+      - "Peter Pan"
+    production_ids:
+      - "bway-6593"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
+  - id: "tony-1955-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1955
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Cyril Ritchard"
+    recipient_type: "person"
+    person_id: "20275"
+    productions:
+      - "Peter Pan"
+    production_ids:
+      - "bway-6593"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
+  - id: "tony-1955-stage-technician-00"
+    award: "tony"
+    year: 1955
+    category: "Stage Technician"
+    result: "won"
+    recipient: "Richard Rodda"
+    recipient_type: "person"
+    person_id: "93092"
+    productions:
+      - "Peter Pan"
+    production_ids:
+      - "bway-6593"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -446,7 +491,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -461,6 +506,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Peter Pan
@@ -616,7 +664,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Actress (Musical) | Mary Martin | won |
+| 1955 | Actor (Featured Role – Musical) | Cyril Ritchard | won |
+| 1955 | Stage Technician | Richard Rodda | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -643,7 +699,7 @@ A few days pass with everyone having adventures. One day in the forest, after Pe
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -652,3 +708,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan (1954 musical)](https://en.wikipedia.org/wiki/Peter_Pan_%281954_musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

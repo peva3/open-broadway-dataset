@@ -330,7 +330,112 @@ wikipedia:
   summary: "Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.\nThe play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.\nThrough \"noting\" (sounding like \"nothing\" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1985-actor-play-00"
+    award: "tony"
+    year: 1985
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Derek Jacobi"
+    recipient_type: "person"
+    person_id: "23121"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-311824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-actress-play-01"
+    award: "tony"
+    year: 1985
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Sinead Cusack"
+    recipient_type: "person"
+    person_id: "100336"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-311824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-costume-designer-03"
+    award: "tony"
+    year: 1985
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Alexander Reid"
+    recipient_type: "person"
+    person_id: "2688"
+    productions:
+      - "Much Ado about Nothing"
+    production_ids:
+      - "bway-311824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-director-play-02"
+    award: "tony"
+    year: 1985
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Terry Hands"
+    recipient_type: "person"
+    person_id: "103543"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-311824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-lighting-designer-02"
+    award: "tony"
+    year: 1985
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Terry Hands"
+    recipient_type: "person"
+    person_id: "103543"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-311824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-revival-02"
+    award: "tony"
+    year: 1985
+    category: "Revival"
+    result: "nominated"
+    recipient: "Much Ado about Nothing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Much Ado about Nothing"
+    production_ids:
+      - "bway-311824"
+    note: "Produced by James M. Nederlander, Elizabeth I. McCann, Nelle Nugent, Cynthia Wood, Dale Duffy and Allan Carr"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "tony-1985-scenic-designer-02"
+    award: "tony"
+    year: 1985
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ralph Koltai"
+    recipient_type: "person"
+    person_id: "91100"
+    productions:
+      - "Much Ado about Nothing"
+    production_ids:
+      - "bway-311824"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -345,7 +450,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -359,6 +464,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Much Ado About Nothing
@@ -498,7 +606,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Actor (Play) | Derek Jacobi | won |
+| 1985 | Actress (Play) | Sinead Cusack | nominated |
+| 1985 | Costume Designer | Alexander Reid | nominated |
+| 1985 | Director (Play) | Terry Hands | nominated |
+| 1985 | Lighting Designer | Terry Hands | nominated |
+| 1985 | Revival | Much Ado about Nothing | nominated |
+| 1985 | Scenic Designer | Ralph Koltai | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -515,7 +635,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -523,3 +643,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

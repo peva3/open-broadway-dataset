@@ -365,7 +365,202 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2023-best-musical-04"
+    award: "tony"
+    year: 2023
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Some Like It Hot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-book-of-a-musical-04"
+    award: "tony"
+    year: 2023
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Some Like It Hot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-original-score-music-and-or-lyrics-written-for-the-theatre-04"
+    award: "tony"
+    year: 2023
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "Some Like It Hot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: "Music: Marc Shaiman; Lyrics: Scott Wittman & Marc Shaiman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actor-in-a-leading-role-in-a-musical-00"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "won"
+    recipient: "J. Harrison Ghee"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actor-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actor-in-a-featured-role-in-a-musical-01"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Kevin Del Aguila"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-performance-by-an-actress-in-a-featured-role-in-a-musical-03"
+    award: "tony"
+    year: 2023
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "NaTasha Yvette Williams"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-scenic-design-of-a-musical-03"
+    award: "tony"
+    year: 2023
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-costume-design-of-a-musical-00"
+    award: "tony"
+    year: 2023
+    category: "Best Costume Design of a Musical"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-lighting-design-of-a-musical-05"
+    award: "tony"
+    year: 2023
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-direction-of-a-musical-02"
+    award: "tony"
+    year: 2023
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-choreography-00"
+    award: "tony"
+    year: 2023
+    category: "Best Choreography"
+    result: "won"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "tony-2023-best-orchestrations-00"
+    award: "tony"
+    year: 2023
+    category: "Best Orchestrations"
+    result: "won"
+    recipient: "Charlie Rosen & Bryan Carter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -387,7 +582,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -399,6 +594,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Some Like It Hot
@@ -477,7 +675,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Best Musical | Some Like It Hot | nominated |
+| 2023 | Best Book of a Musical | Some Like It Hot | nominated |
+| 2023 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Some Like It Hot | nominated |
+| 2023 | Best Performance by an Actor in a Leading Role in a Musical | J. Harrison Ghee | won |
+| 2023 | Best Performance by an Actor in a Leading Role in a Musical | Christian Borle | nominated |
+| 2023 | Best Performance by an Actor in a Featured Role in a Musical | Kevin Del Aguila | nominated |
+| 2023 | Best Performance by an Actress in a Featured Role in a Musical | NaTasha Yvette Williams | nominated |
+| 2023 | Best Scenic Design of a Musical | Scott Pask | nominated |
+| 2023 | Best Costume Design of a Musical | Gregg Barnes | won |
+| 2023 | Best Lighting Design of a Musical | Natasha Katz | nominated |
+| 2023 | Best Direction of a Musical | Casey Nicholaw | nominated |
+| 2023 | Best Choreography | Casey Nicholaw | won |
+| 2023 | Best Orchestrations | Charlie Rosen & Bryan Carter | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -497,7 +713,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -507,3 +723,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

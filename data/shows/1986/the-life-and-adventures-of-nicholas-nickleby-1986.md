@@ -399,7 +399,22 @@ wikipedia:
   summary: "The Life and Adventures of Nicholas Nickleby is an 8+1⁄2-hour-long adaptation of Charles Dickens' 1839 novel, performed in two parts. Part 1 was 4 hours in length with one interval of 15 minutes. Part 2 was 4+1⁄2 hours in length with two intervals of 12 minutes. It was originally presented onstage over two evenings, or in its entirety from early afternoon with a dinner break. Later it was presented on television over four evenings.\nThe opening night was on 5 June 1980. The show ran for an 8-week season at the Aldwych Theatre, playing Part 1 on some nights and Part 2 on others with both parts playing together on matinée and evening performances. It was revived for two further 8-week runs at the Aldwych in the autumn season of 1980 and the spring season of 1981 before being filmed for Primetime TV at the Old Vic Theatre and transferring to Broadway for the autumn season of 1981. A further revival with a substantially different cast played at the Royal Shakespeare Theatre in Stratford and toured to Los Angeles and Broadway in 1985.\nThe play was adapted by David Edgar from the Charles Dickens novel The Life and Adventures of Nicholas Nickleby. Directed by John Caird and Trevor Nunn, …"
   plot: null
   awards_text: "Awards\n1980 Laurence Olivier Awards: Play of the year; Director of the year; Designer of the year; Actor of the year in a new play: Roger Rees; Actor of the Year in a Supporting Role: David Threlfall; Actress of the Year in a Supporting Role: Suzanne Bertish.\n1982 Tony Awards: Best Play; Best Performance by a Leading Actor in a Play: Roger Rees\n1982 New York Drama Critics' Circle Award for Best Play\nNominations\n1987 Tony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "tony-1987-revival-02"
+    award: "tony"
+    year: 1987
+    category: "Revival"
+    result: "nominated"
+    recipient: "The Life and Adventures of Nicholas Nickleby"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323670"
+    note: "Produced by The Shubert Organization, Three Knights, Ltd., and Robert Fox, Ltd"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -413,7 +428,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -430,6 +445,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Life and Adventures of Nicholas Nickleby
@@ -579,7 +597,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Revival | The Life and Adventures of Nicholas Nickleby | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -596,7 +620,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -605,3 +629,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -31,7 +31,7 @@ office.
 | `people` | object | Cast and creative credits — see below. |
 | `box_office` | object | Lifetime totals plus the full weekly series. |
 | `wikipedia` | object | Matched article metadata, lead summary, plot and awards text. |
-| `awards` | object[] | Structured awards; empty until a source is imported. |
+| `awards` | object[] | One record per Tony nomination, win or honorary award. |
 | `source_material` | object | `work` and `author` the production adapts. |
 | `adaptations` | object[] | Film, television or other adaptations. |
 | `recordings` | object[] | Cast recordings and video releases. |
@@ -112,6 +112,31 @@ All values are null when no article matched. Matching is conservative: a wrong
 article is worse than none, so `match_score` records the confidence and the
 `no-wikipedia-match` flag marks misses.
 
+## `awards`
+
+```yaml
+awards:
+  - id: "tony-2004-actress-musical-00"
+    award: "tony"
+    year: 2004
+    category: "Actress (Musical)"
+    result: "won"          # won | nominated | honored
+    recipient: "Idina Menzel"
+    recipient_type: "person"  # person | show | other
+    person_id: "48089"     # null when the recipient is not a credited person
+    productions: ["Wicked"]
+    production_ids: ["bway-7848"]  # empty when the show could not be matched
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+```
+
+`recipient_type: show` marks a production-level award (Best Musical, Best
+Revival, Best Score). `other` covers special, honorary and regional-theatre
+awards that belong to no single production. `production_ids` always uses the
+same public id as the file's `id` field. A record whose production or person
+could not be resolved keeps the printed text with no id rather than guessing.
+
 ## Flags
 
 | Flag | Meaning |
@@ -145,6 +170,7 @@ article is worse than none, so `match_score` records the confidence and the
 | `obd-ibdb-2020` | Dates, venues, production type, credits, performance counts. |
 | `playbill-weekly` | Discovery, weekly grosses, attendance, capacity, theatre and performance counts for recent runs. |
 | `corgis-broadway-weekly` | Fallback weekly grosses 1990–2016. |
+| `tonyawards` | Tony nominations, wins and honorary awards 1947–2026. |
 | `wikipedia` | Summary, plot, awards text. |
 
 The seed is treated as a starting point, not an authority. See

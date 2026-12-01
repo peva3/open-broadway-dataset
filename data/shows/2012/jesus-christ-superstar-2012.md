@@ -417,7 +417,37 @@ wikipedia:
   summary: "Jesus Christ Superstar is a sung-through rock opera with music by Andrew Lloyd Webber and lyrics by Tim Rice. Loosely based on the Gospel accounts of the Passion, the work interprets the psychology of Jesus and other characters, with much of the plot centred on Judas, who is disillusioned with the direction of Jesus' ministry. Contemporary attitudes, sensibilities, and slang pervade the rock opera's lyrics, and ironic allusions to modern life are scattered throughout the depiction of political events; stage and film productions accordingly contain many intentional anachronisms.\nInitially unable to get backing for a stage production, the composers released the score as a 1970 concept album, an immediate success which led to its Broadway stage debut in 1971. By 1980, the musical had grossed more than $237 million worldwide. Running over eight years in London between 1972 and 1980, the show held the record for longest-running West End musical until 1989 (overtaken by Cats)."
   plot: "Judas Iscariot, one of the Twelve Apostles, worries that the followers of Jesus are getting out of control and may be seen as a threat by the Roman Empire, who might harshly suppress them (\"Heaven on Their Minds\").\nThe other apostles anticipate entering Jerusalem alongside Jesus and ask him about his plans, but Jesus tells them not to worry about the future. Meanwhile, Mary Magdalene tries to help Jesus relax. Judas warns Jesus to avoid Mary because a relationship with a prostitute could be seen as inconsistent with his teachings and be used against him. Jesus scolds Judas, saying he should not judge others unless he is free of sin. Jesus then reproaches the apostles and complains that none of them truly care for him (\"What's the Buzz/Strange Thing Mystifying\").\nMary reassures Jesus while anointing him. Judas fumes that the money spent on fine oil should have been used to help the poor. Jesus reasons they do not have the resources to end poverty, and that they should treasure what comforts they possess (\"Everything's Alright\").\nMeanwhile, Caiaphas, the High Priest of Israel, assembles the Pharisees and priests. Like Judas, they fear that Jesus's followers will be seen as a threat by the Romans, and that many innocent Jews might suffer the consequences. Thus, Caiaphas concludes that for the greater good, Jesus must be executed (\"This Jesus Must Die\"). As Jesus and his followers arrive exultantly in Jerusalem, they are confronted by Caiaphas, who demands that Jesus disperse the crowd. Jesus instead greets them (\"Hosanna\"). Simon the Zealot suggests that Jesus lead his mob in a war against Rome and gain absolute power (\"Simon Zealotes\"). Jesus rejects this, stating that none of his followers understand what true power is (\"Poor Jerusalem\").\nPontius Pilate, the governor of Judea, has a dream in which he meets a Galilean and then receives the blame for the man's violent death at the hands of a mob (\"Pilate's Dream\"). Jesus arrives at the Temple and finds that it is being used as a marketplace; angered by this, he drives everyone out. A group of lepers ask Jesus to heal them. Their number increases, and overwhelmed, Jesus rejects them (\"The Temple\"). Mary Magdalene sings Jesus to sleep (\"Everything's Alright (Reprise)\"). While he sleeps, Mary acknowledges that she is in love with him, and it frightens her (\"I Don't Know How to Love Him\").\nConflicted, Judas seeks out the Pharisees and proposes helping them arrest Jesus, believing that Jesus is out of control and that Jesus himself would approve of this action. In exchange for his help, Judas is offered thirty pieces of silver. Judas adamantly refuses, but then accepts upon Caiaphas's suggestion that he could use the money to help the poor (\"Damned for All Time/Blood Money\"). Judas tells the priests, on Thursday night, they will be finding him at the Garden of Gethsemane.\n\nJesus shares a Passover meal with his disciples, where they get drunk and pay little attention to him. He remarks that \"for all you care\" the wine they are drinking could be his blood and the bread his body. He asks them to remember him, and then, frustrated by their lack of understanding, he predicts that Peter will deny him three times that night, and that another one of them will betray him. Judas admits that he is the one who will betray Jesus and, saying that he does not understand why Jesus had no plan, leaves (\"The Last Supper\").\nThe remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane to pray. He tells God his doubts about whether his mission has had any success and pleads to find a way to avoid the horrible death that awaits him. Receiving no answer, he realises that there is no other way to complete his mission, and resigns himself to God's will (\"Gethsemane (I Only Want to Say)\"). Judas arrives with Roman soldiers and identifies Jesus by kissing him on the cheek. When Jesus is brought to trial before the Sanhedrin, Caiaphas and the priests send him to Pilate (\"The Arrest\"). …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Josh Young"
+    recipient_type: "person"
+    person_id: "60335"
+    productions:
+      - "Jesus Christ Superstar"
+    production_ids:
+      - "bway-330110"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-revival-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Jesus Christ Superstar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jesus Christ Superstar"
+    production_ids:
+      - "bway-330110"
+    note: "Producers: The Dodgers and The Really Useful Group, Latitude Link, Tamara and Kevin Kinsella, Pelican Group, Waxman-Dokton, Joe Corcoran, Detsky/Sokolowski/Kassie, Florin-Blanshay-Fan/Broadway Across America, Rich/Caudwell, Shin/Coleman, TheatreDreams North America, LLC, Stratford Shakespeare Festival"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -431,7 +461,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -448,6 +478,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jesus Christ Superstar
@@ -589,7 +622,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Featured Role – Musical) | Josh Young | nominated |
+| 2012 | Revival (Musical) | Jesus Christ Superstar | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -614,7 +654,7 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -623,3 +663,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

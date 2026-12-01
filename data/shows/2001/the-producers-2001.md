@@ -1997,7 +1997,232 @@ wikipedia:
   summary: "The Producers is a musical comedy with music and lyrics by Mel Brooks and a book by Brooks and Thomas Meehan. It is adapted from Brooks's 1967 film of the same name. The story concerns a theatrical producer and his mild-mannered accountant who scheme to get rich by fraudulently overselling interests in a Broadway musical designed to fail. Complications arise when the show is a surprise hit. The humor of The Producers draws on exaggerated accents, caricatures of Jews, gay people and Nazis, and many show business in-jokes.\nAfter 33 previews, the original Broadway production opened at the St. James Theatre on April 19, 2001, starring Nathan Lane and Matthew Broderick, and ran for 2,502 performances, winning a record-breaking 12 Tony Awards. It spawned a successful West End production running for just over two years, national tours in the US and UK, many productions worldwide and a 2005 film version."
   plot: "In New York in 1959, theatre producer Max Bialystock opens Funny Boy, a musical version of Hamlet. Reviews are overwhelmingly negative, and the show closes after one performance (\"Opening Night\"). Max, who was once called the King of Broadway, tells a crowd of down-and-outs of his past achievements and vows to return to form (\"King of Broadway\").\nThe next day, Leo Bloom, a mousy accountant, comes to Max's office to audit his books. When one of Max's elderly female \"investors\" arrives, Max tells Leo to wait in the bathroom until she leaves. She plays a sex game with Max, who persuades her to give him a check to be invested in his next play, to be called \"Cash\". Leo reveals his lifelong dream to be a Broadway producer. After recovering from a panic attack caused by Max touching his blue blanket, Leo tells Max that he has found an accounting error in his books: Max raised $100,000 for Funny Boy, but the play only cost $98,000. Max begs Leo to cook the books to hide the discrepancy; Leo reluctantly agrees. After some calculations, he realizes that, by bilking investors, a producer could profit more from a flop than from a hit. Inspired, Max proposes a scheme to find the worst play ever written, hire the worst director and actors in New York, raise $2 million of investment from elderly women, produce the work on Broadway, close it after one night, and escape to Rio de Janeiro with the money. However, Leo refuses to help Max with his scheme (\"We Can Do It\").\nLeo's antagonistic boss, Mr. Marks, reprimands him for arriving at work six minutes late and calls him a nobody. While he and his miserable co-workers toil over accounts, Leo daydreams of becoming a Broadway producer (\"I Wanna Be a Producer\"). He realizes that his job is terrible, quits, and returns to Max (\"We Can Do It\" (reprise)). The next day, they search for the most offensive play they can find and discover Springtime for Hitler: A Gay Romp with Adolf and Eva at Berchtesgaden, an admiring tribute to Adolf Hitler written by ex-Nazi soldier Franz Liebkind. They go to the playwright's home in Greenwich Village to get the rights to the play, where Franz is on the roof of his tenement with his pigeons reminiscing about life back in Germany (\"In Old Bavaria\"). The producers get him to sign their contract by joining him in singing Hitler's favorite tune (\"Der Guten Tag Hop Clop\") and reciting the Siegfried Oath, under penalty of death, promising never to dishonor Hitler's spirit or memory. In doing so, Franz gives Hitler's middle name as \"Elizabeth\", explaining that his ancestors include \"a long line of English queens\".\nAt the townhouse of the flamboyant transvestite and failing director Roger De Bris, Roger and his domestic partner Carmen Ghia initially decline the offer to direct because of the serious subject matter. After much persuading and invoking the possibility of a Tony Award, Roger relents and tells the producers that the second act must be rewritten so the Germans win World War II while also insisting that the play be more \"gay\" (\"Keep It Gay\"). Max and Leo return to the office to meet Ulla, a beautiful Swedish woman who wants to audition for their next play (\"When You've Got It, Flaunt It\"). The producers are impressed, mostly by her sex-appeal, and hire her as a clerical worker. Max leaves to raise $2 million to produce Springtime for Hitler by calling on elderly women from all over New York (\"Along Came Bialy\"), and succeeds at raising the money (\"Act I Finale\").\n\nLeo and Ulla are left alone in Max's office, which she has \"redecorated\", and they start to fall in love (\"That Face\"). Max walks in and sees the tempting form of Ulla's covered behind (\"That Face\" (reprise)).\nAt the auditions for the role of Hitler, Roger rejects one actor after another in summary fashion. Finally, a frustrated Franz performs his own jazzy rendition of \"Haben Sie Gehört Das Deutsche Band?\", at the end of which Max approves Franz's audition. Opening night arrives (\"Opening Night\" …"
   awards_text: "At the 2001 Tony Awards, The Producers won 12 out of its 15 nominations, breaking the record of 10 wins set by Hello, Dolly! in 1964. It was one of the few musicals to win in every category for which it was nominated, receiving two nominations for leading actor and three for featured actor. Its record for most nominations was tied in 2009 by Billy Elliot the Musical and broken in 2016 when Hamilton received 16 nominations, but its record number of wins still stands, as of 2026; Hamilton is second, with 11 wins."
-awards: []
+awards:
+  - id: "tony-2001-actor-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-musical-01"
+    award: "tony"
+    year: 2001
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Gary Beach"
+    recipient_type: "person"
+    person_id: "37674"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Roger Bart"
+    recipient_type: "person"
+    person_id: "95350"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brad Oscar"
+    recipient_type: "person"
+    person_id: "12580"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Cady Huffman"
+    recipient_type: "person"
+    person_id: "13959"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-book-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Mel Brooks and Thomas Meehan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-choreographer-00"
+    award: "tony"
+    year: 2001
+    category: "Choreographer"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-costume-designer-00"
+    award: "tony"
+    year: 2001
+    category: "Costume Designer"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-lighting-designer-00"
+    award: "tony"
+    year: 2001
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-musical-00"
+    award: "tony"
+    year: 2001
+    category: "Musical"
+    result: "won"
+    recipient: "The Producers, the new Mel Brooks musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: "Producers: Rocco Landesman, SFX Theatrical Group, The Frankel-Baruch-Viertel-Routh Group, Bob and Harvey Weinstein, Rick Steiner, Robert F.X. Sillerman, Mel Brooks, James D. Stern/Douglas Meyer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-orchestrations-00"
+    award: "tony"
+    year: 2001
+    category: "Orchestrations"
+    result: "won"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-original-musical-score-00"
+    award: "tony"
+    year: 2001
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "The Producers, the new Mel Brooks musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: "Music & Lyrics: Mel Brooks"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-scenic-designer-00"
+    award: "tony"
+    year: 2001
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "The Producers, the new Mel Brooks musical"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -2009,7 +2234,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2026,6 +2251,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Producers
@@ -2202,7 +2430,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 12 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Musical) | Nathan Lane | won |
+| 2001 | Actor (Musical) | Matthew Broderick | nominated |
+| 2001 | Actor (Featured Role – Musical) | Gary Beach | won |
+| 2001 | Actor (Featured Role – Musical) | Roger Bart | nominated |
+| 2001 | Actor (Featured Role – Musical) | Brad Oscar | nominated |
+| 2001 | Actress (Featured Role – Musical) | Cady Huffman | won |
+| 2001 | Book (Musical) | Mel Brooks and Thomas Meehan | won |
+| 2001 | Choreographer | Susan Stroman | won |
+| 2001 | Costume Designer | William Ivey Long | won |
+| 2001 | Director (Musical) | Susan Stroman | won |
+| 2001 | Lighting Designer | Peter Kaczorowski | won |
+| 2001 | Musical | The Producers, the new Mel Brooks musical | won |
+| 2001 | Orchestrations | Doug Besterman | won |
+| 2001 | Original Musical Score | The Producers, the new Mel Brooks musical | won |
+| 2001 | Scenic Designer | Robin Wagner | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2223,7 +2471,7 @@ At the auditions for the role of Hitler, Roger rejects one actor after another i
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -2232,3 +2480,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Producers (musical)](https://en.wikipedia.org/wiki/The_Producers_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

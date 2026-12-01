@@ -396,7 +396,69 @@ wikipedia:
   summary: "Baker Street is a 1965 musical with a book by Jerome Coopersmith and music and lyrics by Marian Grudeff and Raymond Jessel, based on the tales of Sherlock Holmes."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actress-musical-03"
+    award: "tony"
+    year: 1965
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Inga Swenson"
+    recipient_type: "person"
+    person_id: "48277"
+    productions:
+      - "Baker Street"
+    production_ids:
+      - "bway-3359"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-book-musical-01"
+    award: "tony"
+    year: 1965
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Jerome Coopersmith"
+    recipient_type: "person"
+    person_id: "54789"
+    productions:
+      - "Baker Street"
+    production_ids:
+      - "bway-3359"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-costume-designer-02"
+    award: "tony"
+    year: 1965
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Motely"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Baker Street"
+    production_ids:
+      - "bway-3359"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-scenic-designer-00"
+    award: "tony"
+    year: 1965
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: "85993"
+    productions:
+      - "Baker Street, Luv"
+      - "The Odd Couple"
+    production_ids:
+      - "bway-3359"
+      - "bway-11548"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -412,7 +474,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -426,6 +488,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Baker Street
@@ -575,7 +640,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actress (Musical) | Inga Swenson | nominated |
+| 1965 | Book (Musical) | Jerome Coopersmith | nominated |
+| 1965 | Costume Designer | Motely | nominated |
+| 1965 | Scenic Designer | Oliver Smith | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -593,7 +667,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -601,3 +675,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Baker Street (musical)](https://en.wikipedia.org/wiki/Baker_Street_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

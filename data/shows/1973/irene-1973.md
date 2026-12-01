@@ -401,7 +401,67 @@ wikipedia:
   summary: "Irene is a musical with a book by James Montgomery, lyrics by Joseph McCarthy, and music by Harry Tierney.  Based on Montgomery's play Irene O'Dare, it is set in New York City's Upper West Side and focuses on immigrant shop assistant Irene O'Dare, who is introduced to Long Island's high society when she is hired to tune a piano for a society gentleman.\nThe musical opened on Broadway in 1919 and ran for 675 performances, at the time the record for the longest-running musical in Broadway history, which it maintained for nearly two decades. It starred Edith Day in the title role, who repeated the role in the London production. It was revived on Broadway in 1923, filmed twice, and had a major Broadway revival in 1973, starring Debbie Reynolds, that ran for 594 performances, followed by a 1976 London run that lasted 974 performances."
   plot: null
   awards_text: "1973 Broadway revival\nTony Award for Best Performance by a Leading Actress in a Musical (Reynolds, nominee)\nTony Award for Best Performance by a Featured Actor in a Musical (Irving, winner)\nTony Award for Best Performance by a Featured Actress in a Musical (Kelly, nominee)\nTony Award for Best Choreography (nominee)\nTheatre World Award (Markham, winner)\nOuter Critics Circle Award for Outstanding Performance (Reynolds, winner)"
-awards: []
+awards:
+  - id: "tony-1973-actress-musical-02"
+    award: "tony"
+    year: 1973
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Debbie Reynolds"
+    recipient_type: "person"
+    person_id: "22640"
+    productions:
+      - "Irene"
+    production_ids:
+      - "bway-5243"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1973
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "George S. Irving"
+    recipient_type: "person"
+    person_id: "39347"
+    productions:
+      - "Irene"
+    production_ids:
+      - "bway-5243"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1973
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Patsy Kelly"
+    recipient_type: "person"
+    person_id: "87307"
+    productions:
+      - "Irene"
+    production_ids:
+      - "bway-5243"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "tony-1973-choreographer-02"
+    award: "tony"
+    year: 1973
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Peter Gennaro"
+    recipient_type: "person"
+    person_id: "89167"
+    productions:
+      - "Irene"
+    production_ids:
+      - "bway-5243"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -417,7 +477,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -431,6 +491,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Irene
@@ -589,7 +652,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actress (Musical) | Debbie Reynolds | nominated |
+| 1973 | Actor (Featured Role – Musical) | George S. Irving | won |
+| 1973 | Actress (Featured Role – Musical) | Patsy Kelly | nominated |
+| 1973 | Choreographer | Peter Gennaro | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -607,7 +679,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -615,3 +687,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irene (musical)](https://en.wikipedia.org/wiki/Irene_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

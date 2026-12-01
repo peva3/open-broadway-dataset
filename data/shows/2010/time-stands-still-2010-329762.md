@@ -261,7 +261,37 @@ wikipedia:
   summary: "Time Stands Still is a play written by  Donald Margulies and directed by Daniel J. Sullivan. It was nominated for two Tony Awards for Best Play and Best Performance by a Leading Actress in a Play for Laura Linney."
   plot: "Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journalist who has returned from covering the Iraq war after being injured by a roadside bomb, and her reporter boyfriend James who is swamped by guilt after leaving Sarah alone in Iraq. They receive a visit from their friend Richard, a photo editor, who introduces them to his new girlfriend Mandy, who is much younger than he. The play focuses on their relationships and Sarah and James' prospects at a more conventional life."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2010-actress-play-03"
+    award: "tony"
+    year: 2010
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-329762"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-play-03"
+    award: "tony"
+    year: 2010
+    category: "Play"
+    result: "nominated"
+    recipient: "Time Stands Still"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-329762"
+    note: "Author: Donald Margulies; Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove, Nelle Nugent/Wendy Federman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -274,7 +304,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -291,6 +321,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Time Stands Still
@@ -411,7 +444,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actress (Play) | Laura Linney | nominated |
+| 2010 | Play | Time Stands Still | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -427,7 +467,7 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -436,3 +476,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time Stands Still (play)](https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

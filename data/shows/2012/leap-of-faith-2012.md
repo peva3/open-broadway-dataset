@@ -335,7 +335,22 @@ wikipedia:
   summary: "Leap of Faith is a stage musical based on the 1992 American movie of the same name, which starred Steve Martin. The music is by Alan Menken, with lyrics by Glenn Slater and a book by Janus Cercone and Warren Leight about a con man posing as a man of faith, who is redeemed by the love of a good woman.\nThe musical premiered in September 2010 in Los Angeles for a limited run through October, directed and choreographed by Rob Ashford. The musical opened on Broadway in April 2012."
   plot: "Note: Based on the Broadway production\nA con artist, the \"Reverend\" Jonas Nightingale, travels with his ministry, but his bus breaks down in a small Kansas town. The some-time reverend pitches a tent and invites the townspeople to a revival. However, the sheriff, a woman named Marla McGowan, is determined to stop Jonas from taking the people's money. Jonas is challenged when he becomes romantically involved with the sheriff. Her love forces the cynical Reverend to come to terms with his life."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Musical"
+    result: "nominated"
+    recipient: "Leap of Faith"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: "Producers: Michael Manheim, James D. Stern, Douglas L. Meyer, Marc Routh, Richard Frankel, Tom Viertel, Steven Baruch, Annette Niemtzow, Daryl Roth, Robert G. Bartner, Steven and Shanna Silva, Endgame Entertainment, Patricia Monaco, Debi Coleman, Dancap Productions, Inc., Steve Kaplan, Relativity Media, LLC, Rich/Caudwell, Center Theatre Group, Michael Palitz, Richard J. Stern, Melissa Pinsly/Cel…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -349,7 +364,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -366,6 +381,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Leap of Faith
@@ -496,7 +514,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Musical | Leap of Faith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -514,7 +538,7 @@ A con artist, the "Reverend" Jonas Nightingale, travels with his ministry, but h
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -523,3 +547,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leap of Faith (musical)](https://en.wikipedia.org/wiki/Leap_of_Faith_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

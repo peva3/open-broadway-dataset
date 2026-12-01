@@ -316,7 +316,52 @@ wikipedia:
   summary: "The Audience is a play by the British playwright and screenwriter Peter Morgan. The play centres on weekly meetings, called audiences, between Queen Elizabeth II (originally played by Helen Mirren) and her prime ministers. The original West End production premiered at the Gielgud Theatre in 2013. It opened on Broadway in 2015, also starring Mirren. A West End revival played in London in 2015 starring Kristin Scott Thomas in the lead role."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-actress-play-00"
+    award: "tony"
+    year: 2015
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actor-featured-role-play-00"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Richard McCabe"
+    recipient_type: "person"
+    person_id: "92971"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-costume-design-play-01"
+    award: "tony"
+    year: 2015
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -329,7 +374,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -346,6 +391,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Audience
@@ -465,7 +513,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actress (Play) | Helen Mirren | won |
+| 2015 | Actor (Featured Role – Play) | Richard McCabe | won |
+| 2015 | Costume Design (Play) | Bob Crowley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -481,7 +537,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -490,3 +546,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Audience (2013 play)](https://en.wikipedia.org/wiki/The_Audience_%282013_play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

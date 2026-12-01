@@ -877,7 +877,187 @@ wikipedia:
   summary: "Kiss of the Spider Woman is a musical with music by John Kander, lyrics by Fred Ebb, and a book by Terrence McNally. It is based on the 1976 novel by Manuel Puig. Directed by Harold Prince, the musical had runs in Toronto (1992), the West End (1992-93), and Broadway (1993). It won the 1993 Tony Award for Best Musical, Best Book of a Musical, and Best Original Score, as well as acting awards for all three principals in the cast.\nA film adaptation starring and co-executive produced by Jennifer Lopez and written and directed by Bill Condon premiered at the 2025 Sundance Film Festival on January 26, 2025."
   plot: "Luis Alberto Molina, a gay window dresser, is in a prison in Argentina, serving his third year of an eight year sentence for corrupting a minor. He lives in a fantasy world to flee the prison life, the torture, fear and humiliation. His fantasies turn mostly around movies, particularly around a vampy diva, Aurora. He loves her in all roles, but one role scares him: the spider woman, who kills with her kiss.\nOne day, a new man is brought into his cell: Valentin Arregui Paz, a Marxist revolutionary, already in a bad state of health after torture. Molina cares for him and tells him of Aurora. But Valentin can't stand Molina and his theatrical fantasies and draws a line on the floor to stop Molina from coming nearer to him. Molina, however, continues talking, mostly to block out the cries of the tortured prisoners, about Aurora and his mother. Valentin at last tells Molina that he (Valentin) is in love with a girl named Marta.\nAgain, Valentin is tortured. Again, Molina has to care for him afterwards. In his fantasies, Aurora is next to him, helping him do so.\nThe prison director announces to Molina that his mother is very ill and that Molina will be allowed to see her on one condition: he must tell them the name of Valentin's girlfriend.\nMolina tells Valentin about a man he loves, a waiter named Gabriel, who does not return his feelings, and the two men cautiously begin to bond. Only a short while afterwards, Molina gets hallucinations and cramps after knowingly eating poisoned food intended for Valentin. He is brought to the hospital ward, talking to his mother and to the Spider Woman. As Molina is brought back, Valentin starts suffering from the same symptoms, also from poisoned food. Molina is afraid that Valentin will be given substances that might make him talk and so protects Valentin from being taken to the hospital.  As Molina nurses him, Valentin asks him to tell him about his movies. Molina is happy to do so; Valentin also shares his fantasies and hopes with Molina.\nMolina is allowed a short telephone conversation with his mother, and he announces to Valentin that he's going to be freed for his good behaviour the next day. Valentin begs him to make a few telephone calls for him. Molina at first refuses, but Valentin persuades him with sex. Molina is brought back the next day, heavily injured. He has been caught in the telephone call, but refuses to tell whom he has phoned. The warden draws his pistol, threatening to shoot him, if he doesn't tell. Molina confesses his love to Valentin and is shot. The scene then shifts to Molina in a heaven-like world, where all of the people in his life are watching his final \"movie.\" The Spider Woman arrives and gives her deadly kiss as the curtain falls."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actor-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Brent Carver"
+    recipient_type: "person"
+    person_id: "12755"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actress-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Anthony Crivello"
+    recipient_type: "person"
+    person_id: "6152"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-book-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Kiss of the Spider Woman--The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: "by Terrence McNally"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-choreographer-02"
+    award: "tony"
+    year: 1993
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Vincent Paterson and Rob Marshall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-costume-designer-00"
+    award: "tony"
+    year: 1993
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-director-musical-03"
+    award: "tony"
+    year: 1993
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-lighting-designer-01"
+    award: "tony"
+    year: 1993
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-musical-00"
+    award: "tony"
+    year: 1993
+    category: "Musical"
+    result: "won"
+    recipient: "Kiss of the Spider Woman--The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: "Produced by the Live Entertainment Corp. of Canada/Garth Drabinsky"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-original-musical-score-00"
+    award: "tony"
+    year: 1993
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Kiss of the Spider Woman--The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: "Music by John Kander, lyrics by Fred Ebb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-original-musical-score-03"
+    award: "tony"
+    year: 1993
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Kiss of the Spider Woman--The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: "Music by John Kander, lyrics by Fred Ebb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-scenic-designer-02"
+    award: "tony"
+    year: 1993
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Jerome Sirlin"
+    recipient_type: "person"
+    person_id: "54844"
+    productions:
+      - "Kiss of the Spider Woman--The Musical"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -889,7 +1069,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -906,6 +1086,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Kiss of the Spider Woman
@@ -1080,7 +1263,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actor (Musical) | Brent Carver | won |
+| 1993 | Actress (Musical) | Chita Rivera | won |
+| 1993 | Actor (Featured Role – Musical) | Anthony Crivello | won |
+| 1993 | Book (Musical) | Kiss of the Spider Woman--The Musical | won |
+| 1993 | Choreographer | Vincent Paterson and Rob Marshall | nominated |
+| 1993 | Costume Designer | Florence Klotz | won |
+| 1993 | Director (Musical) | Harold Prince | nominated |
+| 1993 | Lighting Designer | Howell Binkley | nominated |
+| 1993 | Musical | Kiss of the Spider Woman--The Musical | won |
+| 1993 | Original Musical Score | Kiss of the Spider Woman--The Musical | won |
+| 1993 | Original Musical Score | Kiss of the Spider Woman--The Musical | nominated |
+| 1993 | Scenic Designer | Jerome Sirlin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1100,7 +1300,7 @@ Molina is allowed a short telephone conversation with his mother, and he announc
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1109,3 +1309,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss of the Spider Woman (musical)](https://en.wikipedia.org/wiki/Kiss_of_the_Spider_Woman_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

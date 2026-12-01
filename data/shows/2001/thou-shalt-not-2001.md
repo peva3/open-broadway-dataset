@@ -436,7 +436,37 @@ wikipedia:
   summary: "Thou Shalt Not is a musical based on Émile Zola's 1867 novel Thérèse Raquin with music and lyrics by Harry Connick Jr. and an adapted book by David Thompson. The musical deals with the consequences involved in the breaking of several Commandments, in particular the sixth and seventh.  It ran on Broadway in 2001."
   plot: "The jazz pianist Laurent LeClaire returns to New Orleans from World War II and runs into his old friend Camille Raquin who is a frail man with an overprotective mother. Camille is married to his own cousin, Therese. Laurent falls in love with Therese, they become lovers, and conspire to kill her husband. Laurent murders Camille, who is pushed over the side of a rowboat. The news of his death sends Camille's mourning mother into a crippling stroke. After waiting a year, Laurent marries his friend's widow, but every time he tries to touch her, the ghost of Camille appears and drives them apart. In time, Therese is driven into madness and suicide, and Laurent kills himself."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2002-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2002
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "Thou Shalt Not"
+    production_ids:
+      - "bway-7525"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-original-musical-score-03"
+    award: "tony"
+    year: 2002
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Thou Shalt Not"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thou Shalt Not"
+    production_ids:
+      - "bway-7525"
+    note: "Music & Lyrics: Harry Connick, Jr"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -448,7 +478,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -465,6 +495,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Thou Shalt Not
@@ -625,7 +658,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Actor (Featured Role – Musical) | Norbert Leo Butz | nominated |
+| 2002 | Original Musical Score | Thou Shalt Not | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -640,7 +680,7 @@ The jazz pianist Laurent LeClaire returns to New Orleans from World War II and r
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -649,3 +689,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thou Shalt Not (musical)](https://en.wikipedia.org/wiki/Thou_Shalt_Not_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

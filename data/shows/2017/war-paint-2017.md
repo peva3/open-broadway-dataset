@@ -417,7 +417,67 @@ wikipedia:
   summary: "War Paint is a musical with music by Scott Frankel, lyrics by Michael Korie, and a book by Doug Wright. It is based both on Lindy Woodhead's 2004 book War Paint and on the 2007 documentary film The Powder & the Glory by Ann Carol Grossman and Arnie Reisman. \nThe musical focuses on the lives of and rivalry between 20th-century female entrepreneurs Elizabeth Arden and Helena Rubinstein."
   plot: "In 1935 Manhattan, several society women fret over the beauty ideals imposed on them by an unforgiving culture (\"Best Face Forward\"). A red door beckons them inside Elizabeth Arden's salon, where they are greeted by the Arden Girls and then by Elizabeth Arden herself (\"Behind the Red Door\"). Elizabeth's husband Tommy informs her that Helena Rubinstein plans to relaunch her company in America. Meanwhile, Helena arrives in Manhattan with her marketing director Harry Fleming and tells him that, while she's never met Elizabeth in person, she still plans to undo her (\"Back on Top\").\nWhen Helena extols her latest face cream, an unfazed Elizabeth reassures Tommy that her iconic pink packaging will always trump pseudo-science. Harry urges Helena to market her cream as two separate products: one for the daytime and one for the nighttime. Helena consents, causing her sales to surpass Elizabeth's. Tommy urges Elizabeth to give him a promotion, but she is reluctant to do so because she believes it will make her look weak (\"My Secret Weapon\").\nOne night, while having dinner at the St. Regis Hotel, Elizabeth overhears Helena and Harry talking in an adjoining banquette. She learns that Helena longs for inclusion and that Harry feels undervalued (\"My American Moment\"). When Harry storms off after Helena mentions her knowing about his late-night trysts, Elizabeth gives him her card and invites him to a job interview.\nSometime later, Harry meets with Elizabeth and insists on working as her Vice President of Sales. Despite her initial reluctance, Elizabeth agrees to Harry's demands after Tommy walks in on them. Harry tells Helena about his new job and hits the town with an errant sailor while Tommy enjoys a night out with several of the Arden Girls. When Elizabeth catches him in the steam room with one of the girls, she promptly fires him and demands a divorce (\"Step on Out\"). Both women wonder what their lives would be had they been born male (\"If I'd Been a Man\").\nWhile receiving a visit from nail polish salesman Charles Revson and his hand model Dorian Leigh, Elizabeth becomes intrigued with Dorian as she sees vestiges of her former self in the up-and-comer (\"Better Yourself\"). Meanwhile, after being approached by Tommy about a job, Helena suggests they work together to destroy Elizabeth's reputation by telling the FDA her skin cream doubles as horse salve (\"Oh, That's Rich\").\nIn 1939 Washington, D.C., Elizabeth appears at a Senate Committee hearing and offers a spirited defense to committee chairman Senator Royal Copeland. Fully aware that Tommy deliberately sold her out, Elizabeth reports Helena and forces her to testify before the committee. Following Helena's testimony, however, Copeland chides both women and claims their efforts to undermine one another only resulted in them incriminating themselves. Alone and bereft, the two wonder what it would be like if they actually met (\"Face to Face\").\n\nAs dismayed society ladies across Manhattan read the obligatory labels on Arden and Rubinstein products (\"Inside of the Jar\"), both women discover that war has broken out in Europe. Helena decides to buoy the spirits of women dedicated to the war effort with a brand new line while Elizabeth learns that the War Office is rationing silk and nylon and vows to do her part by inventing products without them (\"Necessity Is the Mother of Invention\").\nIn the post-war years, both women thrive financially and open salons in fashionable neighborhoods across America (\"Best Face Forward [Reprise]\"). One day, Helena is dining at the St. Regis when she learns she lost the bid on a Park Avenue penthouse because its board of directors finds her too Jewish. She overhears Elizabeth being rejected by the elite Mayfair Club because they find her too nouveau riche and gloats over her rival getting a much-needed taste of her own prejudice (\"Now You Know\").\nIn the 1950s, Tommy and Harry urge their respective employers to update their ad campaigns. When CBS president Bill …"
   awards_text: "Original Broadway Production"
-awards: []
+awards:
+  - id: "tony-2017-actress-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-costume-design-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-scenic-design-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: "21926"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -430,7 +490,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -447,6 +507,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # War Paint
@@ -574,7 +637,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actress (Musical) | Christine Ebersole | nominated |
+| 2017 | Actress (Musical) | Patti LuPone | nominated |
+| 2017 | Costume Design (Musical) | Catherine Zuber | nominated |
+| 2017 | Scenic Design (Musical) | David Korins | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -599,7 +671,7 @@ In the 1950s, Tommy and Harry urge their respective employers to update their ad
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -608,3 +680,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [War Paint (musical)](https://en.wikipedia.org/wiki/War_Paint_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

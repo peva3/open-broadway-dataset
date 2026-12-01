@@ -375,7 +375,97 @@ wikipedia:
   summary: "Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The English-language adaptation, translated by Beverley Cross, was first staged in London at the Apollo Theatre in 1962 and transferred to the Duchess Theatre in 1965, running for seven years. In 1991, the play was listed in the Guinness Book of Records as the most performed French play throughout the world."
   plot: "The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in Paris, and three airline stewardesses all engaged to him without knowing about each other.  Bernard's life gets bumpy when his friend Robert comes to stay, and complications such as weather and a new, speedier Boeing jet disrupt his careful planning. Soon, all three stewardesses are in the city simultaneously and catastrophe looms."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actor-play-00"
+    award: "tony"
+    year: 2008
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-actress-featured-role-play-02"
+    award: "tony"
+    year: 2008
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mary McCormack"
+    recipient_type: "person"
+    person_id: "76082"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-costume-design-play-02"
+    award: "tony"
+    year: 2008
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-director-play-04"
+    award: "tony"
+    year: 2008
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-revival-play-00"
+    award: "tony"
+    year: 2008
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Boeing-Boeing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: "Producers: Sonia Friedman Productions, Bob Boyett, Act Productions, Matthew Byam Shaw, Robert G. Bartner, The Weinstein Company, Susan Gallin/Mary Lu Roffe, Broadway Across America, Tulchin/Jenkins/DSM, The Araca Group"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-sound-design-play-01"
+    award: "tony"
+    year: 2008
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Simon Baker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -388,7 +478,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -405,6 +495,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Boeing-Boeing
@@ -534,7 +627,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actor (Play) | Mark Rylance | won |
+| 2008 | Actress (Featured Role – Play) | Mary McCormack | nominated |
+| 2008 | Costume Design (Play) | Rob Howell | nominated |
+| 2008 | Director (Play) | Matthew Warchus | nominated |
+| 2008 | Revival (Play) | Boeing-Boeing | won |
+| 2008 | Sound Design (Play) | Simon Baker | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -550,7 +654,7 @@ The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -559,3 +663,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boeing-Boeing (play)](https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

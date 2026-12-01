@@ -362,7 +362,22 @@ wikipedia:
   summary: "Say Goodnight, Gracie is a one-man play by Rupert Holmes.\nAdapted from the reminiscences of George Burns, the multimedia presentation traces the comedian-raconteur's life from his childhood on the Lower East Side of Manhattan to his early career in vaudeville to his momentous meeting and subsequent personal and professional relationships with wife Gracie Allen.\nAfter 27 previews, the Broadway production, directed by John Tillinger, opened on October 10, 2002, at the Helen Hayes Theatre, where it ran for 364 performances. It is the third-longest-running solo show in Broadway history. Frank Gorshin starred as Burns, and Didi Conn provided the pre-recorded voice of Allen.\nHolmes was nominated for the Tony Award for Best Play and Gorshin was nominated for the Drama Desk Award for Outstanding Solo Performance.\nThe production has toured extensively throughout the United States following its New York closing, with Joel Rooks, Don McArt, and Alan Safier taking over for Gorshin as George Burns. Jamie Farr filled in for Gorshin on tour for two months when he became ill in 2004, but Gorshin returned to the role before his death in 2005."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-play-02"
+    award: "tony"
+    year: 2003
+    category: "Play"
+    result: "nominated"
+    recipient: "Say Goodnight Gracie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Say Goodnight Gracie"
+    production_ids:
+      - "bway-311601"
+    note: "by Rupert Holmes. Producers: William Franzblau, Jay H. Harris, Louise Westergaard, Larry Spellman, Elsa Daspin Haft, Judith Resnick, Anne Gallagher, Libby Adler Mages/Mari Glick, Martha R. Gasparian, Bruce Lazarus, Lawrence S. Toppall, Jae French"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -376,7 +391,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -393,6 +408,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Say Goodnight, Gracie
@@ -513,7 +531,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Play | Say Goodnight Gracie | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -530,7 +554,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -539,3 +563,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Say Goodnight, Gracie](https://en.wikipedia.org/wiki/Say_Goodnight%2C_Gracie) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

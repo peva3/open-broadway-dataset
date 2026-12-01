@@ -135,7 +135,37 @@ wikipedia:
   summary: "Angels Fall is a play by Lanford Wilson. It premiered off-Broadway at the Circle Repertory Company in 1982. The play ran on Broadway in 1983 and was nominated for the Tony Award for Best Play."
   plot: "A nuclear accident has occurred in a remote section of New Mexico, and two couples who had been traveling through the area are forced to stop and seek shelter while awaiting further word from the authorities. They find shelter at a small Catholic mission ministering to impoverished local Native Americans.\nThe first couple consists of a middle-aged professor and his attractive young wife. He is being taken to a sanitarium near Phoenix after a recent nervous breakdown. The professor has become disillusioned with academia, and now likes to rant that education itself is an evil. The second couple are a wealthy middle-aged widow and her much younger lover, an aspiring tennis pro. He initially appears to be merely a toy, but it gradually becomes clear that she loves him deeply and is terrified of losing him.\nWhile at the mission, the couples encounter Father Doherty, an elderly priest who runs the mission. Doherty relies heavily on his foster son, Don Tabaha, a young Native American. Doherty wants desperately for Tabaha to stay in New Mexico and continue working at the mission, but Tabaha wants nothing more than to get away and leave the poverty of New Mexico.\nAll characters' future plans are put on hold, while they wait to learn whether the nuclear accident can be resolved. If the problem is fixed, they must all make difficult decisions and move on with their lives. If not, they may all die there at the mission."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-director-play-01"
+    award: "tony"
+    year: 1983
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Marshall W. Mason"
+    recipient_type: "person"
+    person_id: "75007"
+    productions:
+      - "Angels Fall"
+    production_ids:
+      - "bway-311810"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-play-01"
+    award: "tony"
+    year: 1983
+    category: "Play"
+    result: "nominated"
+    recipient: "Angels Fall"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Angels Fall"
+    production_ids:
+      - "bway-311810"
+    note: "by Lanford Wilson. Produced by Elliot Martin, Circle Repertory Co., Lucille Lortel, The Shubert Organization, and The Kennedy Center"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -150,7 +180,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -164,6 +194,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Angels Fall
@@ -259,7 +292,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Director (Play) | Marshall W. Mason | nominated |
+| 1983 | Play | Angels Fall | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -279,7 +319,7 @@ All characters' future plans are put on hold, while they wait to learn whether t
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -287,3 +327,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angels Fall](https://en.wikipedia.org/wiki/Angels_Fall) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

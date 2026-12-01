@@ -255,7 +255,22 @@ wikipedia:
   summary: "The Prime of Miss Jean Brodie is a 1969 British drama film directed by Ronald Neame from a screenplay written by Jay Presson Allen, adapted from her own stage play, which was in turn based on the 1961 novel by Muriel Spark. The film stars Maggie Smith in the title role as an unrestrained teacher at a girls' school in Edinburgh. Celia Johnson, Robert Stephens, Pamela Franklin, and Gordon Jackson are featured in supporting roles.\nThe Prime of Miss Jean Brodie premiered at the 1969 Cannes Film Festival, where it competed for the Palme d'Or and was released in UK cinemas on 24 February 1969 and in the US on 2 March 1969. Although the film received positive reviews with Smith's performance being acclaimed, it was a box office disappointment, grossing $3 million on a $2.76 million budget. At the 42nd Academy Awards, Smith won the Academy Award for Best Actress for her performance, and the film was also nominated for Best Original Song for its theme song \"Jean\"."
   plot: "Jean Brodie is a teacher at The Marcia Blaine School for Girls in Edinburgh in the 1930s. Brodie is known for her tendency to stray from the school's curriculum, to romanticise fascist leaders such as Benito Mussolini and Francisco Franco, and to believe herself to be in the prime of life—in particular, her sexual prime. Brodie devotes her energy and attention to girls she sees as special or mouldable, who are referred to as the \"Brodie Set\". At the film's outset, the Brodie Set is composed of four 12-year-old junior school girls: Sandy, Monica, Jenny, and Mary.\nThe Brodie Set often go to art museums and theatre and have picnics on the school lawn, to the chagrin of the school's austere headmistress Emmaline Mackay. Miss Mackay dislikes that the girls are cultured to the exclusion of hard knowledge and seem precocious for their age. She has a grudge against Brodie, who has tenure and was hired six years before Mackay became headmistress. Brodie boasts to her girls that the only way she will stop teaching at Marcia Blaine is if she is assassinated.\nBrodie catches the eye of Gordon Lowther, the school's music teacher and choirmaster, with whom she and the girls spend weekends at his luxurious estate in Cramond. Brodie sometimes spends the night with Lowther, though she tries to conceal this from the girls. Lowther wishes to marry Brodie, but she still has feelings for the school's art teacher Teddy Lloyd, an ex-lover of Brodie's who steadily pursues her, although he is a married man with children.\nAs the Brodie Set grow older and progress closer to the senior school, they frequent Teddy Lloyd's studio, where he paints Jenny's portrait. Sandy initially rebuffs a lecherous advance from Lloyd. However, when Brodie tries to manoeuvre Jenny and Lloyd into an affair, and Sandy into spying on them, it is Sandy, resentful of Brodie's constant praise of Jenny's beauty, who becomes Lloyd's lover and muse. Sandy ends the affair because of Lloyd's continuing obsession with Brodie.\nMary, influenced by Brodie, leaves the school to join her brother, whom she believes to be fighting for Franco in the Spanish Civil War. She is killed shortly after crossing the frontier when the train she is on is attacked. This incites Sandy to tell the headmistress of Brodie's efforts to impose her politics on her students. The disclosure finally leads to Brodie's termination, her humiliation compounded by Lowther's engagement to another teacher.\nBefore Brodie's departure, Sandy confronts her about her manipulation of Mary, Mary's senseless death, and the harmful influence she exerted on other girls, adding that Mary's brother is actually fighting for the Spanish Republicans. Brodie responds with a series of harsh but astute comments about Sandy's character, particularly her ability to coldly judge and destroy others. Sandy retorts that Brodie professed to be an admirer of conquerors and walks out of the classroom. Brodie runs after her and screams down the hallway, \"Assassin!\"\nSandy, Monica, and Jenny graduate and leave the school. As Sandy departs, her face streaked with tears, Brodie's voice is heard proclaiming her oft-repeated motto: \"Little girls, I am in the business of putting old heads on young shoulders, and all my pupils are the crème de la crème. Give me a girl at an impressionable age, and she is mine for life.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actress-play-00"
+    award: "tony"
+    year: 1968
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Zoe Caldwell"
+    recipient_type: "person"
+    person_id: "112614"
+    productions:
+      - "The Prime of Miss Jean Brodie"
+    production_ids:
+      - "bway-323179"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -270,7 +285,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -284,6 +299,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Prime of Miss Jean Brodie
@@ -404,7 +422,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actress (Play) | Zoe Caldwell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -427,7 +451,7 @@ Sandy, Monica, and Jenny graduate and leave the school. As Sandy departs, her fa
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -435,3 +459,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Prime of Miss Jean Brodie (film)](https://en.wikipedia.org/wiki/The_Prime_of_Miss_Jean_Brodie_%28film%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -461,7 +461,127 @@ wikipedia:
   summary: "Dancing at Lughnasa  is a 1990 play by dramatist Brian Friel set in County Donegal, Ireland in August 1936 in the fictional town of Ballybeg. It is a memory play told from the point of view of the adult Michael Evans, the narrator. He recounts the summer in his aunts' cottage when he was seven years old."
   plot: "The five Mundy sisters (Kate, Maggie, Agnes, Rosie, and Christina), all unmarried, live in a cottage outside of Ballybeg. The oldest, Kate, is a school teacher, the only one with a well-paid job. Agnes and Rose knit gloves to be sold in town, thereby earning a little extra money for the household.  They also help Maggie to keep house. Maggie and Christina (Michael's mother) have no income at all. Michael is seven years old and plays in and around the cottage.\nAll the drama takes place in the sisters' cottage or in the yard just outside, with events from town and beyond being reported either as they happen or as reminiscence.\nRecently returned home after 25 years is their brother Jack, a priest who has lived as a missionary in a leper colony in a remote village called Ryanga in Uganda.  He is suffering from malaria and has trouble remembering many things, including the sisters' names and his English vocabulary. It becomes clear that he has \"gone native\" and abandoned much of his Catholicism during his time there. This may be the real reason he has been sent home.\nGerry, Michael's father, is Welsh. He is a charming yet unreliable man, always clowning.  He is a travelling salesman who sells gramophones. He visits rarely and always unannounced. A radio nicknamed \"Marconi\", which works only intermittently, brings 1930s dance and traditional Irish folk music into the home at rather random moments and then, equally randomly, ceases to play. This leads the women into sudden outbursts of wild dancing.\nThe poverty and financial insecurity of the sisters is a constant theme. So are their unfulfilled lives: none of the sisters has married, although it is clear that they have had suitors whom they fondly remember.\nThere is a tension between the strict and proper behaviour demanded by the Catholic Church, voiced most stridently by the upright Kate, and the unbridled emotional paganism of the local people in the \"back hills\" of Donegal and in the tribal people of Uganda.\nThere is a possibility that Gerry is serious this time about his marriage proposal to Christina. On this visit, he says he is going to join the International brigade to fight in the Spanish Civil War, not from any ideological commitment but because he wants adventure. There is a similar tension here between the \"godless\" forces he wants to join and the forces of Franco against which he will be fighting, which are supported by the Catholic Church.\nThe opening of a knitwear factory in the village has killed off the hand-knitted glove cottage industry that has been the livelihood of Agnes and Rose. The village priest has told Kate that there are insufficient pupils at the school for her to continue in her post in the coming school year in September. She suspects that the real reason is her brother Jack, whose heretical views have become known to the Church and have tainted her by association.\nThere is a sense that the close home life the women have known since childhood is about to be torn apart. The narrator, the adult Michael, tells us this is indeed what happens."
   awards_text: "Awards\n1991 Olivier Award for Best Play of the Year (BBC Award)\n1992 Tony Award for Best Play\n1992 Tony Award for Best Featured Actress in a Play – Brid Brennan as Agnes\n1992 Tony Award for Best Direction of a Play – Patrick Mason\n1992 Drama Desk Award for Outstanding Director of a Play – Patrick Mason\n1992 Drama Desk Award for Outstanding Ensemble Performance\n1991 Evening Standard Award for Best Play\n1992 New York Drama Critics' Circle Best Play\nNominations\n1991 Olivier Award for Best Director of a Play – Patrick Mason\n1991 Olivier Award for Best Theatre Choreography – Terry John Bates\n1991 Olivier Award for Best Supporting Actress in a Play – Anita Reeves as Maggie\n1992 Drama Desk Award for Outstanding New Play - Brian Friel\n1992 Drama Desk Award for Outstanding Lighting Design – Trevor Dawson\n1992 Drama Desk Award for Outstanding Set Design – Joe Vanek\n1992 Tony Award for Best Featured Actress in a Play – Rosaleen Linehan as Kate\n1992 Tony Award for Best Featured Actress in a Play – Dearbhla Molloy as Maggie\n1992 Tony Award for Best Choreography – Christopher Chadman\n1992 Tony Award for Best Scenic Design – Joe Vanek\n1992 Tony Award for Best Costume Design – Joe Vanek"
-awards: []
+awards:
+  - id: "tony-1992-actress-featured-role-play-00"
+    award: "tony"
+    year: 1992
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Brid Brennan"
+    recipient_type: "person"
+    person_id: "12982"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actress-featured-role-play-01"
+    award: "tony"
+    year: 1992
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Rosaleen Linehan"
+    recipient_type: "person"
+    person_id: "95936"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-actress-featured-role-play-03"
+    award: "tony"
+    year: 1992
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dearbhla Molloy"
+    recipient_type: "person"
+    person_id: "22621"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-choreographer-01"
+    award: "tony"
+    year: 1992
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Terry John Bates"
+    recipient_type: "person"
+    person_id: "103554"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-costume-designer-03"
+    award: "tony"
+    year: 1992
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Joe Vanek"
+    recipient_type: "person"
+    person_id: "56530"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-director-play-00"
+    award: "tony"
+    year: 1992
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Patrick Mason"
+    recipient_type: "person"
+    person_id: "87224"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-play-00"
+    award: "tony"
+    year: 1992
+    category: "Play"
+    result: "won"
+    recipient: "Dancing at Lughnasa"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: "by Brian Friel. Produced by Noel Pearson, Bill Kenwright, and Joseph Harris"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "tony-1992-scenic-designer-02"
+    award: "tony"
+    year: 1992
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Joe Vanek"
+    recipient_type: "person"
+    person_id: "56530"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -474,7 +594,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -491,6 +611,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dancing at Lughnasa
@@ -612,7 +735,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actress (Featured Role – Play) | Brid Brennan | won |
+| 1992 | Actress (Featured Role – Play) | Rosaleen Linehan | nominated |
+| 1992 | Actress (Featured Role – Play) | Dearbhla Molloy | nominated |
+| 1992 | Choreographer | Terry John Bates | nominated |
+| 1992 | Costume Designer | Joe Vanek | nominated |
+| 1992 | Director (Play) | Patrick Mason | won |
+| 1992 | Play | Dancing at Lughnasa | won |
+| 1992 | Scenic Designer | Joe Vanek | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -636,7 +772,7 @@ There is a sense that the close home life the women have known since childhood i
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -645,3 +781,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancing at Lughnasa](https://en.wikipedia.org/wiki/Dancing_at_Lughnasa) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

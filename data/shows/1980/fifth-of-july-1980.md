@@ -180,7 +180,82 @@ wikipedia:
   summary: "Fifth of July is a 1978 play by Lanford Wilson. Set in rural Missouri in 1977, it revolves around the Talley family and their friends, and focuses on the disillusionment in the wake of the Vietnam War. It premiered on Broadway in 1980 and was later produced as a made-for-television movie.\nThe play is part of the Talley Trilogy, a series of Wilson plays revolving around the Talley family of Lebanon, Missouri. The other plays, both set on July 4, 1944, are Talley's Folly, a one-act dialogue between Sally Talley and her husband-to-be, Matthew Friedman, and Talley & Son, the story of a power struggle between Sally's father and grandfather."
   plot: "Kenneth Talley Jr. is a gay double amputee Vietnam veteran living in his childhood home with his boyfriend, botanist Jed Jenkins. At the beginning of the play, he is due to return to his former high school to teach English, but has decided not to. Visiting Ken and Jed are Ken's sister, June Talley, and her daughter, Shirley, as well as Ken and June's longtime friends, John Landis and his wife Gwen, inheritor of a large industrial copper conglomerate. John is ostensibly visiting to purchase the Talley house for Gwen to convert to a recording studio, so that she can have a career as a country singer. Unbeknownst to anyone but June, John and Ken, Shirley is actually John's daughter, and the visit is also his attempt to gain joint custody of Shirley. Ken, meanwhile, believes that the singing career is a way of distracting Gwen so that John can take over her business. Other visitors include Weston Hurley, Gwen's guitarist, and Ken's aunt, Sally Talley, who still has her husband Matt's ashes in a candy box a year after his death. The play culminates with a \"bidding war\" between Sally and John for the house, after it is revealed that Ken plans on selling it to Landis. Sally ultimately outbids Landis and says she will give the house to Jed so he can finish his garden."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-actress-featured-role-play-00"
+    award: "tony"
+    year: 1981
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Swoosie Kurtz"
+    recipient_type: "person"
+    person_id: "102441"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-director-play-02"
+    award: "tony"
+    year: 1981
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Marshall W. Mason"
+    recipient_type: "person"
+    person_id: "75007"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-lighting-designer-02"
+    award: "tony"
+    year: 1981
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Dennis Parichy"
+    recipient_type: "person"
+    person_id: "23065"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-play-03"
+    award: "tony"
+    year: 1981
+    category: "Play"
+    result: "nominated"
+    recipient: "Fifth of July"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: "by Lanford Wilson. Produced by Jerry Arrow, Robert Lussier, and Warner Theater Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-scenic-designer-01"
+    award: "tony"
+    year: 1981
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -195,7 +270,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -209,6 +284,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Fifth of July
@@ -323,7 +401,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actress (Featured Role – Play) | Swoosie Kurtz | won |
+| 1981 | Director (Play) | Marshall W. Mason | nominated |
+| 1981 | Lighting Designer | Dennis Parichy | nominated |
+| 1981 | Play | Fifth of July | nominated |
+| 1981 | Scenic Designer | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -340,7 +428,7 @@ Kenneth Talley Jr. is a gay double amputee Vietnam veteran living in his childho
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -348,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fifth of July (play)](https://en.wikipedia.org/wiki/Fifth_of_July_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

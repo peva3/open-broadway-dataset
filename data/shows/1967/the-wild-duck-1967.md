@@ -254,7 +254,37 @@ wikipedia:
   summary: "The Wild Duck (Norwegian: Vildanden) is an 1884 play by the Norwegian playwright Henrik Ibsen. It focuses on the Ekdal family, whose fragile peace is shattered by Gregers Werle, an idealist who insists on exposing hidden truths, leading to tragic consequences. The play was written in a realistic style, but literary scholars have pointed out the play's kinship with symbolism. It blends themes such as deception, betrayal, and the disillusionment of modern life with moments of comedy and satire, and is considered the first modern masterpiece in the genre of tragicomedy. According to Ibsen scholar and translator James McFarlane, The Wild Duck and Rosmersholm are \"often to be observed in the critics' estimates vying with each other as rivals for the top place among Ibsen's works\".\nThemes of visibility and recognition permeate the narrative, featuring characters struggling to be seen while metaphorically and literally blind to each other's true selves, symbolized through motifs such as blindness, photography, and the wounded wild duck. Like other Ibsen plays, it is rich with references to Ibsen's family; \"Old Ekdal\" is a literary portrait of the playwright's father Knud Ibsen. The …"
   plot: "The first act opens with a dinner party hosted by Håkon Werle, a wealthy merchant and industrialist. The gathering is attended by his son, Gregers Werle, who has just returned to his father's home following a self-imposed exile. There, he learns the fate of a former classmate, Hjalmar Ekdal. Hjalmar married Gina, a young servant in the Werle household. The older Werle had arranged the match by providing Hjalmar with a home and profession as a photographer. Gregers, whose mother died believing that Gina and Håkon had carried on an affair, becomes enraged at the thought that his old friend is living a life built on a lie.\nThe remaining four acts take place in Hjalmar Ekdal's apartments. The Ekdals initially appear to be living a life of cozy domesticity. Hjalmar's father makes a living doing odd copying jobs for Werle. Hjalmar runs a portrait studio out of the apartment. Gina helps him run the business in addition to keeping house. They both dote on their daughter Hedvig. Gregers travels directly to their home from the party. While getting acquainted with the family, Hjalmar confesses that Hedvig is both his greatest joy and greatest sorrow, because she is slowly losing her eyesight. The family eagerly reveals a loft in the apartment where they keep various animals like rabbits and pigeons. Most prized is the wild duck they rescued. The duck was wounded by none other than Werle, whose eyesight is also failing. His shot winged the duck, which dived to the bottom of the lake to drown itself by clinging to the seaweed. However, Werle's dog retrieved it, and despite its wounds from the shot and the dog's teeth, the Ekdals nursed the duck back to good health.\nGregers decides to rent the spare room in the apartment. The next day, he begins to realize that there are more lies hanging over the Ekdals than Gina's affair with his father. While talking to Hedvig, she explains that Hjalmar keeps her from school because of her eyesight, but he has no time to tutor her, leaving the girl to escape into imaginary worlds through pictures she sees in books. During their conversation, Gregers hears shots in the attic, and the family explains that Old Ekdal entertains himself by hunting rabbits and birds in the loft, and Hjalmar often joins in the hunts. The activity helps Old Ekdal cling to his former life as a great hunter. Hjalmar also speaks of his 'great invention', which he never specifies. It is related to photography, and he is certain that it will enable him to pay off his debts to Werle and finally make himself and his family completely independent. In order to work on his invention, he often needs to lie down on the couch and think about it.\nDuring a lunch with Gregers and Hjalmar's friends Relling and Molvik, Håkon arrives to try to convince Gregers to return home. Gregers insists that he cannot return and that he will tell Hjalmar the truth. Håkon is certain that Hjalmar will not be grateful for Gregers' intervention. After he leaves, Gregers asks Hjalmar to accompany him on a walk, where he reveals the truth about Gina's affair with his father.\nUpon returning home, Hjalmar is aloof from his wife and daughter. He demands to handle all future photography business by himself with no help from Gina. He also demands to manage the family's finances, which Gina has traditionally done. Gina begs him to reconsider, suggesting that with all his time consumed he will not be able to work on his invention. Hedvig adds that he also will not have time to spend in the loft with the wild duck. Embittered by Gregers' news, Hjalmar bristles at the suggestion and confesses that he would like to wring the duck's neck. Indulging his mood, Hjalmar confronts Gina about her affair with Håkon. She confesses to it, but insists that she loves Hjalmar intensely.\nIn the midst of the argument, Gregers returns, stunned to find that the couple are not overjoyed to be living without such a lie hanging over their heads. Mrs. Sørby arrives with a letter for Hedvig, and …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1967-actor-featured-role-play-03"
+    award: "tony"
+    year: 1967
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sydney Walker"
+    recipient_type: "person"
+    person_id: "102585"
+    productions:
+      - "The Wild Duck"
+    production_ids:
+      - "bway-322084"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "tony-1967-costume-designer-01"
+    award: "tony"
+    year: 1967
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Nancy Potts"
+    recipient_type: "person"
+    person_id: "83569"
+    productions:
+      - "The Wild Duck and The School for Scandal"
+    production_ids:
+      - "bway-322084"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -270,7 +300,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -284,6 +314,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Wild Duck
@@ -392,7 +425,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Actor (Featured Role – Play) | Sydney Walker | nominated |
+| 1967 | Costume Designer | Nancy Potts | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -415,7 +455,7 @@ In the midst of the argument, Gregers returns, stunned to find that the couple a
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -423,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Duck](https://en.wikipedia.org/wiki/The_Wild_Duck) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

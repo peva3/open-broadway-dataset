@@ -170,7 +170,107 @@ wikipedia:
   summary: "The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation."
   plot: null
   awards_text: "The play received the Tony Award for Best Play and was nominated for Best Actress (Susan Strasberg), Best Scenic Design (Boris Aronson), Best Costume Design (Helene Pons), Best Director (Garson Kanin). The play received the Pulitzer Prize for Drama for Albert Hackett and Frances Goodrich. Susan Strasberg won the 1956 Theatre World Award. The play received the 1956 New York Drama Critics Circle award for best play."
-awards: []
+awards:
+  - id: "tony-1956-actress-play-05"
+    award: "tony"
+    year: 1956
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Susan Strasberg"
+    recipient_type: "person"
+    person_id: "102200"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-costume-designer-03"
+    award: "tony"
+    year: 1956
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Helene Pons"
+    recipient_type: "person"
+    person_id: "45824"
+    productions:
+      - "The Diary of Anne Frank"
+      - "Heavenly Twins"
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-11345"
+      - "bway-321244"
+      - "bway-331509"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-director-play-or-musical-04"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Garson Kanin"
+    recipient_type: "person"
+    person_id: "37660"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-play-00"
+    award: "tony"
+    year: 1956
+    category: "Play"
+    result: "won"
+    recipient: "The Diary of Anne Frank"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: "by Frances Goodrich and Albert Hackett. Produced by Kermit Bloomgarden"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-producer-play-00"
+    award: "tony"
+    year: 1956
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Kermit Bloomgarden"
+    recipient_type: "person"
+    person_id: "63551"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-01"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "The Diary of Anne Frank"
+      - "Bus Stop"
+      - "Once Upon a Tailor"
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-11345"
+      - "bway-322901"
+      - "bway-321233"
+      - "bway-331509"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -186,7 +286,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -200,6 +300,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Diary of Anne Frank
@@ -307,7 +410,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actress (Play) | Susan Strasberg | nominated |
+| 1956 | Costume Designer | Helene Pons | nominated |
+| 1956 | Director [Play or Musical] | Garson Kanin | nominated |
+| 1956 | Play | The Diary of Anne Frank | won |
+| 1956 | Producer (Play) | Kermit Bloomgarden | won |
+| 1956 | Scenic Designer | Boris Aronson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -325,7 +439,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -333,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

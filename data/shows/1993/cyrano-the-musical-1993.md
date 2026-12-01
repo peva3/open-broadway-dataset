@@ -540,7 +540,67 @@ wikipedia:
   summary: "Cyrano: The Musical is a musical with music by Ad van Dijk, an original book and lyrics (in Dutch) by Koen van Dijk. For the Broadway production, English lyrics were provided by Peter Reeves, with additional lyrics by Sheldon Harnick.\nProduced by Joop van den Ende, the original Dutch production Cyrano de Musical premiered in 1992 at the Stadsschouwburg (City Theatre) in Amsterdam. It is based on Edmond Rostand's classic 1897 play of the same name focusing on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxane, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxane, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.\nAfter 38 previews, the Broadway production, directed by Eddy Habbema, opened on November 21, 1993, at the Neil Simon Theatre, where it ran for 137 performances. The cast included Bill van Dijk as Cyrano, Anne Runolfsson as Roxane, and Paul Anthony Stewart as Christian, with James Barbour and Jeff Gardner in supporting roles. Timothy Nolen played Comte de Guiche and later took over the role of …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-book-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Cyrano: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cyrano: The Musical"
+    production_ids:
+      - "bway-4159"
+    note: "by Koen Van Kijk"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-costume-designer-03"
+    award: "tony"
+    year: 1994
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Yan Tax"
+    recipient_type: "person"
+    person_id: "112219"
+    productions:
+      - "Cyrano: The Musical"
+    production_ids:
+      - "bway-4159"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-musical-03"
+    award: "tony"
+    year: 1994
+    category: "Musical"
+    result: "nominated"
+    recipient: "Cyrano: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cyrano: The Musical"
+    production_ids:
+      - "bway-4159"
+    note: "Produced by Joop van den Ende in association with Peter T. Kulok"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "tony-1994-original-musical-score-02"
+    award: "tony"
+    year: 1994
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Cyrano: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cyrano: The Musical"
+    production_ids:
+      - "bway-4159"
+    note: "Music by Ad van Dijk, lyrics by Koen van Dijk, Peter Reeves, and Sheldon Harnick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -553,7 +613,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -570,6 +630,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cyrano - The Musical
@@ -744,7 +807,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Book (Musical) | Cyrano: The Musical | nominated |
+| 1994 | Costume Designer | Yan Tax | nominated |
+| 1994 | Musical | Cyrano: The Musical | nominated |
+| 1994 | Original Musical Score | Cyrano: The Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -760,7 +832,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -769,3 +841,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano: The Musical](https://en.wikipedia.org/wiki/Cyrano%3A_The_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -584,7 +584,187 @@ wikipedia:
   summary: "Fun Home is a musical theatre adaptation of Alison Bechdel's 2006 graphic memoir of the same name, with music by Jeanine Tesori, and book and lyrics by Lisa Kron. The story concerns Bechdel's discovery of her own lesbian sexuality, her relationship with her closeted gay father, and her attempts to unlock the mysteries surrounding his life. It is told in a series of non-linear vignettes connected by narration provided by the adult Alison character.\nThe musical was developed through several readings and performances, including at the Ojai Playwrights Conference in 2009 and at the Sundance Theatre Lab and The Public Theater's Public Lab in 2012. It opened Off-Broadway at the Public Theater in September 2013 to positive reviews. Its run was extended several times, until January 2014. The Public Theater production of Fun Home was nominated for nine Lucille Lortel Awards (winning three, including Outstanding Musical), two Obie Awards and eight Drama Desk Awards, among others. The musical was a finalist for the 2014 Pulitzer Prize for Drama.\nThe original Broadway production began previews at the Circle in the Square Theatre in March 2015 and opened in April 2015. It was nominated for …"
   plot: "As she works on her memoir in the present day, successful middle-aged cartoonist Alison Bechdel (Alison) recalls two time periods in her life. The first is her childhood, around age 10 (Small Alison), when she struggles against her father Bruce's obsessive demands and begins to identify her inchoate sexuality. The second is her first year in college (Medium Alison), when she begins her first relationship and comes out of the closet as a lesbian.\nAlison remembers herself, as a child, demanding that her father Bruce play \"airplane\" with her, while he sorts through a box of junk and valuables he has salvaged from a barn (\"It All Comes Back\"). Bruce tells the family that a visitor from the local historical society is coming to see their ornate Victorian home that he has restored, and his wife Helen prepares the house to Bruce's demanding aesthetic standard (\"Welcome to Our House on Maple Avenue\"). In a phone call with her father and a journal entry, Medium Alison expresses her anxiety about starting college (\"Not Too Bad\"). At the Bechdel Funeral Home, Small Alison and her brothers John and Christian perform an imaginary advertisement for the funeral home (\"Come to the Fun Home\"). Medium Alison hesitates outside the door of the college's Gay Union, and is flummoxed when she meets Joan, a confident young lesbian. Bruce invites Roy, a young man whom he has hired to do yard work, into the house. Bruce begins to seduce Roy in the library while Helen is playing the piano upstairs, trying her best to ignore it (\"Helen's Etude\").\nMedium Alison writes a letter to her parents about college life but does not mention Joan or her recent realization that she is a lesbian (\"Thanks for the Care Package\"). Bruce orders Small Alison to put on a dress, but she would rather wear jeans. Bruce tells her that the other children would laugh at her; she reluctantly obeys him (\"Party Dress\"). Medium Alison proudly tells Joan that she has written a letter to her parents telling them that she is a lesbian, but begins to second-guess herself until Joan kisses her. That night, she is delirious with joy after having had sex with Joan and finally discovering her sexuality (\"Changing My Major\").\nAlison considers the connection between her coming out and her father's death. Small Alison has a homework assignment to draw a map of places her family has been to, but Bruce aggressively takes over, drawing it the way he thinks it should look. Alison realizes that despite having traveled widely, her father's place of birth, life, work and death can all be placed in a small circle in Beech Creek, Pennsylvania (\"Maps\"). Bruce offers a ride and a beer to an underage boy, and it is later implied that they had a sexual encounter. Medium Alison writes to her parents, asking for a response to her coming-out letter. Small Alison watches The Partridge Family, but Bruce angrily switches it off. Small Alison talks to him and finds out that he is going to see a psychiatrist, but he is ambiguous about the reason. Alison expresses annoyance that he lied to her; the reason he was going was because he was arrested for what he did to the underage boy. Helen attempts to reassure Small Alison that the psychiatrist will help her father, but she too refuses to elaborate. Bruce starts a vicious argument with Helen and breaks several of her possessions along with some library books. Small Alison fantasizes about her family as the happy family singing together on television (\"Raincoat of Love\").\nAlison remembers a time when Bruce took her and her brothers on a trip to New York City. After a long day, Small Alison, Christian and John settle into sleeping bags. Small Alison wakes up and catches Bruce sneaking out. Bruce sings her a lullaby (\"Pony Girl\"). He reassures his daughter that he is just going out for a paper, but Alison realizes he was probably going cruising. Medium Alison is angered by a noncommittal letter from Bruce responding to her coming out. At a luncheonette with her father, …"
   awards_text: "The Public Theater production of Fun Home was nominated for the 2014 Edward M. Kennedy Prize for Drama Inspired by American History, nine Lucille Lortel Awards (winning three, including Outstanding Musical), seven Outer Critics Circle Awards (winning Outstanding New Off-Broadway Musical), three Drama League Awards and eight Drama Desk Awards, and it won the Off Broadway Alliance Award for Best New Musical. Many critics predicted that Fun Home would win the 2014 Pulitzer Prize for Drama. The musical was a finalist for the Pulitzer, but The Flick by Annie Baker won the award. The Pulitzer committee called the musical \"A poignant musical adaptation of a graphic memoir\". The production won the New York Drama Critics' Circle Award for Best Musical and the Obie Award for Musical Theater, and 10-year-old Sydney Lucas won an Obie in the Performance category, becoming the youngest performer ever to win an Obie.\nThe original Broadway production was nominated for 12 Tony Awards, winning five, including Best Musical. Jeanine Tesori & Lisa Kron were the first female writing team to win the Tony Award for Best Original Score. Kron won for Best Book, Cerveris won for Best Leading Actor, and Gold won for Best Direction. Both Lucas and Skeggs won Theatre World Awards."
-awards: []
+awards:
+  - id: "tony-2015-actor-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-musical-03"
+    award: "tony"
+    year: 2015
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Beth Malone"
+    recipient_type: "person"
+    person_id: "10314"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Sydney Lucas"
+    recipient_type: "person"
+    person_id: "102551"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Emily Skeggs"
+    recipient_type: "person"
+    person_id: "30781"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-book-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Lisa Kron"
+    recipient_type: "person"
+    person_id: "68009"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Sam Gold"
+    recipient_type: "person"
+    person_id: "98086"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-lighting-design-musical-02"
+    award: "tony"
+    year: 2015
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Ben Stanton"
+    recipient_type: "person"
+    person_id: "9304"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-musical-00"
+    award: "tony"
+    year: 2015
+    category: "Musical"
+    result: "won"
+    recipient: "Fun Home"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: "Producers: Fox Theatricals, Barbara Whitman, Carole Shorenstein Hays, Tom Casserly, Paula Marie Black, Latitude Link, Terry Schnuck/Jack Lane, The Forstalls, Nathan Vernon, Mint Theatrical, Elizabeth Armstrong, Jam Theatricals, Delman Whitney, Kristin Caskey & Mike Isaacson, The Public Theater, Oskar Eustis, Patrick Willingham"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-orchestrations-01"
+    award: "tony"
+    year: 2015
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "John Clancy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-original-musical-score-00"
+    award: "tony"
+    year: 2015
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Fun Home"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: "Music: Jeanine Tesori Lyrics: Lisa Kron"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-scenic-design-musical-03"
+    award: "tony"
+    year: 2015
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -597,7 +777,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -614,6 +794,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Fun Home
@@ -734,7 +917,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Musical) | Michael Cerveris | won |
+| 2015 | Actress (Musical) | Beth Malone | nominated |
+| 2015 | Actress (Featured Role – Musical) | Judy Kuhn | nominated |
+| 2015 | Actress (Featured Role – Musical) | Sydney Lucas | nominated |
+| 2015 | Actress (Featured Role – Musical) | Emily Skeggs | nominated |
+| 2015 | Book (Musical) | Lisa Kron | won |
+| 2015 | Director (Musical) | Sam Gold | won |
+| 2015 | Lighting Design (Musical) | Ben Stanton | nominated |
+| 2015 | Musical | Fun Home | won |
+| 2015 | Orchestrations | John Clancy | nominated |
+| 2015 | Original Musical Score | Fun Home | won |
+| 2015 | Scenic Design (Musical) | David Zinn | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -754,7 +954,7 @@ Alison remembers a time when Bruce took her and her brothers on a trip to New Yo
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -763,3 +963,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fun Home (musical)](https://en.wikipedia.org/wiki/Fun_Home_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

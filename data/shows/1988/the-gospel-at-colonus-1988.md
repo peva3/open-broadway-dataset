@@ -223,7 +223,22 @@ wikipedia:
   summary: "The Gospel at Colonus is an African-American musical version of Sophocles's tragedy, Oedipus at Colonus.  The show was created in 1983 by the experimental-theatre director Lee Breuer, one of the founders of the seminal American avant-garde theatre company Mabou Mines, and composer Bob Telson. The musical was a finalist for the Pulitzer Prize for Drama. The show had a brief run on Broadway in 1988."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-book-musical-01"
+    award: "tony"
+    year: 1988
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Gospel"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Gospel"
+    production_ids:
+      - "bway-2934"
+    note: "at Colonus by Lee Breuer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -237,7 +252,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -254,6 +269,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Gospel at Colonus
@@ -378,7 +396,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Book (Musical) | The Gospel | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -395,7 +419,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -404,3 +428,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gospel at Colonus](https://en.wikipedia.org/wiki/The_Gospel_at_Colonus) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -260,7 +260,37 @@ wikipedia:
   summary: "The Deputy, a Christian tragedy (German: Der Stellvertreter. Ein christliches Trauerspiel), also published in English as The Representative, is a controversial 1963 play by Rolf Hochhuth which portrayed Pope Pius XII as having failed to take action or speak out against the Holocaust. It has been translated into more than twenty languages. The play's implicit censure of a venerable if controversial pope has led to numerous counterattacks, including the 2007 allegation that Hochhuth was the dupe of a KGB disinformation campaign, later confirmed by both the Venona Project and Mitrokhin Files in declassification of the Soviet disinformation campaign Operation Seat 12. The Encyclopædia Britannica assesses the play as \"a drama that presented a critical, unhistorical picture of Pius XII\" and Hochhuth's depiction of the pope having been indifferent to the Nazi genocide as \"lacking credible substantiation.\" However, it has since been discovered that Pope Pius XII seems to have known about concentration camps, at least knowing of the first camp built, which was partly made for priests at the Dachau concentration camp.\nThe first English translation by Robert David MacDonald was published as …"
   plot: "The play opens with a discussion between Gerstein and the Papal Nuncio of Berlin over whether Pope Pius XII should have abrogated the Reichskonkordat to protest the actions of the Nazi government of Germany. Father Riccardo Fontana, the priest protagonist, and Gerstein meet for the first time.\nA number of German aristocrats, industrialists, and government officials (including Adolf Eichmann) spend an evening in an underground bowling alley. Despite the commonplace setting the scene is rather macabre: conversations alternate between lighthearted pleasantries and equally dismissive discussions of the treatment of Jews. An icy Catholic industrialist—played by the same actor as Pius—defends his use of slave labor.\nThe final scene ends with Riccardo meeting Gerstein at his apartment; at the latter's urging, he agrees to trade clothes and documents with a Jew, Jacobson, Gerstein has been hiding in order to help him escape.\n\nAct II repeatedly attempts to drive home the point that Hitler feared Pius more than any of his contemporaries and that Pius's commercial interests preclude him from condemning Hitler.\nOne of the Cardinals argues that the Nazis are the last bulwark that remains against Soviet domination of Europe.\n\nAs the Jews are rounded up for deportations \"under the Pope's windows,\" Riccardo declares \"doing nothing is as bad as taking part [...] God can forgive a hangman for such work, but not a priest, not the Pope!\" and a German officer comments that the Pope has given \"friendly audiences to thousands of members of the German army\". Riccardo first voices his idea to follow the example of Bernhard Lichtenberg and to follow the Jews to the death camps in the East, and possibly to share in their fate.\n\nPius, with a \"cold, smiling face,\" \"aristocratic coldness,\" and an \"icy glint\" in his eyes voices his concerns about the Vatican's financial assets and the Allied bombing of factories in Italy. Pius verbally reiterates his commitment to help the Jews but states that he must keep silent \"'ad maioram mala vitanda\" (to avoid greater evil).\nWhen angrily questioned by Riccardo, Pius pontificates on the geopolitical importance of a strong Germany vis-a-vis the Soviet threat. Ultimately, Riccardo shames the Pope into dictating a statement for public release; however, its wording is so vague that all are confident it will be ignored by the Germans. Riccardo views this as akin to the Crusades, a sin that forever stains Mother Church, and feels called on to prove to God that the Church is indeed worthy of his trust: \" 'If God once promised Abraham that he would not destroy Sodom if only ten just men dwelt in it...maybe...God will still forgive the Church if even only a few of its servants - like Lichtenberg - stand with the persecuted...The Pope's silence burdens the Church with a guilt for which we have to atone...Not Auschwitz is at stake now! The idea of the papacy must be preserved pure in eternity, even if it is briefly embodied by an Alexander VI, or a -'\"  Riccardo breaks off, but clearly he, and possibly Hochhuth, want to imply a comparison between the Borgia Pope (Alexander VI) and Pius XII.\n\nRiccardo dons the yellow star and joins deportees to die at Auschwitz, where the rest of the act takes place. He is confronted by the Doctor, who is otherwise not named but closely resembles Josef Mengele. The Doctor is a nihilist to whom \"Auschwitz refutes creator, creation and the creature. . . cursed is he who creates life. I cremate life.\" He takes Riccardo under his protection, hoping that the church will help him escape the hangman after Germany loses the war. Gerstein appears at the camp in an unsanctioned attempt to rescue Riccardo. Unfortunately in the end they are found out, and Riccardo momentarily loses in faith and violates his vow not to take up arms in order to shoot the maleficent Doctor, but is himself gunned down before he can pull the trigger. Gerstein is taken into custody, and Riccardo follows in a long tradition of …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-director-play-03"
+    award: "tony"
+    year: 1964
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Herman Shumlin"
+    recipient_type: "person"
+    person_id: "46845"
+    productions:
+      - "The Deputy"
+    production_ids:
+      - "bway-321483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-producer-play-00"
+    award: "tony"
+    year: 1964
+    category: "Producer (Play)"
+    result: "won"
+    recipient: "Herman Shumlin"
+    recipient_type: "person"
+    person_id: "46845"
+    productions:
+      - "The Deputy"
+    production_ids:
+      - "bway-321483"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -275,7 +305,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +319,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Deputy
@@ -399,7 +432,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Director (Play) | Herman Shumlin | nominated |
+| 1964 | Producer (Play) | Herman Shumlin | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -428,7 +468,7 @@ Riccardo dons the yellow star and joins deportees to die at Auschwitz, where the
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -436,3 +476,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Deputy](https://en.wikipedia.org/wiki/The_Deputy) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

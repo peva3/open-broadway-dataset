@@ -560,7 +560,202 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2024-best-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Hell's Kitchen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-book-of-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Hell's Kitchen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-leading-role-in-a-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "won"
+    recipient: "Maleah Joi Moon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actor-in-a-featured-role-in-a-musical-03"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Brandon Victor Dixon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-featured-role-in-a-musical-00"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "won"
+    recipient: "Kecia Lewis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-performance-by-an-actress-in-a-featured-role-in-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Shoshana Bean"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-scenic-design-of-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Robert Brill and Peter Nigrini"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-costume-design-of-a-musical-01"
+    award: "tony"
+    year: 2024
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Dede Ayite"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-lighting-design-of-a-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-sound-design-of-a-musical-03"
+    award: "tony"
+    year: 2024
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Gareth Owen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-direction-of-a-musical-02"
+    award: "tony"
+    year: 2024
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Michael Greif"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-choreography-01"
+    award: "tony"
+    year: 2024
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-orchestrations-02"
+    award: "tony"
+    year: 2024
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Tom Kitt and Adam Blackstone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hell's Kitchen"
+    production_ids:
+      - "pb-hellskitchen-2024-03-31"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -582,7 +777,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -594,6 +789,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hell's Kitchen
@@ -672,7 +870,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 11 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Best Musical | Hell's Kitchen | nominated |
+| 2024 | Best Book of a Musical | Hell's Kitchen | nominated |
+| 2024 | Best Performance by an Actress in a Leading Role in a Musical | Maleah Joi Moon | won |
+| 2024 | Best Performance by an Actor in a Featured Role in a Musical | Brandon Victor Dixon | nominated |
+| 2024 | Best Performance by an Actress in a Featured Role in a Musical | Kecia Lewis | won |
+| 2024 | Best Performance by an Actress in a Featured Role in a Musical | Shoshana Bean | nominated |
+| 2024 | Best Scenic Design of a Musical | Robert Brill and Peter Nigrini | nominated |
+| 2024 | Best Costume Design of a Musical | Dede Ayite | nominated |
+| 2024 | Best Lighting Design of a Musical | Natasha Katz | nominated |
+| 2024 | Best Sound Design of a Musical | Gareth Owen | nominated |
+| 2024 | Best Direction of a Musical | Michael Greif | nominated |
+| 2024 | Best Choreography | Camille A. Brown | nominated |
+| 2024 | Best Orchestrations | Tom Kitt and Adam Blackstone | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -692,7 +908,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -702,3 +918,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

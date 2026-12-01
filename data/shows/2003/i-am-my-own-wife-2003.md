@@ -360,7 +360,67 @@ wikipedia:
   summary: "I Am My Own Wife is a play by Doug Wright based on his conversations with the German antiquarian Charlotte von Mahlsdorf. The one-person play premiered Off-Broadway in 2003 at Playwrights Horizons. It opened on Broadway later that year. The play was developed with Moisés Kaufman and his Tectonic Theater Project, and Kaufman also acted as director. Jefferson Mays starred in the Broadway and Off-Broadway productions, playing some forty roles. Wright received the 2004 Pulitzer Prize for Drama for the work.\nWith his play I Am My Own Wife, Wright tied in with the film I Am My Own Woman by avant-garde director Rosa von Praunheim (1992). Film and play are based on von Mahlsdorf's autobiography, first issued in 1992, translated in 1995."
   plot: null
   awards_text: "2004: Drama Desk Award for Best New Play\n2004: Drama League Award for Best Play\n2004: Lucille Lortel Awards Outstanding Solo Show\n2004: Pulitzer Prize for Drama\n2004: Tony Award for Best Play (Won)\n2004: Tony Award for Best Lead Actor in a Play (Jefferson Mays) (Won)\n2004: Tony Award for Best Direction of a Play\n2004: Lambda Literary Award for Drama"
-awards: []
+awards:
+  - id: "tony-2004-actor-play-00"
+    award: "tony"
+    year: 2004
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Jefferson Mays"
+    recipient_type: "person"
+    person_id: "54255"
+    productions:
+      - "I Am My Own Wife"
+    production_ids:
+      - "bway-11480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-play-02"
+    award: "tony"
+    year: 2004
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Moises Kaufman"
+    recipient_type: "person"
+    person_id: "81481"
+    productions:
+      - "I Am My Own Wife"
+    production_ids:
+      - "bway-11480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-play-00"
+    award: "tony"
+    year: 2004
+    category: "Play"
+    result: "won"
+    recipient: "I Am My Own Wife"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "I Am My Own Wife"
+    production_ids:
+      - "bway-11480"
+    note: "Author: Doug Wright; Producers: Delphi Productions, Playwrights Horizons"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-play-01"
+    award: "tony"
+    year: 2004
+    category: "Play"
+    result: "nominated"
+    recipient: "I Am My Own Wife"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "I Am My Own Wife"
+    production_ids:
+      - "bway-11480"
+    note: "Author: Doug Wright; Producers: Delphi Productions, Playwrights Horizons"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -374,7 +434,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -391,6 +451,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # I Am My Own Wife
@@ -501,7 +564,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Play) | Jefferson Mays | won |
+| 2004 | Director (Play) | Moises Kaufman | nominated |
+| 2004 | Play | I Am My Own Wife | won |
+| 2004 | Play | I Am My Own Wife | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -518,7 +590,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -527,3 +599,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Am My Own Wife](https://en.wikipedia.org/wiki/I_Am_My_Own_Wife) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -405,7 +405,127 @@ wikipedia:
   summary: "Redhead is a musical with music composed by Albert Hague and lyrics by Dorothy Fields, who with her brother, Herbert, along with Sidney Sheldon and David Shaw wrote the book/libretto. Set in London in the 1880s, around the time of Jack the Ripper, the musical is a murder mystery in the setting of a wax museum."
   plot: "In Victorian London, the plain Essie Whimple works in the Simpson Sisters Wax Museum, run by her two aunts, Aunt Sarah and Aunt Maude. They show the murder of Ruth LaRue, an American chorus girl, at the museum. They are visited by the murdered women's co-workers and by Inspector White of Scotland Yard. Notable among them is Tom Baxter, a \"Strong Man.\" Essie, attracted to Tom, makes up a story about knowing who the killer is, and fakes an attempt on her life. She hides in Tom's show, and is turned into a \"Redhead.\""
   awards_text: "The original cast album also tied with that of Gypsy: A Musical Fable for Best Broadway Show Album at the Grammy Awards for 1959 releases."
-awards: []
+awards:
+  - id: "tony-1959-actor-musical-00"
+    award: "tony"
+    year: 1959
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Richard Kiley"
+    recipient_type: "person"
+    person_id: "92876"
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actress-musical-00"
+    award: "tony"
+    year: 1959
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Gwen Verdon"
+    recipient_type: "person"
+    person_id: "42421"
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1959
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Leonard Stone"
+    recipient_type: "person"
+    person_id: "66461"
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-choreographer-00"
+    award: "tony"
+    year: 1959
+    category: "Choreographer"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-conductor-and-musical-director-01"
+    award: "tony"
+    year: 1959
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Jay Blackston"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-costume-designer-00"
+    award: "tony"
+    year: 1959
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Rouben Ter-Arutunian"
+    recipient_type: "person"
+    person_id: "96433"
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-musical-00"
+    award: "tony"
+    year: 1959
+    category: "Musical"
+    result: "won"
+    recipient: "Redhead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: "by Herbert and Dorothy Fields, Sidney Sheldon, and David Shaw, music by Albert Hague, lyrics by Dorothy Fields. Produced by Robert Fryer and Lawrence Carr"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-producer-musical-00"
+    award: "tony"
+    year: 1959
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "Robert Fryer and Lawrence Carr"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Redhead"
+    production_ids:
+      - "bway-6852"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -420,7 +540,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -434,6 +554,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Redhead
@@ -578,7 +701,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Actor (Musical) | Richard Kiley | won |
+| 1959 | Actress (Musical) | Gwen Verdon | won |
+| 1959 | Actor (Featured Role – Musical) | Leonard Stone | won |
+| 1959 | Choreographer | Bob Fosse | won |
+| 1959 | Conductor and Musical Director | Jay Blackston | nominated |
+| 1959 | Costume Designer | Rouben Ter-Arutunian | won |
+| 1959 | Musical | Redhead | won |
+| 1959 | Producer (Musical) | Robert Fryer and Lawrence Carr | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -595,7 +731,7 @@ In Victorian London, the plain Essie Whimple works in the Simpson Sisters Wax Mu
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -603,3 +739,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Redhead (musical)](https://en.wikipedia.org/wiki/Redhead_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

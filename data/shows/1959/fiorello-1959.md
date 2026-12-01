@@ -440,7 +440,127 @@ wikipedia:
   summary: "Fiorello! is a musical about New York City mayor Fiorello La Guardia, a reform Republican, which debuted on Broadway in 1959, and tells the story of how La Guardia took on the Tammany Hall political machine. The book is by Jerome Weidman and George Abbott, drawn substantially from the 1955 volume Life with Fiorello by Ernest Cuneo, with lyrics by Sheldon Harnick, and music by Jerry Bock. It won the three major theatre awards - Tony Award (shared with The Sound of Music), the New York Drama Critics Circle award, and the Pulitzer Prize for Drama. It is one of only ten musicals to win the latter award."
   plot: "The story follows the life of Fiorello H. La Guardia during World War I and ten years later. As Mayor of New York City La Guardia reforms city politics by helping end Tammany Hall's vaunted political machine."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Tom Bosley"
+    recipient_type: "person"
+    person_id: "105302"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Howard Da Silva"
+    recipient_type: "person"
+    person_id: "47388"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-choreographer-01"
+    award: "tony"
+    year: 1960
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Peter Gennaro"
+    recipient_type: "person"
+    person_id: "89167"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-conductor-and-musical-director-03"
+    award: "tony"
+    year: 1960
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Hal Hastings"
+    recipient_type: "person"
+    person_id: "42898"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-director-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "George Abbott"
+    recipient_type: "person"
+    person_id: "38274"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-musical-01"
+    award: "tony"
+    year: 1960
+    category: "Musical"
+    result: "won"
+    recipient: "Fiorello!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: "By Jerome Weidman and George Abbott. Lyrics by Sheldon Harnick, music by Jerry Bock. Produced by Robert E. Griffith and Harold S. Prince"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-producer-musical-00"
+    award: "tony"
+    year: 1960
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "Robert E. Griffith and Harold S. Prince (Harold Prince)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-scenic-design-musical-02"
+    award: "tony"
+    year: 1960
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "William and Jean Eckart"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -455,7 +575,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -469,6 +589,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Fiorello!
@@ -620,7 +743,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actor (Featured Role – Musical) | Tom Bosley | won |
+| 1960 | Actor (Featured Role – Musical) | Howard Da Silva | nominated |
+| 1960 | Choreographer | Peter Gennaro | nominated |
+| 1960 | Conductor and Musical Director | Hal Hastings | nominated |
+| 1960 | Director (Musical) | George Abbott | won |
+| 1960 | Musical | Fiorello! | won |
+| 1960 | Producer (Musical) | Robert E. Griffith and Harold S. Prince (Harold Prince) | won |
+| 1960 | Scenic Design (Musical) | William and Jean Eckart | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -637,7 +773,7 @@ The story follows the life of Fiorello H. La Guardia during World War I and ten 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -645,3 +781,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiorello!](https://en.wikipedia.org/wiki/Fiorello%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

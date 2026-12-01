@@ -319,7 +319,22 @@ wikipedia:
   summary: "On a Clear Day You Can See Forever is a musical with music by Burton Lane and a book and lyrics by Alan Jay Lerner based loosely on the play Berkeley Square, written in 1926 by John L. Balderston.  It concerns a woman who has ESP and has been reincarnated. The musical received three Tony Award nominations. It was adapted into a movie in 1970."
   plot: "Act I\nQuirky Daisy Gamble sees herself as an unremarkable person and has low self-esteem, even though she can (1) make plants grow remarkably, (2) predict when a telephone will ring or someone will drop in, and (3) tell where to find an object that someone else is looking for. Her current problem, though, is her nasty smoking habit, which will interfere with the chances of her fiancé, Warren, for a job with great benefits. She seeks help from a psychiatrist, Dr. Mark Bruckner, to stop smoking. When he hypnotizes her, she describes living a previous life in late 18th century England as \"Melinda Wells\", who died in her late twenties from circumstances beyond her control. Free spirited Melinda was in love with portrait painter Edward Moncrief.  Mark keeps to himself what Daisy has revealed to him, and he tells her that she should not be ashamed of her ESP.\nAt their next session, Daisy, under hypnosis, relates scenes from the salacious London Hellrakers' Club where Melinda met Edward. Melinda and Edward eventually marry, but the painter is unfaithful to her, having sex with his subjects. Mark finds himself falling for \"Melinda\" and becomes convinced that Daisy is really the reincarnation of Melinda. Melinda finally leaves Edward and sets sail for America, but the ship never reaches Boston.  Before Mark can save Melinda from shipwreck, Daisy wakes up.\n\nAct II\nMark reports on the case to his fellow psychiatrists, who ridicule his findings. Greek shipping magnate Themistocles Kriakos learns of Mark's belief in reincarnation and offers to finance a study of the events of Melinda's life in exchange for Mark's help in discovering who he will be in his next life, which will allow him to leave his fortune to his future self. Daisy accidentally discovers that she is the \"Melinda\" at the center of the growing controversy and that Mark prefers Melinda to herself. In her angry confrontation with the psychiatrist about the matter, she tells him that she is \"through being a go-between for you and your dream girl. You're not going to go on using my head for a motel.\"\nDaisy goes to the airport, ready to return home. Her ESP powers warn her that the plane on which she plans to travel will crash.  She realizes at last how special she really is. She leaves her starchy fiancé and she and Mark unite to explore their extraordinary future."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "On A Clear Day You Can See Forever"
+    production_ids:
+      - "bway-329808"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -333,7 +348,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -350,6 +365,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # On A Clear Day You Can See Forever
@@ -477,7 +495,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Featured Role – Musical) | Jessie Mueller | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -500,7 +524,7 @@ Daisy goes to the airport, ready to return home. Her ESP powers warn her that th
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -509,3 +533,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On a Clear Day You Can See Forever](https://en.wikipedia.org/wiki/On_a_Clear_Day_You_Can_See_Forever) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -227,7 +227,37 @@ wikipedia:
   summary: "A Walk in the Woods is a 1988 play by Lee Blessing. The play depicts the developing relationship between two arms limitation negotiators, one Russian and one American, over a year of negotiations."
   plot: "Two arms negotiators stroll in the woods above Geneva, Switzerland, in the late summer, away from the glare of the negotiating table. They are a Soviet diplomat, Andrey Botvinnik, age 57, and John Honeyman, age 45, an American negotiator. The two men eventually develop a relationship, although their personalities differ. Botvinnik is friendly and enjoys American culture, Honeyman is formal and idealistic.\nNote: the play is suggested by a real-life incident, which occurred in 1982. \"Negotiators Paul H. Nitze and Yuli A. Kvitsinsky left the official Geneva sessions for an unofficial \"walk in the woods\" and achieved a breakthrough, soon rejected by their Governments.\""
   awards_text: "The play was nominated for the 1988 Tony Award, Play and Actor in a Play (Prosky). Prosky won the 1988 Outer Critics Circle Award, Outstanding Actor in a Play.\nThe play was a finalist for the 1987 Pulitzer Prize for Drama.\nAlec Guinness was nominated for the 1988 Olivier Award, Actor of the Year in a New Play, and the play was nominated as the BBC Award for the Play of the Year"
-awards: []
+awards:
+  - id: "tony-1988-actor-play-03"
+    award: "tony"
+    year: 1988
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Robert Prosky"
+    recipient_type: "person"
+    person_id: "94683"
+    productions:
+      - "A Walk in the Woods"
+    production_ids:
+      - "bway-311773"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-play-01"
+    award: "tony"
+    year: 1988
+    category: "Play"
+    result: "nominated"
+    recipient: "A Walk in the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Walk in the Woods"
+    production_ids:
+      - "bway-311773"
+    note: "by Lee Blessing. Produced by Lucille Lortel, American Playhouse Theatre Productions, and Yale Repertory Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -240,7 +270,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -257,6 +287,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Walk in the Woods
@@ -374,7 +407,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Play) | Robert Prosky | nominated |
+| 1988 | Play | A Walk in the Woods | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -391,7 +431,7 @@ Note: the play is suggested by a real-life incident, which occurred in 1982. "Ne
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -400,3 +440,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Walk in the Woods (play)](https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

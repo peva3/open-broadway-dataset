@@ -300,7 +300,127 @@ wikipedia:
   summary: "Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2006-actor-featured-role-play-03"
+    award: "tony"
+    year: 2006
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mark Ruffalo"
+    recipient_type: "person"
+    person_id: "74780"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actor-featured-role-play-04"
+    award: "tony"
+    year: 2006
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Pablo Schreiber"
+    recipient_type: "person"
+    person_id: "86534"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-actress-featured-role-play-04"
+    award: "tony"
+    year: 2006
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Zoë Wanamaker"
+    recipient_type: "person"
+    person_id: "112645"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-costume-design-play-00"
+    award: "tony"
+    year: 2006
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-director-play-02"
+    award: "tony"
+    year: 2006
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-lighting-design-play-01"
+    award: "tony"
+    year: 2006
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-revival-play-00"
+    award: "tony"
+    year: 2006
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Awake and Sing!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "tony-2006-scenic-design-play-03"
+    award: "tony"
+    year: 2006
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -314,7 +434,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -331,6 +451,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Awake and Sing!
@@ -463,7 +586,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Actor (Featured Role – Play) | Mark Ruffalo | nominated |
+| 2006 | Actor (Featured Role – Play) | Pablo Schreiber | nominated |
+| 2006 | Actress (Featured Role – Play) | Zoë Wanamaker | nominated |
+| 2006 | Costume Design (Play) | Catherine Zuber | won |
+| 2006 | Director (Play) | Bartlett Sher | nominated |
+| 2006 | Lighting Design (Play) | Christopher Akerlind | nominated |
+| 2006 | Revival (Play) | Awake and Sing! | won |
+| 2006 | Scenic Design (Play) | Michael Yeargan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -480,7 +616,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -489,3 +625,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

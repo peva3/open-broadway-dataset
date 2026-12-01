@@ -733,7 +733,22 @@ wikipedia:
   summary: "Grease is a 1971 musical with music, lyrics, and a book by Jim Jacobs and Warren Casey. Named after the 1950s United States working-class youth subculture known as greasers and set in 1959 at the fictional Rydell High School in Northwest Chicago (based on Taft High School in Chicago, Illinois, and named after the rock singer Bobby Rydell), the musical follows ten working-class teenagers as they navigate the complexities of peer pressure, politics, personal core values, and love.\nThe score borrows heavily from the sounds of early rock and roll. In its original production in Chicago, Grease was a raunchy, raw, aggressive, vulgar show. Subsequent productions toned down the more risqué content. The show mentions social issues such as teenage pregnancy, peer pressure, and gang violence; its themes include love, friendship, teenage rebellion, and sexual exploration during adolescence. Jacobs described the show's basic plot as a subversion of common tropes of 1950s cinema, since the female lead, who in many 1950s films transformed the alpha male into a more sensitive and sympathetic character, is instead drawn into the man's influence and transforms into his wild, roguish fantasy.\nSince …"
   plot: "Because of changes to the musical that have been made since the 1978 film adaptation, several variants exist. In the event two songs are listed at any given point, the first is from the 1972 Off-Broadway version, and the second is from revivals that use the film music, such as the 2007 version."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-revival-musical-01"
+    award: "tony"
+    year: 2008
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Grease"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grease"
+    production_ids:
+      - "bway-11035"
+    note: "Producers: Paul Nicholas and David Ian, Nederlander Presentations Inc., Terry Allen Kramer, Robert Stigwood"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -745,7 +760,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -762,6 +777,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Grease
@@ -929,7 +947,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Revival (Musical) | Grease | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -944,7 +968,7 @@ Because of changes to the musical that have been made since the 1978 film adapta
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -953,3 +977,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

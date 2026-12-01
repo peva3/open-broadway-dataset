@@ -108,13 +108,43 @@ def test_candidates_skips_a_run_that_overlaps_a_known_production(tmp_path):
     assert candidates(dataset(running), cache) == []
 
 
-def test_candidates_skips_variants_of_known_titles(tmp_path):
-    known = make_show(title="Moulin Rouge!")
+def test_candidates_skips_variants_of_running_titles(tmp_path):
+    known = make_show(
+        title="Moulin Rouge!",
+        opening_date=date(2019, 7, 25),
+        closing_date=None,
+    )
     cache = write_weeks(
         tmp_path / "cache",
         [(date(2022, 11, 13), [entry("Moulin Rouge! The Musical")])],
     )
     assert candidates(dataset(known), cache) == []
+
+
+def test_candidates_keeps_a_new_show_whose_title_contains_an_old_one(tmp_path):
+    old = make_show(
+        title="The Outsider",
+        opening_date=date(1928, 10, 1),
+        closing_date=date(1928, 12, 1),
+    )
+    cache = write_weeks(tmp_path / "cache", [(date(2024, 3, 17), [entry("The Outsiders")])])
+
+    found = candidates(dataset(old), cache)
+
+    assert [candidate.title for candidate in found] == ["The Outsiders"]
+
+
+def test_candidates_keeps_a_new_show_when_the_old_one_has_no_closing_date(tmp_path):
+    old = make_show(
+        title="The Outsider",
+        opening_date=date(1928, 10, 1),
+        closing_date=None,
+    )
+    cache = write_weeks(tmp_path / "cache", [(date(2024, 3, 17), [entry("The Outsiders")])])
+
+    found = candidates(dataset(old), cache)
+
+    assert [candidate.title for candidate in found] == ["The Outsiders"]
 
 
 def test_candidates_separates_runs_of_the_same_title(tmp_path):

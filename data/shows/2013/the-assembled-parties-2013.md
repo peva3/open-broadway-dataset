@@ -260,7 +260,52 @@ wikipedia:
   summary: "The Assembled Parties is a play written by Richard Greenberg. It relates the story of a Jewish family living on the Upper West Side of New York City over a twenty-year period, from 1980 to 2000. The play, which premiered on Broadway in 2013, received three Tony Award nominations, including for Best Play."
   plot: "In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish, but do not observe their religion. They gather at the large and luxurious Upper West Side (New York) apartment of Julie, a former teen movie star, and her wealthy husband Ben. Also present are their sons Scotty, recently graduated from college and young Timmy, sick with the flu. Ben's sister Faye, her husband Mort and their daughter, Shelley, arrive. Jeff, a school friend of Scotty, is a visitor.\n20 years later, in 2000, the family meets again at Christmas at Julie's apartment. However, now Ben, Mort, and Scotty are dead, and Shelley is estranged. Those present are Julie, who has a fatal illness; Faye, now no longer taking medications; and Jeff, returned from a successful law job in Chicago. Tim (no longer Timmy) comes and goes; he has been forced to leave college and works at a restaurant."
   awards_text: "The production was recognized with Drama League Award nominations for Outstanding Production of a Broadway or Off-Broadway Play and with two Distinguished Performance Award nominations but did not win. The production received one Outer Critics Circle Award nomination. The play earned four 58th Drama Desk Award nominations and one win for Judith Light as Outstanding Featured Actress in a Play. The play received three Tony Awards nominations for the 67th Tony Awards, again winning Featured Actress in a Play."
-awards: []
+awards:
+  - id: "tony-2013-actress-featured-role-play-00"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Judith Light"
+    recipient_type: "person"
+    person_id: "60713"
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-play-01"
+    award: "tony"
+    year: 2013
+    category: "Play"
+    result: "nominated"
+    recipient: "The Assembled Parties"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: "Author: Richard Greenberg; Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-scenic-design-play-01"
+    award: "tony"
+    year: 2013
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -272,7 +317,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +334,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Assembled Parties
@@ -401,7 +449,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actress (Featured Role – Play) | Judith Light | won |
+| 2013 | Play | The Assembled Parties | nominated |
+| 2013 | Scenic Design (Play) | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -417,7 +473,7 @@ In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -426,3 +482,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Assembled Parties](https://en.wikipedia.org/wiki/The_Assembled_Parties) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

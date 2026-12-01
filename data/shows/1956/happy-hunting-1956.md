@@ -534,7 +534,73 @@ wikipedia:
   summary: "Happy Hunting is a 1956 musical with a book by Howard Lindsay and Russel Crouse, lyrics by Matt Dubey, music by Harold Karr, original choreography by Alex Romero, assistant choreographer Eugene Louis Faccuito (Luigi) . The plot focuses on wealthy Philadelphia Main Line widow Liz Livingstone and her efforts to find a royal husband for her daughter Beth."
   plot: "Liz Livingstone and her daughter Beth arrive in Monaco to attend the wedding of Prince Rainier and fellow Philadelphian Grace Kelly, only to be denied admission when her name cannot be found on the guest list. To save face, Liz pretends her hotel suite was robbed and she had nothing suitable to wear to the ceremony.\nAngered by the snub and determined to find her daughter an even better husband than Grace, Liz arranges a date for Beth and the Duke of Grenada, unaware that the hotel's financial problems, which are being investigated by her attorney Sandy Stewart, are due in no small part to the Duke's failure to pay his bills. When she is made aware of the situation, Liz offers to settle his account and move him, his assistant Arturo, and his prized horses to Philadelphia if he will marry Beth, and he agrees to accept her offer.\nBack in the States, complications arise when Liz finds herself falling in love with the Duke while Beth finds she is attracted to Sandy. Everything is resolved when Beth and Sandy elope and the Duke agrees to marry Liz, who realizes he loves her for her money but is willing to accept him on those terms."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actor-musical-01"
+    award: "tony"
+    year: 1957
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Fernando Lamas"
+    recipient_type: "person"
+    person_id: "33708"
+    productions:
+      - "Happy Hunting"
+    production_ids:
+      - "bway-5010"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actress-musical-02"
+    award: "tony"
+    year: 1957
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Ethel Merman"
+    recipient_type: "person"
+    person_id: "32134"
+    productions:
+      - "Happy Hunting"
+    production_ids:
+      - "bway-5010"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1957
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Virginia Gibson"
+    recipient_type: "person"
+    person_id: "107879"
+    productions:
+      - "Happy Hunting"
+    production_ids:
+      - "bway-5010"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-costume-designer-04"
+    award: "tony"
+    year: 1957
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Irene Sharaff"
+    recipient_type: "person"
+    person_id: "48549"
+    productions:
+      - "Candide"
+      - "Happy Hunting"
+      - "Shangri La"
+      - "Small War on Murray Hill"
+    production_ids:
+      - "bway-3819"
+      - "bway-5010"
+      - "bway-7092"
+      - "bway-321279"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -549,7 +615,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -563,6 +629,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Happy Hunting
@@ -724,7 +793,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actor (Musical) | Fernando Lamas | nominated |
+| 1957 | Actress (Musical) | Ethel Merman | nominated |
+| 1957 | Actress (Featured Role – Musical) | Virginia Gibson | nominated |
+| 1957 | Costume Designer | Irene Sharaff | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -743,7 +821,7 @@ Back in the States, complications arise when Liz finds herself falling in love w
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -751,3 +829,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Hunting (musical)](https://en.wikipedia.org/wiki/Happy_Hunting_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

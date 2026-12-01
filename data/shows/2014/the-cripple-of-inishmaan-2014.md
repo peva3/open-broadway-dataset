@@ -264,7 +264,97 @@ wikipedia:
   summary: "The Cripple of Inishmaan is a dark comedy by Martin McDonagh who links the story to the real life filming of the documentary Man of Aran.\nThe play is set on the small Aran Islands community of Inishmaan (Inis Meáin) off the Western Coast of Ireland in 1934, where the inhabitants are excited to learn of a Hollywood film crew's arrival in neighbouring Inishmore (Inis Mór) to make a documentary about life on the islands.  \"Cripple\" Billy Claven, eager to escape the gossip, poverty and boredom of Inishmaan, vies for a part in the film, and to everyone's surprise, the orphan and outcast gets his chance...or so some believe."
   plot: "\"Cripple\" Billy Claven is a disabled orphan living with his \"aunts\" Kate and Eileen Osbourne on the Irish island of Inishmaan. He is regularly ridiculed by the locals for his condition and odd habits, in particular his crush Helen, and is the subject of a rumor of his parents. His adoptive aunts comment on his looks and behaviour, but it is strongly implied they care about him and love him. While the townsfolk ridicule him and often behave cruelly towards him, they are not all without sympathy, though it is often well-hidden.\nOne day, Billy learns from Johnnypatteenmike, the local gossiper, that the American filmmaker Robert Flaherty is on a neighboring island filming a documentary about life on the local islands (the 1934 Irish fictional documentary-ethnofiction film Man of Aran). When he learns the Babbybobby Bennet will be transporting Helen and her brother Bartley to Inishmoore, Billy goes to plead with Babbybobby to take him as well. Babbybobby initially refuses, but Billy shows him a letter from Dr. McSharry, who is treating him for his various health problems, which states that he has contracted tuberculosis and has about three months to live. As Babbybobby's wife Annie died of the same illness, he agrees to take Billy on as a passenger. Johnnypateenmike overhears their conversation and demands to see the letter, threatening Babbybobby with divulging his secrets – that he kissed a green-toothed crippled girl in Antrim – to the community. Babbybobby loses his temper and throws stones at his head until Johnnypateenmike promises not to tell anyone what he had heard. The next day, Babbybobby takes Helen, Bartley, and Billy to see the film set. He returns several days later with Helen and Bartley only, informing Billy's aunts that Billy was taken to America for a screen test for a movie about a crippled boy. He gives them Billy's letter, in which Billy claims that if he does not write, it is only because he is happy and working hard.\nA scene of Billy in America plays out, where Billy has quite a long monologue to his long-dead mother, confessing to missing Ireland and getting more and more ill. The scene closes with what looks like Billy dying in the hotel bed.\nTime passes and the newly released Man of Aran comes to Inishmaan. Billy's aunts are convinced Billy forgot about them, Kate even goes a bit crazy and starts talking to a rock (something that has happened to her previously). The rest of the community knows of the letter Billy showed Babbybobby and are sure Billy is at least a month dead since four months have now passed. The screening, happening in the church hall, comes, and all the characters except for McSherry go to watch it. During the movie, the characters alternate between mocking the movie as stupid and boring and unwittingly letting some other characters' secrets slip. By the end of the movie, the aunts learn that Billy must be dead by now and sit there in dismay, only to see Billy return from America. Billy explains he made the whole tuberculosis up to convince Babbybobby to take him to Inishmoore. The scene with his monologue was apparently only Billy practicing his lines for the screen test. He tells his aunts he returned because he missed them, but later tells Bartley it was because they did not want him for the movie. Everyone is happy that Billy is back and slowly leaves the scene, until it is just Billy, who is quickly joined with a menacingly silent Babbybobby. He tries to explain the whole deception to him. Babbybobby does not share the sentiment and beats Billy with a pipe.\nBilly is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers that Billy does, in fact, have tuberculosis, which Johnnypateenmike overhears but Billy makes him promise he will not tell anyone. Johnypateenmike then tells him what he claims was the real story of Billy's parents' death – they drowned the day they got insured, so that Billy would get money for the treatment he required to live. After …"
   awards_text: "The 2014 Broadway production received six 2014 Tony Award nominations: Best Revival of a Play, Best Performance by an Actress in a Featured Role in a Play (Sarah Greene), Best Scenic Design of a Play (Christopher Oram), Best Lighting Design of a Play\n(Paule Constable), Best Sound Design of a Play (Alex Baranowski) and Best Direction of a Play (Michael Grandage)."
-awards: []
+awards:
+  - id: "tony-2014-actress-featured-role-play-01"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Sarah Greene"
+    recipient_type: "person"
+    person_id: "98730"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-director-play-02"
+    award: "tony"
+    year: 2014
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-play-01"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-revival-play-01"
+    award: "tony"
+    year: 2014
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "The Cripple of Inishmaan"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: "Producers: Michael Grandage Company, Arielle Tepper Madover, L.T.D. Productions, Stacey Mindich, Starry Night Entertainment, Scott M. Delman, Martin McCallum, Stephanie P. McClelland, Zeilinger Productions, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-scenic-design-play-03"
+    award: "tony"
+    year: 2014
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Christopher Oram"
+    recipient_type: "person"
+    person_id: "18129"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-sound-design-play-01"
+    award: "tony"
+    year: 2014
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Alex Baranowski"
+    recipient_type: "person"
+    person_id: "2452"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -277,7 +367,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -294,6 +384,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Cripple of Inishmaan
@@ -413,7 +506,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Featured Role – Play) | Sarah Greene | nominated |
+| 2014 | Director (Play) | Michael Grandage | nominated |
+| 2014 | Lighting Design (Play) | Paule Constable | nominated |
+| 2014 | Revival (Play) | The Cripple of Inishmaan | nominated |
+| 2014 | Scenic Design (Play) | Christopher Oram | nominated |
+| 2014 | Sound Design (Play) | Alex Baranowski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -433,7 +537,7 @@ Billy is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers 
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -442,3 +546,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cripple of Inishmaan](https://en.wikipedia.org/wiki/The_Cripple_of_Inishmaan) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

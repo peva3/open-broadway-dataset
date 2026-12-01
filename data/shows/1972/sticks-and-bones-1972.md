@@ -179,7 +179,67 @@ wikipedia:
   summary: "Sticks and Bones is a 1971 play by David Rabe. The black comedy focuses on David, a blind Vietnam War veteran who finds himself unable to come to terms with his actions on the battlefield and alienated from his family because they neither can accept his disability nor understand his wartime experience. Rabe explores the conflicted feelings of many civilians during the era by parodying the ideal American family as it was portrayed on the television sitcom The Adventures of Ozzie and Harriet. Beneath the perfect facade of the playwright's fictional Nelson family are layers of prejudice, bigotry, and self-hatred that are peeled away slowly as they interact with their physically and emotionally damaged son and brother."
   plot: null
   awards_text: "Awards\n1972 Tony Award for Best Play\n1972 Tony Award for Best Performance by a Featured Actress in a Play (Elizabeth Wilson)\n1972 Drama Desk Award for Outstanding Actor in a Play (Tom Aldredge)\n1972 Drama Desk Award for Outstanding Director of a Play (Jeff Bleckner)\n1972 Drama Desk Award for Outstanding Set Design (Santo Loquasto)\n1972 Outer Critics Circle Award for Best Play\nNominations\n1972 Tony Award for Best Direction of a Play (Jeff Bleckner)\n1972 Tony Award for Best Performance by a Leading Actor in a Play (Tom Aldredge)"
-awards: []
+awards:
+  - id: "tony-1972-actor-play-01"
+    award: "tony"
+    year: 1972
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tom Aldredge"
+    recipient_type: "person"
+    person_id: "105275"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actress-featured-role-play-00"
+    award: "tony"
+    year: 1972
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Elizabeth Wilson"
+    recipient_type: "person"
+    person_id: "29809"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-director-play-01"
+    award: "tony"
+    year: 1972
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Jeff Bleckner"
+    recipient_type: "person"
+    person_id: "54142"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-play-00"
+    award: "tony"
+    year: 1972
+    category: "Play"
+    result: "won"
+    recipient: "Sticks and Bones"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: "by David Rabe. Produced by New York Shakespeare Festival - Joseph Papp"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +254,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +268,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sticks and Bones
@@ -313,7 +376,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actor (Play) | Tom Aldredge | nominated |
+| 1972 | Actress (Featured Role – Play) | Elizabeth Wilson | won |
+| 1972 | Director (Play) | Jeff Bleckner | nominated |
+| 1972 | Play | Sticks and Bones | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -330,7 +402,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -338,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sticks and Bones](https://en.wikipedia.org/wiki/Sticks_and_Bones) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

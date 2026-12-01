@@ -200,7 +200,97 @@ wikipedia:
   summary: "Joe Turner's Come and Gone is a play by American playwright August Wilson. It is the second installment of his decade-by-decade chronicle of the African-American experience, The Pittsburgh Cycle, also known as The American Century Cycle. The play was first workshopped in 1984 at the Eugene O'Neill Theater Center and opened on Broadway in 1988. It received Broadway revivals in 2009 and 2026."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-featured-role-play-03"
+    award: "tony"
+    year: 1988
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Delroy Lindo"
+    recipient_type: "person"
+    person_id: "22906"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-featured-role-play-00"
+    award: "tony"
+    year: 1988
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "L. Scott Caldwell"
+    recipient_type: "person"
+    person_id: "64395"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-featured-role-play-01"
+    award: "tony"
+    year: 1988
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Kimberleigh Aarn"
+    recipient_type: "person"
+    person_id: "63837"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-featured-role-play-03"
+    award: "tony"
+    year: 1988
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Kimberly Scott"
+    recipient_type: "person"
+    person_id: "63861"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-director-play-02"
+    award: "tony"
+    year: 1988
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-play-02"
+    award: "tony"
+    year: 1988
+    category: "Play"
+    result: "nominated"
+    recipient: "Joe Turner's Come and Gone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: "by August Wilson. Produced by Elliot Martin, Vy Higginsen, Ken Wydro, and Yale Repertory Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -216,7 +306,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -230,6 +320,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Joe Turner's Come and Gone
@@ -340,7 +433,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Featured Role – Play) | Delroy Lindo | nominated |
+| 1988 | Actress (Featured Role – Play) | L. Scott Caldwell | won |
+| 1988 | Actress (Featured Role – Play) | Kimberleigh Aarn | nominated |
+| 1988 | Actress (Featured Role – Play) | Kimberly Scott | nominated |
+| 1988 | Director (Play) | Lloyd Richards | nominated |
+| 1988 | Play | Joe Turner's Come and Gone | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -358,7 +462,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -366,3 +470,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

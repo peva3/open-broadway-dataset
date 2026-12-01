@@ -68,19 +68,36 @@ def _known(dataset: Dataset) -> dict[str, list[Show]]:
     return dict(known)
 
 
-def _looks_known(key: str, known: dict[str, list[Show]]) -> bool:
-    """Reject titles that are variants of a known title rather than new runs."""
-    for title in known:
+def _variant_shows(key: str, known: dict[str, list[Show]]) -> list[Show]:
+    """Known productions whose titles merely add or drop wording around this one.
+
+    Playbill prints variants such as "Moulin Rouge! The Musical" for a show the
+    seed calls "Moulin Rouge!". A variant only suppresses a candidate while the
+    known production is still running or recently closed; otherwise the new run
+    is a separate engagement (for example a 2024 revival of a 1928 play).
+    """
+    matches: list[Show] = []
+    for title, shows in known.items():
         shorter, longer = sorted((key, title), key=len)
         if len(shorter) >= 8 and shorter in longer:
-            return True
-    return False
+            matches.extend(shows)
+    return matches
 
 
 def _overlaps(known: list[Show], start: date, end: date) -> bool:
     for show in known:
         run_start = show.opening_date or date.min
-        run_end = show.closing_date or date.max
+        run_end = show.closing_date or show.box_end
+        if run_end is None:
+            # A missing closing date usually means the run was still open when
+            # the seed was cut. For a production that opened more than forty
+            # years ago, treat it as closed; otherwise a 1928 play with no
+            # recorded closing date would block a same-titled 2024 revival.
+            run_end = (
+                run_start + timedelta(days=365 * 40)
+                if show.opening_date and run_start < date.today() - timedelta(days=365 * 40)
+                else date.max
+            )
         if run_start <= end and run_end >= start:
             return True
     return False
@@ -113,7 +130,7 @@ def candidates(
     houses: dict[str, Counter[str]] = defaultdict(Counter)
     for report in cached_reports(cache_dir):
         for entry in report.shows:
-            key = normalise(entry.show)
+            key = normalise_title(entry.show)
             if not key:
                 continue
             by_title[key].append((report.week, entry))
@@ -133,7 +150,9 @@ def candidates(
                 if _overlaps(known[key], first_week - _RUN_GAP, last_week + _RUN_GAP):
                     continue
                 returning = _recently_closed(known[key], first_week)
-            elif _looks_known(key, known):
+            elif (variants := _variant_shows(key, known)) and _overlaps(
+                variants, first_week - _RUN_GAP, last_week + _RUN_GAP
+            ):
                 continue
             performances = sum(entry.performances or 0 for _, entry in run)
             found.append(

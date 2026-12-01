@@ -393,7 +393,37 @@ wikipedia:
   summary: "Golden Rainbow is a musical in two acts with music and lyrics by Walter Marks and a book by Ernest Kinoy. The musical was based on the film adaptation (by screenwriter Arnold Schulman) of the play A Hole in the Head. It opened on Broadway in 1968. It starred Steve Lawrence and Eydie Gormé until it closed in early 1969.\nThe stars of Golden Rainbow, Steve Lawrence and Eydie Gormé, were well-known from their extensive work in music, film, and television during the 1950s and 1960s. The musical featured the song \"I've Gotta Be Me\", released as a single in the late 1960s by both Lawrence and Sammy Davis Jr. The Osmond Brothers sang the title song \"Golden Rainbow\" on an episode of The Magical World of Disney.\nAuthor William Goldman had a chapter about Golden Rainbow in his book The Season: A Candid Look at Broadway, which was written while the show was preparing for Broadway. The chapter, titled \"Washing Garbage,\" stated that the material suffered from attempts to bring it to expected levels."
   plot: "The show concerns Larry Davis, a man living in Las Vegas and raising his young son alone. His late wife's sister arrives and tries to bring stability to the boy's life, but unintentionally falls in love with her brother-in-law."
   awards_text: "Although the musical did not win any Tony Awards, child actor Scott Jacoby was nominated for Best Featured Actor in a Musical, and Robert Randolph was nominated for Best Scenic Design.\nOn September 23 to October 1, 2023, the York Theater produced a limited run Off-Broadway revival of the musical. It starred Max Von Essen as Larry, Benjamin Pajak as Ally and Mara Davi as Judy. The composer and lyricist, Walter Marks, was directly involved in this production."
-awards: []
+awards:
+  - id: "tony-1968-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1968
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Scott Jacoby"
+    recipient_type: "person"
+    person_id: "98999"
+    productions:
+      - "Golden Rainbow"
+    production_ids:
+      - "bway-2712"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-scenic-designer-02"
+    award: "tony"
+    year: 1968
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robert Randolph"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Golden Rainbow"
+    production_ids:
+      - "bway-2712"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -410,7 +440,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -425,6 +455,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Golden Rainbow
@@ -571,7 +604,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actor (Featured Role – Musical) | Scott Jacoby | nominated |
+| 1968 | Scenic Designer | Robert Randolph | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -589,7 +629,7 @@ The show concerns Larry Davis, a man living in Las Vegas and raising his young s
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -598,3 +638,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Rainbow (musical)](https://en.wikipedia.org/wiki/Golden_Rainbow_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

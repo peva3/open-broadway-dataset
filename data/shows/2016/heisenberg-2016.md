@@ -174,7 +174,22 @@ wikipedia:
   summary: "Heisenberg is a play by English playwright Simon Stephens. It opened off-Broadway on June 3, 2015, in a Manhattan Theatre Club production at New York City Center (Stage II), under the direction of Mark Brokaw. The production transferred to Broadway's Samuel J. Friedman Theatre opening on October 13, 2016. Both productions starred Mary-Louise Parker and Denis Arndt.\nThe play opened at Wyndham's Theatre in London's West End on October 3, 2017. The production starred Anne-Marie Duff and Kenneth Cranham.\nHeisenberg should not be confused with the play Copenhagen by Michael Frayn, about the physicist Werner Heisenberg."
   plot: "Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet in a London railway station. They begin a relationship and eventually travel to New Jersey to search for Georgie's missing son."
   awards_text: "2017 Tony Award for Best Actor in a Play nominee for Denis Arndt"
-awards: []
+awards:
+  - id: "tony-2017-actor-play-01"
+    award: "tony"
+    year: 2017
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Denis Arndt"
+    recipient_type: "person"
+    person_id: "22930"
+    productions:
+      - "Heisenberg"
+    production_ids:
+      - "bway-331482"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -186,7 +201,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -203,6 +218,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Heisenberg
@@ -310,7 +328,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Play) | Denis Arndt | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -325,7 +349,7 @@ Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -334,3 +358,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heisenberg (play)](https://en.wikipedia.org/wiki/Heisenberg_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

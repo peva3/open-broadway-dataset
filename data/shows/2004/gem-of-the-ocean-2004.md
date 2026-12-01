@@ -259,7 +259,82 @@ wikipedia:
   summary: "Gem of the Ocean (2003) is a play by American playwright August Wilson. Although the ninth play produced, chronologically it is the first installment of his decade-by-decade, ten-play chronicle, The Pittsburgh Cycle, dramatizing the African-American experience in the twentieth century. At the time, only the 1990s remained unrepresented by a play."
   plot: "The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt Ester, the drama's 285-year-old fiery matriarch, welcomes into her home Solly Two Kings, who was born into slavery and scouted for the Union Army, and Citizen Barlow, a young man from Alabama searching for a new life and in search of redemption. Aunt Ester is not too old to practice healing; she guides Barlow on a soaring, lyrical journey of spiritual awakening to the City of Bones."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actress-play-03"
+    award: "tony"
+    year: 2005
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Phylicia Rashad"
+    recipient_type: "person"
+    person_id: "89991"
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-costume-design-play-03"
+    award: "tony"
+    year: 2005
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Constanza Romero"
+    recipient_type: "person"
+    person_id: "19637"
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-lighting-design-play-02"
+    award: "tony"
+    year: 2005
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-play-02"
+    award: "tony"
+    year: 2005
+    category: "Play"
+    result: "nominated"
+    recipient: "Gem of the Ocean"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: "Author: August Wilson; Producers: Carole Shorenstein Hays, Jujamcyn Theaters"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-play-02"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -272,7 +347,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +364,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Gem of the Ocean
@@ -419,7 +497,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actress (Play) | Phylicia Rashad | nominated |
+| 2005 | Costume Design (Play) | Constanza Romero | nominated |
+| 2005 | Lighting Design (Play) | Donald Holder | nominated |
+| 2005 | Play | Gem of the Ocean | nominated |
+| 2005 | Scenic Design (Play) | David Gallo | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -435,7 +523,7 @@ The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -444,3 +532,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gem of the Ocean](https://en.wikipedia.org/wiki/Gem_of_the_Ocean) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

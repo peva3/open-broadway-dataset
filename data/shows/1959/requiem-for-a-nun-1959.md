@@ -144,7 +144,22 @@ wikipedia:
   summary: "Requiem for a Nun (French: Requiem pour une nonne) is a play by Albert Camus, adapted from William Faulkner's 1951 novel of the same name. The play was published in 1962.\nThe play was performed in Paris at the Théâtre des Mathurins during the 1956/1957 season.   Catherine Sellers portrayed the pivitol role of Temple Drake. The performers were: Michel Auclair, François Perrot, Marc Cassot, François Dalou, Jacques Gripel, Michel Maurette, Tatiana Moukhine.\nCamus had a great admiration for Faulkner. In his play, he changed the dialogues substantially. According to John Philip Couch \"In Requiem pour une nonne Camus achieved an unusual density and tension appropriate to tragedy... One may conclude that for the first time in his career Camus was capable of writing a serious play worthy of his accomplishments in the novel.\"\nThe English Stage Company at the Royal Court Theatre presented William Faulkner's adaptation from the novel (although the Random House edition of the play gives some credit to Ruth Ford in developing the performance script).  The play opened in London on November 27, 1957 with Ruth Ford as Temple and a cast that included Zachary Scott and Bertice Reading.  It was …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1959-actress-featured-role-play-04"
+    award: "tony"
+    year: 1959
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Bertice Reading"
+    recipient_type: "person"
+    person_id: "10060"
+    productions:
+      - "Requiem for a Nun"
+    production_ids:
+      - "bway-321347"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -160,7 +175,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -174,6 +189,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Requiem for a Nun
@@ -271,7 +289,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Actress (Featured Role – Play) | Bertice Reading | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -289,7 +313,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -297,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Requiem for a Nun (play)](https://en.wikipedia.org/wiki/Requiem_for_a_Nun_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

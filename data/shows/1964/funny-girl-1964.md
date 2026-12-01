@@ -440,7 +440,127 @@ wikipedia:
   summary: "Funny Girl is a musical with score by Jule Styne, lyrics by Bob Merrill, and book by Isobel Lennart, that first opened on Broadway in 1964. The semi-biographical plot is based on the life and career of comedian and Broadway star Fanny Brice, featuring her stormy relationship with entrepreneur and gambler Nicky Arnstein.\nBarbra Streisand starred in the original Broadway musical, produced by Brice's son-in-law Ray Stark. The production received eight nominations at the 18th Tony Awards. The original cast recording of Funny Girl was inducted into the Grammy Hall of Fame in 2004.\nA Broadway revival opened April 24, 2022, starring Beanie Feldstein as Brice and Ramin Karimloo as Arnstein. Lea Michele stepped into the lead role that September, with rave reviews prompting a new Broadway cast recording two months later."
   plot: "The musical is set in and around New York City just before and following World War I. Ziegfeld Follies star Fanny Brice, awaiting the return of her husband Nicky Arnstein from prison, reflects on their life together, and their story is told as a flashback."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1964-actor-musical-01"
+    award: "tony"
+    year: 1964
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Sydney Chaplin"
+    recipient_type: "person"
+    person_id: "102528"
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actress-musical-02"
+    award: "tony"
+    year: 1964
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Barbra Streisand"
+    recipient_type: "person"
+    person_id: "8436"
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1964
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Danny Meehan"
+    recipient_type: "person"
+    person_id: "21193"
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1964
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kay Medford"
+    recipient_type: "person"
+    person_id: "62863"
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-choreographer-02"
+    award: "tony"
+    year: 1964
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Carol Haney"
+    recipient_type: "person"
+    person_id: "14733"
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-musical-01"
+    award: "tony"
+    year: 1964
+    category: "Musical"
+    result: "nominated"
+    recipient: "Funny Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: "Book by Isobel Lennart, music by Jule Styne, lyrics by Bob Merrill. Produced by Ray Stark"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-original-musical-score-03"
+    award: "tony"
+    year: 1964
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Jule Styne and Bob Merrill"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "tony-1964-producer-musical-03"
+    award: "tony"
+    year: 1964
+    category: "Producer (Musical)"
+    result: "nominated"
+    recipient: "Ray Stark"
+    recipient_type: "person"
+    person_id: "91626"
+    productions:
+      - "Funny Girl"
+    production_ids:
+      - "bway-4693"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -455,7 +575,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -469,6 +589,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Funny Girl
@@ -623,7 +746,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1964 | Actor (Musical) | Sydney Chaplin | nominated |
+| 1964 | Actress (Musical) | Barbra Streisand | nominated |
+| 1964 | Actor (Featured Role – Musical) | Danny Meehan | nominated |
+| 1964 | Actress (Featured Role – Musical) | Kay Medford | nominated |
+| 1964 | Choreographer | Carol Haney | nominated |
+| 1964 | Musical | Funny Girl | nominated |
+| 1964 | Original Musical Score | Jule Styne and Bob Merrill | nominated |
+| 1964 | Producer (Musical) | Ray Stark | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -640,7 +776,7 @@ The musical is set in and around New York City just before and following World W
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -648,3 +784,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Funny Girl (musical)](https://en.wikipedia.org/wiki/Funny_Girl_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -151,7 +151,37 @@ wikipedia:
   summary: "The Birthday Party is the first full-length play by Harold Pinter, first performed in 1958 and first published in 1959. It is one of Pinter's best-known and most frequently performed plays.\nIn the setting of a rundown seaside boarding house, a little birthday party is turned into a nightmare when two sinister strangers arrive unexpectedly. The play has been classified as a comedy of menace, characterised by Pinteresque elements such as ambiguous identity, confusions of time and place, and dark political symbolism.\nPinter began writing The Birthday Party in the summer of 1957 while touring in Doctor in the House. He later said: \"I remember writing the big interrogation scene in a dressing room in Leicester.\""
   plot: "While Meg prepares to serve her husband, Petey, breakfast, Stanley, described as a man \"in his late thirties\", who is dishevelled and unshaven, enters from upstairs. Alternating between maternal and flirtatious affectation toward Stanley, Meg tells him that \"two gentlemen\", two new \"visitors\", will be arriving; Stanley appears concerned and suspicious at this information.\nAt \"[a] sudden knock on the front door\", Meg goes offstage while Stanley \"listens\" at a voice coming \"through the letter box\", but it is just Lulu carrying in a package delivered for Meg. Right after Meg and Lulu exit, Goldberg and McCann arrive, but Stanley immediately \"sidles through the kitchen door and out of the back door\" to eavesdrop, but they speak only vaguely about \"this job\" they must do with bureaucratic clichés, nevertheless rendering McCann \"satisfied\".\nAfter Meg's new \"guests\" go up to their room, Stanley enters and Meg gives him the package brought by Lulu containing his birthday present. He opens it to reveal a toy drum.\n\nStanley encounters McCann and the two talk. McCann is determined to stop Stanley from leaving the house. Stanley's behaviour and speech start to become erratic. He denies the fact that it is his birthday, insists that Meg is mad for saying so, and asks McCann if Goldberg told him why he has been brought to the house. Goldberg enters and sends McCann out to collect some whiskey that he has ordered for the party. When McCann returns, he and Goldberg interrogate Stanley with a series of ambiguous, rhetorical questions, tormenting him to complete collapse. Meg then enters in her party dress, and the party proceeds with a series of toasts in Stanley's honor. Lulu then arrives and engages with Goldberg in romance. The party culminates with a game of blind man's bluff, during which McCann further taunts Stanley by breaking his glasses and trapping his foot in the toy drum. Stanley then attacks Meg and, in the blackout that immediately follows, attacks and attempts to rape Lulu. The act ends with Goldberg and McCann backing the maniacally laughing Stanley against a wall.\n\nParalleling the first scene of the play, Petey is having breakfast, and Meg asks him innocuous questions, with important differences revealing the aftermath of the party. After Meg leaves to do some shopping, Petey begins to express concern to Goldberg about Stanley's condition and Goldberg's intention to take him to an unseen character called Monty. There then follows an exchange between Goldberg and McCann during which Goldberg's usual confident style temporarily abandons him, though he seems to recover after asking McCann to blow in his mouth. Lulu then confronts Goldberg about the way he was the previous night (during unseen events that occurred after the party) but is driven from the house by McCann making unsavoury comments about her character and demanding that she confess her sins to him.\nMcCann then brings in Stanley, with his broken glasses, and he and Goldberg bombard him with a list of his faults and of all the benefits he will obtain by submitting to their influence. When asked for his opinion of what he has to gain, Stanley is unable to answer. They begin to lead him out of the house toward the car waiting to take him to Monty.\nPetey confronts them one last time but passively backs down as they take Stanley away, \"broken\", calling out \"Stan, don't let them tell you what to do!\" After Meg returns from shopping, she notices that \"The car's gone\" and as Petey remains silent, he continues to withhold his knowledge of Stanley's departure, allowing her to end the play without knowing the truth about Stanley."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actor-featured-role-play-00"
+    award: "tony"
+    year: 1968
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "James Patterson"
+    recipient_type: "person"
+    person_id: "52018"
+    productions:
+      - "The Birthday Party"
+    production_ids:
+      - "bway-323168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actress-featured-role-play-02"
+    award: "tony"
+    year: 1968
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Ruth White"
+    recipient_type: "person"
+    person_id: "97483"
+    productions:
+      - "The Birthday Party"
+    production_ids:
+      - "bway-323168"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -166,7 +196,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -180,6 +210,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Birthday Party
@@ -281,7 +314,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actor (Featured Role – Play) | James Patterson | won |
+| 1968 | Actress (Featured Role – Play) | Ruth White | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -306,7 +346,7 @@ Petey confronts them one last time but passively backs down as they take Stanley
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -314,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Birthday Party (play)](https://en.wikipedia.org/wiki/The_Birthday_Party_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

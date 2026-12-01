@@ -373,7 +373,202 @@ wikipedia:
   summary: "Dreamgirls is a Broadway musical, with music by Henry Krieger and lyrics and book by Tom Eyen. It is based on the show business aspirations and successes of R&B acts such as The Shirelles, James Brown, Jackie Wilson, and others, and particularly The Supremes, as the musical follows the story of a young Black female singing trio from Chicago, Illinois  called \"The Dreams\", who become music superstars.\nStaged with a mostly African-American cast and originally starring Jennifer Holliday, Sheryl Lee Ralph, Loretta Devine, Ben Harney, Cleavant Derricks, Vondie Curtis-Hall, and Obba Babatundé, the musical opened on December 20, 1981, at the Imperial Theatre on Broadway. The musical  was then nominated for 13 Tony Awards, including the Tony Award for Best Musical, and won six. It was later adapted into a motion picture from DreamWorks and Paramount Pictures in 2006, starring Jamie Foxx, Beyoncé, Eddie Murphy, Jennifer Hudson, Danny Glover, Anika Noni Rose, and Keith Robinson."
   plot: "In 1962, The Dreamettes, a hopeful teenage Black girl group from Chicago, enter the famous Amateur Night talent competition at the Apollo Theater in Harlem, New York (\"I'm Looking for Something\", \"Goin' Downtown\", \"Takin' the Long Way Home\"). The group is composed of full-figured lead singer Effie White and her best friends, Deena Jones and Lorrell Robinson. For the contest, the Dreamettes sing \"Move (You're Steppin' on My Heart)\", a song written by Effie's brother, C.C., who accompanies them to the talent show. Unfortunately, they lose the talent show, but backstage, the girls and C.C. meet Curtis Taylor Jr., a former car salesman who offers to manage them.\nCurtis convinces James (Jimmy) \"Thunder\" Early, a popular R&B star, and his manager, Marty, to hire The Dreamettes as backup singers. Though Jimmy Early and the Dreamettes' first performance together is successful (\"Fake Your Way to the Top\"), Jimmy is desperate for new material. Curtis convinces Jimmy and Marty that they should venture beyond traditional rhythm and blues and soul audiences and aim for the pop market. C.C. composes \"Cadillac Car\" for Jimmy and the Dreamettes, who tour (\"Cadillac Car (Reprise)\") and record the single upon their return (\"Cadillac Car (Second Reprise)\"). \"Cadillac Car\" makes its way up the pop charts, but a cover version by white pop singers Dave and the Sweethearts (\"Cadillac Car\" (Third Reprise)) steals the original recording's thunder. Angered by \"Cadillac Car\"'s usurpation, Curtis, C.C., and Jimmy's producer, Wayne, resort to payola, bribing DJs across the nation to play Jimmy Early and the Dreamettes' next single, \"Steppin' to the Bad Side\". As a result, the record becomes a major pop hit. \nConflict arises between Marty and Curtis when Curtis moves in on Marty's turf, Jimmy Early. Curtis tries to convince Marty to change Jimmy's image and sound to appeal to the white audience and make Jimmy more successful, and suggests Jimmy play in Miami's Atlantic Hotel, a place that refuses to hire non-white performers; Marty rebuffs and tells Curtis to back off his client. Later, on Lorrell's 18th birthday party, Curtis, referring to himself as Jimmy's manager, calls the Atlantic Hotel's manager to discuss hiring Jimmy Early as a performer; at the same time, Effie and Curtis start a relationship, and Jimmy, a married man, starts an affair with Lorrell. Curtis then succeeds in getting Jimmy to perform in the Atlantic Hotel, which everyone celebrates (\"Party, Party\").\nStrongly determined to make his Black singers household names, Curtis transforms Jimmy Early into a Perry Como-esque pop singer through his performance at the Atlantic Hotel with the Dreamettes (\"I Want You Baby\"), and later, concentrates on establishing the Dreamettes as their own act, renaming them The Dreams, changing their act to give them a more sophisticated and pop-friendly look and sound. The most crucial of these changes is the establishment of Deena as lead singer, instead of Effie. Effie is resentful of her change in status within the group. C.C. convinces her to go along with Curtis's plan (\"Family\"). After a fight between Marty and Curtis, Marty quits as Jimmy's manager and Curtis takes over. The Dreams make their club debut in the Crystal Room in Cleveland, singing their first single (\"Dreamgirls\"). After a triumphant show, the press is eager to meet the newly minted stars (\"Press Conference\"). Curtis declares to Deena, \"I'm going to make you the most famous woman who's ever lived,\" as the slighted Effie asks \"What about me?\" (\"Only the Beginning\"). Over the next few years, the Dreams become a mainstream success with hit singles. As Deena is increasingly feted as a star and Curtis continuously fixates on her, Effie becomes temperamental and unpredictable, suspecting that Curtis and Deena may be having an affair. Effie and Deena quarrel, while Lorrell attempts to keep peace between her bandmates. As Effie continues to disrupt performances and squabble with Deena, Curtis …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-actor-musical-00"
+    award: "tony"
+    year: 1982
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Ben Harney"
+    recipient_type: "person"
+    person_id: "9203"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actress-musical-00"
+    award: "tony"
+    year: 1982
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Jennifer Holliday"
+    recipient_type: "person"
+    person_id: "54542"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actress-musical-03"
+    award: "tony"
+    year: 1982
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Sheryl Lee Ralph"
+    recipient_type: "person"
+    person_id: "99848"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1982
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Cleavant Derricks"
+    recipient_type: "person"
+    person_id: "18944"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1982
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Obba Babatunde"
+    recipient_type: "person"
+    person_id: "85641"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-book-musical-00"
+    award: "tony"
+    year: 1982
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Dreamgirls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: "by Tom Eyen"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-choreographer-00"
+    award: "tony"
+    year: 1982
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Bennett/Michael Peters"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-costume-designer-01"
+    award: "tony"
+    year: 1982
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-director-musical-01"
+    award: "tony"
+    year: 1982
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-lighting-designer-00"
+    award: "tony"
+    year: 1982
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-musical-01"
+    award: "tony"
+    year: 1982
+    category: "Musical"
+    result: "nominated"
+    recipient: "Dreamgirls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: "Produced by Michael Bennett, Bob Avian, Geffen Records, and The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-original-musical-score-01"
+    award: "tony"
+    year: 1982
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Dreamgirls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: "Music by Henry Krieger, lyrics by Tom Eyen"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-scenic-designer-03"
+    award: "tony"
+    year: 1982
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -387,7 +582,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -401,6 +596,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dreamgirls
@@ -550,7 +748,25 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 6 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actor (Musical) | Ben Harney | won |
+| 1982 | Actress (Musical) | Jennifer Holliday | won |
+| 1982 | Actress (Musical) | Sheryl Lee Ralph | nominated |
+| 1982 | Actor (Featured Role – Musical) | Cleavant Derricks | won |
+| 1982 | Actor (Featured Role – Musical) | Obba Babatunde | nominated |
+| 1982 | Book (Musical) | Dreamgirls | won |
+| 1982 | Choreographer | Michael Bennett/Michael Peters | won |
+| 1982 | Costume Designer | Theoni V. Aldredge | nominated |
+| 1982 | Director (Musical) | Michael Bennett | nominated |
+| 1982 | Lighting Designer | Tharon Musser | won |
+| 1982 | Musical | Dreamgirls | nominated |
+| 1982 | Original Musical Score | Dreamgirls | nominated |
+| 1982 | Scenic Designer | Robin Wagner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -569,7 +785,7 @@ Strongly determined to make his Black singers household names, Curtis transforms
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -577,3 +793,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

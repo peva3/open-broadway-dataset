@@ -422,7 +422,142 @@ wikipedia:
   summary: "Peter and the Starcatcher is a play based on the 2004 novel Peter and the Starcatchers by Dave Barry and Ridley Pearson, adapted for the stage by Rick Elice. The play provides a backstory for the characters of Peter Pan, Mrs Darling, Tinker Bell and Hook, and serves as a prequel to J. M. Barrie's Peter and Wendy. After a premiere in California at the La Jolla Playhouse, the play transferred to Off-Broadway in 2011 and opened on Broadway on April 15, 2012.  The show ended its Broadway run on January 20, 2013, and reopened Off-Broadway once again at New World Stages in March 2013, ending in January 2014."
   plot: "At a bustling port in England, two ships set sail for the kingdom of Rundoon. The Wasp carries Lord Leonard Aster, escorted by a squadron of British navy seamen, led by Lieutenant Greggors. The Neverland, captained by the sinister Bill Slank, carries Lord Aster's daughter Molly, her nanny, Mrs. Bumbrake and three orphan boys: Prentiss, Ted, and a nameless orphan known only as Boy. Each ship has a trunk aboard, one containing precious cargo belonging to the Queen and the other a decoy. After realizing that no one cares enough to say goodbye to the orphans, the Boy proclaims that he hates grownups.\nAster places an amulet around his own neck and a matching one around Molly's. He warns her never to take it off or let anyone else touch it, and to use it if she is ever in trouble. Molly says that she is only an apprentice Starcatcher.\nOnce at sea, Lieutenant Greggors reveals that his real name is Smee and the seamen are pirates. Captain Scott and the real seamen have been taken prisoner. Smee introduces Captain Black Stache, who threatens to kill Molly unless Aster gives him the key to the trunk. When Aster refuses, he steals the trunk key. The amulet around Lord Aster’s neck begins to glow. Molly’s matching amulet starts to glow and the boys notice. Molly divulges that her father is on a secret mission for the Queen. It is revealed that Slank swapped the trunks and the Queen's treasure is on board The Neverland. Stache commands that the ship be turned around. The Wasp pursues The Neverland.\nLord Aster contacts Molly through the amulet and instructs her to bring the Queen’s trunk to him once the two ships meet. Aster tells Molly that she is now a part of the mission. The Boy overhears and insists that Molly tell him what is going on. Molly tells the Boy about Starcatchers, a handful of people whose sole mission is to protect \"starstuff.\" Molly explains that a Starcatcher’s primary duty to collect starstuff as it falls to earth and dispose of it. Slank catches the Boy and throws him overboard. The Boy starts to drown and Molly saves him.\nWhen the two ships meet, Molly asks the Boy to stall the pirates while she gets the Queen’s trunk to The Wasp, and the Boy sits on the decoy trunk to “protect the treasure”. Stache tries to lure the Boy off the trunk by offering him a place on his crew. Stache suggests some piratical names for him. One of them, ‘Pirate Pete’, strikes a chord with the Boy and he chooses a name for himself: ‘Peter’. Losing patience, Stache knocks Peter off the trunk, opens it, and realizes he has been tricked. As Peter celebrates his own cleverness, Stache knocks him overboard. Molly dives into the ocean and swims after Peter.\n\nAtop a mountain on the island, Peter absorbs the freedom of open skies and clean air for the first time in his life. A yellow bird flies around his head. Ted and Prentiss arrive, and Peter enlists them in the mission to get the trunk to The Wasp.\nThe island’s natives, the Mollusks, capture the boys. The chief, Fighting Prawn, sentences them to death. They are to be sacrificed and fed to Mr. Grin, the island’s hungriest crocodile. Trapped inside Mr. Grin’s cage, Molly and the boys bicker about what to do. Peter gets Mr. Grin to open his mouth and Molly tosses her amulet in. Mr. Grin grows to an enormous size, bursting out of the cage and floating away as Molly and the boys flee. The Mollusks are furious and pursue them. Peter falls into a lake, where he is greeted by the mermaid who calls herself ‘Teacher’. Teacher and the island give Peter a second name: ‘Pan’. Peter climbs out of the grotto and bolts back up to the mountaintop.\nThe next morning, Smee and Stache try to lure the children into the open. Smee reveals he has taken Mrs. Bumbrake and Alf prisoner. The Mollusks enter with prisoners of their own — Lord Aster and Captain Scott. Mrs. Bumbrake recognizes Fighting Prawn as her long-lost kitchen boy from Brighton. A fight ensues, ending with Stache threatening Molly's life. Peter relents …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-featured-role-play-00"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actress-featured-role-play-03"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: "15725"
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-costume-design-play-00"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Paloma Young"
+    recipient_type: "person"
+    person_id: "86588"
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-play-03"
+    award: "tony"
+    year: 2012
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Roger Rees and Alex Timbers"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-lighting-design-play-00"
+    award: "tony"
+    year: 2012
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Jeff Croiter"
+    recipient_type: "person"
+    person_id: "54159"
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-original-musical-score-03"
+    award: "tony"
+    year: 2012
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Peter and the Starcatcher"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: "Music: Wayne Barker Lyrics: Rick Elice"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-play-02"
+    award: "tony"
+    year: 2012
+    category: "Play"
+    result: "nominated"
+    recipient: "Peter and the Starcatcher"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: "Author: Rick Elice; Producers: Nancy Nagel Gibbs, Greg Schaffert, Eva Price, Tom Smedes, Disney Theatrical Productions, Suzan & Ken Wirth/DeBartolo Miggs, Catherine Schreiber/Daveed Frazier & Mark Thompson, Jack Lane, Jane Dubin, Allan S. Gordon/Adam S. Gordon, Baer & Casserly/Nathan Vernon, Rich Affannato/Peter Stern, Brunish & Trinchero/Laura Little Productions, Larry Hirschhorn/Hummel & Greene…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-scenic-design-play-00"
+    award: "tony"
+    year: 2012
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Donyale Werle"
+    recipient_type: "person"
+    person_id: "24510"
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-play-00"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Play)"
+    result: "won"
+    recipient: "Darron L West"
+    recipient_type: "person"
+    person_id: "21339"
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -435,7 +570,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -452,6 +587,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Peter and the Starcatcher
@@ -572,7 +710,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Featured Role – Play) | Christian Borle | won |
+| 2012 | Actress (Featured Role – Play) | Celia Keenan-Bolger | nominated |
+| 2012 | Costume Design (Play) | Paloma Young | won |
+| 2012 | Director (Play) | Roger Rees and Alex Timbers | nominated |
+| 2012 | Lighting Design (Play) | Jeff Croiter | won |
+| 2012 | Original Musical Score | Peter and the Starcatcher | nominated |
+| 2012 | Play | Peter and the Starcatcher | nominated |
+| 2012 | Scenic Design (Play) | Donyale Werle | won |
+| 2012 | Sound Design (Play) | Darron L West | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -596,7 +748,7 @@ The next morning, Smee and Stache try to lure the children into the open. Smee r
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -605,3 +757,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter and the Starcatcher](https://en.wikipedia.org/wiki/Peter_and_the_Starcatcher) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

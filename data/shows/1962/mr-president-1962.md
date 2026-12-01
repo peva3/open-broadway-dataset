@@ -446,7 +446,52 @@ wikipedia:
   summary: "Mr. President is a musical with a book by Howard Lindsay and Russel Crouse and music and lyrics by Irving Berlin.  The story focuses on fictional US President Stephen Decatur Henderson, who runs into political trouble following a disastrous trip to the Soviet Union, and his problems with his children. Bored with life as a civilian after his presidency ends, he decides to return to political life.\nThe original 1962 Broadway production ran for 265 performances and starred Robert Ryan and Nanette Fabray. The show received a generally unenthusiastic response and was Irving Berlin's last musical."
   plot: "President Stephen Decatur Henderson is a true patriot and loves his family.  His daughter Leslie has recently had a series of romantic liaisons, some liberal and some conservative.  Her newest romance is with Youssein Davair, the son of a Middle Eastern ruler; the sincerity of his affection is questionable.  Pat Gregory, a Secret Service agent, has watched Leslie grow up and has fallen in love with her but doesn't believe that she could be interested in a simple guy like him. With the Cold War as a backdrop, Henderson, together with Nell, his First Lady, and their children go on a \"good-will tour\" of Europe, including the Soviet Union. Henderson gets in trouble for jokingly comparing the Soviet leader to a \"wild cat\". But the President lands in Moscow anyhow and gives a conciliatory and humanizing speech, assisted by his Russian-speaking son Larry, that earns the respect of the Soviets. Nevertheless, back at home, the gaffe plagues him and hurts his party's popularity. Larry is a bit of a hot-head and punches the party chairman on TV to defend his father. The presidential term of office ends, and the Hendersons leave the White House.\nIn Act II, Henderson finds his post-politics life in Ohio mundane.  The family is invited to a party at the White House, and there Leslie finds that Youssein is now interested in Betty Chandler, the daughter of the new president, and so they break up. Leslie leaves the party with Pat. Meanwhile, one of Ohio's senators dies, and the governor asks Henderson to finish his term of office. Henderson yearns to return to public life, but he questions the governor's motives and declines the job. Soon afterwards, however, another opportunity comes: the new president asks Henderson to attend an international summit meeting on behalf of the US, because of the respect that he commands in the Soviet Union."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-actress-musical-02"
+    award: "tony"
+    year: 1963
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Nanette Fabray"
+    recipient_type: "person"
+    person_id: "83635"
+    productions:
+      - "Mr. President"
+    production_ids:
+      - "bway-2633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-conductor-and-musical-director-01"
+    award: "tony"
+    year: 1963
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Jay Blackton"
+    recipient_type: "person"
+    person_id: "53245"
+    productions:
+      - "Mr. President"
+    production_ids:
+      - "bway-2633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-stage-technician-00"
+    award: "tony"
+    year: 1963
+    category: "Stage Technician"
+    result: "won"
+    recipient: "Solly Pernick"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Mr. President"
+    production_ids:
+      - "bway-2633"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -461,7 +506,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -475,6 +520,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mr. President
@@ -625,7 +673,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Actress (Musical) | Nanette Fabray | nominated |
+| 1963 | Conductor and Musical Director | Jay Blackton | nominated |
+| 1963 | Stage Technician | Solly Pernick | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -643,7 +699,7 @@ In Act II, Henderson finds his post-politics life in Ohio mundane.  The family i
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -651,3 +707,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mr. President (musical)](https://en.wikipedia.org/wiki/Mr._President_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

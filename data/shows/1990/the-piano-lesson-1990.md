@@ -396,7 +396,82 @@ wikipedia:
   summary: "The Piano Lesson is a 1987 play by American playwright August Wilson. It is the fourth play in Wilson's The Pittsburgh Cycle. Wilson began writing this play by playing with the various answers regarding the possibility of \"acquir[ing] a sense of self-worth by denying one's past\". The Piano Lesson received the 1990 Pulitzer Prize for Drama, and earned five nominations at the 44th Tony Awards.\nA Romare Bearden painting, The Piano Lesson, inspired Wilson to write a play featuring a strong female character to confront African-American history, paralleling Troy in earlier Fences. However, on finishing his play, Wilson found the ending to stray from the empowered female character as well as from the question regarding self-worth. What The Piano Lesson finally seems to ask is: \"What do you do with your legacy, and how do you best put it to use?\"\nSet in 1936 Pittsburgh during the aftermath of the Great Depression, The Piano Lesson follows the lives of the Charles family in the Doaker Charles household and an heirloom, the family piano, which is decorated with designs carved by an enslaved ancestor. The play focuses on the arguments between a brother and a sister who have different ideas …"
   plot: "Scene 1: Boy Willie and Lymon arrive in Pittsburgh, Pennsylvania, from Mississippi and enter the Charles' household at five in the morning. They have brought a truck of watermelons to sell. Against Doaker's advice, Boy Willie wakes his sister Berniece, and tells her of Sutter's death. Berniece accuses Boy Willie of shoving Sutter down a well, and she asks him to leave. Instead, Boy Willie wakes Berniece's daughter, Maretha, causing Berniece to run back up the stairs where she sees Sutter's ghost. Lymon notices the piano which Willie intends to sell to buy Sutter's land. Doaker insists that Berniece will not sell the piano, because she refused to sell when Avery brought a buyer to the house. Willie insists that he will convince her. Maretha comes downstairs, and Willie asks her to play the piano. She plays the beginning of a few simple tunes, and he answers her song with a boogie-woogie. Berniece enters with Avery, and Willie asks whether she still has the prospective buyer's name, explaining he came to Pittsburgh to sell the piano. Berniece refuses to listen and walks out.\nScene 2: Wining Boy and Doaker talk in the kitchen when Boy Willie and Lymon enter and claim to have located the piano buyer. Willie's uncles warn him that Sutter will cheat him but Boy Willie refuses to listen. The story behind Lymon and Boy Willie's term in Parchman Prison Farm is revealed. Lymon and Willie both gather different perspectives from their experiences. Lymon wants to flee to the North where he will be better treated, while Willie feels that whites only treat blacks badly if the blacks do not try to stop them. They ask Wining Boy to play the piano, but instead he explains that being seen as nothing more than a piano player became a burden. Doaker then tells the story of the piano's history. Generations earlier, Sutter, their family's slave-owner, broke up a family by selling a mother and child to pay for the piano which he bought for his wife as an anniversary present. The wife was happy with the piano but missed having the slaves, so Sutter had that family's husband/father (who was a carpenter and too valuable to sell), carve their likenesses on the piano. He carved likenesses of his entire history on the piano. In 1911, Boy Willie's father stole the piano from the Sutters; in retaliation he was killed. Willie declares that these are stories of the past and that the piano should now be put to good use. Willie and Lymon attempt to move the piano to test its weight. As soon as they try to move it, Sutter's ghost is heard. Berniece tells Willie to stop and informs him that he is selling his soul for money. Willie refutes her, Berniece blames Crawley's death on Willie, and the two engage in a fight. Upstairs, Maretha is confronted by the ghosts, and she screams in terror.\n\nScene 1: Doaker and Wining Boy are again together in the house alone. Doaker confesses that he saw Sutter's ghost playing the piano and feels that Berniece should discard the piano so as to prevent spirits from traumatizing the Charles family. Wining Boy disagrees. Lymon and Willie walk into the room after a watermelon sale. Wining Boy sells his suit and shoes to Lymon, promising its swooning effects on women. Both Lymon and Willie leave the house in hot pursuit of women.\nScene 2: Later that day as Berniece is preparing for her bath, Avery enters and proposes that Berniece should open up and let go. He tells her that she cannot continue to live her life with Crawley's memory shut inside her. Berniece changes the topic and asks Avery to bless the house, hoping to destroy the spirit of the Sutter ghost. Avery then brings up the piano and tells Berniece she should learn to not be afraid of her family's spirits and play it again. Berniece breaks down her story of her mother's tears and blood mingled with her father's soul on the piano and refuses to open her wounds for everyone to see.\nScenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool around on the …"
   awards_text: "On April 3, 2013, the production earned six Lucille Lortel Award nominations, winning in four categories on May 5. On April 23, the Off-Broadway production was recognized with Drama League Award nominations for Outstanding Revival of a Broadway or Off-Broadway Play and with two Distinguished Performance Award nominations, but failed to win any awards. The production received an Outer Critics Circle Award nomination. The play earned three 58th Drama Desk Award nominations. On May 7, the show earned a Theatre World Award for Best Debut Performance to be presented on June 3.\nDirden won a 2013 Obie Award for Performance on May 20, while Santiago-Hudson won one for Direction. On May 8, the production was nominated for a 2013 Off-Broadway Alliance Award for Best Play Revival. It was announced as the winner on May 21."
-awards: []
+awards:
+  - id: "tony-1990-actor-play-01"
+    award: "tony"
+    year: 1990
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Charles S. Dutton"
+    recipient_type: "person"
+    person_id: "16932"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actor-featured-role-play-01"
+    award: "tony"
+    year: 1990
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Rocky Carroll"
+    recipient_type: "person"
+    person_id: "95247"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-featured-role-play-02"
+    award: "tony"
+    year: 1990
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "S. Epatha Merkerson"
+    recipient_type: "person"
+    person_id: "97603"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-play-03"
+    award: "tony"
+    year: 1990
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-play-03"
+    award: "tony"
+    year: 1990
+    category: "Play"
+    result: "nominated"
+    recipient: "The Piano Lesson"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: "by August Wilson. Produced by Lloyd Richards, Yale Repertory Theatre, Center Theatre Group/Ahmanson Theatre, Gordon Davidson, Jujamcyn Theatres, Benjamin Mordecai, Eugene O'Neill Theatre, Huntington Theatre Company, Goodman Theatre and Old Globe Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -409,7 +484,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -426,6 +501,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Piano Lesson
@@ -552,7 +630,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actor (Play) | Charles S. Dutton | nominated |
+| 1990 | Actor (Featured Role – Play) | Rocky Carroll | nominated |
+| 1990 | Actress (Featured Role – Play) | S. Epatha Merkerson | nominated |
+| 1990 | Director (Play) | Lloyd Richards | nominated |
+| 1990 | Play | The Piano Lesson | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -573,7 +661,7 @@ Scenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -582,3 +670,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Piano Lesson](https://en.wikipedia.org/wiki/The_Piano_Lesson) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -301,7 +301,217 @@ wikipedia:
   summary: "Moulin Rouge! The Musical is a jukebox musical with a book by John Logan. The musical is based on the 2001 film Moulin Rouge! directed by Baz Luhrmann and written by Luhrmann and Craig Pearce. Moulin Rouge! is set in Paris during the Belle Epoque; it follows Christian, a young composer, who falls in love with Satine, a courtesan and the star of the Moulin Rouge cabaret.\nThe musical premiered on July 10, 2018, at the Emerson Colonial Theatre in Boston. Moulin Rouge! played on Broadway at the Al Hirschfeld Theatre, from June 2019 to August 2026. The production was nominated for 14 Tony Awards, winning 10 (the most that year), including Best Musical. Moulin Rouge! has been produced for long runs around the world, including in the West End, beginning in 2021."
   plot: "In the Montmartre Quarter of Paris, France, at the turn of the 20th century, the Moulin Rouge cabaret club, \"where all your dreams come true\", is in full swing under the direction of Harold Zidler. Christian arrives with fellow bohemians Henri de Toulouse-Lautrec and Santiago the Argentinean. The money-motivated Duke of Monroth is introduced (\"Welcome to the Moulin Rouge\"). Christian interrupts Zidler to start a story \"about love\", concerning a woman named Satine.\nThe story begins in 1899, as Christian arrives in the Montmartre district of Paris from Lima, Ohio, where he meets Toulouse-Lautrec and Santiago, who are attempting to create a play with songs in it. The two are impressed by Christian's musical and songwriting talents and ask for help to get their work produced at the Moulin Rouge. The trio celebrates bohemian ideals (\"Truth, Beauty, Freedom, Love\"). At the Moulin Rouge, Zidler introduces Satine, the star of the club and a courtesan (\"The Sparkling Diamond\"). After Satine performs, Zidler prepares for her to meet and impress the Duke of Monroth, who might invest in the Moulin Rouge and save it from financial ruin. However, Satine mistakes Christian for the Duke and invites him to her dressing room in \"the Elephant\" outside the club (\"Shut Up and Raise Your Glass\").\nDancers at the club share their worries with Satine backstage about the Moulin's financial future. Satine, who is concealing her worsening consumption from her colleagues, resolves to stay strong for them (\"Firework\"). Christian arrives in the Elephant hoping to impress Satine with his musical talent, whereas Satine is prepared to seduce him, under the impression that he is the Duke. Christian's true identity is revealed (\"Your Song\"). The Duke interrupts them; Christian and Satine claim they were practicing lines for a new show, Bohemian Rhapsody. With Zidler's help, Christian, Satine, Toulouse, and Santiago pitch the show to the Duke with an improvised plot about an evil gangster attempting to woo an ingenue who loves a poor sailor (\"So Exciting! (The Pitch Song)\"). The Duke decides to back the show, and Zidler reminds Satine that her duty is to keep the Duke happy for the sake of the Moulin Rouge. She rejects Christian, the Duke returns, and he and Satine spend the evening together (\"Sympathy for the Duke\").\nIn Montmartre, Toulouse shares with Christian that he fell in love with Satine many years ago, when she was living on the streets. Though impressed by her spirit, he was too shy to confess his love for her over the years. He urges Christian to fight for Satine, insisting to him, \"The greatest thing you'll ever learn is just to love and be loved in return\" (\"Nature Boy\"). Christian returns to Satine to persuade her that they should be together. Reluctantly, she eventually returns his affections (\"Elephant Love Medley\").\n\nTwo months later, rehearsals are underway for Bohemian Rhapsody. Christian and Satine continue seeing each other secretly, and Santiago falls in love with dancer Nini (\"Backstage Romance\"). Tensions rise between Toulouse and the controlling Duke. Nini tells Satine that she needs to be careful about her relationship with Christian and keep the Duke happy, as he once threw a vial of acid in the face of another woman who betrayed him. Satine tells Christian that their relationship endangers the show and the Moulin Rouge, but he counters by writing a secret love song to affirm their love (\"Come What May\").\nIn the Champs-Élysées neighborhood, the Duke tells Satine that he wants every part of her, including her heart. When Satine's protests that she does not \"fit in\" with his upper-class Parisian society, he remodels her image against her wishes (\"Only Girl in a Material World\"). The Duke continues to involve himself in Bohemian Rhapsody's creative aspects, to Toulouse's frustration. It becomes clear that the show is a metaphor for Christian, Satine, and the Duke who, enraged on realizing this, threatens to reconsider his investment …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Musical"
+    result: "won"
+    recipient: "Moulin Rouge! The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-book-of-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Moulin Rouge! The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "won"
+    recipient: "Aaron Tveit"
+    recipient_type: "person"
+    person_id: "506"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-leading-role-in-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Karen Olivo"
+    recipient_type: "person"
+    person_id: "61822"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-musical-03"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Sahr Ngaujah"
+    recipient_type: "person"
+    person_id: "97816"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-musical-03"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Robyn Hurder"
+    recipient_type: "person"
+    person_id: "95215"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Musical"
+    result: "won"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-costume-design-of-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Costume Design of a Musical"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Musical"
+    result: "won"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Musical"
+    result: "won"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Musical"
+    result: "won"
+    recipient: "Alex Timbers"
+    recipient_type: "person"
+    person_id: "2555"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-choreography-00"
+    award: "tony"
+    year: 2020
+    category: "Best Choreography"
+    result: "won"
+    recipient: "Sonya Tayeh"
+    recipient_type: "person"
+    person_id: "100589"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-orchestrations-00"
+    award: "tony"
+    year: 2020
+    category: "Best Orchestrations"
+    result: "won"
+    recipient: "Justin Levine, with Katie Kresek, Charlie Rosen and Matt Stine"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -317,7 +527,7 @@ gaps:
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -331,6 +541,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Moulin Rouge!
@@ -452,7 +665,26 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 10 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Musical | Moulin Rouge! The Musical | won |
+| 2020 | Best Book of a Musical | Moulin Rouge! The Musical | nominated |
+| 2020 | Best Performance by an Actor in a Leading Role in a Musical | Aaron Tveit | won |
+| 2020 | Best Performance by an Actress in a Leading Role in a Musical | Karen Olivo | nominated |
+| 2020 | Best Performance by an Actor in a Featured Role in a Musical | Danny Burstein | won |
+| 2020 | Best Performance by an Actor in a Featured Role in a Musical | Sahr Ngaujah | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Musical | Robyn Hurder | nominated |
+| 2020 | Best Scenic Design of a Musical | Derek McLane | won |
+| 2020 | Best Costume Design of a Musical | Catherine Zuber | won |
+| 2020 | Best Lighting Design of a Musical | Justin Townsend | won |
+| 2020 | Best Sound Design of a Musical | Peter Hylenski | won |
+| 2020 | Best Direction of a Musical | Alex Timbers | won |
+| 2020 | Best Choreography | Sonya Tayeh | won |
+| 2020 | Best Orchestrations | Justin Levine, with Katie Kresek, Charlie Rosen and Matt Stine | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -476,7 +708,7 @@ In the Champs-Élysées neighborhood, the Duke tells Satine that he wants every 
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -484,3 +716,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moulin Rouge! (musical)](https://en.wikipedia.org/wiki/Moulin_Rouge%21_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

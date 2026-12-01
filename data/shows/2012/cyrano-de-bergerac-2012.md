@@ -243,7 +243,22 @@ wikipedia:
   summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
   plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-costume-design-play-01"
+    award: "tony"
+    year: 2013
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Soutra Gilmour"
+    recipient_type: "person"
+    person_id: "100654"
+    productions:
+      - "Cyrano de Bergerac"
+    production_ids:
+      - "bway-330365"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -256,7 +271,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -273,6 +288,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cyrano de Bergerac
@@ -387,7 +405,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Costume Design (Play) | Soutra Gilmour | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -403,7 +427,7 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -412,3 +436,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

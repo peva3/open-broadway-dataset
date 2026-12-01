@@ -429,7 +429,157 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actor-play-02"
+    award: "tony"
+    year: 2007
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Brí­an F. O'Byrne"
+    recipient_type: "person"
+    person_id: "12850"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actor-featured-role-play-00"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actor-featured-role-play-02"
+    award: "tony"
+    year: 2007
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Ethan Hawke"
+    recipient_type: "person"
+    person_id: "31914"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-featured-role-play-00"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Jennifer Ehle"
+    recipient_type: "person"
+    person_id: "54517"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-featured-role-play-04"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Martha Plimpton"
+    recipient_type: "person"
+    person_id: "75148"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-costume-design-play-00"
+    award: "tony"
+    year: 2007
+    category: "Costume Design (Play)"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-director-play-00"
+    award: "tony"
+    year: 2007
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-lighting-design-play-00"
+    award: "tony"
+    year: 2007
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Brian MacDevitt, Kenneth Posner, and Natasha Katz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-play-00"
+    award: "tony"
+    year: 2007
+    category: "Play"
+    result: "won"
+    recipient: "The Coast of Utopia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: "Author: Tom Stoppard; Producers: Lincoln Center Theater, André Bishop, Bernard Gersten, Bob Boyett"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-scenic-design-play-00"
+    award: "tony"
+    year: 2007
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Bob Crowley & Scott Pask"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -445,7 +595,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -454,6 +604,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Coast of Utopia: Part 3 - Salvage
@@ -603,7 +756,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actor (Play) | Brí­an F. O'Byrne | nominated |
+| 2007 | Actor (Featured Role – Play) | Billy Crudup | won |
+| 2007 | Actor (Featured Role – Play) | Ethan Hawke | nominated |
+| 2007 | Actress (Featured Role – Play) | Jennifer Ehle | won |
+| 2007 | Actress (Featured Role – Play) | Martha Plimpton | nominated |
+| 2007 | Costume Design (Play) | Catherine Zuber | won |
+| 2007 | Director (Play) | Jack O'Brien | won |
+| 2007 | Lighting Design (Play) | Brian MacDevitt, Kenneth Posner, and Natasha Katz | won |
+| 2007 | Play | The Coast of Utopia | won |
+| 2007 | Scenic Design (Play) | Bob Crowley & Scott Pask | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -620,10 +788,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -316,7 +316,77 @@ wikipedia:
   summary: "Auntie Mame is a comedic stage play written by American playwrights Jerome Lawrence and Robert E. Lee. The play was adapted from the novel of the same name first published in 1955 by Patrick Dennis. The play was a critical and commercial success,  and was nominated for five Tony Awards, running for 639 performances."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actress-play-02"
+    award: "tony"
+    year: 1957
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosalind Russell"
+    recipient_type: "person"
+    person_id: "95989"
+    productions:
+      - "Auntie Mame"
+    production_ids:
+      - "bway-322928"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actress-featured-role-play-00"
+    award: "tony"
+    year: 1957
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Peggy Cass"
+    recipient_type: "person"
+    person_id: "88506"
+    productions:
+      - "Auntie Mame"
+    production_ids:
+      - "bway-322928"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-scenic-designer-05"
+    award: "tony"
+    year: 1957
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Clearing in the Woods"
+      - "Candide"
+      - "Auntie Mame"
+      - "My Fair Lady"
+      - "Eugenia"
+      - "A Visit to A Small Planet"
+    production_ids:
+      - "bway-321280"
+      - "bway-3819"
+      - "bway-322928"
+      - "bway-6138"
+      - "bway-321283"
+      - "bway-322937"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-stage-technician-02"
+    award: "tony"
+    year: 1957
+    category: "Stage Technician"
+    result: "nominated"
+    recipient: "Joseph Harbuck, carpenter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Auntie Mame"
+    production_ids:
+      - "bway-322928"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -332,7 +402,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -346,6 +416,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Auntie Mame
@@ -472,7 +545,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actress (Play) | Rosalind Russell | nominated |
+| 1957 | Actress (Featured Role – Play) | Peggy Cass | won |
+| 1957 | Scenic Designer | Oliver Smith | nominated |
+| 1957 | Stage Technician | Joseph Harbuck, carpenter | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -490,7 +572,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -498,3 +580,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Auntie Mame (play)](https://en.wikipedia.org/wiki/Auntie_Mame_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

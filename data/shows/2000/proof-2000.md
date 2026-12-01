@@ -740,7 +740,97 @@ wikipedia:
   summary: "Proof is a play by the American playwright David Auburn. Proof was developed at George Street Playhouse in New Brunswick, New Jersey, during the 1999 Next Stage Series of new plays. The play premiered Off-Broadway in May 2000 and transferred to Broadway in October 2000. It won the 2001 Pulitzer Prize for Drama and the Tony Award for Best Play."
   plot: "The play focuses on Catherine, the daughter of Robert, a recently deceased mathematical genius in his fifties and professor at the University of Chicago, and her struggle with mathematical genius and mental illness. Catherine had cared for her father through a lengthy mental illness. Upon Robert's death, his ex-graduate student Hal discovers a paradigm-shifting proof about prime numbers in Robert's office. The title refers both to that proof and to the play's central question: Can Catherine prove the proof's authorship? Along with demonstrating the proof's authenticity, Catherine also finds herself in a relationship with Hal. Throughout, the play explores Catherine's fear of following in her father's footsteps, both mathematically and mentally and her desperate attempts to stay in control."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-actress-play-00"
+    award: "tony"
+    year: 2001
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: "76018"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-play-02"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Larry Bryggman"
+    recipient_type: "person"
+    person_id: "64657"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-play-04"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Ben Shenkman"
+    recipient_type: "person"
+    person_id: "9297"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-play-01"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Johanna Day"
+    recipient_type: "person"
+    person_id: "56690"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-play-00"
+    award: "tony"
+    year: 2001
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-play-00"
+    award: "tony"
+    year: 2001
+    category: "Play"
+    result: "won"
+    recipient: "Proof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: "by David Auburn. Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove, Roger Berlind, Carole Shorenstein Hays, Jujamcyn Theaters, Ostar Enterprises, Daryl Roth, Stuart Thompson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -753,7 +843,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -770,6 +860,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Proof
@@ -889,7 +982,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actress (Play) | Mary-Louise Parker | won |
+| 2001 | Actor (Featured Role – Play) | Larry Bryggman | nominated |
+| 2001 | Actor (Featured Role – Play) | Ben Shenkman | nominated |
+| 2001 | Actress (Featured Role – Play) | Johanna Day | nominated |
+| 2001 | Director (Play) | Daniel Sullivan | won |
+| 2001 | Play | Proof | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -905,7 +1009,7 @@ The play focuses on Catherine, the daughter of Robert, a recently deceased mathe
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -914,3 +1018,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Proof (play)](https://en.wikipedia.org/wiki/Proof_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

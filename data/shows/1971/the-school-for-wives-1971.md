@@ -170,7 +170,52 @@ wikipedia:
   summary: "The School for Wives (French: L'école des femmes; pronounced [lekɔl de fam]) is a theatrical comedy written by the seventeenth-century French playwright Molière and considered by some critics to be one of his finest achievements. It was first staged at the Palais Royal theatre on 26 December 1662 for the brother of the King. The play depicts a character who is so intimidated by femininity that he resolves to marry his young, naïve ward and proceeds to make clumsy advances to this purpose. It raised some outcry from the public and established Molière as a bold playwright who would not be afraid to write about controversial issues. In June 1663, the playwright cunningly responded to the uproar with another piece entitled La Critique de L'École des femmes, which provided some insight into his unique style of comedy."
   plot: "Arnolphe, the protagonist, is a mature man who has groomed the young Agnès since she was 4 years old. Arnolphe supports Agnès living in a nunnery until the age of 17, when he moves her to one of his abodes, which he keeps under the name of Monsieur de la Souche. Arnolphe's intention is to bring up Agnès in such a manner that she will be too ignorant to be unfaithful to him and he becomes obsessed with avoiding this fate. To this end, he forbids the nuns who are instructing her from teaching her anything that might lead her astray. Right from the very first scene, a friend of his, Chrysalde, warns Arnolphe that such a scheme will likely fail, but Arnolphe takes no heed.\nAfter Agnès moves into Arnolphe's house, Arnolphe meets by chance Horace, the young son of Arnolphe's friend Oronte, whom Arnolphe had not seen in years. Not realizing that Arnolphe and Monsieur de la Souche are the same person, Horace unwittingly confides to Arnolphe he had been visiting Agnès for the past week while the master of the house, one Monsieur de la Souche, was away. Arnolphe then schemes to outmaneuver Horace and to ensure that Agnès will marry him.\nArnolphe becomes more and more frustrated as the play goes on. Agnès continues to meet with Horace despite Arnolphe's displeasure until, finally, a misunderstanding leads Arnolphe to believe that Agnès has agreed to marry him and Agnès to believe that Arnolphe has given her permission to marry Horace. When they realize the actual situation, Arnolphe forbids Agnès from seeing Horace. Horace, in his distress, comes to Arnolphe, asking for his help in rescuing Agnès from \"Monsieur de la Souche\".\nIn the final act Oronte and Enrique arrive and announce that Horace is to marry Enrique's daughter. The daughter turns out to be Agnès, rendering all of Arnolphe's scheming useless."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1971-actor-play-00"
+    award: "tony"
+    year: 1971
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "The School for Wives"
+    production_ids:
+      - "bway-323526"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-featured-role-play-02"
+    award: "tony"
+    year: 1971
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Joan Van Ark"
+    recipient_type: "person"
+    person_id: "56067"
+    productions:
+      - "The School for Wives"
+    production_ids:
+      - "bway-323526"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-director-play-02"
+    award: "tony"
+    year: 1971
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Stephen Porter"
+    recipient_type: "person"
+    person_id: "101373"
+    productions:
+      - "The School for Wives"
+    production_ids:
+      - "bway-323526"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -185,7 +230,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -199,6 +244,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The School for Wives
@@ -303,7 +351,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actor (Play) | Brian Bedford | won |
+| 1971 | Actress (Featured Role – Play) | Joan Van Ark | nominated |
+| 1971 | Director (Play) | Stephen Porter | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -323,7 +379,7 @@ In the final act Oronte and Enrique arrive and announce that Horace is to marry 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -331,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Wives](https://en.wikipedia.org/wiki/The_School_for_Wives) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

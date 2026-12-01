@@ -758,7 +758,157 @@ wikipedia:
   summary: "Hello, Dolly! is a 1964 musical with lyrics and music by Jerry Herman and a book by Michael Stewart, based on Thornton Wilder's 1938 farce The Merchant of Yonkers, which Wilder revised and retitled The Matchmaker in 1954. The musical follows the story of Dolly Gallagher Levi, a strong-willed matchmaker, as she travels to Yonkers, New York, to find a match for the miserly \"well-known unmarried half-a-millionaire\" Horace Vandergelder.\nHello, Dolly! debuted at the Fisher Theater in Detroit on November 18, 1963, directed and choreographed by Gower Champion and produced by David Merrick. It starred stage performer Carol Channing as Dolly Gallagher Levi, a role theatrical audiences of the world would forever associate with her. The show moved to Broadway in 1964, winning 10 Tony Awards, including Best Musical and Best Actress in a Musical. The awards earned set a record which the play held for 37 years. The show album Hello, Dolly! An Original Cast Recording was inducted into the Grammy Hall of Fame in 2002. The album reached number one on the Billboard album chart on June 6, 1964, and was replaced the next week by Louis Armstrong's album Hello, Dolly! Louis Armstrong also was featured …"
   plot: "Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2017-actor-musical-04"
+    award: "tony"
+    year: 2017
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Bette Midler"
+    recipient_type: "person"
+    person_id: "10420"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Gavin Creel"
+    recipient_type: "person"
+    person_id: "37808"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kate Baldwin"
+    recipient_type: "person"
+    person_id: "61985"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-costume-design-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-director-musical-04"
+    award: "tony"
+    year: 2017
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-lighting-design-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-orchestrations-02"
+    award: "tony"
+    year: 2017
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-revival-musical-00"
+    award: "tony"
+    year: 2017
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "Hello, Dolly!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: "Producers: Scott Rudin, Roy Furman, James L. Nederlander, Eli Bush, Universal Stage Productions, Roger Berlind, William Berlind, Heni Koenigsberg, Terry Allen Kramer, Seth A. Goldstein, The John Gore Organization, Daryl Roth, The Araca Group, Len Blavatnik, Eric Falkenstein, Ruth Hendel, Independent Presenters Network, Peter May, Jay Alix & Una Jackman, Jane Bergère, Scott M. Delman, Wendy Federm…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-scenic-design-musical-03"
+    award: "tony"
+    year: 2017
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -771,7 +921,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -788,6 +938,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hello, Dolly!
@@ -933,7 +1086,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Musical) | David Hyde Pierce | nominated |
+| 2017 | Actress (Musical) | Bette Midler | won |
+| 2017 | Actor (Featured Role – Musical) | Gavin Creel | won |
+| 2017 | Actress (Featured Role – Musical) | Kate Baldwin | nominated |
+| 2017 | Costume Design (Musical) | Santo Loquasto | won |
+| 2017 | Director (Musical) | Jerry Zaks | nominated |
+| 2017 | Lighting Design (Musical) | Natasha Katz | nominated |
+| 2017 | Orchestrations | Larry Hochman | nominated |
+| 2017 | Revival (Musical) | Hello, Dolly! | won |
+| 2017 | Scenic Design (Musical) | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -949,7 +1117,7 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -958,3 +1126,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

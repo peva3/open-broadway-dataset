@@ -105,7 +105,22 @@ wikipedia:
   summary: "Entertaining Mr Sloane is a three-act play written in 1963 by the English playwright Joe Orton. It was first produced in London at the New Arts Theatre on 6 May 1964 and transferred to the West End's Wyndham's Theatre on 29 June 1964."
   plot: "Mr Sloane, a young man looking for a place to board, happens by the residence of Kath, a middle-aged landlady whose home is on the outskirts of a rubbish dump. Kath is eager to have Mr Sloane as a tenant at her home, which she shares with her nearly-blind father Kemp. Getting acquainted with Mr Sloane, Kath is open about a previous relationship she had which led to her bearing a child; her brother insisted that she give it up for adoption because it was conceived out of wedlock. Mr Sloane reveals he is himself an orphan, though vague about his parents' death, except that they \"passed away together\". Kath's father immediately distrusts Mr Sloane, believing him to be the man who killed his employer some years earlier. After Kemp and Sloane have an altercation that gets Sloane stabbed in the leg, Kath starts making subtle advances toward the young man. When he tries to reciprocate, Kath facetiously warns him not to betray her trust. Her brother Ed soon arrives and is dismayed to see his sister's new boarder. Kemp has an estranged relationship with his son as he found him to be \"committing some kind of felony in the bedroom\" as a teenager. Despite Ed's initial opposition to Mr Sloane staying with his sister, after speaking with him, Ed eventually relents and even offers him a job as his chauffeur. As Sloane recovers from his injury, Kath returns wearing a transparent negligee and seemingly seduces Mr Sloane as the lights go down and Act One ends.\n\nThe action resumes \"some months later\" and begins with Mr Sloane recounting an evening in which a young woman gave him her telephone number. Kath ambiguously hints at her jealousy, then reveals that she is pregnant and concerned that her brother will strongly disapprove. Ed arrives soon after and discovers that Mr Sloane took his car out joyriding the night before with his friends. Upon finding out that they also had a woman with them, Ed divulges that he feels women are crude, and misleading. Ed advises Sloane to pack his things as he will be on call as his assistant at all hours. When Sloane leaves the room to pack, Kemp mildly attempts to reconcile with his son, and conveys that Kath and Sloane have been sleeping together and he believes that Kath is pregnant. When confronted, Sloane confirms he has been sleeping with Kath, but claims that she \"threw herself\" at him. A short time later, Ed departs to buy cigarettes, and Kemp returns to confront Sloane as his employer's murderer. Sloane eventually attacks Kemp, resulting in his death.\n\nUpon finding his dead father, Ed is initially insistent that justice be served and Sloane be turned over to the police. However, Sloane persuades Ed to fabricate a story to make the death appear an accident, in exchange for his servitude. When Kath discovers the dead body, she is apprehensive to stray from the truth especially given Sloane's intention to go and live with her brother. Sloane finds himself in a predicament: if he stays with Kath, Ed will report the murder to the authorities, and vice versa if he chooses to leave with Ed. Ultimately, a compromise is reached that will result in the pair \"sharing\" Mr. Sloane a few months at a time."
   awards_text: "1982 Drama Desk Award for Outstanding Revival\n1996 Lucille Lortel Award for Outstanding Revival"
-awards: []
+awards:
+  - id: "tony-1966-actress-play-01"
+    award: "tony"
+    year: 1966
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Sheila Hancock"
+    recipient_type: "person"
+    person_id: "99633"
+    productions:
+      - "Entertaining Mr. Sloane"
+    production_ids:
+      - "bway-321529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -120,7 +135,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -134,6 +149,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Entertaining Mr. Sloane
@@ -222,7 +240,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actress (Play) | Sheila Hancock | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -243,7 +267,7 @@ Upon finding his dead father, Ed is initially insistent that justice be served a
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -251,3 +275,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Entertaining Mr Sloane](https://en.wikipedia.org/wiki/Entertaining_Mr_Sloane) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

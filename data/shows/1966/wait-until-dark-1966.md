@@ -166,7 +166,22 @@ wikipedia:
   summary: "Wait Until Dark is a play by Frederick Knott, first performed on Broadway in 1966 and often revived since then. A film adaptation was released in 1967, and the play was published in the same year."
   plot: "Susy Hendrix is a blind Greenwich Village housewife who becomes the target of three con-men searching for the heroin hidden in a doll, which her husband Sam unwittingly transported from Canada as a favor to a woman who has since been murdered. \"Roat\" leads his companions into thinking that they are going to be rich and will get the heroin soon enough, but in the end he murders all of his partners after they outlive their usefulness.\nThe trio tries to convince Susy that her husband will be suspected of murdering the woman, and the only way to protect him is to give them the doll, which connects him to her. Little do the men know that Gloria, a little girl in the upstairs apartment, has stolen the doll after finding out it was not a gift for her.\nOne of the men poses as Sergeant Carlino, a strange police detective, while another poses as Mike, an old friend of her husband dropping by for a visit. Susy relies on \"Mike\", and he eventually begins to feel sympathy for her.\n\"Roat\" poses as both the elderly Mr. Roat and his \"son\", Roat Junior. Roat Senior ransacks Susy's room and steals a wedding photo from the bedroom. He threatens Susy's and her husband's well-being, so she calls the police.  Her call is intercepted by \"Mike\", and Susy is visited by \"Sergeant Carlino\".\nGloria returns and admits her theft of the doll, and Susy hides it. Susy contacts \"Mike\" to ask for help now that the doll is found. Gloria has been watching the nearby phone booth used by the con-men, and she alerts Susy that all three of the men she has been dealing with are tricking her. Susy sends Gloria to meet her husband on his way home from work, and begins planning to handle the intruders.\nRoat kills both of his partners after the men discover Susy has the doll in the apartment. He spills gas around the apartment to destroy any evidence.\nSusy turns off all the lights so that \"Roat\" cannot see her. \"Roat\" uses matches to see until Susy douses him with the gasoline. He uses the refrigerator light to see, threatens Susy, and tries to kill her. She ultimately defeats \"Roat\".\nSam bursts in with the police and finds that Susy has already dealt with Roat.  He sees that Mike is also dead. Gloria yells at the police when they appear too patronizing to Susy and defends Susy's ability to take care of herself. After the police leave, Susy and Sam embrace."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actress-play-03"
+    award: "tony"
+    year: 1966
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Lee Remick"
+    recipient_type: "person"
+    person_id: "65712"
+    productions:
+      - "Wait Until Dark"
+    production_ids:
+      - "bway-323150"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -181,7 +196,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -195,6 +210,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Wait Until Dark
@@ -302,7 +320,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actress (Play) | Lee Remick | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -326,7 +350,7 @@ Sam bursts in with the police and finds that Susy has already dealt with Roat.  
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -334,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wait Until Dark](https://en.wikipedia.org/wiki/Wait_Until_Dark) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

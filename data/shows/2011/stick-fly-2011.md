@@ -213,7 +213,22 @@ wikipedia:
   summary: "Stick Fly is a 2006 play written by Lydia R. Diamond."
   plot: "The show takes place at the LeVay Home, in Edgartown, as it is a point of contention where the family resides. The family was the first black family on the island, and the show deals with race, class, and gender politics."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actress-featured-role-play-04"
+    award: "tony"
+    year: 2012
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Condola Rashad"
+    recipient_type: "person"
+    person_id: "19425"
+    productions:
+      - "Stick Fly"
+    production_ids:
+      - "bway-329988"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -226,7 +241,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -243,6 +258,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Stick Fly
@@ -349,7 +367,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actress (Featured Role – Play) | Condola Rashad | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -365,7 +389,7 @@ The show takes place at the LeVay Home, in Edgartown, as it is a point of conten
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -374,3 +398,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stick Fly](https://en.wikipedia.org/wiki/Stick_Fly) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

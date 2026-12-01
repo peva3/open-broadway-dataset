@@ -278,7 +278,45 @@ wikipedia:
   summary: "Anne of the Thousand Days is a 1969 historical drama film based on the life of Anne Boleyn, directed by Charles Jarrott and produced by Hal B. Wallis. The screenplay by Bridget Boland and John Hale is based on Maxwell Anderson's 1948 play.\nThe film stars Richard Burton as King Henry VIII and Geneviève Bujold as Anne Boleyn. Irene Papas plays Catherine of Aragon, Anthony Quayle plays Cardinal Thomas Wolsey, and John Colicos plays Thomas Cromwell. Others in the cast include Michael Hordern, Katherine Blake, Peter Jeffrey, Joseph O'Conor, William Squire, Vernon Dobtcheff, Denis Quilley, Esmond Knight, and T. P. McKenna, who later played Henry VIII in Monarch. Burton's wife Elizabeth Taylor makes a brief, uncredited appearance.\nDespite receiving some negative reviews and mixed reviews from The New York Times and Pauline Kael, the film was nominated for 10 Academy Awards and won the award for Best Costume Design. Geneviève Bujold's portrayal of Anne, her first role in an English language film, was very highly praised, even by Time magazine, which otherwise skewered the movie."
   plot: "In London, 1536, Henry VIII considers whether or not he should sign the warrant for the execution of his second wife, Anne Boleyn.\nNine years earlier, in 1527, Henry has a problem: he reveals his dissatisfaction with his wife, Catherine of Aragon. He is enjoying a discreet affair with Mary Boleyn, a daughter of one of his courtiers, Sir Thomas Boleyn, but the king is bored with her too. At a court ball, he notices Mary's eighteen-year-old sister, Anne, who has returned from her education in France. She is engaged to the son of the Earl of Northumberland, and they have received their parents' permission to marry. The king, however, is enraptured with Anne's beauty and orders Cardinal Wolsey, his Lord Chancellor, to break the engagement.\nWhen news of this decision is carried to Anne, she reacts furiously. She blames the cardinal and the king for ruining her happiness. When Henry makes a rather clumsy attempt to seduce her, Anne bluntly informs him how she finds him.\nHenry brings her back to court with him, and she continues to resist his advances out of a mixture of repulsion for Henry and her lingering anger over her broken engagement. However, she becomes intoxicated with the power that the king's love gives her. Using this power, she continually undermines Cardinal Wolsey, who initially sees Anne as a passing love interest for the king.\nWhen Henry again presses Anne to become his mistress, she repeats that she never will give birth to an illegitimate child. Desperate to have a son, Henry suddenly comes up with the idea of marrying Anne in Catherine's place. Anne is stunned, but she agrees. Wolsey begs the king to abandon the idea because of the political consequences of divorcing Catherine. Henry refuses to listen.\nWhen Wolsey fails to persuade the pope to give Henry his divorce, Anne points out this failing to an enraged Henry. Wolsey is dismissed from office, and his magnificent palace in London is given as a present to Anne, who realizes she has finally fallen in love with Henry. They sleep together, and after discovering that she is pregnant, they are secretly married. Anne is given a splendid coronation, but the people jeer at her in disgust.\nMonths later, Anne gives birth to a daughter, Princess Elizabeth. Henry is displeased because he wanted a son, and their marital relationship begins to cool. His attentions are soon diverted to Lady Jane Seymour, one of Anne's maids. Once she discovers this liaison, Anne banishes Jane from court.\nDuring a row over Sir Thomas More's opposition to Anne's queenship, Anne refuses to sleep with her husband again unless More is put to death. More is executed, but Anne's subsequent pregnancy ends with a stillborn boy.\nHenry demands that his new minister Thomas Cromwell find a way to get rid of Anne. Cromwell tortures a servant in her household into confessing to adultery with the queen; he then arrests four other courtiers who are also accused of being Anne's lovers. Anne is taken to the Tower and placed under arrest. When she is told that she has been accused of adultery, Anne laughs until she sees her brother being brought into the Tower and learns he faces the same accusation.\nAt Anne's trial, she manages to cross-question Mark Smeaton, the tortured servant who finally admits that the charges against Anne were lies. Henry makes an appearance, then visits Anne in her chambers that night. He offers her freedom if she will agree to annul their marriage and make their daughter illegitimate. Anne refuses, saying that she would rather die than betray their daughter, whom she claims will rule after Henry. He slaps her and tells her that her disobedience will mean her death.\nIn the present, Henry decides to execute Anne. A few days later, she is taken to the scaffold and beheaded by a French swordsman. Henry rides off to marry Jane Seymour. Meanwhile, Elizabeth toddles alone in the garden as she hears cannon firing, announcing her mother's death."
   awards_text: "According to the Academy Awards exposé Inside Oscar, an expensive advertising campaign was mounted by Universal Studios that included serving champagne and filet mignon to members of the academy following each screening."
-awards: []
+awards:
+  - id: "tony-1949-actor-play-00"
+    award: "tony"
+    year: 1949
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Rex Harrison"
+    recipient_type: "person"
+    person_id: "92321"
+    productions:
+      - "Anne of the Thousand Days"
+    production_ids:
+      - "bway-311718"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
+  - id: "tony-1949-scenic-designer-00"
+    award: "tony"
+    year: 1949
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Sleepy Hollow"
+      - "Summer and Smoke"
+      - "Anne of the Thousand Days"
+      - "Death of a Salesman"
+      - "South Pacific"
+    production_ids:
+      - "bway-321041"
+      - "bway-322740"
+      - "bway-311718"
+      - "bway-322755"
+      - "bway-7271"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -293,7 +331,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -307,6 +345,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Anne Of The Thousand Days
@@ -429,7 +470,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Actor (Play) | Rex Harrison | won |
+| 1949 | Scenic Designer | Jo Mielziner | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -456,7 +504,7 @@ In the present, Henry decides to execute Anne. A few days later, she is taken to
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -464,3 +512,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anne of the Thousand Days](https://en.wikipedia.org/wiki/Anne_of_the_Thousand_Days) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

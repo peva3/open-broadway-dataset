@@ -295,7 +295,22 @@ wikipedia:
   summary: "Whoopee! is a 1928 musical comedy play with a book based on Owen Davis's play, The Nervous Wreck. The musical libretto was written by William Anthony McGuire, with music by Walter Donaldson and lyrics by Gus Kahn. The musical premiered on Broadway in 1928, starring Eddie Cantor, and introduced the hit song \"Love Me or Leave Me\", sung by Ruth Etting. A film version opened in 1930."
   plot: "Setting: Mission Rest, Arizona; Black Top Canyon; The Bar \"M\" Ranch; the Wilderness; the Desert.\nSheriff Bob Wells and the daughter of a rancher Sally Morgan are getting married. She is in love with Wanenis, whose part-Indian heritage presents social difficulties for their romance. Sally abandons Sheriff Bob and their wedding, catching a ride with Henry Williams. As a hypochondriac, Henry has problems of his own, but Sally adds to his problems when she leaves a note saying they have eloped. A chase ensues, with the jilted Bob; Mary, Henry's nurse who is in love with him; and a cast of others. Along the way they arrive at the Indian Reservation where Wanenis lives.  The movie star Leslie Daw enters the proceedings and sings the torchy, sentimental \"Love Me, or Leave Me\"."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-choreographer-02"
+    award: "tony"
+    year: 1979
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Dan Siretta"
+    recipient_type: "person"
+    person_id: "20749"
+    productions:
+      - "Whoopee!"
+    production_ids:
+      - "bway-7844"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -310,7 +325,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -324,6 +339,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Whoopee!
@@ -456,7 +474,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Choreographer | Dan Siretta | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -474,7 +498,7 @@ Sheriff Bob Wells and the daughter of a rancher Sally Morgan are getting married
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -482,3 +506,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whoopee!](https://en.wikipedia.org/wiki/Whoopee%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

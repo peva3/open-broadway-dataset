@@ -134,7 +134,22 @@ wikipedia:
   summary: "The Goodbye People is a play by Herb Gardner. The play had a brief run on Broadway in 1968 and was made into a film which was released in 1986."
   plot: "The dramedy focuses on elderly Max Silverman, who is determined to reopen the Coney Island Boardwalk hot dog stand he closed twenty-two years earlier for renovation, despite the fact he's recovering from a severe heart attack and it's the middle of February. He demands assistance from his daughter Nancy, who abandoned her husband, changed her name from Shirley, and had a nose job in an effort to assume a new and more exciting identity but has come to realize it takes more than a $4,000 rhinoplasty to erase the past. Into their lives arrives neurotic Arthur Korman, who comes to the beach to watch the sunrise and forget he despises his career choice and inability to quit a job he hates. With the help of each other, the trio manages to jump start their individual dreams before tragedy intercedes."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actress-play-03"
+    award: "tony"
+    year: 1969
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Brenda Vaccaro"
+    recipient_type: "person"
+    person_id: "12729"
+    productions:
+      - "The Goodbye People"
+    production_ids:
+      - "bway-321635"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -149,7 +164,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -163,6 +178,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Goodbye People
@@ -256,7 +274,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actress (Play) | Brenda Vaccaro | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -273,7 +297,7 @@ The dramedy focuses on elderly Max Silverman, who is determined to reopen the Co
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -281,3 +305,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goodbye People](https://en.wikipedia.org/wiki/The_Goodbye_People) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

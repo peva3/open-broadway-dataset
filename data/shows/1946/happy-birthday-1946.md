@@ -252,7 +252,45 @@ wikipedia:
   summary: "Happy Birthday is a comedic stage play written by American playwright Anita Loos. The play premiered on Broadway at the Broadhurst Theatre in 1946. The show was nominated for two Tony Awards, Best Costumes by Lucinda Ballard and Best Lead Actress in a Play for Helen Hayes, who won the award as Addie Bemis. The plays tells the story of a librarian and her escapades when she decides to have a night on the town."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1947-actress-play-01"
+    award: "tony"
+    year: 1947
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Helen Hayes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Happy Birthday"
+    production_ids:
+      - "bway-9170"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
+  - id: "tony-1947-costume-designer-00"
+    award: "tony"
+    year: 1947
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Lucinda Ballard"
+    recipient_type: "person"
+    person_id: "69975"
+    productions:
+      - "Happy Birthday"
+      - "Another Part of the Forest"
+      - "Street Scene"
+      - "John Loves Mary"
+      - "The Chocolate Soldier"
+    production_ids:
+      - "bway-9170"
+      - "bway-320964"
+      - "bway-7329"
+      - "bway-320982"
+      - "bway-3987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -268,7 +306,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -282,6 +320,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Happy Birthday
@@ -403,7 +444,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1947 | Actress (Play) | Helen Hayes | won |
+| 1947 | Costume Designer | Lucinda Ballard | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -421,7 +469,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -429,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Birthday (play)](https://en.wikipedia.org/wiki/Happy_Birthday_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

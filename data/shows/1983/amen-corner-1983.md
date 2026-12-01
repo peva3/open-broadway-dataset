@@ -251,7 +251,22 @@ wikipedia:
   summary: "Amen Corner is a musical with a book by Philip Rose and Peter Udell, lyrics by Udell,  music by Garry Sherman, orchestration by Garry Sherman and Dunn Pearson and dance arrangements by Dunn Pearson and George Butcher, based on the 1954 play of the same title by James Baldwin.  The score consists of mostly gospel-inspired music."
   plot: "Margaret Alexander, the pastor of a storefront church in Harlem in the early 1960s loses some of her sheen of righteousness in the eyes of her poor but devout, congregation, when her wayward jazz-trombonist husband Luke returns after many years, now ill.  Luke had always been trouble, and Sister Margaret had tried to keep him out of the life of her son, David, who she wants to become pastor some day.  Now David wants to see his father, and Luke claims to have changed.  Meanwhile, members of the church have seen David sneaking out to bars at night.  Some argue that Margaret should step down as pastor.\nMargaret struggles with her feelings for her husband, who says he still loves her, and her teenaged son, David, who has lost his faith and threatens to leave home.  She finally reconciles with her dying husband, which purges her of her bitterness, and finds the strength to continue her religious mission."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actress-musical-01"
+    award: "tony"
+    year: 1984
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Rhetta Hughes"
+    recipient_type: "person"
+    person_id: "92368"
+    productions:
+      - "Amen Corner"
+    production_ids:
+      - "bway-3164"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -266,7 +281,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -280,6 +295,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Amen Corner
@@ -403,7 +421,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actress (Musical) | Rhetta Hughes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -421,7 +445,7 @@ Margaret struggles with her feelings for her husband, who says he still loves he
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -429,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amen Corner (musical)](https://en.wikipedia.org/wiki/Amen_Corner_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

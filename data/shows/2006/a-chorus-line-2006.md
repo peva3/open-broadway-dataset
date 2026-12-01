@@ -922,7 +922,37 @@ wikipedia:
   summary: "A Chorus Line is a 1975 musical conceived by Michael Bennett with music by Marvin Hamlisch, lyrics by Edward Kleban, and a book by James Kirkwood Jr. and Nicholas Dante.\nSet on the bare stage of a Broadway theater, the musical is centered on seventeen Broadway dancers auditioning for spots on a chorus line. A Chorus Line provides a glimpse into the personalities of the performers and the choreographer, as they describe the events that have shaped their lives and their decisions to become dancers.\nFollowing several workshops and an Off-Broadway production, A Chorus Line opened at the Shubert Theatre on Broadway July 25, 1975, directed by Michael Bennett and co-choreographed by Bennett and Bob Avian. An unprecedented box office and critical hit, the musical received twelve Tony Award nominations and won nine, in addition to the 1976 Pulitzer Prize for Drama.\nThe original Broadway production ran for 6,137 performances, becoming the longest-running production in Broadway history until surpassed by Cats in 1997, and the longest-running Broadway musical originally produced in the US, until surpassed in 2011 by the revival of Chicago. It remains the seventh longest-running Broadway show …"
   plot: "The show opens during an audition for an upcoming Broadway production. The formidable director Zach and his assistant choreographer Larry put the 24 dancers through their paces. Every dancer is desperate for work (\"I Hope I Get It\"). After a round of cuts, 17 dancers remain. Zach tells them he is looking for a strong eight-member dancing chorus of four boys and four girls. Wanting to learn more about them, he asks the dancers to introduce themselves. Reluctantly, the dancers reveal their pasts. The stories generally progress chronologically from early life experiences through adulthood to their chosen career.\nThe first candidate, Mike Costa, explains that he is the youngest of 12 children. He recalls his first experience with dance, watching his sister Rosalie's dance class when he was a preschooler (\"I Can Do That\"). Mike replaced her one day when she refused to go to class—and he stayed. As Bobby Mills tries to hide his unhappy childhood by making jokes, the other dancers distrust this strange audition process and debate what they should reveal to Zach (\"And...\"), but since they all need the job, the session continues.\nZach is angered that the streetwise Sheila Bryant is seemingly not taking the audition seriously. Opening up, she reveals that her mother married at a young age and her father neither cared about nor loved them. At age six she realized, as had fellow auditionees Bebe Benzenheimer and Maggie Winslow, that ballet helped her escape her unhappy family life (\"At the Ballet\"). Scatterbrained and tone-deaf Kristine Urich-DeLuca laments being unable to sing, while her husband Al finishes her phrases in tune (\"Sing!\").\nMark Anthony, the youngest dancer, relates his first exposure to the male and female anatomy and his first wet dream, and the 4 ft 10 in (1.47 m) Connie Wong laments the problems of being short, while the other dancers share their own memories of adolescence (\"Hello Twelve, Hello Thirteen, Hello Love\"). Diana Morales describes her horrible high school acting class (\"Nothing\"), Don Kerr remembers his first job at a nightclub and Judy Turner reflects on her problematic childhood while others talk about their parents' opinions (\"Mother\"). Greg Gardner discusses discovering his homosexuality and Richie Walters recounts nearly becoming a kindergarten teacher (\"Gimme the Ball\"). Finally, the newly-buxom Val Clark explains that talent alone isn't everything without good looks, and plastic surgery can really help improve one's image and career prospects (\"Dance: Ten, Looks: Three\").\nThe dancers go downstairs to learn a song for the audition's next section, but experienced dancer Cassie Ferguson, who has had notable successes as a soloist, stays onstage to talk to Zach. They have a history together: Zach had previously cast her in featured parts, and they had lived together for several years. Zach tells Cassie that she is too good for the chorus and shouldn't be at this audition. However, she explains her current inability to find solo work and is willing to \"come home\" to the chorus where she can at least express her passion for dance (\"The Music and the Mirror\"). Zach relents and sends her downstairs to learn the dance combination.\nZach calls Paul San Marco, who has been reluctant to share his past, onstage for a private talk, and he emotionally details his childhood and teenage years, his early career in a drag act, facing his manhood and his homosexuality, and his parents ultimately discovering his lifestyle and disowning him for it, before breaking down, with Zach comforting him. Cassie and Zach's complex relationship resurfaces during a run-through of the number created to showcase an unnamed star (\"One\"). Zach confronts Cassie, feeling that she is \"dancing down,\" and they rehash the issues in their relationship and her career. Zach points to the machine-like movement of the other dancers, who have all blended together and will probably never be recognized individually, and mockingly asks if she wants …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Charlotte d'Amboise"
+    recipient_type: "person"
+    person_id: "17405"
+    productions:
+      - "A Chorus Line"
+    production_ids:
+      - "bway-9570"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-revival-musical-02"
+    award: "tony"
+    year: 2007
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "A Chorus Line"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Chorus Line"
+    production_ids:
+      - "bway-9570"
+    note: "Producer: Vienna Waits Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -936,7 +966,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -954,6 +984,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Chorus Line
@@ -1139,7 +1172,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actress (Featured Role – Musical) | Charlotte d'Amboise | nominated |
+| 2007 | Revival (Musical) | A Chorus Line | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1160,7 +1200,7 @@ Zach calls Paul San Marco, who has been reluctant to share his past, onstage for
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -1170,3 +1210,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Chorus Line](https://en.wikipedia.org/wiki/A_Chorus_Line) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

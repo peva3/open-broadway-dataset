@@ -486,7 +486,172 @@ wikipedia:
   summary: "Follies is a musical with music and lyrics by Stephen Sondheim and a book by James Goldman.\nThe plot centers on a crumbling Broadway theater, now scheduled for demolition, previously home to a musical revue (based on the Ziegfeld Follies). The evening follows a reunion of the Weismann Girls who performed during the interwar period. Several of the former showgirls perform their old numbers, often accompanied by the ghosts of their younger selves. The score offers a pastiche of 1920s and 1930s musical styles, evoking a nostalgic tone.\nThe original Broadway production, directed by Harold Prince and Michael Bennett, with choreography by Bennett, opened April 4, 1971. The musical was nominated for 11 Tony Awards and won seven at the 26th Tony Awards. The original production, among the most costly on Broadway, ran for over 500 performances but ultimately lost its entire investment. The musical has had a number of major revivals, and several of its songs have become standards, including \"Broadway Baby\", \"I'm Still Here\", \"Too Many Mornings\", \"Could I Leave You?\", and \"Losing My Mind\"."
   plot: "In 1971, on the soon-to-be-demolished stage of the Weismann Theatre, a reunion is being held to honor the Weismann's Follies shows past and the chorus girls who performed there every year between the two world wars. The once resplendent theater is now little but planks and scaffolding (\"Prologue\"/\"Overture\"). As the ghosts of the young showgirls slowly drift through the theater, a majordomo enters with his entourage of waiters and waitresses. They pass through the spectral showgirls without seeing them.\nSally Durant Plummer, \"blond, petite, sweet-faced\" and at 49 \"still remarkably like the girl she was thirty years ago\", a former Weismann girl, is the first guest to arrive, and her ghostly youthful counterpart moves towards her. Phyllis Rogers Stone, a stylish and elegant woman, arrives with her husband Ben, a renowned philanthropist and politician. As their younger counterparts approach them, Phyllis comments to Ben about their past. He feigns a lack of interest; there is an underlying tension in their relationship. As more guests arrive, Sally's husband, Buddy, enters. He is a salesman, in his early 50s, appealing and lively, whose smiles cover inner disappointment.\nFinally, Weismann enters to greet his guests. Roscoe, the old master of ceremonies, introduces the former showgirls (\"Beautiful Girls\"). Former Weismann performers at the reunion include Max and Stella Deems, who lost their radio jobs and became store owners in Miami; Solange La Fitte, a coquette, who is vibrant and flirtatious even at 66; Hattie Walker, who has outlived five younger husbands; Vincent and Vanessa, former dancers who now own an Arthur Murray franchise; Heidi Schiller, for whom Franz Lehár once wrote a waltz (\"or was it Oscar Straus?\" Facts never interest her; what matters is the song!); and Carlotta Campion, a film star who has embraced life and benefited from every experience.\nAs the guests reminisce, the stories of Ben, Phyllis, Buddy, and Sally unfold. Phyllis and Sally were roommates while in the Follies, and Ben and Buddy were best friends at school in New York. When Sally sees Ben, her former lover, she greets him self-consciously (\"Don't Look at Me\"). Buddy and Phyllis join their spouses and the foursome reminisces about the old days of their courtship and the theater, their memories vividly coming to life in the apparitions of their young counterparts (\"Waiting For The Girls Upstairs\"). Each of the four is shaken at the realization of how life has changed them. Elsewhere, Willy Wheeler (portly, in his sixties) cartwheels for a photographer. Emily and Theodore Whitman, ex-vaudevillians in their seventies, perform an old routine (\"The Rain on the Roof\"). Solange proves she is still fashionable at what she claims is 66 (\"Ah, Paris!\"), and Hattie Walker performs her old showstopping number (\"Broadway Baby\").\nBuddy warns Phyllis that Sally is still in love with Ben, and she is shaken by how the past threatens to repeat itself. Sally is awed by Ben's apparently glamorous life, but Ben wonders if he made the right choices and considers how things might have been (\"The Road You Didn't Take\"). Sally tells Ben how her days have been spent with Buddy, trying to convince him (and herself) that she is happily married. (\"In Buddy's Eyes\"). However, it is clear that Sally is still in love with Ben – even though their affair ended badly when Ben decided to marry Phyllis. She shakes loose from the memory and begins to dance with Ben, who is touched by the memory of the Sally he once cast aside.\nPhyllis interrupts this tender moment and has a biting encounter with Sally. Before she has a chance to really let loose, they are both called on to participate in another performance – Stella Deems gets Sally, Phyllis, Emily, Hattie, and some others to perform an old number (\"Who's That Woman?\"), as they are mirrored by their younger selves. Afterward, Phyllis and Ben angrily discuss their lives and relationship, which has become numb and emotionless. Sally is …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1972-actress-musical-00"
+    award: "tony"
+    year: 1972
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Alexis Smith"
+    recipient_type: "person"
+    person_id: "2821"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actress-musical-02"
+    award: "tony"
+    year: 1972
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Dorothy Collins"
+    recipient_type: "person"
+    person_id: "24958"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1972
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gene Nelson"
+    recipient_type: "person"
+    person_id: "37999"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-book-musical-02"
+    award: "tony"
+    year: 1972
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: "by James Goldman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-choreographer-00"
+    award: "tony"
+    year: 1972
+    category: "Choreographer"
+    result: "won"
+    recipient: "Michael Bennet"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-costume-designer-00"
+    award: "tony"
+    year: 1972
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-director-musical-00"
+    award: "tony"
+    year: 1972
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince and Michael Bennett"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-lighting-designer-00"
+    award: "tony"
+    year: 1972
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-musical-02"
+    award: "tony"
+    year: 1972
+    category: "Musical"
+    result: "nominated"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: "Produced by Harold Prince"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-original-musical-score-00"
+    award: "tony"
+    year: 1972
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "tony-1972-scenic-designer-00"
+    award: "tony"
+    year: 1972
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -503,7 +668,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -518,6 +683,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Follies
@@ -686,7 +854,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Actress (Musical) | Alexis Smith | won |
+| 1972 | Actress (Musical) | Dorothy Collins | nominated |
+| 1972 | Actor (Featured Role – Musical) | Gene Nelson | nominated |
+| 1972 | Book (Musical) | Follies | nominated |
+| 1972 | Choreographer | Michael Bennet | won |
+| 1972 | Costume Designer | Florence Klotz | won |
+| 1972 | Director (Musical) | Harold Prince and Michael Bennett | won |
+| 1972 | Lighting Designer | Tharon Musser | won |
+| 1972 | Musical | Follies | nominated |
+| 1972 | Original Musical Score | Follies | won |
+| 1972 | Scenic Designer | Boris Aronson | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -709,7 +893,7 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -718,3 +902,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

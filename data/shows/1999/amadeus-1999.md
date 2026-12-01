@@ -367,7 +367,37 @@ wikipedia:
   summary: "Amadeus is a 1979 play by Peter Shaffer which gives a fictional account of the lives of composers Wolfgang Amadeus Mozart and Antonio Salieri, imagining a rivalry between the two at the court of Joseph II, Holy Roman Emperor. It was inspired by Alexander Pushkin's short 1830 play Mozart and Salieri, which Nikolai Rimsky-Korsakov used in 1897 as the libretto for an opera of the same name.\nThe play makes significant use of the music of Mozart, Salieri and other composers of the period. The premieres of Mozart's operas The Abduction from the Seraglio, The Marriage of Figaro, Don Giovanni, and The Magic Flute are the settings for key scenes. It was presented at the Royal National Theatre, London in 1979, then moved to Her Majesty's Theatre in the West End followed by a Broadway production. It won the 1981 Tony Award for Best Play and Shaffer adapted it for the much acclaimed 1984 film of the same name."
   plot: "Since the play's original run, Shaffer extensively revised his play, including changes to plot details; the following is common to all revisions.\nThe composer Salieri is an impoverished old man, having long outlived his fame. Speaking directly to the audience, he claims to have used poison to assassinate Mozart and promises to explain himself. The action then flashes back to the eighteenth century, at a time when Salieri is the wealthy and acclaimed court composer of the Austrian emperor. He adores Mozart's compositions and is thrilled at the chance to meet him, during a salon honouring his patron. But when he finally catches sight of Mozart, he is deeply disappointed to instead see the composer crawling around on his hands and knees, engaging in profane talk with his future bride Constanze Weber.\nSalieri cannot reconcile Mozart's boorish behaviour with the genius that God has inexplicably bestowed upon him, nor can he understand why God would not bestow similar gifts on him, a devout and chaste Catholic. Salieri renounces God and vows to do everything in his power to destroy Mozart. He befriends the composer and becomes his close confidant, while actively hampering and disrupting his professional career. Mozart's own fortunes are not helped due to his vulgar nature. On more than one occasion, only the personal intervention of Emperor Joseph II allows Mozart to continue (interventions which Salieri opposes and then is all too happy to take credit for when Mozart assumes it was he who intervened). Salieri humiliates Constanze by forcing her to strip naked in front of him when she comes to him for help. He smears Mozart's character with the Imperial Court, ruining many opportunities for the composer.\nA major theme in Amadeus is Mozart's repeated attempts to win the acceptance of Vienna's aristocracy with increasingly brilliant compositions, which are always frustrated either by Salieri's machinations or because the aristocrats cannot appreciate Mozart's innovations and willingness to challenge the accepted standards of classical music. \nTowards the end of the play, with his life completely ruined, Mozart is visited one last time by Salieri, who reveals he has been Mozart's enemy all along. This triggers a complete mental and physical breakdown in the composer. He later dies in Constanze's arms, singing a nursery tune.\nSalieri recounts how for the next thirty years, he was honored as the \"greatest\" composer in all of Europe, after which audiences began to turn away from his music and toward that of Mozart, as the world finally comes to recognize his true genius. With his tale finished, Salieri posts a written account of his false confession before attempting suicide with a shaving razor. He survives and his confession is met with disbelief and eventually rejected. Defeated, Salieri, doomed to live the rest of his life in obscurity and failure, absolves the audience of their mediocrity."
   awards_text: "1979 Evening Standard Theatre Award for Best Play\n1981 Drama Desk Award for Outstanding New Play\n1981 Tony Awards for Best Play and Best Leading Actor in a Play (Ian McKellen), Best Direction of a Play (Peter Hall), Best Scenic Design and Best Lighting Design (both John Bury). Nominations for Best Leading Actor in a Play (Tim Curry) and for Best Costume Design (John Bury)."
-awards: []
+awards:
+  - id: "tony-2000-actor-play-04"
+    award: "tony"
+    year: 2000
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "David Suchet"
+    recipient_type: "person"
+    person_id: "22325"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "tony-2000-revival-play-01"
+    award: "tony"
+    year: 2000
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Amadeus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: "Produced by Kim Poster, PW Productions, Adam Epstein, SFX Theatrical Group, Center Theatre Group/ Ahmanson Theatre, Back Row Productions, Old Ivy Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -380,7 +410,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -397,6 +427,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Amadeus
@@ -528,7 +561,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Actor (Play) | David Suchet | nominated |
+| 2000 | Revival (Play) | Amadeus | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -549,7 +589,7 @@ Salieri recounts how for the next thirty years, he was honored as the "greatest"
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -558,3 +598,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amadeus (play)](https://en.wikipedia.org/wiki/Amadeus_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

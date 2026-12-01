@@ -280,7 +280,22 @@ wikipedia:
   summary: "Stepping Out is a play written by Richard Harris in 1984. It was produced in the West End, London, where it received the Evening Standard Comedy of the Year Award, and on Broadway, New York."
   plot: "The play concerns eight individuals from disparate backgrounds and with differing motivations who attend the same weekly tap dancing class in a dingy North London church hall. Despite the students at first treating the classes as social occasions, and showing little co-ordination, they later develop a level of skill and cohesiveness. The dance routines are the background for the focus of the play, the relationship and interaction of different people."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-actress-featured-role-play-03"
+    award: "tony"
+    year: 1987
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Carole Shelley"
+    recipient_type: "person"
+    person_id: "14880"
+    productions:
+      - "Stepping Out"
+    production_ids:
+      - "bway-323886"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -293,7 +308,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -310,6 +325,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Stepping Out
@@ -436,7 +454,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actress (Featured Role – Play) | Carole Shelley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -452,7 +476,7 @@ The play concerns eight individuals from disparate backgrounds and with differin
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -461,3 +485,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stepping Out (play)](https://en.wikipedia.org/wiki/Stepping_Out_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -528,7 +528,37 @@ wikipedia:
   summary: "If/Then is a musical with a libretto by Brian Yorkey and a theatrical score by Tom Kitt, directed by Michael Greif. It tells the story of a 38-year-old woman named Elizabeth who moves back to New York City for a fresh start.\nIf/Then began previews on Broadway at the Richard Rodgers Theatre on March 5, 2014, opened on March 30, 2014, and closed on March 22, 2015, a total of 401 performances and 29 previews. The cast recording was released by Masterworks Broadway on June 3, 2014, and debuted at number 19 on the Billboard 200, the highest-charting Broadway cast recording since the cast recording of The Book of Mormon was released in 2011.\nIf/Then started its national tour in Denver, Colorado, on October 13, 2015. On January 27, 2016, Jackie Burns replaced Idina Menzel as Elizabeth for the remainder of the tour."
   plot: "38-year-old divorcee Elizabeth moves back to her hometown of New York City to start her life anew. Her kindergarten teacher friend Kate suggests she adopt the nickname Liz and attend a concert, while her activist friend Lucas suggests she return to her college nickname of Beth and join him at a rally. The work switches back and forth between the two possible timelines.\nLiz meets an army doctor named Josh, and after a brief hesitation, falls in love with him. Josh introduces Lucas to his friend David, and they too begin a relationship. Liz and Josh have two children, but Josh, having delayed his third tour of duty as long as possible, is deployed and killed in action. Meanwhile, Kate's marriage ends in divorce, and David encourages Liz to confront her loss.\nBeth, having brushed off Josh, receives a call from her former classmate Stephen, who offers her a job as a city planner. After an awkward kiss with Stephen, Beth invites Lucas over, and they have sex. Lucas is in love with Beth, but she is not interested in him. Beth learns she is pregnant with Lucas's child, but opts to get an abortion, ruining their friendship. Years pass, and Beth throws herself into work while remaining lonely. After a harrowing near-death experience, Beth urges Kate and Anne to make up and love each other while they can.\nFive years after the opening scene, Liz and Beth both meet their friends in the park. Liz reconnects with Stephen, who has a job opportunity for her, while Beth meets Josh, back from his originally scheduled third tour of duty. Both women take the new opportunity and face the future."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actress-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Idina Menzel"
+    recipient_type: "person"
+    person_id: "48089"
+    productions:
+      - "If/Then"
+    production_ids:
+      - "bway-330657"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-original-musical-score-03"
+    award: "tony"
+    year: 2014
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "If/Then"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "If/Then"
+    production_ids:
+      - "bway-330657"
+    note: "Music: Tom Kitt Lyrics: Brian Yorkey"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -541,7 +571,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -558,6 +588,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # If/Then
@@ -689,7 +722,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Musical) | Idina Menzel | nominated |
+| 2014 | Original Musical Score | If/Then | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -708,7 +748,7 @@ Five years after the opening scene, Liz and Beth both meet their friends in the 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -717,3 +757,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [If/Then](https://en.wikipedia.org/wiki/If/Then) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -242,7 +242,26 @@ wikipedia:
   summary: "Six Characters in Search of an Author (Italian: Sei personaggi in cerca d'autore [ˈsɛi persoˈnaddʒi in ˈtʃerka dauˈtoːre]) is an Italian play by Luigi Pirandello, written and first performed in 1921. An absurdist metatheatric play about the relationship among authors, their characters, and theatre practitioners, it premiered at the Teatro Valle in Rome to a mixed reception, with shouts from the audience of \"Manicomio!\" (\"Madhouse!\") and \"Incommensurabile!\" (\"Off the scale!\"), a reaction to the play's illogical progression. Reception improved at subsequent performances, especially after Pirandello provided for the play's third edition, published in 1925, a foreword clarifying its structure and ideas.\nThe play was given in an English translation in the West End of London in February 1922, and had its American premiere in October of that year at the Princess Theatre, New York."
   plot: "An acting company prepares to rehearse the play The Rules of the Game by Luigi Pirandello. As the rehearsal is about to begin, they are unexpectedly interrupted by the arrival of six strange people. The Director of the play, furious at the interruption, demands an explanation. The Father explains that they are unfinished characters in search of an author to finish their story. The Director initially believes them to be mad, but as they begin to argue among themselves and reveal details of their story, he begins to listen. The Father and The Mother had one child together (The Son), but they have separated and Mother has had three children by another man – The Stepdaughter, The Boy and The Child (a girl). The Father attempted to buy sex from The Stepdaughter, claiming he did not recognize her after so many years, but The Stepdaughter is convinced he knew who she was the entire time. The Mother walked in on The Father and The Stepdaughter shortly after The Father's proposal and informs The Stepdaughter that he is her ex-husband; they both express their disgust and outrage. While The Director is not an author, he agrees to stage their story despite disbelief among the jeering actors.\nAfter a 20-minute break, The Characters and The Company return to the stage to perform some of the story so far. They begin to perform the scene between The Stepdaughter and The Father in Madame Pace's shop, which the Director decides to call Scene I. The Characters are very particular about the setting, wanting everything to be as realistic as possible. The Director asks The Actors to observe the scene because he intends for them to perform it later. This sparks the first argument between The Director and The Characters over the acting of the play because The Characters had assumed that they would be performing it, seeing as they are The Characters already. The Director continues the play, but The Stepdaughter has more problems with the accuracy of the setting, saying she doesn't recognize the scene. Just as The Director is about to begin the scene once more, he realizes that Madame Pace is not with them. The Actors watch in disbelief as The Father lures her to the stage by hanging their coats and hats on racks, and Madame Pace follows, \"attracted by the very articles of her trade\".\n\nThe scene begins between Madame Pace and The Stepdaughter, with Madame Pace exhorting The Stepdaughter, telling her she must work as a prostitute to save The Mother's job. The Mother protests at having to watch the scene, but she is restrained. After The Father and The Stepdaughter act half of the scene, The Director stops them so that The Actors may perform what they have just done. The Characters break into laughter as The Actors try to imitate them. The Actors continue but The Stepdaughter cannot contain her laughter as The Actors use the wrong tones of voice and gestures. The Father begins another argument with The Director over the realism of The Actors compared to The Characters themselves. The Director allows The Characters to perform the rest of the scene and decides to have the rehearsals later.\nThis time, The Stepdaughter explains the rest of the scene during an argument with The Director over the truth on stage. The scene culminates in an embrace between The Father and The Stepdaughter, which is realistically interrupted by the distressed Mother. The line between reality and acting is blurred as the scene closes with The Director pleased with the first act.\nThe final act of the play begins in the garden. It is revealed that there was much arguing among the family members as The Father sent for The Mother, The Stepdaughter, The Child, The Boy, and The Son to come back and stay with him. The Son reveals that he hates the family for sending him away and does not consider The Stepdaughter or the others a part of his family. The scene ends with The Child drowning in a fountain, The Boy committing suicide with a revolver, and The Stepdaughter running out of the …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-director-play-or-musical-03"
+    award: "tony"
+    year: 1956
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Tyrone Guthrie"
+    recipient_type: "person"
+    person_id: "106367"
+    productions:
+      - "The Matchmaker"
+      - "Six Characters in Search of an Author"
+      - "Tamburlaine the Great"
+    production_ids:
+      - "bway-322920"
+      - "bway-322163"
+      - "bway-321248"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -257,7 +276,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -271,6 +290,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Six Characters in Search of an Author
@@ -380,7 +402,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Director [Play or Musical] | Tyrone Guthrie | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -402,7 +430,7 @@ The final act of the play begins in the garden. It is revealed that there was mu
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -410,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six Characters in Search of an Author](https://en.wikipedia.org/wiki/Six_Characters_in_Search_of_an_Author) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

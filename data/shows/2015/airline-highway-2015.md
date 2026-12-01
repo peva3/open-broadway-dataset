@@ -255,7 +255,67 @@ wikipedia:
   summary: "Airline Highway is an American play, written by Lisa D'Amour and set in New Orleans. Commissioned by the Steppenwolf Theatre Company, the play made its Broadway debut in April 2015 at Manhattan Theatre Club's Samuel J Friedman Theatre. It received four Tony Award nominations, including Best Featured Actor in a Play for K. Todd Freeman and Best Featured Actress in a Play for Julie White. Additionally, it received three Drama Desk Award nominations, winning one for Freeman. Its final performance was on June 7, 2015."
   plot: "Airline Highway takes place in the parking lot of The Hummingbird Motel, off the titular highway near New Orleans, where the residents have gathered to celebrate the life of Miss Ruby, an iconic burlesque queen who has been a mother figure to them all. Miss Ruby's life is nearing its end, and she requests that her funeral takes place while she is still alive. As the Mardi Gras-esque celebration continues into the night, the stories of the residents, their pain and disappointments unfold."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-actor-featured-role-play-02"
+    award: "tony"
+    year: 2015
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "K. Todd Freeman"
+    recipient_type: "person"
+    person_id: "61666"
+    productions:
+      - "Airline Highway"
+    production_ids:
+      - "bway-331143"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-actress-featured-role-play-04"
+    award: "tony"
+    year: 2015
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Julie White"
+    recipient_type: "person"
+    person_id: "61253"
+    productions:
+      - "Airline Highway"
+    production_ids:
+      - "bway-331143"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-costume-design-play-03"
+    award: "tony"
+    year: 2015
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "Airline Highway"
+    production_ids:
+      - "bway-331143"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-lighting-design-play-03"
+    award: "tony"
+    year: 2015
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Japhy Weideman"
+    recipient_type: "person"
+    person_id: "53051"
+    productions:
+      - "Airline Highway"
+    production_ids:
+      - "bway-331143"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -267,7 +327,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -284,6 +344,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Airline Highway
@@ -404,7 +467,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Featured Role – Play) | K. Todd Freeman | nominated |
+| 2015 | Actress (Featured Role – Play) | Julie White | nominated |
+| 2015 | Costume Design (Play) | David Zinn | nominated |
+| 2015 | Lighting Design (Play) | Japhy Weideman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -419,7 +491,7 @@ Airline Highway takes place in the parking lot of The Hummingbird Motel, off the
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -428,3 +500,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Airline Highway (play)](https://en.wikipedia.org/wiki/Airline_Highway_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

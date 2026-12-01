@@ -317,7 +317,52 @@ wikipedia:
   summary: "A Doll's Life was a 1982 musical with music by Larry Grossman, and a book and lyrics by Betty Comden and Adolph Green. A sequel to the 1879 Henrik Ibsen play A Doll's House, it told the story of what happened to the lead character, Nora Helmer, after she left her husband and her old life behind to face the world on her own; in doing so, it examined several aspects of feminism and the ways in which women are treated. \nA Doll's Life opened on Broadway at the Mark Hellinger Theatre on September 23, 1982, in a production directed by Hal Prince and starring Betsy Joslyn, George Hearn and Peter Gallagher. It closed three days later, after a run of 18 previews and 5 performances."
   plot: "Set within the framework of a contemporary rehearsal of Henrik Ibsen's classic play A Doll's House, it addresses the question of what might have transpired after Nora slammed the door and abandoned her tyrannical husband Torvald. Borrowing the fare from a young violinist, Otto, she takes the train to Christiania, where she accepts work in a cafe and soon becomes involved not only with Otto, but Eric Didrickson, the wealthy owner of shipping lines and fish canneries, and Johan Blecker, a lawyer, as well. Throughout the show, scenes in her new life mingle with intermittent flashbacks to the one she left behind."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-actor-musical-02"
+    award: "tony"
+    year: 1983
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "A Doll's Life"
+    production_ids:
+      - "bway-4285"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-book-musical-01"
+    award: "tony"
+    year: 1983
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "A Doll's Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's Life"
+    production_ids:
+      - "bway-4285"
+    note: "by Betty Comden and Adolph Green"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-original-musical-score-01"
+    award: "tony"
+    year: 1983
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "A Doll's Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's Life"
+    production_ids:
+      - "bway-4285"
+    note: "Music by Larry Grossman, lyrics by Betty Comden and Adolph Green"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -332,7 +377,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -346,6 +391,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Doll's Life
@@ -477,7 +525,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actor (Musical) | George Hearn | nominated |
+| 1983 | Book (Musical) | A Doll's Life | nominated |
+| 1983 | Original Musical Score | A Doll's Life | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -494,7 +550,7 @@ Set within the framework of a contemporary rehearsal of Henrik Ibsen's classic p
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -502,3 +558,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's Life](https://en.wikipedia.org/wiki/A_Doll%27s_Life) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

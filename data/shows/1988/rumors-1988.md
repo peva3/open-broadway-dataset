@@ -520,7 +520,22 @@ wikipedia:
   summary: "Rumors is a farcical play by Neil Simon that premiered in 1988."
   plot: "Attorneys Ken and Chris Gorman, close friends of Charley Brock, the Deputy Mayor of New York, and his wife, Myra, have arrived at the Brocks' residence for their 10th wedding anniversary party to find that all the servants are gone, Myra is missing, and Charley has shot himself in the head in his bedroom. Chris calls Charley's doctor, but before Chris can tell him what happened, Ken discovers that the bullet only went through Charley's earlobe and orders Chris not to tell the doctor anything. Before they can get an explanation from Charley, the doorbell rings, announcing the arrival of Charley's accountant, Lenny Ganz, and his wife, Claire. Lenny and Claire have just been in a car accident, leaving Lenny with a severe case of whiplash. While Ken and Chris attempt to cover up their hosts' absence, Claire and Lenny exchange rumors that either Charley or Myra is having an affair, though they cannot agree on which.\nLenny confronts Ken about his suspicious behavior, and Ken admits to the couple that Charley has attempted suicide and Myra is missing. He discovered Charley in bed with a bottle of Valium and assumes that Charley was falling asleep when he fired the gun, missing his head but hitting his earlobe. Claire additionally notices a small bloodstain on Ken's shirt. Wanting to avoid a scandal, Ken argues with Lenny against calling the police. Before they can agree on anything, another car arrives at the house. The two couples agree not to tell the new arrivals what has happened. Ken reenters Charley's bedroom, and Claire opens the door to let in Ernie Cusack, Charley's psychologist, and his wife Cookie, who has chronic back pain and hosts a cooking show on television. Claire, Chris, and Lenny engage the Cusacks in conversation, but Ernie deduces that they are hiding something. Chris lies that the guests have decided to surprise Charley and Myra by preparing the party without any servants. Though not fully convinced, Cookie agrees to cook dinner herself.\nSuddenly, a gunshot is heard in Charley's bedroom, and Ken briefly exits it in distress to request Chris's presence. Claire distracts the Cusacks while Lenny and Chris ascertain that Ken tripped while confiscating Charley's pistol, firing it off close to his head and leaving him mostly deaf. As the Cusacks prepare dinner and the others conspire to cover up what happened, the final guests arrive: Glenn Cooper, a politician running for State Senate, and his socialite wife Cassie. The two are in a midst of an argument over an alleged affair Glenn is having with another woman until Cassie furiously locks herself in the bathroom with a crystal. As the other guests filter back into the drawing room, the Brocks' mutual friends Harry and Joan call the house from Venezuela. The telephone is passed around haphazardly until it ends up with Ken, who is still unable to hear. As the Cusacks exit the kitchen with dinner prepared, Cassie screams at Glenn for causing her to drop her crystal in the toilet, Chris trips on the telephone cord, Lenny's neck twinges, Cookie's back spasms, and Ken hopelessly attempts to answer the phone.\n\nAs the guests finish dinner, the Cusacks and the Coopers have finally been informed about the situation with Charley and Myra. Ken's hearing is slowly recovering, but he has missed most of the conversation. The guests debate how best to handle their predicament until Cassie, still upset, shamelessly flirts with Lenny in an attempt to make Glenn jealous. They are interrupted by Charley, who calls from his room to inform the group that he is feeling better but needs more time to think. Ken remains bewildered until Glenn yells into his ear, which instantly cures Ken's deafness. Cassie continues flirting until Glenn hauls her outside, at which point Chris deduces that Myra is the one having the affair with Glenn while working on his campaign. An unknown woman then calls the house asking for Glenn, but the guests are unable to determine if it is Myra. Suddenly, a police …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1989-actress-featured-role-play-00"
+    award: "tony"
+    year: 1989
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Christine Baranski"
+    recipient_type: "person"
+    person_id: "17891"
+    productions:
+      - "Rumors"
+    production_ids:
+      - "bway-323944"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -533,7 +548,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -550,6 +565,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rumors
@@ -669,7 +687,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Actress (Featured Role – Play) | Christine Baranski | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -689,7 +713,7 @@ As the guests finish dinner, the Cusacks and the Coopers have finally been infor
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -698,3 +722,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rumors (play)](https://en.wikipedia.org/wiki/Rumors_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

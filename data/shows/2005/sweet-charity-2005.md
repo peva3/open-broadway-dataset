@@ -597,7 +597,52 @@ wikipedia:
   summary: "Sweet Charity is a musical with music by Cy Coleman, lyrics by Dorothy Fields, and book by Neil Simon, based on the screenplay for the 1957 Italian film Nights of Cabiria. It was directed and choreographed for Broadway by Bob Fosse starring his wife and muse Gwen Verdon as a dancer-for-hire at a Times Square dance hall, alongside John McMartin.\nThe musical premiered on Broadway in 1966, where it was nominated for nine Tony Awards, winning the Tony Award for Best Choreography. The production also ran in the West End and has run several revivals and international productions. It was adapted for the screen in 1969, directed and choreographed by Fosse in his feature-film directorial debut. Shirley MacLaine starred as the title character, and McMartin reprised his Broadway role as Oscar Lindquist."
   plot: "The young woman Charity Hope Valentine is a taxi dancer at a dance hall called the Fandango Ballroom in New York City. With a shoulder bag and a heart tattooed on her left shoulder, Charity meets her boyfriend Charlie in Central Park. While Charlie silently preens himself, Charity speaks the pick-up lines she imagines him saying, and tells him how handsome he is (\"You Should See Yourself\"). Charlie then steals her handbag and pushes her into the lake (usually the orchestra pit) before running off. Passers-by discuss the apparent drowning but do nothing, until a young Spaniard finally rescues her. In the Hostess Room of the Fandango Ballroom, Charity tries to convince both herself and the other skeptical taxi dancers that Charlie tried to save her. Nickie, a fellow dancer, tells Charity that “your big problem is you run your heart like a hotel – you got guys checkin’ in and out all the time”. The manager, Herman, arrives to tell them it is time for work. The hostess dancers proposition the audience in the front room of the Fandango Ballroom (\"Big Spender\"). Helene and Nickie try to comfort Charity about Charlie's absence (\"Charity's Soliloquy\").\nOn the street, after work, Charity gives to every beggar who approaches her until she realizes she has no money. Just then, film star Vittorio Vidal rushes out of the smart Pompeii Club, in pursuit of his beautiful mistress, Ursula. Ursula refuses to go back inside with Vittorio, who promptly takes the only-too-willing Charity instead. Inside the Pompeii Club, the dancers are dancing the latest craze, The Rich Man's Frug. To everyone's astonishment, the famous Vittorio is accompanied by the unknown Charity. She tries to steer him away from the subject of Ursula. Finally, he wants to dance. Not having eaten since breakfast, Charity faints. There is general agreement amongst the dancers that she needs to be \"laid down\". Vittorio asks \"where?\", and Charity recovers enough to prompt Vittorio with \"your apartment!\".\nLying down on Vittorio's bed, Charity claims she is no longer hungry. She admits she is a dance hall hostess, putting it down to \"the fickle finger of fate\" (a favorite expression of hers). Vittorio is struck by her humor and honesty. Starstruck, Charity asks for a signed photograph to prove to the girls she was really in his apartment. While Vittorio fetches props from his old movies for further evidence, Charity remarks on her good fortune (\"If My Friends Could See Me Now\"). Ursula arrives to apologize for her jealousy; Charity is swiftly bundled into a closet before Vittorio opens the door to Ursula. (\"Too Many Tomorrows\")  While Charity watches from the closet, Vittorio and Ursula have sex inside his four-poster bed.  The following morning, Charity is escorted from the room by a mortified Vittorio. In the Hostess Room, the girls are disappointed that Charity failed to get more out of Vittorio. Nickie announces she is not going to remain at this job for the rest of her life, prompting the girls to speculate on alternative careers (\"There's Gotta Be Something Better Than This\"), but Herman brings them back down to earth. Charity decides to seek some cultural enlightenment at the 92nd Street Y, where she gets stuck in a broken elevator with shy tax accountant Oscar Lindquist. While trying to calm him down, Charity learns that he is not married. She declares, \"Oh Oscar... You're gonna be all right.\" After helping Oscar overcome his claustrophobia (\"I'm the Bravest Individual\"), the pair are plunged into new panic when the lights stop working.\n\nAfter being trapped in a broken elevator, Oscar and Charity are finally rescued when it starts working again. Oscar invites Charity to go to church with him, to which she hesitantly agrees. As they walk under the Manhattan Bridge to the church, the faint cries of the next person to be stuck in the elevator are heard. The Rhythm of Life Church turns out to be a thin veneer on hippie culture (\"The Rhythm of Life\"). A police raid breaks up …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actress-musical-01"
+    award: "tony"
+    year: 2005
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Christina Applegate"
+    recipient_type: "person"
+    person_id: "17855"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-choreographer-01"
+    award: "tony"
+    year: 2005
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Wayne Cilento"
+    recipient_type: "person"
+    person_id: "109592"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-revival-musical-02"
+    award: "tony"
+    year: 2005
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Sweet Charity"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: "Producers: Barry and Fran Weissler, Clear Channel Entertainment, Edwin W. Schloss"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -611,7 +656,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -629,6 +674,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sweet Charity
@@ -813,7 +861,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actress (Musical) | Christina Applegate | nominated |
+| 2005 | Choreographer | Wayne Cilento | nominated |
+| 2005 | Revival (Musical) | Sweet Charity | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -833,7 +889,7 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -843,3 +899,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

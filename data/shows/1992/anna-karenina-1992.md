@@ -305,7 +305,67 @@ wikipedia:
   summary: "Anna Karenina is a 1992 musical with a book and lyrics by Peter Kellogg and music by Daniel Levine.  \nBased on the classic 1877 Leo Tolstoy novel of the same name, it focuses on the tragic title character, a fashionable but unhappily married woman, and her ill-fated liaison with Count Vronsky, which ultimately leads to her downfall."
   plot: "In 1870s Russia, Anna Karenina is a virtuous woman married to a government official 15 years older than she.  Anna falls in love with the handsome and charming Count Alexei Vronsky, but she is torn by her loyalty to her husband and small son.\nMeanwhile, Vronsky had first courted Ekaterina \"Kitty\" Alexandrovna Shcherbatsky, who chose him over gentleman farmer Konstantin Dmitrievich Levin.  When Vronsky falls in love with Anna instead, Kitty becomes ill, and Levin, heartsick, withdraws to his country estate.  Kitty and Levin finally declare their love for each other.\nAnna's choice of love over duty leads to tragedy:  Her affair with Vronsky is revealed, and she is shunned; eventually, she throws herself in front of an oncoming train."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1993-actress-musical-01"
+    award: "tony"
+    year: 1993
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Ann Crumb"
+    recipient_type: "person"
+    person_id: "5231"
+    productions:
+      - "Anna Karenina"
+    production_ids:
+      - "bway-3200"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1993
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gregg Edelman"
+    recipient_type: "person"
+    person_id: "41933"
+    productions:
+      - "Anna Karenina"
+    production_ids:
+      - "bway-3200"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-book-musical-01"
+    award: "tony"
+    year: 1993
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Anna Karenina"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna Karenina"
+    production_ids:
+      - "bway-3200"
+    note: "by Peter Kellogg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "tony-1993-original-musical-score-02"
+    award: "tony"
+    year: 1993
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Anna Karenina"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna Karenina"
+    production_ids:
+      - "bway-3200"
+    note: "Music by Daniel Levine, lyrics by Peter Kellogg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -318,7 +378,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -335,6 +395,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Anna Karenina
@@ -470,7 +533,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Actress (Musical) | Ann Crumb | nominated |
+| 1993 | Actor (Featured Role – Musical) | Gregg Edelman | nominated |
+| 1993 | Book (Musical) | Anna Karenina | nominated |
+| 1993 | Original Musical Score | Anna Karenina | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -488,7 +560,7 @@ Anna's choice of love over duty leads to tragedy:  Her affair with Vronsky is re
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -497,3 +569,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Karenina (musical)](https://en.wikipedia.org/wiki/Anna_Karenina_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

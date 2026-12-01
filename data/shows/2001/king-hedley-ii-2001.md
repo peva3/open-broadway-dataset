@@ -233,7 +233,97 @@ wikipedia:
   summary: "King Hedley II is a play by American playwright August Wilson, the ninth in his ten-part series, The Pittsburgh Cycle. The play ran on Broadway in 2001 and was revived Off-Broadway in 2007."
   plot: null
   awards_text: "2001 Broadway\nPulitzer Prize for Drama (2000 finalist)\nTony Award for Best Play (nomination)\nTony Award, Best Actor in a Play (Brian Stokes Mitchell) (nomination)\nTony Award, Best Actress in a Play (Leslie Uggams) (nomination)\nTony Award, Best Featured Actor in a Play (Charles Brown)(nomination)\nTony Award, Best Featured Actress in a Play, (Viola Davis) (WINNER)\nTony Award, Best Direction of a Play (Marion McClinton) (nomination)\nDrama Desk Award for Best Play (nomination)\nDrama Desk Award Outstanding Actor in a Play (Mitchell) (nomination)\nDrama Desk Award Outstanding Featured Actor in a Play (Brown) (nomination)\nDrama Desk Award Outstanding Featured Actress in a Play (Davis) (WINNER)\nDrama Desk Award Outstanding Set Design of a Play (David Gallo) (nomination)\n2007 Off-Broadway\nAudelco Award Dramatic Production of the Year (nomination)\nLucille Lortel Award for Outstanding Revival (nomination)"
-awards: []
+awards:
+  - id: "tony-2001-actor-play-03"
+    award: "tony"
+    year: 2001
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-play-04"
+    award: "tony"
+    year: 2001
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Leslie Uggams"
+    recipient_type: "person"
+    person_id: "66785"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actor-featured-role-play-01"
+    award: "tony"
+    year: 2001
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Charles Brown"
+    recipient_type: "person"
+    person_id: "16013"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-actress-featured-role-play-00"
+    award: "tony"
+    year: 2001
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-director-play-01"
+    award: "tony"
+    year: 2001
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Marion McClinton"
+    recipient_type: "person"
+    person_id: "74142"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "tony-2001-play-02"
+    award: "tony"
+    year: 2001
+    category: "Play"
+    result: "nominated"
+    recipient: "King Hedley II"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: "by August Wilson. Producers: Sageworks, Benjamin Mordecai, Jujamcyn Theaters, 52nd Street Productions, Spring Sirkin, Peggy Hill, Manhattan Theatre Club, Kardana-Swinsky Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -247,7 +337,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -264,6 +354,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # King Hedley II
@@ -386,7 +479,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Actor (Play) | Brian Stokes Mitchell | nominated |
+| 2001 | Actress (Play) | Leslie Uggams | nominated |
+| 2001 | Actor (Featured Role – Play) | Charles Brown | nominated |
+| 2001 | Actress (Featured Role – Play) | Viola Davis | won |
+| 2001 | Director (Play) | Marion McClinton | nominated |
+| 2001 | Play | King Hedley II | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -403,7 +507,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -412,3 +516,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Hedley II](https://en.wikipedia.org/wiki/King_Hedley_II) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

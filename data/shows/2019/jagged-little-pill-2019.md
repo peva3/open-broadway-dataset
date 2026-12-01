@@ -396,7 +396,232 @@ wikipedia:
   summary: "Jagged Little Pill is a jukebox musical with music by Alanis Morissette and Glen Ballard, lyrics by Morissette, and book by Diablo Cody, with additional music by Michael Farrell and Guy Sigsworth. The musical is inspired by the 1995 album of the same name by Morissette and deals with pain, healing, and empowerment. It premiered at the American Repertory Theater in Cambridge, Massachusetts, on May 5, 2018, directed by Diane Paulus.\nThe show began previews on Broadway in November 2019, but closed due to the COVID-19 pandemic. It reopened on October 21, 2021, and closed on December 17, 2021. For the 74th Tony Awards, Jagged Little Pill won two awards on 15 nominations, the most nominations of any show of the 2019–20 season. It also won the Grammy Award for Best Musical Theater Album."
   plot: "Setting: Connecticut"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2020-best-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Jagged Little Pill"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-book-of-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Book of a Musical"
+    result: "won"
+    recipient: "Jagged Little Pill"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-leading-role-in-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Elizabeth Stanley"
+    recipient_type: "person"
+    person_id: "29758"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Derek Klena"
+    recipient_type: "person"
+    person_id: "23122"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actor-in-a-featured-role-in-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Sean Allan Krill"
+    recipient_type: "person"
+    person_id: "99112"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-musical-00"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "won"
+    recipient: "Lauren Patten"
+    recipient_type: "person"
+    person_id: "65088"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Kathryn Gallagher"
+    recipient_type: "person"
+    person_id: "62619"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-performance-by-an-actress-in-a-featured-role-in-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Performance by an Actress in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Celia Rose Gooding"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-scenic-design-of-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Riccardo Hernández and Lucy Mackinnon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-costume-design-of-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Emily Rebholz"
+    recipient_type: "person"
+    person_id: "30770"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-lighting-design-of-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-sound-design-of-a-musical-01"
+    award: "tony"
+    year: 2020
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Jonathan Deans"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-direction-of-a-musical-02"
+    award: "tony"
+    year: 2020
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Diane Paulus"
+    recipient_type: "person"
+    person_id: "23403"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-choreography-01"
+    award: "tony"
+    year: 2020
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Sidi Larbi Cherkaoui"
+    recipient_type: "person"
+    person_id: "100052"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "tony-2020-best-orchestrations-01"
+    award: "tony"
+    year: 2020
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -409,7 +634,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -426,6 +651,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jagged Little Pill
@@ -550,7 +778,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 13 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Best Musical | Jagged Little Pill | nominated |
+| 2020 | Best Book of a Musical | Jagged Little Pill | won |
+| 2020 | Best Performance by an Actress in a Leading Role in a Musical | Elizabeth Stanley | nominated |
+| 2020 | Best Performance by an Actor in a Featured Role in a Musical | Derek Klena | nominated |
+| 2020 | Best Performance by an Actor in a Featured Role in a Musical | Sean Allan Krill | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Musical | Lauren Patten | won |
+| 2020 | Best Performance by an Actress in a Featured Role in a Musical | Kathryn Gallagher | nominated |
+| 2020 | Best Performance by an Actress in a Featured Role in a Musical | Celia Rose Gooding | nominated |
+| 2020 | Best Scenic Design of a Musical | Riccardo Hernández and Lucy Mackinnon | nominated |
+| 2020 | Best Costume Design of a Musical | Emily Rebholz | nominated |
+| 2020 | Best Lighting Design of a Musical | Justin Townsend | nominated |
+| 2020 | Best Sound Design of a Musical | Jonathan Deans | nominated |
+| 2020 | Best Direction of a Musical | Diane Paulus | nominated |
+| 2020 | Best Choreography | Sidi Larbi Cherkaoui | nominated |
+| 2020 | Best Orchestrations | Tom Kitt | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -566,7 +814,7 @@ Setting: Connecticut
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -575,3 +823,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jagged Little Pill (musical)](https://en.wikipedia.org/wiki/Jagged_Little_Pill_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

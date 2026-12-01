@@ -360,7 +360,22 @@ wikipedia:
   summary: "Caligula is a play written by Albert Camus, begun in 1938 (the date of the first manuscript is 1939) and published for the first time in May 1944 by Éditions Gallimard. It premiered on 26 September 1945 at the Théâtre Hébertot in Paris, starring Gérard Philipe (Caligula), Michel Bouquet and Georges Vitaly and was directed by Paul Œttly. The play was later the subject of numerous revisions. It is part of what Camus called the \"Cycle of the Absurd\", together with the novel The Stranger (1942) and the essay The Myth of Sisyphus (1942). A number of critics have reported the piece to be existentialist, though Camus always denied belonging to this philosophy. Its plot revolves around the historical figure of Caligula, a Roman Emperor famed for his cruelty and seemingly insane behavior."
   plot: "The play depicts Caligula, Emperor of Rome, torn by the death of Drusilla, his sister and lover. In Camus' version of events, Caligula eventually deliberately manipulates his own assassination. (Historically, Caligula's assassination took place on January 24, AD 41.)\nAlbert Camus wrote of his piece, \"Caligula, a seemingly kind prince, realises upon the death of Drusilla (his sister and his mistress) that men die and they are not happy. Obsessed by the quest for the Absolute and poisoned by contempt and horror, he tries to exercise through murder and systematic perversion of all values, a freedom, which he discovers in the end is not truly freedom. He rejects friendship and love, simple human solidarity, good and evil. He takes the word of those around him, he forces them to logic, he levels all around him by force of his refusal and by the rage of destruction which drives his passion for life.\" \nHe continues, \"But if his truth is to rebel against fate, his faculty is to oppose, and deny other men. One cannot destroy, without destroying oneself. This is why Caligula depopulates the world around him and, true to his logic, makes arrangements to arm those who will eventually kill him. Caligula is the story of a superior suicide. It is the story of the most human and the most tragic of errors. Unfaithful to man, loyal to himself, Caligula consents to die for having understood that no one can save himself all alone and that one cannot be free in opposition to other men.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-scenic-design-play-01"
+    award: "tony"
+    year: 1960
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Will Steven Armstrong"
+    recipient_type: "person"
+    person_id: "110050"
+    productions:
+      - "Caligula"
+    production_ids:
+      - "bway-321366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -377,7 +392,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -391,6 +406,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Caligula
@@ -518,7 +536,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Scenic Design (Play) | Will Steven Armstrong | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -538,7 +562,7 @@ He continues, "But if his truth is to rebel against fate, his faculty is to oppo
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
@@ -546,3 +570,4 @@ Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caligula (play)](https://en.wikipedia.org/wiki/Caligula_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

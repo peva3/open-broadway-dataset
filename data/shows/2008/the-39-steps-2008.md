@@ -687,7 +687,97 @@ wikipedia:
   summary: "The 39 Steps is a parody play adapted from the 1935 film by Alfred Hitchcock, which is itself adapted from the 1915 novel by John Buchan. The original concept and production of a four-actor version of the story was written by Simon Corble and Nobby Dimon, and premiered in 1996. Patrick Barlow rewrote this adaptation in 2005.\nThe play's concept calls for the entirety of the 1935 adventure film The 39 Steps to be performed with a cast of only four. One actor plays the hero, Richard Hannay; an actress (or sometimes actor) plays the three women with whom he has romantic entanglements; and two other actors play every other character in the show, each occasionally playing multiple characters at once. Thus the film's serious spy story is given a comedic twist."
   plot: null
   awards_text: "Awards\n2007 Laurence Olivier Award for Best New Comedy\n2008 Drama Desk Award for Outstanding Lighting Design (Kevin Adams)\n2008 Drama Desk Award for Unique Theatrical Experience\n2008 Tony Award for Best Lighting Design in a Play (Kevin Adams)\n2008 Tony Award for Best Sound Design of a Play (Mic Pool)\n2009 Helpmann Award for Best Regional Touring Production\n2009 Molière France Best Comedy\nNominations\n2008 Tony Award for Best Play\n2008 Tony Award for Best Direction of a Play (Maria Aitken)\n2008 Tony Award for Best Scenic Design of a Play (Peter McKintosh)\n2008 Tony Award for Best Costume Design of a Play (Peter McKintosh)\n2008 Drama Desk Award for Outstanding Sound Design (Mic Pool)\n2009 Molière France révélation Actress Andrea Bescond\n2009 Molière France Best Director Métayer Éric\n2009 Molière France Best adaptation Gerald Sibleyras"
-awards: []
+awards:
+  - id: "tony-2008-costume-design-play-03"
+    award: "tony"
+    year: 2008
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Peter McKintosh"
+    recipient_type: "person"
+    person_id: "89333"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-director-play-01"
+    award: "tony"
+    year: 2008
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Maria Aitken"
+    recipient_type: "person"
+    person_id: "73049"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-lighting-design-play-00"
+    award: "tony"
+    year: 2008
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-play-03"
+    award: "tony"
+    year: 2008
+    category: "Play"
+    result: "nominated"
+    recipient: "The 39 Steps"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: "Author: Patrick Barlow; Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Bob Boyett, Harriet Newman Leve/Ron Nicynski, Stewart F. Lane/Bonnie Comley, Manocherian Golden Prods., Olympus Theatricals/Douglas Denoff, Marek J. Cantor/Pat Addiss, Huntington Theatre Company/Nicholas Martin/Michael Maso, Edward Snape for Fiery Angel Ltd"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-scenic-design-play-01"
+    award: "tony"
+    year: 2008
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Peter McKintosh"
+    recipient_type: "person"
+    person_id: "89333"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "tony-2008-sound-design-play-00"
+    award: "tony"
+    year: 2008
+    category: "Sound Design (Play)"
+    result: "won"
+    recipient: "Mic Pool"
+    recipient_type: "person"
+    person_id: "78391"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -701,7 +791,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -718,6 +808,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The 39 Steps
@@ -850,7 +943,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Costume Design (Play) | Peter McKintosh | nominated |
+| 2008 | Director (Play) | Maria Aitken | nominated |
+| 2008 | Lighting Design (Play) | Kevin Adams | won |
+| 2008 | Play | The 39 Steps | nominated |
+| 2008 | Scenic Design (Play) | Peter McKintosh | nominated |
+| 2008 | Sound Design (Play) | Mic Pool | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -867,7 +971,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -876,3 +980,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 39 Steps (play)](https://en.wikipedia.org/wiki/The_39_Steps_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

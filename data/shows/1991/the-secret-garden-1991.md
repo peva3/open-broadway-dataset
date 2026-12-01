@@ -833,7 +833,112 @@ wikipedia:
   summary: "The Secret Garden is a musical based on the 1911 novel of the same name by Frances Hodgson Burnett. The musical's script and lyrics are by Marsha Norman, with music by Lucy Simon. It premiered on Broadway in 1991 and ran for 709 performances.\nThe story is set in the early years of the 20th century. Mary Lennox, an English girl born and raised in the British Raj, is orphaned by a cholera outbreak when she is ten years old. She is sent away from India to the moors of Yorkshire, England, to live in the manor of a brooding uncle she has never met. There, her personality blossoms among the other residents of the manor as they bring new life to a long-neglected garden.\nAn entirely different musical version of the novel, book and music written by the team of Jay Turvey and Paul Sportelli, premiered at Canada's Shaw Festival in 2024."
   plot: "This synopsis describes the original Broadway production; the reworked London production altered this sequence by moving or omitting several scenes and songs."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Daisy Eagan"
+    recipient_type: "person"
+    person_id: "20457"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1991
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Alison Fraser"
+    recipient_type: "person"
+    person_id: "3592"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-book-musical-00"
+    award: "tony"
+    year: 1991
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: "by Marsha Norman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-costume-designer-01"
+    award: "tony"
+    year: 1991
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-musical-03"
+    award: "tony"
+    year: 1991
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: "Produced by Heidi Landesman, Rick Steiner, Frederic H. Mayerson, Elizabeth Williams, Jujamcyn Theaters, TV Asahi, and Dodger Productions"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-original-musical-score-03"
+    award: "tony"
+    year: 1991
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: "Music by Lucy Simon, lyrics by Marsha Norman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "tony-1991-scenic-designer-00"
+    award: "tony"
+    year: 1991
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Heidi Landesman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -845,7 +950,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -862,6 +967,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Secret Garden
@@ -1024,7 +1132,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actress (Featured Role – Musical) | Daisy Eagan | won |
+| 1991 | Actress (Featured Role – Musical) | Alison Fraser | nominated |
+| 1991 | Book (Musical) | The Secret Garden | won |
+| 1991 | Costume Designer | Theoni V. Aldredge | nominated |
+| 1991 | Musical | The Secret Garden | nominated |
+| 1991 | Original Musical Score | The Secret Garden | nominated |
+| 1991 | Scenic Designer | Heidi Landesman | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1039,7 +1159,7 @@ This synopsis describes the original Broadway production; the reworked London pr
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1048,3 +1168,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Secret Garden (musical)](https://en.wikipedia.org/wiki/The_Secret_Garden_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

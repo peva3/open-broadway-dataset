@@ -25,9 +25,10 @@ gitignored; `data/cache/` holds enrichment caches and is also gitignored.
 
 ## Current coverage (2026-12-01 build)
 
-7,338 generated files: 7,178 seed productions plus 160 runs discovered from
+7,377 generated files: 7,178 seed productions plus 199 runs discovered from
 weekly box office since 2021. 3,561 have a matched Wikipedia article, 2,314 of
-those a plot section, and 1,530 have a weekly box-office series. 6,986 have a
+those a plot section, 1,569 have a weekly box-office series and 1,645 have
+structured Tony Awards records. 6,986 have a
 verified New York house; 248 have only a non-New-York venue and are held in
 `venues.pre_broadway`. 200 have no opening date (never-opened projects and
 discovered runs whose opening text was not confirmed).
@@ -64,3 +65,10 @@ discovered runs whose opening text was not confirmed).
 - Weekly box office is compiled from Playbill's weekly tables (cached from
   1985-06-09 through the present week) with the pinned CORGIS extract
   (1990–2016) as a fallback. Sources are merged per week, Playbill first.
+- Tony Awards records come from the official American Theatre Wing site for
+  every ceremony 1947–2026. Linking is title plus ceremony window; a record
+  whose production or person cannot be resolved keeps its printed text and no
+  id, so the gap stays visible instead of attaching to the wrong show.
+- Person ids in Tony records only resolve for productions with cast credits in
+  the seed (mostly pre-2021). Discovered runs have no credits yet, so their
+  person-level awards stay unlinked even when the show links.

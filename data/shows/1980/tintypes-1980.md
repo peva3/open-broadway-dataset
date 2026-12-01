@@ -190,7 +190,52 @@ wikipedia:
   summary: "Tintypes is a musical revue conceived by Mary Kyte with Mel Marvin and Gary Pearle. The score, featuring works by George M. Cohan, John Philip Sousa, Joseph E. Howard, Scott Joplin, and Victor Herbert, among others, is a blend of the patriotic songs, romantic tunes, and ragtime popular during the era between 1897 and 1914. The show features five actors representing various historical characters of the period, including Emma Goldman, Theodore Roosevelt, and Anna Held.\nThe revue originally was produced by the Arena Stage in Washington, D.C. An off-Broadway production opened on April 17, 1980 at the York Theatre, where it ran for 137 performances. After eleven previews, the Broadway production, directed by Pearle and choreographed by Kyte, opened on October 23, 1980 at the John Golden Theatre, where it ran for 93 performances.\nAn original cast recording was released by DRG, and the play was staged for television in 1982 with the original principals."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1981
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Lynne Thigpen"
+    recipient_type: "person"
+    person_id: "70520"
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-book-musical-03"
+    award: "tony"
+    year: 1981
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Tintypes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: "by Mary Kyte"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-musical-02"
+    award: "tony"
+    year: 1981
+    category: "Musical"
+    result: "nominated"
+    recipient: "Tintypes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: "Produced by Richmond Crinkley, Royal Pardon Productions, Ivan Block, Larry J. Silva, Eve Skina, and Joan F. Tobin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -205,7 +250,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -219,6 +264,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Tintypes
@@ -339,7 +387,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actress (Featured Role – Musical) | Lynne Thigpen | nominated |
+| 1981 | Book (Musical) | Tintypes | nominated |
+| 1981 | Musical | Tintypes | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -356,7 +412,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -364,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tintypes](https://en.wikipedia.org/wiki/Tintypes) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

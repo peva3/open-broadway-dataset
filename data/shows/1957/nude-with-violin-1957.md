@@ -183,7 +183,32 @@ wikipedia:
   summary: "Nude with Violin is a play in three acts (later revised into two acts) by Noël Coward. A light comedy of manners, the play is a satire on \"Modern Art\", criticism, artistic pretension and the value placed on art. It is set in Paris in 1956 and portrays the effect on the family and associates of a famous artist when it is revealed after his death that he painted none of the pictures signed by him and sold for large sums. The action is mostly under the discreet control of the artist's valet, Sebastien, who manipulates events to bring about a happy ending for all the characters.\nIts original London production, opening on 7 November 1956, was successful, running for more than a year, starring, successively, John Gielgud, Michael Wilding and Robert Helpmann. Coward played the lead role in the Broadway production in 1957. The play has rarely been professionally revived."
   plot: "The play was originally in three acts, with one scene in the first and two in the second and third. By the time of the London opening Coward had regrouped it into two acts, of two and three scenes. The play is set throughout in the studio of the late Paul Sorodin, in Paris in 1954. The studio is large and luxuriously furnished, but shows no evidence of Sorodin's own work."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1958-scenic-designer-04"
+    award: "tony"
+    year: 1958
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Brigadoon"
+      - "Carousel"
+      - "Jamaica"
+      - "Nude with Violin"
+      - "Time Remembered"
+      - "West Side Story"
+    production_ids:
+      - "bway-3690"
+      - "bway-3874"
+      - "bway-5292"
+      - "bway-322950"
+      - "bway-322949"
+      - "bway-7785"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -198,7 +223,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -212,6 +237,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Nude With Violin
@@ -319,7 +347,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1958 | Scenic Designer | Oliver Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -336,7 +370,7 @@ The play was originally in three acts, with one scene in the first and two in th
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -344,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nude with Violin](https://en.wikipedia.org/wiki/Nude_with_Violin) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

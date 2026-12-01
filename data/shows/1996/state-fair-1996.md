@@ -411,7 +411,37 @@ wikipedia:
   summary: "State Fair is a musical with a book by Tom Briggs and Louis Mattioli, lyrics by Oscar Hammerstein II, and music by Richard Rodgers.\nPhil Stong's original 1932 novel, State Fair, was first adapted for film in 1933 in a production starring Will Rogers.  In 1945, the film was remade as a musical with original songs by Rodgers and Hammerstein.  This was subsequently remade in 1962 as well as adapted into a made-for-television movie in 1976. The stage production closely follows the plot of its predecessors, providing a glimpse into the life of a farming family, the Frakes, and their three-day adventure at the Iowa State Fair in Des Moines in 1946. While parents Abel and Melissa are hoping to win a few blue ribbons, siblings Margy and Wayne are more interested in finding romance on the midway."
   plot: "Act I\nIt is a Tuesday afternoon in summer 1946 on the Frake family farm in Brunswick, Iowa, as the family prepares to leave for the Iowa State Fair. The family patriarch, Abel, is hoping that his prized boar, Blue Boy, will win the livestock sweepstakes. Abel's wife, Melissa, has her heart set on ribbons for her mincemeat and sour pickles, while their son, Wayne, is practicing throwing hoops, hoping to win prizes from the midway games (“Opening (Our State Fair)”). Wayne is suddenly saddened when he learns that his girlfriend, Eleanor, was accepted to college, and she cannot go to the fair with him.\nLocal shopkeeper Dave Miller is skeptical about the family's hopes. He makes a $5 bet that something is bound to go wrong for Blue Boy or the family. Abel accepts. Meanwhile, the Frakes' daughter, Margy, is feeling down and doesn't understand why (“It Might as Well Be Spring”). Her boyfriend, Harry, arrives at the farm and presses her for an answer to his marriage proposal; she agrees to give him an answer when she returns home. That night, the family leaves for the fair, awaiting the surprises that lie ahead (“Driving at Night/Our State Fair”).\nAfter arriving at the fair on Wednesday morning, Wayne heads straight for the midway, where he is hustled by a carnie at a ring-throwing game. A beautiful mysterious woman defends on Wayne's behalf, and he falls head over heels in love before he even knows her name (“That’s for Me”). Later that afternoon, Abel and his farmer buddies are at the beer tent and trading stories about their prized pigs (“More Than Just a Friend”). Meanwhile, Pat Gilbert, a former World War II reporter, arrives with Charlie, a photographer, to cover the fair for the Des Moines Register. He runs into Margy, whom he repeatedly tries to court, and she remains forbidding until he begins to win her over (“Isn't It Kinda Fun?”). That night, Wayne heads to the Starlight Dance Meadow in time to catch a show. The performer is a singer named Emily Arden, who happens to be the woman he met earlier in the day (“You Never Had it So Good”). She buys him a drink, and tells Wayne that her dream is to become a Broadway star. He charmingly asks her out. She agrees, but only on the bounds that their relationship only lasts for the rest of the fair.\nThursday morning arrives and Margy complains to Melissa about Harry (“It Might as Well Be Spring (Reprise)”). Abel walks in, overjoyed at the promise of victory and winning, and he proposes an evening of fun and dancing with his family (“When I Go Out Walking With My Baby”). At the Exhibit Hall that afternoon, the pickles and mincemeat are being judged. Unknowingly, Abel spiked Melissa's with a full bottle of brandy, sending the judges into a drunken fit of giggles and tipsiness. Melissa wins the blue ribbon and a special plaque. Pat and Charlie capture the euphoric moment. From a quiet hillside, Wayne and Emily watch the midway below. He wants to further continue their relationship, telling her that they have so many more memories to make, but she remains unsettled (“So Far”). At the Starlight Dance Meadow that night, fairgoers gather for a dreamy waltz. Abel and Melissa dance romantically, Wayne and Emily arrive with a distinctive glow, and Pat and Margy share a passionate kiss when, to Margy's shock, Harry arrives at the fair (“A Grand Night for Singing”).\nAct II\nIt is now Friday, the last day of the fair. Despite Harry's presence, Pat and Margy are growing closer and more in love. While walking the midway alone, Pat runs into Jeanne and Vivian, two dancers whom he formerly shared intimate relationships with. They both try to flirt with him, but they notice that Pat has changed, as he admits that he has finally found real love (“The Man I Used to Be”). Blue Boy is declared the winner of the livestock sweepstakes, and the livestock tent turns into a celebration led by Abel (“All I Owe Ioway”). Afterwards, Charlie tells Pat that he has landed a job interview with the Chicago Tribune, but …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1996
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Scott Wise"
+    recipient_type: "person"
+    person_id: "99089"
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-original-musical-score-03"
+    award: "tony"
+    year: 1996
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "State Fair"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: "Music by Richard Rodgers/Lyrics by Oscar Hammerstein II (only the songs Driving at Night, You Never Had It So Good, When I Go Out Walking With My Baby and Boys and Girls Like You and Me are eligible for Tony Award consideration.)"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -424,7 +454,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -441,6 +471,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # State Fair
@@ -594,7 +627,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Featured Role – Musical) | Scott Wise | nominated |
+| 1996 | Original Musical Score | State Fair | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -616,7 +656,7 @@ It is now Friday, the last day of the fair. Despite Harry's presence, Pat and Ma
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -625,3 +665,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [State Fair (musical)](https://en.wikipedia.org/wiki/State_Fair_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

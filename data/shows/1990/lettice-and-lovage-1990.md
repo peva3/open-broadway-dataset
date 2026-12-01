@@ -403,7 +403,67 @@ wikipedia:
   summary: "Lettice and Lovage is a comical and satirical play by Peter Shaffer. It is centered on a flamboyant tour guide who loves to embellish the history behind an English country house and who butts heads with a fact-conscious official at the house. The play was written specifically for Dame Maggie Smith, who originated the title role of Lettice Douffet in both the English and American runs of the production.  The role of Lotte Schoen was played by Margaret Tyzack.\nFollowing a tour of provincial theatres, the play was produced in London in 1987.  Its two-year run of 768 performances at the Globe Theatre counts as one of the longer runs in London theatrical history. After a year in the West End play, Smith and Tyzack were replaced by Geraldine McEwan and Sara Kestelman.\nThe play was revised by Shaffer in 1988. The first American production opened on 13 March 1990, with a preview performance of the revised play at the Ethel Barrymore Theatre in New York City. The Broadway version ran from 25 March 1990, to 23 December 1990, with a total of 286 performances. Lighting design by Ken Billington."
   plot: "Lettice and Lovage is set in England.  The action takes place in three primary locations:  the Grand Hall of Fustian House, Wiltshire, England; Miss Schoen's office at the Preservation Trust, Architrave Place, London; and Miss Douffet's basement apartment, Earls Court, London.  This synopsis delineates the action of the production seen by American audiences in 1990."
   awards_text: "1990 Tony Award Best Play (nominated)\n1990 Tony Award Best Actress in a Play: Dame Maggie Smith - winner\n1990 Tony Award Best Featured Actress in a Play: Margaret Tyzack - winner\n1990 Tony Award Best Direction of a Play (nominated)"
-awards: []
+awards:
+  - id: "tony-1990-actress-play-00"
+    award: "tony"
+    year: 1990
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Maggie Smith"
+    recipient_type: "person"
+    person_id: "71652"
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-actress-featured-role-play-00"
+    award: "tony"
+    year: 1990
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Margaret Tyzack"
+    recipient_type: "person"
+    person_id: "72691"
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-director-play-01"
+    award: "tony"
+    year: 1990
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "tony-1990-play-01"
+    award: "tony"
+    year: 1990
+    category: "Play"
+    result: "nominated"
+    recipient: "Lettice and Lovage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: "by Peter Shaffer. Produced by The Shubert Organization, Robert Fox, Ltd., and Roger Berlind"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -416,7 +476,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -433,6 +493,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Lettice and Lovage
@@ -559,7 +622,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Actress (Play) | Maggie Smith | won |
+| 1990 | Actress (Featured Role – Play) | Margaret Tyzack | won |
+| 1990 | Director (Play) | Michael Blakemore | nominated |
+| 1990 | Play | Lettice and Lovage | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -575,7 +647,7 @@ Lettice and Lovage is set in England.  The action takes place in three primary l
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -584,3 +656,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lettice and Lovage](https://en.wikipedia.org/wiki/Lettice_and_Lovage) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -212,7 +212,67 @@ wikipedia:
   summary: "Oh! What a Lovely War is a 1969 British satirical war jukebox musical film directed by Richard Attenborough (in his feature directorial debut), adapted by producer Len Deighton from the stage musical by Joan Littlewood. The film uses contemporary songs and allegorical settings to criticise the conduct of the First World War, and the title is derived from the eponymous music hall song, which is one of the major numbers in the film.\nThe film stars a large ensemble cast with numerous well-known actors and performers, some of whom only appear in cameos. The cast features Maggie Smith, Dirk Bogarde, John Gielgud, John Mills, Kenneth More, Laurence Olivier, Jack Hawkins, Corin Redgrave, Michael Redgrave, Vanessa Redgrave, Ralph Richardson, Ian Holm, Paul Shelley, Malcolm McFee, Jean-Pierre Cassel, Nanette Newman, Edward Fox, Susannah York, John Clements, Phyllis Calvert and Maurice Roëves.\nOh! What a Lovely War was released by Paramount Pictures on 10 April 1969, and received generally positive reviews. At the 23rd British Academy Film Awards, the film won in six categories, including Best Actor in a Supporting Role for Olivier and Best Soundtrack. Attenborough was nominated for both …"
   plot: "The diplomatic manoeuvring and events involving those in authority are set in a fantasy location inside the pierhead pavilion. Foreign ministers, generals and heads of state walk over a huge map of Europe, restating their notable quotes. A photographer takes a picture of Europe's rulers – after handing two red poppies to the Archduke Ferdinand and his wife, the Duchess of Hohenberg, he takes their picture, \"assassinating\" them. Many of the heads of state enjoy good personal relations and are reluctant to go to war: a tearful Emperor Franz Josef declares war on Serbia after being deceived by his foreign minister, and Tsar Nicholas II and Kaiser Wilhelm II are shown as unable to overrule their countries' military mobilisation schedules. The German invasion of Belgium compels Sir Edward Grey to unwillingly get involved. Italy reneges on its alliance with the Central Powers, but Turkey joins them instead.\nAn archetypal British family of the time, the Smiths, is shown entering Brighton's West Pier to purchase tickets from General Haig. The film follows the young Smith men through their experiences in the trenches. A military band rouses holidaymakers from the beach to rally round and follow – some even literally boarding a bandwagon. The first Battle of Mons takes place.\nWhen British casualties start to mount, a theatre audience is rallied by singing \"Are We Downhearted? No!\" A brightly coloured chorus line recruits a volunteer army with \"We don't want to lose you, but we think you ought to go\". A music hall star enters a lone spotlight and lures the doubtful young men in the audience into recruitment through song. The young men pass over the stage into military life, and the music hall singer is revealed to be a coarse, over-made-up harridan. The red poppy reappears, often handed to a soldier being sent to die. Inside the pavilion, now housing the top military brass, a scoreboard shows the loss of life and \"yards gained\". Outside, Sylvia Pankhurst addresses a hostile crowd on the futility of war who remains unreceptive to her upbraiding for believing everything printed in the newspapers.\nThe second year of the war contrasts darkly. Wounded men parade past with grim faces. Black humour has replaced the enthusiasm of 1914. During \"There's a Long, Long Trail a-Winding\" soldiers march in torrential rain, the only bright colour being the red poppies. British soldiers drink in an estaminet as a Soubrette leads them in a jolly chorus of \"The Moon Shines Bright on Charlie Chaplin\" then shifts more darkly to the sombre \"Adieu la vie\". At the end of the year, amidst manoeuvres in the pavilion, Douglas Haig replaces Sir John French as Commander-in-Chief of the British forces in France. Haig is mocked by Australian troops while he inspects British soldiers with the song \"They were only playing Leapfrog\".\nAt an interfaith religious service in a ruined abbey, soldiers are told each religion has endorsed the war: Jewish soldiers are permitted to eat pork if Jewish, Catholics have dispensation for meat on Fridays, and all religions have put the sabbath in abeyance. Even the Dalai Lama has blessed the war effort.\n1916 passes (\"The Bells of Hell Go Ting-a-ling-a-ling\", \"If the Sergeant Steals Your Rum, Never Mind\" and \"Hanging on the Old Barbed Wire\"). The wounded are laid out in ranks at a dressing station.\nThe Americans arrive as a \"disconnected reality\" of the pavilion, interrupting the deliberations of the British generals by singing \"Over There\" in a reprise. The resolute-looking American captain seizes the map from an astonished Haig.\nJack notices with disgust that after three years of fighting, he is back where he started, at Mons. As the Armistice is sounding, Jack is the last one to die. A splash of red, at first glance blood, comes into focus as a poppy. Jack's spirit wanders the battlefield, first into the room where the elder statesmen of Europe are drafting the coming peace, oblivious to his presence, and finally on a tranquil …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1965
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Victor Spinetti"
+    recipient_type: "person"
+    person_id: "107244"
+    productions:
+      - "Oh, What a Lovely War"
+    production_ids:
+      - "bway-6342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1965
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Barbara Windsor"
+    recipient_type: "person"
+    person_id: "8425"
+    productions:
+      - "Oh, What a Lovely War"
+    production_ids:
+      - "bway-6342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-director-musical-01"
+    award: "tony"
+    year: 1965
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Joan Littlewood"
+    recipient_type: "person"
+    person_id: "55957"
+    productions:
+      - "Oh, What a Lovely War"
+    production_ids:
+      - "bway-6342"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "tony-1965-musical-03"
+    award: "tony"
+    year: 1965
+    category: "Musical"
+    result: "nominated"
+    recipient: "Oh, What a Lovely War"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oh, What a Lovely War"
+    production_ids:
+      - "bway-6342"
+    note: "Devised by Joan Littlewood for Theatre Workshop, Charles Chilton and Members of the Cast. Produced by David Merrick and Gerry Raffles"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -227,7 +287,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -241,6 +301,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Oh! What a Lovely War
@@ -351,7 +414,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Actor (Featured Role – Musical) | Victor Spinetti | won |
+| 1965 | Actress (Featured Role – Musical) | Barbara Windsor | nominated |
+| 1965 | Director (Musical) | Joan Littlewood | nominated |
+| 1965 | Musical | Oh, What a Lovely War | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -375,7 +447,7 @@ Jack notices with disgust that after three years of fighting, he is back where h
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -383,3 +455,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh! What a Lovely War](https://en.wikipedia.org/wiki/Oh%21_What_a_Lovely_War) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

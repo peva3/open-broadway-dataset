@@ -302,7 +302,157 @@ wikipedia:
   summary: "Porgy and Bess (2006), first studio cast recording directly based on the original 1935 production of George Gershwin's opera Porgy and Bess. The music used for this was compiled through research by John Mauceri who also conducted the musical forces for the recording. \nThis studio recording originated as several semi-staged performances which took place on February 24 and 25, 2006 at the Tennessee Performing Arts Center in Nashville, with Alvy Powell as Porgy, Marquita Lister as Bess, Nicole Cabell as Clara and Robert Mack as Sportin' Life. The Nashville Symphony Orchestra was conducted by Mauceri. The recording incorporates changes Gershwin made to his original score after its first publication, which were not discovered until 1987."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2012-actor-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Norm Lewis"
+    recipient_type: "person"
+    person_id: "85263"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actress-musical-00"
+    award: "tony"
+    year: 2012
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Phillip Boykin"
+    recipient_type: "person"
+    person_id: "89899"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "David Alan Grier"
+    recipient_type: "person"
+    person_id: "21485"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-costume-design-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "ESosa"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-director-musical-03"
+    award: "tony"
+    year: 2012
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Diane Paulus"
+    recipient_type: "person"
+    person_id: "23403"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-lighting-design-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-orchestrations-01"
+    award: "tony"
+    year: 2012
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "William David Brohn and Christopher Jahnke"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-revival-musical-00"
+    award: "tony"
+    year: 2012
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "The Gershwins' Porgy and Bess"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: "Producers: Jeffrey Richards, Jerry Frankel, Rebecca Gold, Howard Kagan, Cheryl Wiesenfeld/Brunish Trinchero/Lucio Simons TBC, Joseph & Matthew Deitch, Mark S. Golub & David S. Golub, Terry Schnuck, Freitag Productions/Koenigsberg Filerman, The Leonore S. Gershwin 1987 Trust, Universal Pictures Stage Productions, Ken Mahoney, Judith Resnick, Tulchin/Bartner/ATG, Paper Boy Productions, Christopher…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "tony-2012-sound-design-musical-01"
+    award: "tony"
+    year: 2012
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "The Gershwins' Porgy and Bess"
+    production_ids:
+      - "bway-329992"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -318,7 +468,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -332,6 +482,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Gershwins' Porgy and Bess
@@ -456,7 +609,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Actor (Musical) | Norm Lewis | nominated |
+| 2012 | Actress (Musical) | Audra McDonald | won |
+| 2012 | Actor (Featured Role – Musical) | Phillip Boykin | nominated |
+| 2012 | Actor (Featured Role – Musical) | David Alan Grier | nominated |
+| 2012 | Costume Design (Musical) | ESosa | nominated |
+| 2012 | Director (Musical) | Diane Paulus | nominated |
+| 2012 | Lighting Design (Musical) | Christopher Akerlind | nominated |
+| 2012 | Orchestrations | William David Brohn and Christopher Jahnke | nominated |
+| 2012 | Revival (Musical) | The Gershwins' Porgy and Bess | won |
+| 2012 | Sound Design (Musical) | Acme Sound Partners | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -474,7 +642,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -482,3 +650,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gershwins' Porgy and Bess](https://en.wikipedia.org/wiki/The_Gershwins%27_Porgy_and_Bess) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

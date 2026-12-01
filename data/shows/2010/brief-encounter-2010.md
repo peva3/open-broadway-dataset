@@ -264,7 +264,37 @@ wikipedia:
   summary: "Brief Encounter is a 1945 British romantic tragedy film directed by David Lean from a screenplay by Noël Coward, based on his 1936 one-act play Still Life.\nStarring Celia Johnson, Trevor Howard, Stanley Holloway, and Joyce Carey, the film follows a passionate extramarital relationship in England shortly before World War II. The protagonist is Laura, a married woman with children, whose conventional life becomes increasingly complicated after a chance meeting at a railway station with a married stranger with whom she subsequently falls in love.\nThe film premiered in London on 13 November 1945. It went to general release on 25 November, to widespread critical acclaim. It received three nominations at the 19th Academy Awards, Best Director, Best Actress (for Johnson), and Best Adapted Screenplay.\nMany critics, historians, and scholars cite the film as one of the greatest of all time. In 1999, the British Film Institute ranked it as the second-greatest British film of all time. In 2017, a Time Out poll of 150 actors, directors, writers, producers, and critics ranked it the 12th-best British film ever."
   plot: "In a railway station refreshment room, a man and a woman are sitting glumly at a table. One of the woman's friends comes in and immediately begins chatting away. After some terse pleasantries, the man leaves to catch his train. The woman explains that the man is about to move to Africa. After the man leaves, the woman abruptly disappears but soon returns, explaining that she wanted to see the express train pass by. After a short interval, the two women head for their own train.\nAt home, Laura Jesson, the woman at the table, sits in the living room with her husband Fred. Laura silently reflects on her recent experiences, which she retells in the form of a confession to her husband.\nLaura visits Milford every week to shop and watch a matinée film. During one such outing she meets idealistic doctor Alec Harvey, who works at the local hospital on Thursdays. Alec charms her by gently removing a piece of grit from her eye.\nLaura continues visiting Milford on Thursdays. The following week, she runs into Alec on the street. The week after that, they eat lunch and watch a film together. Although they are both married with children, their innocent, casual relationship begins to deepen. The situation makes them uneasy, though they admit they love each other.\n\nLaura and Alec continue meeting in public until they unexpectedly run into some of Laura's friends, necessitating the first of many deceptions. Eventually, they agree to make love at the flat of Alec's friend Stephen, who has dinner plans. However, Stephen returns unexpectedly. Stephen overhears Laura sneaking out and subtly chides Alec for his infidelity. A distraught Laura wanders the streets for three hours until a concerned police officer urges her to go home.\nAt the railway station, Laura and Alec admit that their relationship is unworkable. For the sake of his family, Alec decides to end his relationship with Laura by taking a job in Johannesburg.\nThe next week, Laura and Alec have their final meeting in the railway station refreshment room, as previously shown in the opening scene. As they prepare to part for the last time, Laura's acquaintance Dolly Messiter interrupts them, oblivious to their anguish.\nAlec's train arrives before they can say a proper goodbye. He discreetly squeezes Laura's shoulder as he departs. Laura, overcome with emotion, nearly commits suicide by jumping in front of an express train. However, she gathers herself and returns home to her family.\nAt home, Fred acknowledges Laura's emotional distance, though whether he knows the cause remains unclear. He thanks her for coming back to him and she weeps in his arms.\nA parallel subplot involves the interactions of the station and refreshment room staff. Two of the staff flirt with each other but cannot engage in public displays of affection during work hours, which humorously contrasts with Laura and Alec's ability to meet openly with each other and inability to have a relationship outside of work hours."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-play-04"
+    award: "tony"
+    year: 2011
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Hannah Yelland"
+    recipient_type: "person"
+    person_id: "43081"
+    productions:
+      - "Brief Encounter"
+    production_ids:
+      - "bway-329800"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-play-02"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Simon Baker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Brief Encounter"
+    production_ids:
+      - "bway-329800"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -277,7 +307,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -294,6 +324,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Brief Encounter
@@ -421,7 +454,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Play) | Hannah Yelland | nominated |
+| 2011 | Sound Design (Play) | Simon Baker | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -447,7 +487,7 @@ A parallel subplot involves the interactions of the station and refreshment room
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -456,3 +496,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brief Encounter](https://en.wikipedia.org/wiki/Brief_Encounter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

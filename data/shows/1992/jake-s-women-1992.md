@@ -348,7 +348,22 @@ wikipedia:
   summary: "Jake's Women is a 1992 play by Neil Simon. The play centers on Jake, a writer suffering from psychosis. Jake talks to many of the women he knows, both in real life and in his imagination, as he works to save his marriage. In 1996, the play was made into a TV movie starring Alan Alda."
   plot: "Act One:\nJake, a successful writer living in New York in 1990, gets into an argument over the phone with sister Karen about meeting up for dinner. After hanging up, an imaginary Maggie 'appears', stating he's always working and he's so busy she doesn't even know why he thought of her. Jake and Maggie reminisce about the first time they met.\nJake calls on his sister Karen to help him. Jake explains that he and Maggie are in trouble, and he believes she has been having an affair. Karen goads him into admitting he had an affair a year ago before explaining he loves Maggie more than ever and would do anything to keep her. Maggie arrives home and Jake explains that they are going to dinner with Karen on Saturday. Maggie interrupts, stating she has to go to Philadelphia on Saturday.  This leads to an argument between the two, which ends with Maggie proposing a six-month separation. Maggie admits she had an affair, but \"it stopped as soon as it started.\"\nJake's daughter Molly \"appears\" and tells her father that the problems between him and Maggie are caused by Julie, Jake's late wife and Molly's mother. Molly persuades Jake to talk to his psychiatrist in his mind. Edith, Jake's psychiatrist appears, mocking Jake and his problems.\nMaggie tells Jake that he never let Julie go, despite her death. Jake confides in the audience that he has tried to let Julie go, and she is always \"bursting in on him.\" Julie, age 21, appears, demanding to know where he has been. Jake is confused until Julie states that they slept together the previous night. Jake explains to her that it was 29 years ago. Julie, horrified, asks him if he is dead. Jake calls on Karen to help him explain to Julie her death. Julie asks Jake to make her thirty-six, but Jake tells her that she died in a car accident when she was thirty-five while taking Molly up to camp. Jake reminisces about the time when Molly and Maggie met eight years ago.\nPresent-day Maggie enters and states she is staying at the beach house. Jake gloomily sits on the couch before both Mollys, aged twelve and twenty-one, appear and sit with him. They try to play a game but it ends up relating back to Maggie.\nAct Two:\nJake hallucinates Maggie asking for his forgiveness, before laughing in his face. Karen and Jake get into an argument over his relationships and it is revealed that he has had several relationships in the six months that Maggie has been gone, the latest with a woman named Sheila. Edith arrives and together, she and Karen irritate him. Jake calls Edith in order to help get rid of the hallucinations. It becomes clear that Jake is losing the ability to distinguish between his visions and reality.\nSheila and Jake have a strange conversation in which Jake's insanity starts to become clear. Maggie \"appears\" and begins to mock Jake from behind Shelia's back. Jake grows angry with the imaginary Maggie, which frightens Sheila. She eventually runs out of the house screaming.\nAfter an Imaginary reunion between Julie and Molly, the real Maggie informs Jake that she has dinner plans with someone and that she believes that person is going to propose, leading to an argument between Jake and Maggie, and eventually Maggie's departure.\nSuddenly, Jake hears the voice of his late mother. She informs him of her forgiveness and love of him and then disappears. All of the other imaginary characters reappear and say goodbye to Jake. The real Maggie announces that she canceled the dinner date and wants to work things out with Jake."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1992-actor-play-01"
+    award: "tony"
+    year: 1992
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Alan Alda"
+    recipient_type: "person"
+    person_id: "1743"
+    productions:
+      - "Jake's Women"
+    production_ids:
+      - "bway-323996"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -361,7 +376,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -378,6 +393,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Jake's Women
@@ -497,7 +515,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Actor (Play) | Alan Alda | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -523,7 +547,7 @@ Suddenly, Jake hears the voice of his late mother. She informs him of her forgiv
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -532,3 +556,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jake's Women](https://en.wikipedia.org/wiki/Jake%27s_Women) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

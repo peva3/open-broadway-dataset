@@ -375,7 +375,157 @@ wikipedia:
   summary: "Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyrics by Carolyn Leigh. The original 1962 Broadway production featured Sid Caesar in multiple roles with multiple stage accents, playing all of the heroine's husbands and lovers. One of the better-known songs from the musical is \"I've Got Your Number\"."
   plot: "Note: This summary is based on the original Broadway production. The libretto was revised heavily for both of the subsequent revivals, with songs cut, added, or moved (most notably \"Little Me\").\n\nAct I\nBelle Poitrine (née Schlumpfert) writes her autobiography with the help of Patrick Dennis (\"The Truth\"). As a child from Venezuela, Illinois, she lived in Drifter's Row, the poor side of town and dreamed of living on The Bluff, the rich part of town (\"The Other Side of the Tracks\"). Then she meets Noble Eggleston, from the \"right\" side of the tracks, and they feel an instant connection due to the presence of their \"I Love You Theme\" that plays whenever they touch. He invites her to his Sweet Sixteen party, and she agrees to go. At the party, Noble's friends all try to out-snob each other (\"The Rich Kid Rag\"). Noble's mother discovers that Belle lives in Drifter's Row and demands that Belle be sent away. Belle and Noble profess their love (\"I Love You\"), and Belle agrees to find wealth, culture, and social position to become equal to Noble so they can be together. She begins her journey, ignoring her friend George, who tells her it will only lead to her \"getting kicked in the heart\" (\"The Other Side of the Tracks (Reprise)\").\nHer first conquest is old, rich banker Mr. Pinchley, who is the \"meanest, nastiest, and stingiest man in town\" who refuses to help the poor. After Belle gets him to look at himself, Mr. Pinchley decides he no longer wants to be hated. Belle agrees to help him, and he wins the love of his son, and the citizens of Drifter's Row due to his generosity (\"Deep Down Inside\"). He shows her a gun, telling her that he was going to kill himself for his birthday, and that now, because of her, he won't. He asks Belle to marry him, and, as it will award her with wealth, culture, and social position, she accepts. When she gives him a hug, the gun accidentally goes off, killing him. Arrested and put on trial for murder, she meets theatrical producers Benny and Bernie Buchsbaum and they advise her to become a star (\"Be a Performer\"). With Noble (who is now attending Harvard and Yale) helping her, she is acquitted and becomes a famous vaudeville performer with her own signature number (\"Dimples\") and no talent.\nBenny and Bernie fire her when they get a new star, and she is forced to become a camera girl at a club. There, she discovers Noble's mother is forcing him to marry Ramona, his wealthy friend. Devastated, she runs off. Then, the grand Val du Val makes his entrance and performs his sexually implicit song (\"Boom-Boom\") with his \"Val du Val-ettes\". Deciding she has nothing left to live for, she prepares to jump off the roof. Val du Val notices this and prevents her from jumping, and leaves her in the hands of the club's owner. The owner is revealed to be George, who charms her (\"I've Got Your Number\") and gets her pregnant.\nAt a party during World War I, she meets and marries near-sighted soldier Fred Poitrine, who mistakes her pregnant condition for excess weight (\"Real Live Girl\"). Fred is shipped off to France immediately after they marry, and soon dies in action from a serious digit wound after his finger gets caught in a typewriter. Belle has her baby and discovers that Noble is in trouble in France. She leaves the baby to her mother, quickly travels to France and, after failing to find Noble, stays to cheer up the troops with the help of some willing girls (\"Real Live Girl (Reprise)\"). She then finds Val du Val has been left by his lover and now has amnesia. Belle uses the \"booms\" of the cannons to help him remember (\"Boom-Boom (Reprise)\"). His memory returns and they decide to marry. However, Noble has also arrived and Belle decides to marry him instead. When Val returns, she informs him of this, but he believes she \"jilted\" him like his old girlfriend and loses his memory again. Remembering how Val saved her life, she marries Val and tells Noble she no longer loves him (\"Finale Act I: Boom-Boom\").\n\nAct II\nFive …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1963-actor-musical-01"
+    award: "tony"
+    year: 1963
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Sid Caesar"
+    recipient_type: "person"
+    person_id: "100023"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1963
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Swen Swenson"
+    recipient_type: "person"
+    person_id: "102440"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1963
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Virginia Martin"
+    recipient_type: "person"
+    person_id: "107955"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-book-musical-03"
+    award: "tony"
+    year: 1963
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-choreographer-00"
+    award: "tony"
+    year: 1963
+    category: "Choreographer"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-costume-designer-02"
+    award: "tony"
+    year: 1963
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Robert Fletcher"
+    recipient_type: "person"
+    person_id: "94108"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-director-musical-03"
+    award: "tony"
+    year: 1963
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Cy Feuer and Bob Fosse"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-musical-01"
+    award: "tony"
+    year: 1963
+    category: "Musical"
+    result: "nominated"
+    recipient: "Little Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: "Book by Neil Simon, music by Cy Coleman, lyrics by Carolyn Leigh. Produced by Cy Feuer and Ernest Martin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-original-musical-score-02"
+    award: "tony"
+    year: 1963
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Cy Coleman and Carolyn Leigh"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "tony-1963-producer-musical-01"
+    award: "tony"
+    year: 1963
+    category: "Producer (Musical)"
+    result: "nominated"
+    recipient: "Cy Feuer and Ernest Martin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -392,7 +542,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -407,6 +557,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Little Me
@@ -547,7 +700,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1963 | Actor (Musical) | Sid Caesar | nominated |
+| 1963 | Actor (Featured Role – Musical) | Swen Swenson | nominated |
+| 1963 | Actress (Featured Role – Musical) | Virginia Martin | nominated |
+| 1963 | Book (Musical) | Neil Simon | nominated |
+| 1963 | Choreographer | Bob Fosse | won |
+| 1963 | Costume Designer | Robert Fletcher | nominated |
+| 1963 | Director (Musical) | Cy Feuer and Bob Fosse | nominated |
+| 1963 | Musical | Little Me | nominated |
+| 1963 | Original Musical Score | Cy Coleman and Carolyn Leigh | nominated |
+| 1963 | Producer (Musical) | Cy Feuer and Ernest Martin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -574,7 +742,7 @@ Five …
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
@@ -583,3 +751,4 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

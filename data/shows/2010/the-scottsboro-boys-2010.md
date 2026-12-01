@@ -356,7 +356,187 @@ wikipedia:
   summary: "The Scottsboro Boys is a musical with a book by David Thompson, music by John Kander and lyrics by Fred Ebb. Based on the Scottsboro Boys trial, the musical is one of the last collaborations between Kander and Ebb prior to the latter's death. The musical has the framework of a minstrel show, altered to \"create a musical social critique\" with a company that, except for one, consists \"entirely of African-American performers\".\nThe musical debuted Off-Broadway and then moved to Broadway in 2010 for a run of only two months. It received twelve Tony Award nominations, but failed to win any. The previous record for nominations without a win was eleven, held by Steel Pier and the original production of Chicago, both also by Kander and Ebb. The musical's twelve nominations were second only to The Book of Mormon, which garnered fourteen nominations that year. Nevertheless, The Scottsboro Boys played in US regional theatres in 2012 and moved to London in 2013, where, after a sell-out production at the Young Vic, it moved to the West End in 2014."
   plot: "As she is waiting for a bus, a lady lifts a corner of a cake box she's holding. As it brings back memories, the scene around her fades away, and the minstrels arrive (\"Minstrel March\"). The Interlocutor, the host of the Minstrel Show, introduces the players in the troupe, including Mr. Bones and Mr. Tambo, then begins the story of the Scottsboro Boys (\"Hey, Hey, Hey, Hey!\").\nIn 1931, Haywood Patterson, one of the nine boys riding in a boxcar on a train to Memphis, is ready to see the world (\"Commencing in Chattanooga\"). As the train is stopped, two white girls jump out, and two policemen recognize them as prostitutes. To get away, they accuse the nearby boys of rape (\"Alabama Ladies\"), and the boys are sent to jail. At their trial, their lawyer is drunk and mounts no defense, and Haywood, speaking for the boys, can only respond that he has done nothing. (\"Nothin'\") They are found guilty and are sentenced to death at Kilby Prison. Eugene, the youngest, has nightmares (\"Electric Chair\"). Awaiting execution, the boys long to return home (\"Go Back Home\").  Just as the executions are about to begin, the verdict is overturned. In  the North, the case has become a cause célèbre, and the Supreme Court has ruled the boys didn't have effective counsel. While the boys aren't free, they do get another trial (\"Shout!\").\nA year later, they are still in prison. Haywood learns to write, and shares his short story (\"Make Friends With the Truth\"). The next trial gets under way in the spring of 1933. Public outrage over the trial has grown, especially in the North. They are given a New York lawyer, Samuel Leibowitz, to represent them to court (\"That's Not The Way We Do Things\").  During the trial, Ruby Bates, one of the girls, surprises the court and admits that the boys are innocent (\"Never Too Late\"). But, upon cross-examination, the Southern District Attorney makes antisemitic claims that Ruby Bates' change of heart was purchased by Leibowitz (\"Financial Advice\").\nWhile the boys sit in a holding cell, waiting for the verdict, they talk about what they will do when the trial is over, believing that they can't be found guilty of crime that never happened. They talk about heading North, but the Interlocutor reminds them that they belong in the South (\"Southern Days\").  The boys are found guilty again and are sent back to prison. Haywood tries to escape in order to see his mother before she dies (\"Commencing in Chattanooga (Reprise)\"), but he's quickly caught.\nAs time passes, Leibowitz continues to appeal the verdict. In every trial, the boys are found guilty. Even the other girl, Victoria Price, begins to buckle (\"Alabama Ladies (Reprise)\"), tired of being dragged to repeated trials, but she never recants her testimony. One of the boys, Ozie Powell, is shot in the head after assaulting a guard and is left brain-damaged. By 1937, four of the youngest boys are released, but the other five remain in prison. Haywood wonders if he will ever get justice, and the Interlocutor advises him to be patient (\"It's gonna take time\"). Finally, Haywood is brought up for parole in front of the governor of Alabama, but will not be given parole unless he pleads guilty (\"Zat So?\") He defiantly refuses (\"You Can't Do Me\").  Haywood dies twenty-two years later in prison. As the show ends, the Interlocutor calls for the finale. The boys appear dressed in full-blown Minstrel attire and blackface, alternating between a high-energy closing number and solemnly relating how their experiences in prison left them unable to lead normal lives, leading to careers of unemployment, addiction, suicide and tragedy. The Interlocutor calls for the cakewalk, but the boys refuse, wiping off their make-up in defiance, and disappear. (\"The Scottsboro Boys\").\nThe scene fades back to the bus stop, just as the bus arrives. The lady, who is, in fact, Rosa Parks, boards the bus. The driver, who is revealed to be the Interlocutor, tells her to move to the back of the bus, but she refuses to …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actor-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: "60359"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Colman Domingo"
+    recipient_type: "person"
+    person_id: "19386"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Forrest McClendon"
+    recipient_type: "person"
+    person_id: "34443"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-book-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "David Thompson"
+    recipient_type: "person"
+    person_id: "22341"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-choreographer-03"
+    award: "tony"
+    year: 2011
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-director-musical-03"
+    award: "tony"
+    year: 2011
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-lighting-design-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-musical-02"
+    award: "tony"
+    year: 2011
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Scottsboro Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: "Producers: Barry and Fran Weissler, Jacki Barlia Florin, Janet Pailet/Sharon A. Carr/Patricia R. Klausner, Nederlander Presentations, Inc./The Shubert Organization, Beechwood Entertainment, Broadway Across America, Mark Zimmerman, Adam Blanshay/R2D2 Productions, Rick Danzansky/Barry Tatelman, Bruce Robert Harris/Jack W. Batman, Allen Spivak/Jerry Frankel, Bard Theatricals/Probo Productions/Randy…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-orchestrations-02"
+    award: "tony"
+    year: 2011
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-original-musical-score-01"
+    award: "tony"
+    year: 2011
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Scottsboro Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: "Music & Lyrics: John Kander & Fred Ebb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-scenic-design-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-sound-design-musical-01"
+    award: "tony"
+    year: 2011
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -367,7 +547,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -384,6 +564,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Scottsboro Boys
@@ -541,7 +724,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 12 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actor (Musical) | Joshua Henry | nominated |
+| 2011 | Actor (Featured Role – Musical) | Colman Domingo | nominated |
+| 2011 | Actor (Featured Role – Musical) | Forrest McClendon | nominated |
+| 2011 | Book (Musical) | David Thompson | nominated |
+| 2011 | Choreographer | Susan Stroman | nominated |
+| 2011 | Director (Musical) | Susan Stroman | nominated |
+| 2011 | Lighting Design (Musical) | Ken Billington | nominated |
+| 2011 | Musical | The Scottsboro Boys | nominated |
+| 2011 | Orchestrations | Larry Hochman | nominated |
+| 2011 | Original Musical Score | The Scottsboro Boys | nominated |
+| 2011 | Scenic Design (Musical) | Beowulf Boritt | nominated |
+| 2011 | Sound Design (Musical) | Peter Hylenski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -560,7 +760,7 @@ The scene fades back to the bus stop, just as the bus arrives. The lady, who is,
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -569,3 +769,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Scottsboro Boys (musical)](https://en.wikipedia.org/wiki/The_Scottsboro_Boys_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

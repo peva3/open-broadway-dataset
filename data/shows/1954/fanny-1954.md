@@ -451,7 +451,22 @@ wikipedia:
   summary: "Fanny is a musical with a book by S. N. Behrman and Joshua Logan and music and lyrics by Harold Rome. A tale of love, secrets, and passion set in and around the old French port of Marseille, it is based on Marcel Pagnol's trilogy of works titled Marius (1929), Fanny (1931), and César (1936). \nThe musical premiered on Broadway in 1954 and ran for 888 performances, and later was staged in the West End."
   plot: "Fanny is a young woman whose childhood love, Marius, leaves her to go to sea as a sailor for five years. His father Cesar, a tavern owner, disowns him. After his departure, Fanny discovers she is pregnant. Under pressure from her mother, she marries Panisse, a wealthy older widower, whose delight at having an heir prompts him to keep the newborn boy's illegitimacy a secret. Marius returns on his son Cesario's first birthday to claim both him and Fanny, but he is turned away by Cesar, who is Panisse's best friend.  As the years pass Cesario, now 13, longs to go to sea like his father, and runs away to join him. This is too much for the now ill and aged Panisse. Marius brings Cesario back to fulfill Panisse's dying wish for Marius and Fanny to be together.\nThe role of Acolyte was originated by then-child actor Gary Wright who went on to become a successful musician and is best known for his highly popular 1976 hit single \"Dream Weaver\". While still in the show, Wright replaced Lloyd Reese in the role of Cesario."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1955-actor-musical-00"
+    award: "tony"
+    year: 1955
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Walter Slezak"
+    recipient_type: "person"
+    person_id: "109314"
+    productions:
+      - "Fanny"
+    production_ids:
+      - "bway-4457"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -466,7 +481,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -480,6 +495,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Fanny
@@ -637,7 +655,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Actor (Musical) | Walter Slezak | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -655,7 +679,7 @@ The role of Acolyte was originated by then-child actor Gary Wright who went on t
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -663,3 +687,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fanny (musical)](https://en.wikipedia.org/wiki/Fanny_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

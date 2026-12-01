@@ -165,7 +165,37 @@ wikipedia:
   summary: "Otherwise Engaged is a bleakly comic play by English playwright Simon Gray. The play previewed at the Oxford Playhouse and the Richmond Theatre, and then opened at the Queen's Theatre in London on 10 July 1975, with Alan Bates as the star and Harold Pinter as director, produced by Michael Codron. Ian Charleson co-starred as Dave, a Glasgow lout. Michael Gambon took over from Bates in 1976, \"playing it for a year, eight times a week.\" The play also had a successful run on Broadway, opening in February 1977 with Tom Courtenay as Simon and Carolyn Lagerfelt as Beth. It won the New York Drama Critics' Circle Award for Best Play."
   plot: "The play revolves around a British publisher named Simon Hench. When we first see Hench, he has settled down in his lavish living room, and plans to spend a pleasant afternoon listening to Parsifal. However, Hench is repeatedly interrupted by his tenant, his friends, family and aspiring writers, all of whom want something from him.\nFirst, he is visited by his tenant Dave, a penniless student. Later, Hench must deal with his brother, a money-strapped public school teacher with a large family to support. Later, Hench meets with a drunken journalist mate, and with that mate's girlfriend (an aspiring writer who is more than willing to flaunt her body to get a publishing contract from Hench). Later, Hench receives a call from a meek gentleman that Hench used to torment when they were schoolboys, and whose young girl friend Hench has been sleeping with.\nFinally, Hench's tranquil afternoon is interrupted by his wife, who announces that she is leaving him.\nInitially, Hench seems witty, warm and charming. For much of the play, he appears to be the one and only sane, grounded character. Gradually, this façade is stripped away, and Hench is revealed as a cold, selfish, cruel, lonely bully, unable to connect emotionally with others, and unable to care deeply about anyone but himself."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actor-play-01"
+    award: "tony"
+    year: 1977
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tom Courtenay"
+    recipient_type: "person"
+    person_id: "105338"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-play-02"
+    award: "tony"
+    year: 1977
+    category: "Play"
+    result: "nominated"
+    recipient: "Otherwise Engaged"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: "by Simon Gray. Produced by Michael Codron, Frank Milton, and James M. Nederlander"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -180,7 +210,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -194,6 +224,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Otherwise Engaged
@@ -299,7 +332,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Play) | Tom Courtenay | nominated |
+| 1977 | Play | Otherwise Engaged | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -319,7 +359,7 @@ Initially, Hench seems witty, warm and charming. For much of the play, he appear
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -327,3 +367,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Otherwise Engaged](https://en.wikipedia.org/wiki/Otherwise_Engaged) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

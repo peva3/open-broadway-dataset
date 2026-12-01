@@ -190,7 +190,22 @@ wikipedia:
   summary: "The Apple Cart: A Political Extravaganza is a 1928 play by Bernard Shaw. It is a satirical comedy about several political philosophies which are expounded by the characters, often in lengthy monologues. The plot follows the fictional English King Magnus as he spars with, and ultimately outwits, his Prime Minister, Proteus, and his cabinet, who seek to strip the monarchy of its remaining political influence. Magnus opposes the corporation \"Breakages, Limited\", which controls politicians and impedes technical progress. Shaw's preface describes the play as:\n\nThe play was completed in December 1928 and first performed in Warsaw (in Polish) the following June. Its English première was at the first Malvern Drama Festival in August 1929."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actor-play-01"
+    award: "tony"
+    year: 1957
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Maurice Evans"
+    recipient_type: "person"
+    person_id: "77141"
+    productions:
+      - "The Apple Cart"
+    production_ids:
+      - "bway-323490"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -206,7 +221,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -220,6 +235,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Apple Cart
@@ -325,7 +343,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actor (Play) | Maurice Evans | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -343,7 +367,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -351,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Apple Cart](https://en.wikipedia.org/wiki/The_Apple_Cart) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

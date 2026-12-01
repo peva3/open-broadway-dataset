@@ -270,7 +270,112 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2024-best-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Water for Elephants"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-book-of-a-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Water for Elephants"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-scenic-design-of-a-musical-03"
+    award: "tony"
+    year: 2024
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Takeshi Kata"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-costume-design-of-a-musical-02"
+    award: "tony"
+    year: 2024
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "David Israel Reynoso"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-lighting-design-of-a-musical-02"
+    award: "tony"
+    year: 2024
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Bradley King and David Bengali"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-direction-of-a-musical-04"
+    award: "tony"
+    year: 2024
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Jessica Stone"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "tony-2024-best-choreography-02"
+    award: "tony"
+    year: 2024
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Jesse Robb and Shana Carroll"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Water for Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -292,7 +397,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -304,6 +409,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Water For Elephants
@@ -382,7 +490,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Best Musical | Water for Elephants | nominated |
+| 2024 | Best Book of a Musical | Water for Elephants | nominated |
+| 2024 | Best Scenic Design of a Musical | Takeshi Kata | nominated |
+| 2024 | Best Costume Design of a Musical | David Israel Reynoso | nominated |
+| 2024 | Best Lighting Design of a Musical | Bradley King and David Bengali | nominated |
+| 2024 | Best Direction of a Musical | Jessica Stone | nominated |
+| 2024 | Best Choreography | Jesse Robb and Shana Carroll | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -402,7 +522,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -412,3 +532,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

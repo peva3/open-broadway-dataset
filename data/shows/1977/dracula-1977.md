@@ -173,7 +173,82 @@ wikipedia:
   summary: "Dracula is a stage play written by the Irish actor and playwright Hamilton Deane in 1924, then revised by  the American writer John L. Balderston in 1927. It was the first authorized adaptation of Bram Stoker's 1897 novel Dracula. After touring in England, the original version of the play appeared at London's Little Theatre in July 1927, where it was seen by the American producer Horace Liveright. Liveright asked Balderston to revise the play for a Broadway production that opened at the Fulton Theatre in October 1927. This production starred Bela Lugosi in his first major English-speaking role.\nIn the revised story, Abraham Van Helsing investigates the mysterious illness of a young woman, Lucy Seward, with the help of her father and fiancé. He discovers she is the victim of Count Dracula, a powerful vampire who is feeding on her blood. The men follow one of Dracula's servants to the vampire's hiding place, where they kill him with a stake to the heart.\nThe revised version of the play went on a national tour of the United States and replaced the original version in London. It influenced many subsequent adaptations, including the popular 1931 film adaptation starring Lugosi. A 1977 …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-actor-play-02"
+    award: "tony"
+    year: 1978
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Dracula"
+    production_ids:
+      - "bway-323592"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-costume-designer-00"
+    award: "tony"
+    year: 1978
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Edward Gorey"
+    recipient_type: "person"
+    person_id: "27922"
+    productions:
+      - "Dracula"
+    production_ids:
+      - "bway-323592"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-director-play-03"
+    award: "tony"
+    year: 1978
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Dennis Rosa"
+    recipient_type: "person"
+    person_id: "23076"
+    productions:
+      - "Dracula"
+    production_ids:
+      - "bway-323592"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-revival-00"
+    award: "tony"
+    year: 1978
+    category: "Revival"
+    result: "won"
+    recipient: "Dracula"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dracula"
+    production_ids:
+      - "bway-323592"
+    note: "Produced by Jujamcyn Theaters, Elizabeth I. McCann, John Wulp, Victor Lurie, Nelle Nugent, and Max Weitzenhoffer"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-scenic-designer-02"
+    award: "tony"
+    year: 1978
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Edward Gorey"
+    recipient_type: "person"
+    person_id: "27922"
+    productions:
+      - "Dracula"
+    production_ids:
+      - "bway-323592"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -188,7 +263,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -202,6 +277,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dracula
@@ -315,7 +393,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actor (Play) | Frank Langella | nominated |
+| 1978 | Costume Designer | Edward Gorey | won |
+| 1978 | Director (Play) | Dennis Rosa | nominated |
+| 1978 | Revival | Dracula | won |
+| 1978 | Scenic Designer | Edward Gorey | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -332,7 +420,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -340,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dracula (1924 play)](https://en.wikipedia.org/wiki/Dracula_%281924_play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

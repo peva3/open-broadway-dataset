@@ -247,7 +247,82 @@ wikipedia:
   summary: "Falsettos is a sung-through musical with a book by William Finn and James Lapine, and music and lyrics by Finn. The musical consists of March of the Falsettos (1981) and Falsettoland (1990), the last two installments in a trio of one-act musicals that premiered off-Broadway (the first was In Trousers). The story centers on Marvin, who has left his wife to be with a male lover, Whizzer, and struggles to keep his family together. Much of the first act explores the impact his relationship with Whizzer has had on his family. The second act explores family dynamics that evolve as he and his ex-wife plan his son's bar mitzvah, which is complicated as Whizzer comes down with an early case of AIDS. Central to the musical are the themes of Jewish identity, gender roles, and gay life in the late 1970s and early 1980s. \nFalsettos premiered on Broadway in 1992 and was nominated for seven Tony Awards, winning those for Best Book and Best Original Score. The musical was revived on Broadway in 2016, starring Christian Borle, Stephanie J. Block, Andrew Rannells, Anthony Rosenthal, and Brandon Uranowitz. The 2016 revival was filmed and adapted for the PBS Live from Lincoln Center television …"
   plot: "In 1979, New York City, Marvin, his ten-year-old son Jason, his psychiatrist Mendel, and his lover Whizzer are in the midst of an argument (\"Four Jews in a Room Bitching\"). Marvin explains the situation: he has left his wife, Trina, for a man, Whizzer, but no one is happy with his attempts to integrate Whizzer into the family (\"A Tight-Knit Family\"). At Marvin's suggestion, Trina visits Mendel and explains she is having trouble accepting the end of her marriage and her failure to be a perfect wife. Mendel, instantly attracted to her, tries to reassure her that she is not to blame (\"Love Is Blind\"). Marvin and Whizzer note that they have very little in common but are intensely attracted to each other and worry that their feelings for one another are fading (\"The Thrill of First Love\"). In a series of therapy sessions with Mendel, Marvin discusses his relationship with Whizzer, his failed relationship with Trina (with Mendel pressing him for intimate details about her), and his inability to connect with his son (\"Marvin at the Psychiatrist - A Three-Part Mini-Opera\"). Jason is worried that he will turn out to be gay like his father (\"My Father's a Homo\"). His parents suggest that he see Mendel to address his mood swings. Jason refuses to listen to his parents but agrees to go to therapy once Whizzer also recommends it (\"Everyone Tells Jason to See a Psychiatrist\").\nMarvin and Whizzer fight over Whizzer's disdain for monogamy and Marvin's attempt to force him into the role of a housewife (\"This Had Better Come to a Stop\"). Trina is concerned that Whizzer is taking her place in the family and has a mental breakdown (\"I'm Breaking Down\"). Trina requests that Mendel provide in-home therapy for Jason (\"Please Come to Our House\"). Mendel gets to know Trina and Jason through these sessions (\"Jason's Therapy\"). Mendel clumsily proposes to Trina (\"A Marriage Proposal\"). She accepts, sparking jealousy in Marvin (\"A Tight-Knit Family - Reprise\"). Trina is frustrated with the male-dominated world she lives in and the immaturity of the men around her (\"Trina's Song\"). The four boys sing a hymn to masculinity, the three adults singing in falsetto to match Jason's unbroken voice (\"March of the Falsettos\"). Trina collects herself and calms down from her frustration (\"Trina's Song - Reprise\").\nMarvin tries to teach Whizzer how to play chess, but both of their bitterness boils over, causing them to fight and break up (\"The Chess Game\"). Meanwhile, Trina and Mendel move in together (\"Making a Home\"). As he packs his things to leave, Whizzer reflects on his life and relationship with Marvin. He has been used by other men his whole life, and finally decides that he doesn't want to live like that anymore (\"The Games I Play\"). After receiving Mendel and Trina's marriage announcement, Marvin breaks down in rage and slaps Trina (\"Marvin Hits Trina\"). Shocked by his actions, everyone confesses that they never intended to feel so deeply about the people in their lives, and they accept the pain that love can bring (\"I Never Wanted to Love You\"). Jason discovers his attraction to girls, to his relief. In the wake of the destruction of his relationships with both Whizzer and Trina, Marvin sits Jason down for a talk. Marvin tells Jason that no matter what kind of man Jason turns out to be, Marvin will always be there for him, ending the act with the two in a warm embrace (\"Father to Son\").\n\nIt is 1981, two years later. Two new characters are introduced: Marvin's lesbian neighbors, Dr. Charlotte, an internist, and Cordelia, a gentile caterer who is beginning to attempt to offer Jewish cuisine. Marvin has not seen Whizzer for two years and has not gotten over him (\"Falsettoland\"). Marvin observes that it's time for him to grow up and get over himself (\"About Time\"). He has managed to maintain his relationship with Jason and now shares split custody of him with Trina, who has married Mendel. Marvin and Trina begin planning Jason's bar mitzvah, and each …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2017-actor-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-331205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Andrew Rannells"
+    recipient_type: "person"
+    person_id: "4780"
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-331205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actor-featured-role-musical-04"
+    award: "tony"
+    year: 2017
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: "12674"
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-331205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2017
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: "101142"
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-331205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "tony-2017-revival-musical-01"
+    award: "tony"
+    year: 2017
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Falsettos"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-331205"
+    note: "Producers: Lincoln Center Theater, André Bishop, Adam Siegel, Hattie K. Jutagir, Jujamcyn Theaters"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -259,7 +334,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -276,6 +351,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Falsettos
@@ -394,7 +472,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Actor (Musical) | Christian Borle | nominated |
+| 2017 | Actor (Featured Role – Musical) | Andrew Rannells | nominated |
+| 2017 | Actor (Featured Role – Musical) | Brandon Uranowitz | nominated |
+| 2017 | Actress (Featured Role – Musical) | Stephanie J. Block | nominated |
+| 2017 | Revival (Musical) | Falsettos | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -413,7 +501,7 @@ It is 1981, two years later. Two new characters are introduced: Marvin's lesbian
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -422,3 +510,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Falsettos](https://en.wikipedia.org/wiki/Falsettos) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

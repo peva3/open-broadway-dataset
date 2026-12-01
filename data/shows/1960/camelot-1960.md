@@ -541,7 +541,82 @@ wikipedia:
   summary: "Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.\nThe original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. \nIt spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.\nThe musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the \"Camelot Era\", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song."
   plot: "In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version."
   awards_text: "Source: IBDB"
-awards: []
+awards:
+  - id: "tony-1961-actor-musical-00"
+    award: "tony"
+    year: 1961
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Richard Burton"
+    recipient_type: "person"
+    person_id: "92566"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-actress-musical-01"
+    award: "tony"
+    year: 1961
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Julie Andrews"
+    recipient_type: "person"
+    person_id: "61130"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-conductor-and-musical-director-00"
+    award: "tony"
+    year: 1961
+    category: "Conductor and Musical Director"
+    result: "won"
+    recipient: "Franz Allers"
+    recipient_type: "person"
+    person_id: "36242"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-costume-design-musical-00"
+    award: "tony"
+    year: 1961
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "Adrian and Tony Duquette"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "tony-1961-scenic-design-musical-00"
+    award: "tony"
+    year: 1961
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -556,7 +631,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -570,6 +645,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Camelot
@@ -737,7 +815,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1961 | Actor (Musical) | Richard Burton | won |
+| 1961 | Actress (Musical) | Julie Andrews | nominated |
+| 1961 | Conductor and Musical Director | Franz Allers | won |
+| 1961 | Costume Design (Musical) | Adrian and Tony Duquette | won |
+| 1961 | Scenic Design (Musical) | Oliver Smith | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -754,7 +842,7 @@ In the 1981 revision of the stage musical, the action starts at the end of the p
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -762,3 +850,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

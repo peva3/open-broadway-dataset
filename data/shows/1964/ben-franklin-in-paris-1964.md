@@ -371,7 +371,22 @@ wikipedia:
   summary: "Ben Franklin in Paris is a work of musical theatre, with a book and lyrics by Sidney Michaels, and music by Mark Sandrich, Jr. with two songs contributed by Jerry Herman."
   plot: "The story is a somewhat fictionalized account of Benjamin Franklin's adventures in the French capital. Seeking support for the Colonies' war against England, he arrives in Paris, where he enlists the aid of an old friend, Madame la Comtesse Diane de Vobrillac, a confidante to King Louis XVI. Franklin's hopes of winning the king's support seem dashed when British forces capture Philadelphia but rally when the Colonists are victorious at Saratoga. At home, his son William, the governor of New Jersey, sides with the enemy, and the traitorous act upsets the elder Franklin's plans. To regain the upper hand, he offers to marry Diane, but she rejects him. Knowing he faces death by hanging, Franklin nevertheless decides to go to England, hoping his act of martyrdom will win him posthumous support. Diane learns of the plan and intercedes with the King, who eventually welcomes Franklin in his new position of the ambassador of the United States to France."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1965-book-musical-03"
+    award: "tony"
+    year: 1965
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Sidney Michaels"
+    recipient_type: "person"
+    person_id: "100134"
+    productions:
+      - "Ben Franklin in Paris"
+    production_ids:
+      - "bway-3472"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -386,7 +401,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -400,6 +415,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ben Franklin in Paris
@@ -543,7 +561,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1965 | Book (Musical) | Sidney Michaels | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -560,7 +584,7 @@ The story is a somewhat fictionalized account of Benjamin Franklin's adventures 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -568,3 +592,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ben Franklin in Paris](https://en.wikipedia.org/wiki/Ben_Franklin_in_Paris) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

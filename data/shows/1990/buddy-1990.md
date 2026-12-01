@@ -310,7 +310,22 @@ wikipedia:
   summary: "Buddy: The Buddy Holly Story is a musical in two acts written by Alan Janes, and featuring the music of Buddy Holly. It opened at the Plymouth Theatre Royal in August 1989 before It transferred to the Victoria Palace Theatre on 12 October 1989. An early example of the jukebox musical, Buddy ran in London's West End for over 12 years, playing 5,140 performances. Janes took over the producing of the show himself in 2004, and Buddy has been on tour extensively in the UK since then, having played Broadway, five U.S. National Tours and numerous other productions around the world. The show was nominated for an Olivier Award for Best Musical."
   plot: "In 1956, with the support of Lubbock, Texas, radio DJ, Hipockets Duncan, Buddy and his two friends form a Country & Western band – Buddy Holly & the Crickets – and begin a career in music. After a difficult start at Decca Records in Nashville, they sign a contract with up-and-coming, innovative record producer Norman Petty, who is based in Clovis, New Mexico. Buddy Holly & the Crickets start to record hits from the studio built in Norman's backyard, among them \"That'll Be the Day\", which climbed the charts to number one. Buddy Holly & the Crickets became the hottest act in the country and began a national tour.\nBuddy and his band go to New York where they perform at the Apollo Theater in New York City, making history as the first white band to perform there.\n\nWhile recording in New York, Buddy proposes to Maria Elena Santiago, the Puerto Rican receptionist of his music publisher after a courtship of all of five hours. Newly married and ambitious, he shifts focus to New York and a rift develops between him and the Crickets. After a declaration of home truths during a recording session, the band split and Buddy unexpectedly finds himself having to pursue a solo career.\nBuddy joins The Winter Dance Party of 1959, a bus tour through the Midwest quenching the teenage thirst for the \"new music called Rock 'n' Roll\" The tour is hard work, the weather conditions appalling and the performers are alternating between sleeping in the luggage racks and dropping into hospital to be treated for frostbite.\nThe story ends on February 3, 1959, after a rocking concert with the \"Big Bopper\" J.P. Richardson and Ritchie Valens at the Surf Ballroom in Clear Lake, Iowa. Buddy makes the fateful decision to break his promise to his pregnant wife not to fly, as he and the other two headliners board a small plane and take off into the night destined for their next show. During a snow storm, in the dead of night, the plane crashes and spares no survivors."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1991-actor-musical-02"
+    award: "tony"
+    year: 1991
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Paul Hipp"
+    recipient_type: "person"
+    person_id: "87695"
+    productions:
+      - "Buddy"
+    production_ids:
+      - "bway-2960"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -324,7 +339,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -338,6 +353,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Buddy
@@ -469,7 +487,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Actor (Musical) | Paul Hipp | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -490,7 +514,7 @@ The story ends on February 3, 1959, after a rocking concert with the "Big Bopper
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -498,3 +522,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buddy: The Buddy Holly Story](https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -376,7 +376,82 @@ wikipedia:
   summary: "Bright Star is a musical written and composed by Steve Martin and Edie Brickell. It is set in the Blue Ridge Mountains of North Carolina in 1945–46 with flashbacks to 1923. The musical is inspired by their Grammy-winning collaboration on the 2013 bluegrass album Love Has Come for You and, in turn, the folk tale of the Iron Mountain Baby."
   plot: "In 1946, editor Alice Murphy greets the audience and tells them that, instead of overseeing other people's stories, she is going to tell her own (\"If You Knew My Story\"). One year earlier, in the town of Hayes Creek, serviceman and aspiring writer Billy Cane returns home after serving in World War II. He reunites with his father and his childhood friend Margo before learning that his mother has died (\"She's Gone\"). Several weeks later, Billy visits Margo and tells her he is going to submit his stories to The Asheville Southern Journal (\"Bright Star\").\nUpon arriving at the offices of the Journal, he finds himself rebuffed by employees Daryl and Lucy. However, Alice finds herself charmed by a brazen lie that Billy tells and considers accepting his stories. She later declines Lucy's invitation to a dance, but privately reflects on a time when she would have gone to a dance (\"Way Back in the Day\").\nFlashing back to 1923, a sixteen-year-old Alice flirts with Jimmy Ray Dobbs in her hometown of Zebulon, North Carolina (\"Whoa, Mama\"). When Alice returns home later that night, her parents reprimand her while pondering her unfortunate future. (\"Firmer Hand/Do Right\") Meanwhile, Jimmy Ray returns home only to be lectured by his father, Mayor Josiah Dobbs, on what the future holds for him (\"A Man's Gotta Do\").\nIn 1945, upon receiving encouragement from Alice in the form of a ten dollar check, Billy decides to settle down in Asheville and dedicate his time to writing. Margo reflects that she had other hopes for her future with Billy, but she decides to put her hopes aside and be supportive of his dreams (\"Asheville\").\nIn 1923, Alice and Jimmy Ray make their way to the riverbank (\"What Could Be Better\"). Sometime later, Alice goes to see the town physician, Doctor Norquist after feeling ill only to learn she is pregnant. Jimmy Ray proposes after learning of her pregnancy, but she is persuaded by Doctor Norquist and Mayor Dobbs to wait to get married in favor of staying in a remote cabin until giving birth. She divides her time in isolation between knitting a sweater for the baby and talking about their child with Jimmy Ray when he visits (\"I Can't Wait\").\nShortly after giving birth to a baby son, Alice and her mother learn that Mayor Dobbs and Alice's father have supposedly put the child up for adoption. Alice tries to make her father change his mind, but is bullied and demeaned by the room of men who have barged in and overpowered her, and who take her son from her (\"Please, Don't Take Him\"). Mayor Dobbs departs with the baby in a valise and boards the train to Hayes Creek before throwing the valise into the river when no one is looking (\"A Man's Gotta Do [Reprise]\").\n\nIn 1924, Alice prepares to attend college in Chapel Hill and privately yearns to find her son. Meanwhile, in 1945, Margo talks with her friends about how she misses Billy (\"Sun Is Gonna Shine\"). Back in 1924, Jimmy Ray tells his now ailing father that he is going to meet Alice in Chapel Hill. When Mayor Dobbs confesses what happened to the baby, Jimmy Ray decides to stay with his father after realizing he can't possibly tell Alice the truth (\"Heartbreaker\").\nIn 1946, Daryl and Lucy encounter a creatively frustrated Billy while sharing an after-work drink and try to cheer him up, culminating in Lucy and Billy sharing a drunken kiss (\"Another Round\"). The next day, Alice tells Billy that one of his stories is set to be published in the Journal. He confesses that he has been writing about Hayes Creek before inviting her to see where his stories take place. She agrees to do so after a planned visit to Raleigh to complete some unfinished business.\nIn Raleigh, Alice requests permission to look through adoption papers drafted during the period when her son would have been registered. After failing to find what she is looking for, Alice encounters Jimmy Ray and learns about Josiah's actions. Believing their son to be dead, the two reaffirm their love for each other (\"I Had a …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actress-musical-02"
+    award: "tony"
+    year: 2016
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Carmen Cusack"
+    recipient_type: "person"
+    person_id: "14609"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-book-musical-01"
+    award: "tony"
+    year: 2016
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Steve Martin"
+    recipient_type: "person"
+    person_id: "101549"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-musical-01"
+    award: "tony"
+    year: 2016
+    category: "Musical"
+    result: "nominated"
+    recipient: "Bright Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: "Producers: Joey Parnes, Sue Wagner, John Johnson, Zebulon LLC, Jay Alix & Una Jackman, Len Blavatnik, James L. Nederlander, Carson & Joseph Gleberman, Balboa Park Productions, The Shubert Organization, Jamie deRoy/Catherine Adler/Cricket Jiranek, Rodger Hess, A.C. Orange International, Broadway Across America, Sally Jacobs & Warren Baker, Diana DiMenna, Exeter Capital, Agnes Gund, True Love Produ…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-orchestrations-01"
+    award: "tony"
+    year: 2016
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "August Eriksmoen"
+    recipient_type: "person"
+    person_id: "7666"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-original-musical-score-01"
+    award: "tony"
+    year: 2016
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Bright Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: "Music: Steve Martin and Edie Brickell Lyrics: Edie Brickell"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -387,7 +462,7 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -404,6 +479,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bright Star
@@ -543,7 +621,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actress (Musical) | Carmen Cusack | nominated |
+| 2016 | Book (Musical) | Steve Martin | nominated |
+| 2016 | Musical | Bright Star | nominated |
+| 2016 | Orchestrations | August Eriksmoen | nominated |
+| 2016 | Original Musical Score | Bright Star | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -566,7 +654,7 @@ In Raleigh, Alice requests permission to look through adoption papers drafted du
 
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -575,3 +663,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bright Star (musical)](https://en.wikipedia.org/wiki/Bright_Star_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -337,7 +337,112 @@ wikipedia:
   summary: "A Delicate Balance is a three-act play by Edward Albee, written in 1965 and 1966. Premiered in 1966, it won the Pulitzer Prize for Drama in 1967, the first of three he received for his work.\nThe uneasy existence of upper-middle-class suburbanites Agnes and Tobias and their permanent houseguest, Agnes's witty and alcoholic sister Claire, is disrupted by the sudden appearance of lifelong family friends Harry and Edna, fellow empty nesters with free-floating anxiety, who ask to stay with them to escape an unnamed terror. They soon are followed by Agnes and Tobias's bitter 36-year-old daughter Julia, who returns home following the collapse of her fourth marriage."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1996-actor-play-00"
+    award: "tony"
+    year: 1996
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "George Grizzard"
+    recipient_type: "person"
+    person_id: "38820"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-play-02"
+    award: "tony"
+    year: 1996
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-play-03"
+    award: "tony"
+    year: 1996
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-costume-designer-01"
+    award: "tony"
+    year: 1996
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-director-play-00"
+    award: "tony"
+    year: 1996
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Gerald Gutierrez"
+    recipient_type: "person"
+    person_id: "39886"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-revival-play-00"
+    award: "tony"
+    year: 1996
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "A Delicate Balance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: "Produced by Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-scenic-designer-01"
+    award: "tony"
+    year: 1996
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -351,7 +456,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -368,6 +473,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Delicate Balance
@@ -497,7 +605,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actor (Play) | George Grizzard | won |
+| 1996 | Actress (Play) | Rosemary Harris | nominated |
+| 1996 | Actress (Play) | Elaine Stritch | nominated |
+| 1996 | Costume Designer | Jane Greenwood | nominated |
+| 1996 | Director (Play) | Gerald Gutierrez | won |
+| 1996 | Revival (Play) | A Delicate Balance | won |
+| 1996 | Scenic Designer | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -514,7 +634,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -523,3 +643,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

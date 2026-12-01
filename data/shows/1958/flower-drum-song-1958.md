@@ -439,7 +439,97 @@ wikipedia:
   summary: "Flower Drum Song was the eighth musical by the team of Rodgers and Hammerstein. It is based on the 1957 novel, The Flower Drum Song, by Chinese-American author C. Y. Lee. It premiered on Broadway in 1958 and was then performed in the West End and on tour. It was adapted for a 1961 musical film.\nAfter their extraordinary early successes, beginning with Oklahoma! in 1943, Richard Rodgers and Oscar Hammerstein II had written two musicals in the 1950s that did not do well and sought a new hit to revive their fortunes. Lee's novel focuses on a father, Wang Chi-yang, a wealthy refugee from China, who clings to traditional values in San Francisco's Chinatown. Rodgers and Hammerstein shifted the focus of the musical to his son, Wang Ta, who is torn between his Chinese roots and assimilation into American culture. The team hired Gene Kelly to make his debut as a stage director with the musical and scoured the country for a suitable Asian – or at least, plausibly Asian-looking – cast. The musical, more light-hearted than Lee's novel, was profitable on Broadway and was followed by a national tour.\nAfter the release of the 1961 film version, the musical was rarely produced, as it presented …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1959-actor-musical-01"
+    award: "tony"
+    year: 1959
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Larry Blyden"
+    recipient_type: "person"
+    person_id: "64651"
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-actress-musical-01"
+    award: "tony"
+    year: 1959
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Miyoshi Umeki"
+    recipient_type: "person"
+    person_id: "81246"
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-choreographer-02"
+    award: "tony"
+    year: 1959
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Carol Haney"
+    recipient_type: "person"
+    person_id: "14733"
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-conductor-and-musical-director-00"
+    award: "tony"
+    year: 1959
+    category: "Conductor and Musical Director"
+    result: "won"
+    recipient: "Salvatore Dell'Isola"
+    recipient_type: "person"
+    person_id: "98017"
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-costume-designer-04"
+    award: "tony"
+    year: 1959
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Irene Sharaff"
+    recipient_type: "person"
+    person_id: "48549"
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-musical-01"
+    award: "tony"
+    year: 1959
+    category: "Musical"
+    result: "nominated"
+    recipient: "Flower Drum Song"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: "Book by Oscar Hammerstein II and Joseph Fields, lyrics by Oscar Hammerstein II, music by Richard Rodgers. Produced by Joseph Fields, Oscar Hammerstein II and Richard Rodgers"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -455,7 +545,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -469,6 +559,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Flower Drum Song
@@ -626,7 +719,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Actor (Musical) | Larry Blyden | nominated |
+| 1959 | Actress (Musical) | Miyoshi Umeki | nominated |
+| 1959 | Choreographer | Carol Haney | nominated |
+| 1959 | Conductor and Musical Director | Salvatore Dell'Isola | won |
+| 1959 | Costume Designer | Irene Sharaff | nominated |
+| 1959 | Musical | Flower Drum Song | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -644,7 +748,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -652,3 +756,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flower Drum Song](https://en.wikipedia.org/wiki/Flower_Drum_Song) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

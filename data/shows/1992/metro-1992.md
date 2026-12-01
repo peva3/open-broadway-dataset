@@ -459,7 +459,22 @@ wikipedia:
   summary: "Metro is a Polish musical with music by Janusz Stokłosa and lyrics by Agata and Maryna Miklaszewska. Choreographed and directed by Janusz Józefowicz, the musical was funded and initially produced by Wiktor Kubiak. The play, initially staged on January 31, 1991 in Warsaw's Dramatic Theatre, turned out to be a major success in Poland and is notable for a large number of young artists who started their career in its crew. Among those who rose to fame were: Edyta Górniak, Viola Brzezińska, Katarzyna Groniec, Robert Janowski, Michał Milowicz, Grzegorz Kowalczyk and Natasza Urbańska.\nIn 1992 the musical opened on Broadway at the Minskoff Theatre, but soon closed due to unfavorable reviews. In 1997, the musical moved to Studio Buffo theatre in Warsaw, where it is still running in simplified arrangement after more than 2,100 performances in total. According to estimates, it was watched by approx. 2 million viewers."
   plot: "The storyline focuses on a group of youngsters who decided to live in the subway tunnels for various reasons. Everyone of them brings his own history and dreams. Teenagers take part in a casting to a theatre, but they do not succeed and because of that decide to organize their own musical on the subway station. After success of underground show, they get a job offer from the theater which previously rejected them. A dilemma whether to go for money or for dreams appears."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1992-original-musical-score-02"
+    award: "tony"
+    year: 1992
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Metro"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Metro"
+    production_ids:
+      - "bway-6005"
+    note: "Music by Janusz Stoklosa, lyrics by Agata and Maryna Miklaszewska, and Mary Bracken Phillips"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -472,7 +487,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -489,6 +504,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Metro
@@ -652,7 +670,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Original Musical Score | Metro | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -668,7 +692,7 @@ The storyline focuses on a group of youngsters who decided to live in the subway
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -677,3 +701,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Metro (musical)](https://en.wikipedia.org/wiki/Metro_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

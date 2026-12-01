@@ -443,7 +443,157 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2016
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Brandon Victor Dixon"
+    recipient_type: "person"
+    person_id: "12675"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Adrienne Warren"
+    recipient_type: "person"
+    person_id: "1242"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-book-musical-03"
+    award: "tony"
+    year: 2016
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-choreographer-01"
+    award: "tony"
+    year: 2016
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-costume-design-musical-03"
+    award: "tony"
+    year: 2016
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-director-musical-04"
+    award: "tony"
+    year: 2016
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: "38480"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-lighting-design-musical-01"
+    award: "tony"
+    year: 2016
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Jules Fisher, Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-musical-03"
+    award: "tony"
+    year: 2016
+    category: "Musical"
+    result: "nominated"
+    recipient: "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: "Producers: Scott Rudin, Roy Furman, Columbia Live Stage, Center Theatre Group, Roger Berlind, William Berlind, Broadway Across America, Heni Koenigsberg, The Araca Group, Peter May, Jon B. Platt, Daryl Roth, Jay Alix & Una Jackman, Scott M. Delman, Sonia Friedman, Ruth Hendel, Independent Presenters Network, Tulchin Bartner Productions, Spring Sirkin, Eli Bush, Joey Parnes, Sue Wagner, John Johns…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-orchestrations-03"
+    award: "tony"
+    year: 2016
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Daryl Waters"
+    recipient_type: "person"
+    person_id: "21371"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-scenic-design-musical-03"
+    award: "tony"
+    year: 2016
+    category: "Scenic Design (Musical)"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -458,7 +608,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -470,6 +620,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed
@@ -607,7 +760,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 10 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actor (Featured Role – Musical) | Brandon Victor Dixon | nominated |
+| 2016 | Actress (Featured Role – Musical) | Adrienne Warren | nominated |
+| 2016 | Book (Musical) | George C. Wolfe | nominated |
+| 2016 | Choreographer | Savion Glover | nominated |
+| 2016 | Costume Design (Musical) | Ann Roth | nominated |
+| 2016 | Director (Musical) | George C. Wolfe | nominated |
+| 2016 | Lighting Design (Musical) | Jules Fisher, Peggy Eisenhauer | nominated |
+| 2016 | Musical | Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed | nominated |
+| 2016 | Orchestrations | Daryl Waters | nominated |
+| 2016 | Scenic Design (Musical) | Santo Loquasto | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -624,7 +792,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -632,3 +800,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

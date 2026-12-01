@@ -321,7 +321,67 @@ wikipedia:
   summary: "Canterbury Tales is a British musical based on Chaucer's fourteenth-century collection of stories published under the same title. The show was first given in Oxford in 1964 and subsequently presented in the West End, on Broadway and in Australia and Continental Europe. It was conceived by the actor and director Martin Starkie and co-written with Nevill Coghill, whose modern-English translation of Chaucer's original had been published in 1951. The music was by John Hawkins and Richard Hill. \nThe first London production ran for 2,082 performances – at the time, one of the longest runs in West End history. There have been a few revivals since the original productions. A sequel, presented in 1979, failed."
   plot: "Before the first act there is a prologue in which Chaucer explains to the audience that\nthe telling of the tales is the suggestion of Harry Bailey, innkeeper at The Tabard in Southwark, where the pilgrims gather before riding to the tomb of Thomas Becket at Canterbury Cathedral. Chaucer and Bailey, who is referred to as \"the Host\", ride with them and the latter strives to keep matters running smoothly as each pilgrim tells his or her tale and hands on the story-telling to the next. The show draws on five of the tales, opening with glimpses of Chaucer, the Host and the tellers of the tales as seen in Chaucer's General Prologue.\nThe first tale in the show is from the bawdy fabliau The Miller's Tale, in which two young men vie to seduce the young wife of an older carpenter. One of them succeeds, but has a hot iron pressed into his buttocks by the other, and in the ensuing hullaballoo the carpenter, tricked into sleeping in a bathtub suspended from the rafters, tumbles down onto the attic floor. After an episode from The Nun's Priest's Tale – featuring the cock Chanticleer, his wife, the hen Pertelote, and the fox who hopes to eat Chanticleer – there is another tale about two young men seeking to seduce a married woman, taken from The Reeve's Tale (called The Steward's Tale in this version).\nThe theme persists in the section drawn from The Merchant's Tale, in which the elderly Januarie is deceived by his young wife, May, and her lover, Damyan, after Januarie goes blind. His sight is suddenly restored and he sees the two in flagrante, leaving May with some explaining to do, which she just about manages. The Squire tries to raise the tone with a song in praise of chivalry, but the Wife of Bath is unimpressed. In her prologue, and throughout the show, she dismisses celibacy as something God does not call for, and her tale tells of a knight accused of rape, who is condemned to discover what women most desire. He turns to an ugly old witch who tells him that the answer is sovereignty over men. As promised, he marries her and has the sense to give her the answer she hopes for when asked if he would wish her ugly yet faithful or beautiful and fickle. He insists that the choice has to be hers; her youth and beauty are restored and they live \"in perfect bliss\" ever after.\nBy contrast with Chaucer's original, which ends, unfinished, while the pilgrims are still en route to Canterbury, the show has them arriving there. In The Stage, the reviewer R. B. Marriott wrote of \"a finely conceived scene at Becket's tomb: simple yet gripping, a holy moment in perfect harmony with the rest of the story, and investing the characters with an extraordinary human vividness\"."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1969
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Sandy Duncan"
+    recipient_type: "person"
+    person_id: "98539"
+    productions:
+      - "Canterbury Tales"
+    production_ids:
+      - "bway-2729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-choreographer-01"
+    award: "tony"
+    year: 1969
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Sammy Bayes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Canterbury Tales"
+    production_ids:
+      - "bway-2729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-costume-designer-00"
+    award: "tony"
+    year: 1969
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Louden Sainthill"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Canterbury Tales"
+    production_ids:
+      - "bway-2729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-scenic-designer-01"
+    award: "tony"
+    year: 1969
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Derek Cousins"
+    recipient_type: "person"
+    person_id: "23112"
+    productions:
+      - "Canterbury Tales"
+    production_ids:
+      - "bway-2729"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -336,7 +396,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -350,6 +410,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Canterbury Tales
@@ -483,7 +546,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actress (Featured Role – Musical) | Sandy Duncan | nominated |
+| 1969 | Choreographer | Sammy Bayes | nominated |
+| 1969 | Costume Designer | Louden Sainthill | won |
+| 1969 | Scenic Designer | Derek Cousins | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -504,7 +576,7 @@ By contrast with Chaucer's original, which ends, unfinished, while the pilgrims 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -512,3 +584,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Canterbury Tales (musical)](https://en.wikipedia.org/wiki/Canterbury_Tales_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

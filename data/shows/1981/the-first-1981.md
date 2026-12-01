@@ -376,7 +376,52 @@ wikipedia:
   summary: "The First is a musical with a book by critic Joel Siegel.  The music was composed by Robert Brush, and Martin Charnin wrote the lyrics.  The show is based on the life of Brooklyn Dodgers second baseman Jackie Robinson, the first African-American to play major league baseball in the 20th century.\nThe musical premiered on Broadway at the Martin Beck Theatre on November 17, 1981 and closed on December 12, 1981 after 31 performances and 33 previews (although often erroneously reported as having 37 performances). Charnin has said that despite \"stellar reviews,\" the musical failed to secure one: that of Frank Rich of The New York Times, \"which at the time meant everything.\" Directed by Charnin and choreographed by Alan Johnson, the original cast included David Alan Grier as Jackie Robinson, and Lonette McKee as his wife Rachel."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1982-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1982
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "David Alan Grier"
+    recipient_type: "person"
+    person_id: "21485"
+    productions:
+      - "The First"
+    production_ids:
+      - "bway-4546"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-book-musical-03"
+    award: "tony"
+    year: 1982
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The First"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The First"
+    production_ids:
+      - "bway-4546"
+    note: "by Joel Siegel and Martin Charnin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "tony-1982-director-musical-02"
+    award: "tony"
+    year: 1982
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Martin Charnin"
+    recipient_type: "person"
+    person_id: "75230"
+    productions:
+      - "The First"
+    production_ids:
+      - "bway-4546"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -391,7 +436,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -405,6 +450,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The First
@@ -552,7 +600,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Actor (Featured Role – Musical) | David Alan Grier | nominated |
+| 1982 | Book (Musical) | The First | nominated |
+| 1982 | Director (Musical) | Martin Charnin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -569,7 +625,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -577,3 +633,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The First (musical)](https://en.wikipedia.org/wiki/The_First_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

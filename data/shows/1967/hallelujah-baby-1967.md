@@ -259,7 +259,142 @@ wikipedia:
   summary: "Hallelujah, Baby! is a musical with music by Jule Styne, lyrics by Adolph Green and Betty Comden, and a book by Arthur Laurents.  The show is \"a chronicle of the African American struggle for equality during the [first half of the] 20th century.\"\nThe musical premiered on Broadway in 1967 and made a young Leslie Uggams a star. It won the Tony Award for Best Musical. In 2004, Laurents restaged the show twice with the same cast, in Washington D.C at the Arena Stage and at the George Street Playhouse in New Jersey, in order to update and streamline the story for modern sensibilities, and potentially move to New York for a full revival. The score was updated by Adolph Green's daughter, Amanda Green. Critics noted that although the score and performances were entertaining and had its merits, the book was still too outdated."
   plot: "Georgina is a talented, beautiful and ambitious African American woman, determined to have a career.  Overcoming many obstacles, she rises to stardom.  She makes her way through the Great Depression, World War II, and the beginning of the civil rights movement.  Her mother advises her to \"keep her place\" as a maid on a South Carolina estate, but Georgina negotiates the blocks to stardom from her negative and opportunistic mother.  She encounters the racism that pervades society and show business.\nTwo men vie for Georgina's attention. Harvey, who is white, is able to provide opportunities for her.  Her fiancé, Clem, who is a black train porter, cannot help her on her journey.  By the 1950s, she is a successful singer in an expensive night club.  However, Clem, who became an Army captain and then a civil rights activist, challenges Georgina's life goals."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1968-actor-musical-01"
+    award: "tony"
+    year: 1968
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Robert Hooks"
+    recipient_type: "person"
+    person_id: "94258"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actress-musical-01"
+    award: "tony"
+    year: 1968
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Leslie Uggams"
+    recipient_type: "person"
+    person_id: "66785"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1968
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Lillian Hayman"
+    recipient_type: "person"
+    person_id: "67406"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-choreographer-02"
+    award: "tony"
+    year: 1968
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Kevin Carlisle"
+    recipient_type: "person"
+    person_id: "63606"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-costume-designer-02"
+    award: "tony"
+    year: 1968
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Irene Sharaff"
+    recipient_type: "person"
+    person_id: "48549"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-director-musical-03"
+    award: "tony"
+    year: 1968
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Burt Shevelove"
+    recipient_type: "person"
+    person_id: "13562"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-musical-00"
+    award: "tony"
+    year: 1968
+    category: "Musical"
+    result: "won"
+    recipient: "Hallelujah, Baby!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: "Book by Arthur Laurents, music by Jule Styne, lyrics by Betty Comden and Adolph Green. Produced by Albert Selden, Hal James, Jane C. Nusbaum, and Harry Rigby"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-original-musical-score-00"
+    award: "tony"
+    year: 1968
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Jule Styne, Betty Comden, and Adolph Green"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "tony-1968-producer-musical-00"
+    award: "tony"
+    year: 1968
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "Albert Selden, Hal James, Jane C. Nusbaum, and Harry Rigby"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -274,7 +409,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -288,6 +423,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hallelujah, Baby!
@@ -413,7 +551,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Actor (Musical) | Robert Hooks | nominated |
+| 1968 | Actress (Musical) | Leslie Uggams | won |
+| 1968 | Actress (Featured Role – Musical) | Lillian Hayman | won |
+| 1968 | Choreographer | Kevin Carlisle | nominated |
+| 1968 | Costume Designer | Irene Sharaff | nominated |
+| 1968 | Director (Musical) | Burt Shevelove | nominated |
+| 1968 | Musical | Hallelujah, Baby! | won |
+| 1968 | Original Musical Score | Jule Styne, Betty Comden, and Adolph Green | won |
+| 1968 | Producer (Musical) | Albert Selden, Hal James, Jane C. Nusbaum, and Harry Rigby | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -431,7 +583,7 @@ Two men vie for Georgina's attention. Harvey, who is white, is able to provide o
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -439,3 +591,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hallelujah, Baby!](https://en.wikipedia.org/wiki/Hallelujah%2C_Baby%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

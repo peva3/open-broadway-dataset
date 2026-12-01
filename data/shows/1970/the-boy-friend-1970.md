@@ -237,7 +237,22 @@ wikipedia:
   summary: "The Boy Friend (sometimes misrepresented The Boyfriend) is a musical by Sandy Wilson. Its original 1953 London production ran for 2,078 performances, briefly making it the third-longest running musical in West End or Broadway history (after Chu Chin Chow and Oklahoma!) until they were all surpassed by Salad Days. The Boy Friend marked Julie Andrews' American stage debut.\nSet in the carefree world of the French Riviera in the Roaring Twenties, The Boy Friend is a comic pastiche of 1920s shows, in particular early Rodgers and Hart musicals such as The Girl Friend. Its relatively small cast and low cost of production makes it a continuing popular choice for amateur and student groups.\nSandy Wilson wrote a sequel to The Boy Friend. Set ten years later, and, appropriately, a pastiche of 1930s musicals, in particular those of Cole Porter, it was titled Divorce Me, Darling! and ran for 91 performances at London's old Globe Theatre in 1965. It is sometimes revived as a \"double bill\" with The Boy Friend.\nThe original score and manuscripts for the script and lyrics can be found in Wilson's archive at the Harry Ransom Center."
   plot: "The whole musical is set in the Villa Caprice where Maisie, the girls (Dulcie, Nancy, Fay), Hortense the maid, and Mme Dubonnet live at Mme Dubonnet's School for Young Ladies. Act I begins when Hortense orders a costume for \"a Miss Polly Browne\" and Maisie and the other girls sing the ironic \"Perfect Young Ladies\" with Hortense. Polly arrives and tells everyone about her made-up boy friend who is \"motoring down from Paris\" to meet her for the upcoming carnival ball, and sings about \"The Boy Friend\". Later, Bobby surprises Maisie, and they dance to \"Won't You Charleston With Me?\"\nPolly's widowed father Percival arrives at the school to discover that the headmistress, Mme Dubonnet, is an old flame of his. They sing \"Fancy Forgetting\" to rekindle the spark. Though Polly is a millionaire's daughter, she feels left out because she's the only one in her crowd who doesn't have a boyfriend and she needs a partner for the fancy dress ball. The errand boy, Tony, arrives to deliver her Pierrette costume and they are immediately attracted to each other and sing \"I Could Be Happy With You.\"\n\nThe curtain opens with the chorus number \"Sur la Plage\". After this, Polly and Tony meet at the beach and Polly lies that she is not rich, to fit in with Tony. They sing about their future lives together in \"A Room in Bloomsbury.\" They are about to kiss when Hortense interrupts them and is shocked to find Polly with a poor messenger boy. Polly begs Hortense to keep her secret and Hortense agrees. After Tony and Polly leave, Hortense sings how everything is \"Nicer in Nice\" with the ensemble. Then the \"aging roué\" character Lord Brockhurst arrives, leading to a comical meeting with the rigidly-mannered Percival Browne. Lord Brockhurst's domineering wife Lady Brockhurst is also introduced. Percival Browne and Mme Dubonnet then sing \"The 'You-Don't-Want-To-Play-With-Me' Blues\".\nPolly goes to meet Tony on the promenade just as Lord and Lady Brockhurst are passing by, and they recognize him. When he runs off, everyone else assumes that he is a thief. The act ends with a sadder reprise of \"I Could be Happy with You\" sung by Polly and the other characters.\n\nAt the ball, Bobby and the three boys propose to Maisie and the three girls, but the girls reply in unison that \"we'll let you know at midnight\" and everyone dances to \"The Riviera\". After everyone has left, Tony and Hortense run into each other. Hortense scolds Tony and tells him to meet Polly at the ball because she loves him as much as he loves her. Tony leaves to prepare for the ball as Lord Brockhurst sings \"It's Never Too Late To Fall In Love\" with the flirty Dulcie, and is caught by Lady Brockhurst. At the Carnival ball, Polly is sad that Tony is not there and she is thinking about leaving. Hortense tells Mme Dubonnet to persuade Polly to stay, so Polly sings \"Poor Little Pierrette\" with Mme Dubonnet. Tony later arrives at the ball and takes Polly by surprise. He asks \"May I have this dance, Pierrette?\" to which Polly replies, \"I'm afraid I can't dance with a stranger\". He then kisses her to remind her that it is he. When Tony removes his mask, Lord and Lady Brockhurst run to him, exclaiming they found their son at last. Polly and the others discover that Tony is really the son of the rich Lord and Lady Brockhurst, and he had left home to try to make his own way in the world. Polly tells Tony that she is actually rich as well, and Percival and Mme Dubonnet announce that they are getting married. The clock strikes midnight, and the girls unanimously say yes to the boys' proposals. The last scene has everyone dancing as soon as Bobby, with the last spoken line in the play, asks \"So how about that dance?\" The show ends with a reprise of \"The Boy Friend\", \"I Could Be Happy With You\", and \"A Room In Bloomsbury\"."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1971-actress-musical-02"
+    award: "tony"
+    year: 1971
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Sandy Duncan"
+    recipient_type: "person"
+    person_id: "98539"
+    productions:
+      - "The Boy Friend"
+    production_ids:
+      - "bway-3665"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -252,7 +267,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -266,6 +281,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Boy Friend
@@ -380,7 +398,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actress (Musical) | Sandy Duncan | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -403,7 +427,7 @@ At the ball, Bobby and the three boys propose to Maisie and the three girls, but
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -411,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boy Friend (musical)](https://en.wikipedia.org/wiki/The_Boy_Friend_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

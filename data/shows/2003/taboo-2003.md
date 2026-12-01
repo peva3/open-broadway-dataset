@@ -423,7 +423,67 @@ wikipedia:
   summary: "Taboo is a stage musical with a book by Mark Davies Markham (extensively rewritten for the Broadway production by Charles Busch), lyrics by Boy George, and music by George, John Themis, Richie Stevens, and Kevan Frost.\nSet in an abandoned London warehouse, the show tells the story of a group of people (partly based on real people and partly fictional), some of whom had been connected to the New Romantic club scene some years earlier, culminating with the opening of the now-legendary Taboo (1985–87) of the title, which was the creation of Leigh Bowery, at the end of Act I. Boy George is featured as one of the club's regulars, as he was known to have been in the 1980s, and the show also focuses on George's life prior to and after achieving fame."
   plot: "The show starts with Philip Sallon introducing the audience to the New Romantics in London's Soho district (\"Ode To Attention Seekers\").\nThe focus moves to the James family home in Bromley, where Billy lives with his mum, Josie, and dad, Derek, who is unemployed thanks to the new laws brought by the Thatcher era. Billy's dad disapproves of him wanting to be a photographer and, after another fight, Billy snaps and decides to move to London (\"Safe In the City\").\nHere, Billy runs into Sallon, who tells him he knows of a place where he can stay, squatting with a few other people (\"Gimme A Freak\"). Billy meets Kim, a punk girl who wants to be a fashion designer, and George, her housemate. Billy is fascinated by George, the two start talking and George shares that his father never approved of him, only his mother understood and loved him (\"Stranger In This World\"). George kisses Billy, taking him by surprise, Billy runs off scared.\nThe audience is introduced to Steve Strange, who is acting as bouncer at the local night club. Kim, Billy, Philip and George arrive at the club and Billy is fascinated by the club's patrons and begins to take pictures. Steve Strange premieres his new hit record (\"Fade To Grey\"), but the audience of the club don't appreciate hearing it again, so they pull the plug halfway through his performance. The audience is then introduced to another popular face on the New Romantic scene, Marilyn, dressed up like Marilyn Monroe (\"Genocide Peroxide\").\nLeigh Bowery, a fashion designer and performance artist who travelled from Australia to be a part of the New Romantic scene, is in the men's bathroom of the club. Billy enters and is amazed by Leigh's outlandish look.  Leigh is instantly attracted to the photographer (\"I'll Have You All\") and gives him his number (\"I'll Have You - Reprise\").\nWith time Kim and Billy become closer and start falling for each other (\"Love Is a Question Mark\"). Just when they are about to take the next step in their relationship, George comes home and makes a scene by flirting with Billy. George and Kim start to argue, which makes Billy runs off again, being sick of the fighting. Out on the street late at night, Petal is selling drugs (\"Shelter\"), Billy bumps into him and expresses his disgust at Petal and is almost attacked by him, but escapes.\nBilly's mom is on the phone with Kim. After the call, Kim starts to question whether Billy will still like her even if she removes all her makeup and opens up to him (\"Pretty Lies\"). Billy arrives and shares with Kim how beautiful she looks without her makeup. Kim apologizes and the conversation leads to Kim and Billy moving to the bedroom. (\"Love Is A Question Mark - Reprise\")\nGeorge, annoyed that Billy wants to be with Kim instead of him, joins Marilyn and heads down to Selfridges to do some shopping. George tells Marilyn that he's met a drummer who wants him to sing in his band, Culture Club. The two discuss their fantasies of being famous (\"Guttersnipe\").\nJosie is at home missing Billy and wondering where her life went so wrong, she doesn't love her abusive husband anymore and her life is just going in no direction (\"Talk Amongst Yourselves\"). She calls Billy and Phillip answers the phone instead. He invites Josie down to London and Josie wholeheartedly decides to go.\nGeorge is recording a demo with his new group and the session is stopped when the producer realises that George was singing about another man(\"The Eyes of Medusa\"). George records a different song to keep the producer happy (\"Do You Really Want To Hurt Me\"). Culture Club start to rise to fame and their single hits number 1.\nGeorge runs into Jayney, a journalist who now works for the Sun magazine, she is interested in George after his success and begs him for an interview. As Jane leaves, Billy bumps into her and tells her he's got some pictures of George and asks if the paper would buy them. Jane isn't interested but, she hands Billy her card if he ever has any juicy stories about …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actor-musical-03"
+    award: "tony"
+    year: 2004
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Euan Morton"
+    recipient_type: "person"
+    person_id: "32297"
+    productions:
+      - "Taboo"
+    production_ids:
+      - "bway-7460"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-actor-featured-role-musical-02"
+    award: "tony"
+    year: 2004
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Raul Esparza"
+    recipient_type: "person"
+    person_id: "91447"
+    productions:
+      - "Taboo"
+    production_ids:
+      - "bway-7460"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-costume-designer-02"
+    award: "tony"
+    year: 2004
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Mike Nicholls and Bobby Pearce"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Taboo"
+    production_ids:
+      - "bway-7460"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-original-musical-score-02"
+    award: "tony"
+    year: 2004
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Taboo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Taboo"
+    production_ids:
+      - "bway-7460"
+    note: "Music & Lyrics: Boy George"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -435,7 +495,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -452,6 +512,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Taboo
@@ -619,7 +682,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Musical) | Euan Morton | nominated |
+| 2004 | Actor (Featured Role – Musical) | Raul Esparza | nominated |
+| 2004 | Costume Designer | Mike Nicholls and Bobby Pearce | nominated |
+| 2004 | Original Musical Score | Taboo | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -644,7 +716,7 @@ George runs into Jayney, a journalist who now works for the Sun magazine, she is
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -653,3 +725,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Taboo (musical)](https://en.wikipedia.org/wiki/Taboo_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

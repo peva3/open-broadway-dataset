@@ -265,7 +265,22 @@ wikipedia:
   summary: "Translations is a three-act play by Irish playwright Brian Friel, written in 1980. It is set in Baile Beag (Ballybeg), a County Donegal village in 19th-century Ireland. Friel has said that Translations is \"a play about language and only about language\", but it deals with a wide range of issues, stretching from language and communication to Irish history and cultural imperialism. Friel said that his play \"should have been written in Irish\" but, despite this fact, he carefully crafted  the verbal action in English, bringing the political questions of the play into focus. Baile Beag (\"Small Town\") is a fictional village, created by Friel as a setting for several of his plays, although there are many real places called Ballybeg throughout Ireland."
   plot: "The play is set in the quiet community of Baile Beag (later anglicised to Ballybeg), in County Donegal, in 1833. Many of the inhabitants have little experience of the world outside the village. In spite of this, tales about Greek goddesses are as commonplace as those about the potato crops, and, in addition to Irish, Latin and Greek are spoken in the local hedge school. Friel uses language as a tool to highlight the problems of communication — lingual, cultural, and generational. Both Irish and English characters in the play \"speak\" their respective languages, but in actuality it is English that is mostly spoken by the actors. This allows the audience to understand all the languages, as if a translator was provided. However, onstage, the characters cannot comprehend each other. This is due to lack of compromise from both parties, the English and Irish, to learn the others' language, a metaphor for the wider barrier that is between the two parties."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2007-revival-play-03"
+    award: "tony"
+    year: 2007
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Translations"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Translations"
+    production_ids:
+      - "bway-11405"
+    note: "Producers: Manhattan Theatre Club, McCarter Theatre Center, Lynne Meadow, Barry Grove, Emily Mann, Jeffrey Woodward"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -278,7 +293,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -295,6 +310,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Translations
@@ -427,7 +445,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Revival (Play) | Translations | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -443,7 +467,7 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -452,3 +476,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

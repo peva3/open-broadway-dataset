@@ -120,7 +120,52 @@ wikipedia:
   summary: "Same Time, Next Year is a 1975 romantic comedy play by Bernard Slade. The plot focuses on two people, married to others, who meet for a romantic tryst once a year for two dozen years."
   plot: "New Jersey accountant George Peters and Oakland housewife Doris meet at a Northern California inn in February 1951. They have an affair, and agree to meet once a year, despite the fact both are married to others and have six children between them.\nThere are six scenes over the course of the next 24 years which develop an emotional intimacy deeper than what one would expect to find between two people meeting for a clandestine relationship just once a year. During the time they spend with each other, they discuss the births, deaths, and marital problems each is experiencing at home, while they adapt themselves to the social changes affecting their lives. Between the six scenes are tapes (speeches, songs, sports broadcasts) of that time period that have affected the characters."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1975-actress-play-00"
+    award: "tony"
+    year: 1975
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Ellen Burstyn"
+    recipient_type: "person"
+    person_id: "29906"
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-director-play-05"
+    award: "tony"
+    year: 1975
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Same Time Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-play-01"
+    award: "tony"
+    year: 1975
+    category: "Play"
+    result: "nominated"
+    recipient: "Same Time, Next Year"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: "by Bernard Slade. Produced by Morton Gottlieb"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -135,7 +180,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -149,6 +194,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Same Time, Next Year
@@ -248,7 +296,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actress (Play) | Ellen Burstyn | won |
+| 1975 | Director (Play) | Gene Saks | nominated |
+| 1975 | Play | Same Time, Next Year | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -266,7 +322,7 @@ There are six scenes over the course of the next 24 years which develop an emoti
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -274,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Same Time, Next Year (play)](https://en.wikipedia.org/wiki/Same_Time%2C_Next_Year_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -286,7 +286,112 @@ wikipedia:
   summary: "Les Liaisons Dangereuses (French: [le ljɛzɔ̃ dɑ̃ʒ(ə)ʁøz]) is a 1985 play by Christopher Hampton adapted from the 1782 novel of the same name by Pierre Choderlos de Laclos. The play was first staged by the Royal Shakespeare Company and opened at The Other Place in Stratford-upon-Avon on 24 September 1985 starring Lindsay Duncan, Alan Rickman, Juliet Stevenson, Lesley Manville, and Fiona Shaw. It made its Broadway debut in 1987, with Duncan and Rickman reprising their roles. The play has since been revived several times on Broadway and the West End.\nThe play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen Frears and starring Glenn Close, John Malkovich, and Michelle Pfeiffer."
   plot: "The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals who use sex as a weapon of humiliation and degradation, all the while enjoying their cruel games. Their targets are the virtuous (and married) Madame de Tourvel and Cécile de Volanges, a young girl who has fallen in love with her music tutor, the Chevalier Danceny. In order to gain their trust, Merteuil and Valmont pretend to help the secret lovers so they can use them later in their own treacherous schemes."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1987-actor-play-03"
+    award: "tony"
+    year: 1987
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Alan Rickman"
+    recipient_type: "person"
+    person_id: "1917"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-actress-play-01"
+    award: "tony"
+    year: 1987
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Lindsay Duncan"
+    recipient_type: "person"
+    person_id: "67851"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-costume-designer-01"
+    award: "tony"
+    year: 1987
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-director-play-01"
+    award: "tony"
+    year: 1987
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Howard Davies"
+    recipient_type: "person"
+    person_id: "47389"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-lighting-designer-03"
+    award: "tony"
+    year: 1987
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Beverly Emmons and Chris Parry"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-play-03"
+    award: "tony"
+    year: 1987
+    category: "Play"
+    result: "nominated"
+    recipient: "Les Liaisons Dangereuses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: "by Christopher Hampton. Produced by James M. Nederlander, The Shubert Organization, Inc., Jerome Minskoff, Elizabeth I. McCann, Stephen Graham, and Jonathan Farkas"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "tony-1987-scenic-designer-01"
+    award: "tony"
+    year: 1987
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -299,7 +404,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -316,6 +421,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Les Liaisons Dangereuses
@@ -442,7 +550,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Actor (Play) | Alan Rickman | nominated |
+| 1987 | Actress (Play) | Lindsay Duncan | nominated |
+| 1987 | Costume Designer | Bob Crowley | nominated |
+| 1987 | Director (Play) | Howard Davies | nominated |
+| 1987 | Lighting Designer | Beverly Emmons and Chris Parry | nominated |
+| 1987 | Play | Les Liaisons Dangereuses | nominated |
+| 1987 | Scenic Designer | Bob Crowley | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -458,7 +578,7 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -467,3 +587,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

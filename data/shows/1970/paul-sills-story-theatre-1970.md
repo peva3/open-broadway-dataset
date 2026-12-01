@@ -165,7 +165,67 @@ wikipedia:
   summary: "Paul Sills' Story Theatre is a play with music, adapted from fairy tales collected by the Brothers Grimm and Aesop's Fables."
   plot: null
   awards_text: "Source: Playbill\n\nTony Award\nBest Play (Produced by Zev Buffman) (nominee)\nBest Featured Actor in a Play—Paul Sand (winner)\nBest Lighting Design—H. R. Poindexter (winner)\nDrama Desk Award\nOutstanding Performance—Paul Sand (winner)\nOutstanding Director—Adapted and Directed by Paul Sills (winner)"
-awards: []
+awards:
+  - id: "tony-1971-actor-featured-role-play-00"
+    award: "tony"
+    year: 1971
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Paul Sand"
+    recipient_type: "person"
+    person_id: "87968"
+    productions:
+      - "Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-lighting-designer-00"
+    award: "tony"
+    year: 1971
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "R.H. Poindexter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-play-03"
+    award: "tony"
+    year: 1971
+    category: "Play"
+    result: "nominated"
+    recipient: "Story Theatre"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: "by Paul Sills. Produced by Zev Bufman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-producer-play-03"
+    award: "tony"
+    year: 1971
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "Zev Bufman"
+    recipient_type: "person"
+    person_id: "112585"
+    productions:
+      - "Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -181,7 +241,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -195,6 +255,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Paul Sills' Story Theatre
@@ -297,7 +360,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actor (Featured Role – Play) | Paul Sand | won |
+| 1971 | Lighting Designer | R.H. Poindexter | won |
+| 1971 | Play | Story Theatre | nominated |
+| 1971 | Producer (Play) | Zev Bufman | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -315,7 +387,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -323,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paul Sills' Story Theatre](https://en.wikipedia.org/wiki/Paul_Sills%27_Story_Theatre) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

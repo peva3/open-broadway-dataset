@@ -472,7 +472,97 @@ wikipedia:
   summary: "Coram Boy is a play written by Helen Edmundson with music composed by Adrian Sutton, based on the 2000 children's novel of the same name by Jamila Gavin, an epic adventure that concerns the theme of child cruelty.  The play is called a \"play with music\", rather than a musical."
   plot: "The action takes place in the eighteenth century.  \nThe benevolent Thomas Coram has recently opened a Foundling Hospital in London called the \"Coram Hospital for Deserted Children\".  Unscrupulous men, known as \"Coram men\", take advantage of the situation by promising desperate mothers to take their unwanted children to the hospital for a fee.  The story follows a range of characters, focusing on two orphans: Toby, saved from an African slave ship; and Aaron, the deserted son of the heir to an estate, as their lives become closely involved with this true and tragic episode of British social history."
   awards_text: "Tony Award nominations (no wins):\n\nBest Featured Actress in a Play\nXanthe Elbrick\nJan Maxwell\nBest Direction of a Play\nBest Scenic Design of a Play\nBest Costume Design of a Play\nBest Lighting Design of a Play\n2007 Theatre World Award - Xanthe Elbrick (winner)\nDrama Desk Award nominations for Outstanding Featured Actress in a Play:\n\nXanthe Elbrick\nJan Maxwell\nOuter Critics Circle Award nominations (no wins):\n\nOutstanding New Broadway Play\nOutstanding Director of a Play (Lucille Lortel Award)\nOutstanding Set Design (Ti Green & Melly Still)\nOutstanding Lighting Design (Paule Constable)\nOlivier Award Nominations (no wins) \nBest new play (Helen Edmundson)\nBest performance in a supporting role (Paul Ritter)\nBest Director (Melly Still)\nBest Sound (Christopher Shutt)"
-awards: []
+awards:
+  - id: "tony-2007-actress-featured-role-play-01"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Xanthe Elbrick"
+    recipient_type: "person"
+    person_id: "112180"
+    productions:
+      - "Coram Boy"
+    production_ids:
+      - "bway-11366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-actress-featured-role-play-03"
+    award: "tony"
+    year: 2007
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Coram Boy"
+    production_ids:
+      - "bway-11366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-costume-design-play-01"
+    award: "tony"
+    year: 2007
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Ti Green and Melly Still"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Coram Boy"
+    production_ids:
+      - "bway-11366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-director-play-03"
+    award: "tony"
+    year: 2007
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Melly Still"
+    recipient_type: "person"
+    person_id: "78125"
+    productions:
+      - "Coram Boy"
+    production_ids:
+      - "bway-11366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-lighting-design-play-01"
+    award: "tony"
+    year: 2007
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "Coram Boy"
+    production_ids:
+      - "bway-11366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "tony-2007-scenic-design-play-03"
+    award: "tony"
+    year: 2007
+    category: "Scenic Design (Play)"
+    result: "nominated"
+    recipient: "Ti Green and Melly Still"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Coram Boy"
+    production_ids:
+      - "bway-11366"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -484,7 +574,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -501,6 +591,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Coram Boy
@@ -676,7 +769,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Actress (Featured Role – Play) | Xanthe Elbrick | nominated |
+| 2007 | Actress (Featured Role – Play) | Jan Maxwell | nominated |
+| 2007 | Costume Design (Play) | Ti Green and Melly Still | nominated |
+| 2007 | Director (Play) | Melly Still | nominated |
+| 2007 | Lighting Design (Play) | Paule Constable | nominated |
+| 2007 | Scenic Design (Play) | Ti Green and Melly Still | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -692,7 +796,7 @@ The benevolent Thomas Coram has recently opened a Foundling Hospital in London c
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -701,3 +805,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Coram Boy (play)](https://en.wikipedia.org/wiki/Coram_Boy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

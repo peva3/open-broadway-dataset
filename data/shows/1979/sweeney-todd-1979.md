@@ -341,7 +341,142 @@ wikipedia:
   summary: "Sweeney Todd: The Demon Barber of Fleet Street (often referred to simply as Sweeney Todd) is a 1979 musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. It is based on the 1970 play Sweeney Todd by Christopher Bond. The character of Sweeney Todd first appeared in a Victorian penny dreadful titled The String of Pearls.\nSweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the Tony Award for Best Musical and Olivier Award for Best New Musical. It has been revived many times and inspired a film adaptation. A panel of five American critics assembled by New York magazine in 2011 described the work as being among the three \"greatest New York\" musicals."
   plot: "The citizens of London, who act as a Greek chorus throughout the play, drop a body bag and pour ashes into a shallow grave. Sweeney Todd rises forth (\"The Ballad of Sweeney Todd\"), and introduces the drama."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actor-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Len Cariou"
+    recipient_type: "person"
+    person_id: "65919"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-book-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: "by Hugh Wheeler"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-costume-designer-00"
+    award: "tony"
+    year: 1979
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Franne Lee"
+    recipient_type: "person"
+    person_id: "36234"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-director-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-lighting-designer-01"
+    award: "tony"
+    year: 1979
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-musical-00"
+    award: "tony"
+    year: 1979
+    category: "Musical"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: "Produced by Richard Barr, Charles Woodward, Robert Fryer, Mary Lea Johnson, and Martin Richards"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-original-musical-score-00"
+    award: "tony"
+    year: 1979
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: "Music and lyrics by Stephen Sondheim"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-scenic-designer-00"
+    award: "tony"
+    year: 1979
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -356,7 +491,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -370,6 +505,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Sweeney Todd
@@ -517,7 +655,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 8 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actor (Musical) | Len Cariou | won |
+| 1979 | Actress (Musical) | Angela Lansbury | won |
+| 1979 | Book (Musical) | Sweeney Todd | won |
+| 1979 | Costume Designer | Franne Lee | won |
+| 1979 | Director (Musical) | Harold Prince | won |
+| 1979 | Lighting Designer | Ken Billington | nominated |
+| 1979 | Musical | Sweeney Todd | won |
+| 1979 | Original Musical Score | Sweeney Todd | won |
+| 1979 | Scenic Designer | Eugene Lee | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -534,7 +686,7 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -542,3 +694,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

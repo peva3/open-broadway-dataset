@@ -144,7 +144,22 @@ wikipedia:
   summary: "Private Lives is a 1930 comedy of manners in three acts by the English playwright Noël Coward. It concerns a divorced couple who, while honeymooning with their new spouses, discover that they are staying in adjacent rooms at the same hotel. Despite a perpetually stormy relationship, they realise that they still have feelings for each other. Its second-act love scene was nearly censored in Britain as too risqué. Coward wrote one of his most popular songs, \"Someday I'll Find You\", for the play.\nAfter touring the British provinces, the play opened the new Phoenix Theatre in London in 1930, starring Coward, Gertrude Lawrence, Adrianne Allen and Laurence Olivier. A Broadway production followed in 1931, and the play has been revived at least a half-dozen times each in the West End and on Broadway. The leading roles have attracted a wide range of actors: among those who have succeeded Coward as Elyot are Robert Stephens, Richard Burton, Alan Rickman and Matthew Macfadyen, and successors to Lawrence as Amanda have included Tallulah Bankhead, Elizabeth Taylor, Joan Collins, Elaine Stritch, Maggie Smith, Penelope Keith and Lindsay Duncan. Directors of new productions have included John …"
   plot: "Act 1\nFollowing a brief courtship, Elyot and Sibyl are honeymooning at a hotel in Deauville, France, although her curiosity about his first marriage is not helping his romantic mood. In the adjoining suite Amanda and Victor are starting their new life together, although he cannot stop thinking of the cruelty Amanda's ex-husband displayed towards her. Elyot and Amanda, following a volatile three-year-long marriage, have been divorced for five years, but they now discover that they are sharing a terrace while on their honeymoons with their new and younger spouses. Elyot and Amanda separately beg their new spouses to leave the hotel with them immediately, but both new spouses refuse to cooperate and each storms off to dine alone. Realising they still love each other and regretting having divorced, Elyot and Amanda abandon their spouses and run off to Amanda's flat in Paris.\n\nAct 2\n\nAfter dinner at the Paris flat several days later, Elyot and Amanda use their code word \"Solomon Isaacs\", soon abbreviated to \"Sollocks\", to stop their arguments from getting out of hand. They kiss passionately, but the harmony cannot last: whilst Elyot and Amanda cannot live without each other, neither can they live together. They argue violently and try to outwit each other, just as they had done during their stormy marriage. Their ongoing argument escalates to a point of fury, as Amanda breaks a record over Elyot's head and he retaliates by slapping her face. They seem trapped in a repeating cycle of love and hate, consumed by their private passions and jealousies. At the height of their biggest fight, Sibyl and Victor walk in.\n\nAct 3\nThe next morning Amanda tries to sneak away early but is surprised to find Sibyl and Victor there. As they talk, Elyot enters, and he and Amanda start bickering again. It has been decided that neither of the new spouses will grant a divorce for a year, to give Amanda and Elyot time to confirm if this is really what they want. As tempers rise, Sibyl and Victor begin to bicker with each other, defending their respective spouses. Amanda and Elyot realise that Sibyl and Victor are as suited to each other as they are, forgive each other and sneak out, leaving the younger two together. As Elyot and Amanda tiptoe out, Victor and Sibyl have reached the point of mutual violence."
   awards_text: "The premiere of Private Lives predates both the Olivier Awards and Tony Awards. The 1969 Broadway production of Private Lives was the first to receive major theatre awards, with Tammy Grimes winning both the Tony Award for Leading Actress in a Play and the Drama Desk Award for Outstanding Actress during the 1970 awards season. Brian Bedford won the Drama Desk Award for Outstanding Actor. \nThe 2001 London production won three Olivier Awards out of seven nominations, for Lindsay Duncan as Amanda and the set designs by Tim Hatley and costumes by Jenny Beavan. On Broadway in 2002, the same production won three Tonys out of five nominations, including Best Revival, Best Actress (Duncan) and Best Scenic Design (Hatley). It also won the corresponding three Drama Desk awards, out of seven nominations."
-awards: []
+awards:
+  - id: "tony-1975-actress-play-03"
+    award: "tony"
+    year: 1975
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Maggie Smith"
+    recipient_type: "person"
+    person_id: "71652"
+    productions:
+      - "Private Lives"
+    production_ids:
+      - "bway-322155"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -159,7 +174,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -173,6 +188,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Private Lives
@@ -269,7 +287,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actress (Play) | Maggie Smith | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -294,7 +318,7 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -302,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

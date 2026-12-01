@@ -473,7 +473,37 @@ wikipedia:
   summary: "Bring It On: The Musical is a musical with music by Tom Kitt and Lin-Manuel Miranda, lyrics by Amanda Green and Miranda, and book by Jeff Whitty. The musical, loosely based on the 2000 film of the same name written by Jessica Bendinger, focuses on the competitive world of cheerleading and over-the-top team rivalries.\nThe musical premiered at the Alliance Theatre in Atlanta, Georgia in January 2011. The cast included Amanda Lea LaVergne as Campbell, Adrienne Warren as Danielle, Nick Blaemire as Randall, Ryann Redmond as Bridget, and \"award-winning competitive cheerleaders from across the country\". A national tour of the musical played in major U.S. cities from November 2011 to June 2012.\nThe touring stage production began previews on Broadway in July 2012 at the St. James Theatre, before opening for a limited engagement on August 1, 2012, to December 30, 2012."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-choreographer-01"
+    award: "tony"
+    year: 2013
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "Bring It On: The Musical"
+    production_ids:
+      - "bway-330357"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Musical"
+    result: "nominated"
+    recipient: "Bring It On: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bring It On: The Musical"
+    production_ids:
+      - "bway-330357"
+    note: "Producers: Universal Pictures Stage Productions/Glenn Ross, Beacon Communications/Armyan Bernstein & Charlie Lyons, Kristin Caskey & Mike Isaacson"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -487,7 +517,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -504,6 +534,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Bring It On: The Musical
@@ -644,7 +677,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Choreographer | Andy Blankenbuehler | nominated |
+| 2013 | Musical | Bring It On: The Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -661,7 +701,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -670,3 +710,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring It On: The Musical](https://en.wikipedia.org/wiki/Bring_It_On%3A_The_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

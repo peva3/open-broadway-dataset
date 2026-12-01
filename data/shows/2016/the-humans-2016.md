@@ -405,7 +405,97 @@ wikipedia:
   summary: "The Humans may refer to:\n\nThe Humans (comic), a comic published as a spiritual successor to the Planet of the Apes series\nThe Humans (video game), a 1992 puzzle platforming video game\nThe Humans (2015 play), a Tony Award-winning Broadway play\nThe Humans (film), an American film adaptation of the play\nThe Humans (2027 play), a West End play\nThe Humans (British band), a British rock band founded in 2007\nThe Humans (New York band), an American 1960s garage rock band\nThe Humans (Romanian band), a Romanian pop rock band founded in 2017\nThe Humans (novel), a 2013 novel by Matt Haig\nHumans (American band), a US new wave band founded in 1979"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actor-featured-role-play-00"
+    award: "tony"
+    year: 2016
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Reed Birney"
+    recipient_type: "person"
+    person_id: "91940"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-featured-role-play-00"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-director-play-03"
+    award: "tony"
+    year: 2016
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-lighting-design-play-01"
+    award: "tony"
+    year: 2016
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-play-00"
+    award: "tony"
+    year: 2016
+    category: "Play"
+    result: "won"
+    recipient: "The Humans"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: "Author: Stephen Karam Producers: Scott Rudin, Barry Diller, Roundabout Theatre Company, Fox Theatricals, James L. Nederlander, Terry Allen Kramer, Roy Furman, Daryl Roth, Jon B. Platt, Eli Bush, Broadway Across America, Jack Lane, Barbara Whitman, Jay Alix & Una Jackman, Scott M. Delman, Sonia Friedman, Amanda Lipitz, Peter May, Stephanie P. McClelland, Lauren Stein, The Shubert Organization, Joe…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-scenic-design-play-00"
+    award: "tony"
+    year: 2016
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -418,7 +508,7 @@ gaps:
   - "No stage crew recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -435,6 +525,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Humans
@@ -556,7 +649,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actor (Featured Role – Play) | Reed Birney | won |
+| 2016 | Actress (Featured Role – Play) | Jayne Houdyshell | won |
+| 2016 | Director (Play) | Joe Mantello | nominated |
+| 2016 | Lighting Design (Play) | Justin Townsend | nominated |
+| 2016 | Play | The Humans | won |
+| 2016 | Scenic Design (Play) | David Zinn | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -572,7 +676,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -581,3 +685,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Humans](https://en.wikipedia.org/wiki/The_Humans) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

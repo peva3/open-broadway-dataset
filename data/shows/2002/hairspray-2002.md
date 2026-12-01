@@ -2147,7 +2147,202 @@ wikipedia:
   summary: "Hairspray is an American musical with music by Marc Shaiman and lyrics by Shaiman and Scott Wittman, with a book by Mark O'Donnell and Thomas Meehan, based on John Waters's 1988 film of the same name. The songs include 1960s-style dance music and \"downtown\" rhythm and blues. Set in 1962 Baltimore, Maryland, the production follows teenage Tracy Turnblad's dream to dance on The Corny Collins Show, a local TV dance program based on the real-life Buddy Deane Show. When Tracy wins a role on the show, she becomes a celebrity overnight, leading to social change as Tracy campaigns for the show's integration.\nThe musical opened in Seattle in 2002 and moved to Broadway later that year. In 2003, Hairspray won eight Tony Awards, including one for Best Musical, out of 13 nominations. It ran for 2,642 performances, and closed on January 4, 2009. Hairspray has also had national tours, a West End production, and numerous foreign productions and was adapted as a 2007 musical film. The London production was nominated for a record-setting eleven Laurence Olivier Awards, winning four, including Best New Musical."
   plot: "It is June 1962 in Baltimore. Tracy Turnblad, an overweight high school student, wakes up (\"Good Morning Baltimore\") and goes to school, where she receives a warning for \"inappropriate hair height\". After school, Tracy rushes home with her best friend, Penny, to catch the local teenage dance show, The Corny Collins Show (\"The Nicest Kids in Town\"). Edna, Tracy's shy and overweight mother, is ironing and complains about the noise of the music coming from the television, while Penny's mother, Prudy, complains about it being \"race music\". After an announcement that auditions for a place on the show will be held because Brenda (one of the Corny Collins Council Members) has taken a leave of absence from the show for \"nine months\", Tracy begs her mother for permission to audition. Fearing that Tracy will be laughed at due to her weight, Edna refuses, though Tracy's father Wilbur encourages her. Penny and Amber (the main dancer on The Corny Collins Show) have similar arguments with their mothers (\"Mama, I'm a Big Girl Now\").\nAfter gaining permission and support from her father, Wilbur, Tracy auditions for the show and bumps into a teenage heartthrob, Link Larkin, which leads into a dream sequence (\"I Can Hear the Bells\"). Velma Von Tussle, the racist producer of The Corny Collins Show, rejects Tracy at the audition because of her size (\"(The Legend of) Miss Baltimore Crabs\"), and rejects a black girl, Little Inez.\nBack at school, Tracy is sent to detention for her \"monumental hair-don't\". There she meets black dancer Seaweed J. Stubbs (the son of the hostess of \"Negro Day\" on The Corny Collins Show, Motormouth Maybelle), who teaches her several dance moves. She uses the new dance steps at the Sophomore Hop the next day to introduce herself to Corny Collins (\"The Madison\"). After Corny sees Tracy dance, he gives her a place on the show (\"The Nicest Kids in Town\" (Reprise)). During the broadcast, Link, at Corny's suggestion, sings \"It Takes Two\" to Tracy, much to Amber's dismay. After the show, Mr. Spritzer, the show's worrisome sponsor, appeals to Velma over Tracy's appointment to the Council. Threatening to fire Corny from the show, Velma is eventually left distraught and determines to ruin Tracy (\"Velma's Revenge\").\nAt the Turnblad house, Edna is receiving calls from fans who saw Tracy on the show. A call comes in from Mr. Pinky, the owner of a plus-size dress shop, for an endorsement. Tracy pleads with her mother to come with her and to act as her agent although Edna has not left their apartment in years. Finally making it outside, Edna is given a huge makeover (\"Welcome to the 60's\") and Tracy becomes the shop's spokes-girl. At school, signs of Tracy's fame are evident in the schoolyard, with graffiti on the walls and Shelly, another Council Member, sporting Tracy's signature hairdo. During a game of dodgeball, a jealous Amber knocks Tracy out, and Link rushes to her side. Penny and Seaweed, who have developed a liking for each other, rush to fetch the school nurse, only to find her out sick. Seaweed, suggesting that some fun would make Tracy feel better, invites all of them to his mother's record shop for a platter party (\"Run and Tell That\").\nAt the shop, Tracy rallies everyone to march against the station on the following day's Mother-Daughter Day, as blacks are not allowed on the show except on the monthly Negro Day. Before they start, Motormouth Maybelle convinces the initially reluctant Edna and Wilbur to march as well. Link declined to participate for the sake of his contract with the show. During the protest, led by Motormouth, Velma calls the police and fights break out. When the police arrive on the scene, almost everyone is arrested (\"Big, Blonde and Beautiful\").\n\nAfter the march, most of the women are locked up in a women's penitentiary (\"The Big Dollhouse\"). Because of Velma's dirty tactics, the governor pardons and releases her and Amber. Wilbur bails out the rest, except Tracy, who is forced to remain in jail …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-actor-musical-00"
+    award: "tony"
+    year: 2003
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actress-musical-00"
+    award: "tony"
+    year: 2003
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Marissa Jaret Winokur"
+    recipient_type: "person"
+    person_id: "74279"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2003
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Dick Latessa"
+    recipient_type: "person"
+    person_id: "23494"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actor-featured-role-musical-03"
+    award: "tony"
+    year: 2003
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Corey Reynolds"
+    recipient_type: "person"
+    person_id: "19752"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-book-musical-00"
+    award: "tony"
+    year: 2003
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Mark O'Donnell & Thomas Meehan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-choreographer-02"
+    award: "tony"
+    year: 2003
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-costume-designer-00"
+    award: "tony"
+    year: 2003
+    category: "Costume Designer"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-director-musical-00"
+    award: "tony"
+    year: 2003
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-lighting-designer-03"
+    award: "tony"
+    year: 2003
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-musical-00"
+    award: "tony"
+    year: 2003
+    category: "Musical"
+    result: "won"
+    recipient: "Hairspray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: "Producers: Margo Lion, Adam Epstein, The Baruch-Viertel-Routh-Frankel Group, James D. Stern/Douglas L. Meyer, Rick Steiner/Frederic H. Mayerson, SEL & GFO, New Line Cinema, Clear Channel Entertainment, A. Gordon/E. McAllister, D. Harris/M. Swinsky, J. & B. Osher"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-orchestrations-03"
+    award: "tony"
+    year: 2003
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-original-musical-score-00"
+    award: "tony"
+    year: 2003
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Hairspray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: "Music: Marc Shaiman Lyrics: Scott Wittman and Marc Shaiman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-scenic-designer-03"
+    award: "tony"
+    year: 2003
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -2161,7 +2356,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -2179,6 +2374,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Hairspray
@@ -2372,7 +2570,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 8 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actor (Musical) | Harvey Fierstein | won |
+| 2003 | Actress (Musical) | Marissa Jaret Winokur | won |
+| 2003 | Actor (Featured Role – Musical) | Dick Latessa | won |
+| 2003 | Actor (Featured Role – Musical) | Corey Reynolds | nominated |
+| 2003 | Book (Musical) | Mark O'Donnell & Thomas Meehan | won |
+| 2003 | Choreographer | Jerry Mitchell | nominated |
+| 2003 | Costume Designer | William Ivey Long | won |
+| 2003 | Director (Musical) | Jack O'Brien | won |
+| 2003 | Lighting Designer | Kenneth Posner | nominated |
+| 2003 | Musical | Hairspray | won |
+| 2003 | Orchestrations | Harold Wheeler | nominated |
+| 2003 | Original Musical Score | Hairspray | won |
+| 2003 | Scenic Designer | David Rockwell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -2394,7 +2610,7 @@ After the march, most of the women are locked up in a women's penitentiary ("The
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -2404,3 +2620,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hairspray (musical)](https://en.wikipedia.org/wiki/Hairspray_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

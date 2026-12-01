@@ -447,7 +447,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actor-play-02"
+    award: "tony"
+    year: 2004
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-costume-designer-01"
+    award: "tony"
+    year: 2004
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Jess Goldstein"
+    recipient_type: "person"
+    person_id: "55077"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-director-play-00"
+    award: "tony"
+    year: 2004
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-lighting-designer-02"
+    award: "tony"
+    year: 2004
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-revival-play-00"
+    award: "tony"
+    year: 2004
+    category: "Revival (Play)"
+    result: "won"
+    recipient: "Henry IV"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-scenic-designer-02"
+    award: "tony"
+    year: 2004
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Ralph Funicello"
+    recipient_type: "person"
+    person_id: "91065"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -462,7 +552,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -474,6 +564,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Henry IV
@@ -627,7 +720,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actor (Play) | Kevin Kline | nominated |
+| 2004 | Costume Designer | Jess Goldstein | nominated |
+| 2004 | Director (Play) | Jack O'Brien | won |
+| 2004 | Lighting Designer | Brian MacDevitt | nominated |
+| 2004 | Revival (Play) | Henry IV | won |
+| 2004 | Scenic Designer | Ralph Funicello | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -644,7 +748,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -652,3 +756,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

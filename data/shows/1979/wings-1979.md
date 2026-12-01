@@ -180,7 +180,52 @@ wikipedia:
   summary: "Wings is a 1978 play by American playwright Arthur Kopit.  Originating as a radio play, it was later adapted for stage and screen.\nIn 1976, Kopit was commissioned to write an original radio play by the NPR drama project Earplay. Just prior, his father had suffered a debilitating stroke, which inspired Kopit to write the play about the language disorder and psychological perspective of a stroke victim.  The female character of the play is an amalgam of two women who were both patients at the rehab center that cared for his father."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1979-actress-play-00"
+    award: "tony"
+    year: 1979
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Constance Cummings"
+    recipient_type: "person"
+    person_id: "19543"
+    productions:
+      - "Wings"
+    production_ids:
+      - "bway-323384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-actress-featured-role-play-03"
+    award: "tony"
+    year: 1979
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Mary-Joan Negro"
+    recipient_type: "person"
+    person_id: "76362"
+    productions:
+      - "Wings"
+    production_ids:
+      - "bway-323384"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "tony-1979-play-03"
+    award: "tony"
+    year: 1979
+    category: "Play"
+    result: "nominated"
+    recipient: "Wings"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wings"
+    production_ids:
+      - "bway-323384"
+    note: "by Arthur Kopit. Produced by the Kennedy Center"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -196,7 +241,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -210,6 +255,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Wings
@@ -318,7 +366,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Actress (Play) | Constance Cummings | won |
+| 1979 | Actress (Featured Role – Play) | Mary-Joan Negro | nominated |
+| 1979 | Play | Wings | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -336,7 +392,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -344,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wings (play)](https://en.wikipedia.org/wiki/Wings_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

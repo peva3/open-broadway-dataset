@@ -202,7 +202,37 @@ wikipedia:
   summary: "The Night That Made America Famous is a 1975 musical revue featuring the songs of Harry Chapin. The music consists of a combination of songs written for the musical and songs from Chapin's four previous albums, the latter including \"What Made America Famous?\", a song about a plumber who rescues a group of hippies from a fire. A lyric from that song gives the musical its title.\nChapin appeared in the mixed–media musical, alongside a cast that included his brothers, Tom and Stephen, who were both featured performers and musicians. The production was directed by Gene Frankel. Originally scheduled to open February 4, 1975, it opened at the Ethel Barrymore Theatre in New York on February 26, 1975, after fourteen previews, and closed on April 5, 1975 after 47 performances."
   plot: null
   awards_text: "Tony Award for Best Featured Actor in a Musical - Gilbert Price\nTony Award for Best Featured Actress in a Musical - Kelly Garrett\n\nDrama Desk Award for Outstanding Featured Actor in a Musical - Gilbert Price\nDrama Desk Award for Outstanding Featured Actress in a Musical - Kelly Garrett"
-awards: []
+awards:
+  - id: "tony-1975-actor-featured-role-musical-04"
+    award: "tony"
+    year: 1975
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Gilbert Price"
+    recipient_type: "person"
+    person_id: "40496"
+    productions:
+      - "The Night That Made America Famous"
+    production_ids:
+      - "bway-2796"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "tony-1975-actress-featured-role-musical-04"
+    award: "tony"
+    year: 1975
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Kelly Garrett"
+    recipient_type: "person"
+    person_id: "63084"
+    productions:
+      - "The Night That Made America Famous"
+    production_ids:
+      - "bway-2796"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -217,7 +247,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -231,6 +261,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Night That Made America Famous
@@ -339,7 +372,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Actor (Featured Role – Musical) | Gilbert Price | nominated |
+| 1975 | Actress (Featured Role – Musical) | Kelly Garrett | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -356,7 +396,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -364,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night That Made America Famous](https://en.wikipedia.org/wiki/The_Night_That_Made_America_Famous) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

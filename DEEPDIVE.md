@@ -15,9 +15,10 @@ third-party extracts              pipeline                        outputs
 OBD CSV export            ──▶  obd.Dataset (in memory)   ──▶  data/shows/<year>/<slug>.md
 Wikipedia API             ──▶  wikipedia.resolve_all    ──┐
 Playbill weekly grosses   ──▶  grosses.load_playbill    ──┼─▶  render.render_show
-CORGIS weekly grosses     ──▶  grosses.load_corgis      ──┘
+CORGIS weekly grosses     ──▶  grosses.load_corgis      ──┤
+Tony Awards site          ──▶  tony.load / tony.link    ──┤
                                                           │
-data/cache/ (gitignored) ◀──  Wikipedia page cache    ◀──┘
+data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony caches ──┘
 ```
 
 ## Data flow
@@ -43,10 +44,13 @@ data/cache/ (gitignored) ◀──  Wikipedia page cache    ◀──┘
    recently closed production are marked return engagements; older matches are
    revivals. Opening dates are extracted from Wikipedia article text only when a
    dated sentence names a Broadway opening or first preview.
-6. `render.render_show()` splits credits into cast (grouped by character) and
+6. `tony.load()` parses the cached ceremony pages; `tony.link()` matches each
+   printed production to a `Show` by title and ceremony window and resolves a
+   person recipient to `person_id` through that show's cast credits.
+7. `render.render_show()` splits credits into cast (grouped by character) and
    departments, separates the New York house from any pre-Broadway venue, and
    writes front matter plus tables.
-7. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
+8. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
    `data/shows/undated/`.
 
 ## Key decisions
@@ -65,6 +69,15 @@ Data is an IBDB-derived snapshot with no stated licence. The owner directed that
 the build proceed across mixed sources without waiting for a single licence, so
 the seed is used and every file records its source ids. This is a build-time
 decision, not a claim that the compiled dataset carries one open licence.
+
+### 2026-12-01 — Awards are structured records, not prose
+
+The site needs a person timeline ("shows where this actor was nominated") and a
+show ledger ("wins by category"), which prose cannot answer. Tony records are
+therefore parsed into one object per nominee with explicit `result`,
+`recipient_type`, `production_ids` and `person_id`. A record that cannot be
+resolved keeps its printed text and an empty id list; that is visible in
+`## Data gaps` rather than silently attached to a similarly named show.
 
 ### 2026-12-01 — Every field exists before the data does
 
@@ -106,13 +119,14 @@ fallback and cross-check.
 
 The seed ends in 2020, so `discover.py` reads the weekly Playbill reports
 directly: any title with a run after 2020 that does not overlap a seed
-production becomes a candidate. This found 160 runs (122 new productions, 38
-revivals), including 11 return engagements of shows that had closed within
+production becomes a candidate. This found 199 runs (149 new productions, 50
+revivals), including 12 return engagements of shows that had closed within
 three years. The mechanism is deliberately conservative — a title that is a
-substring variant of a known show, or whose dates overlap a seed run, is not
-duplicated. Discovered records carry `discovered-from-box-office` and no seed
+substring variant of a still-running show, or whose dates overlap a seed run,
+is not duplicated. A variant of a production that closed decades ago does not
+suppress a new show of a similar name (for example *The Outsiders*, 2024). Discovered records carry `discovered-from-box-office` and no seed
 credits; their opening date is only filled when a dated Wikipedia sentence
-confirms it (24 of 160).
+confirms it (28 of 199).
 
 ### 2026-12-01 — Gaps are data, not omissions
 

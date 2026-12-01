@@ -245,7 +245,82 @@ wikipedia:
   summary: "King Charles III is a 2014 play in blank verse by Mike Bartlett that premiered at the Almeida Theatre in London. The play is a future history account of the accession and reign of King Charles III of the United Kingdom (who was then still Prince of Wales), and the limiting of the freedom of the press after the News International phone hacking scandal.\nA 90-minute television adaptation was broadcast on BBC Two on 10 May 2017."
   plot: "Charles and his family gather following the funeral of Queen Elizabeth II. Charles, as the new king, then holds his first weekly audience with the prime minister. They discuss a new bill for statutory regulation of the press, which has passed the House of Commons and the House of Lords and awaits only Charles' royal assent to become law. Charles is concerned that the law restricts freedom of the press too much, and would allow governments to censor the news and prevent legitimate uncovering of abuse of power by the government. He asks the prime minister for alterations to the bill, but the prime minister refuses. The two men spar, as the leader of the Opposition arrives for a weekly meeting with Charles, an innovation the new king has introduced. The leader of the Opposition expresses his own doubts on the bill, but he sees little alternative but for Charles to sign.\nIn parallel, Prince Harry has begun a relationship with Jess Edwards, a republican. Both Charles and Prince William have seen the ghost of Diana, Princess of Wales, promising each man that he will become \"the greatest king of all\". One of his first actions is to refuse to give royal assent to the press regulation bill. The prime minister holds a crisis meeting with the leader of the Opposition and then goes alone to try to convince Charles to sign, but Charles continues to refuse. The prime minister then threatens to pass a new law bypassing the royal assent and then pass the press law, but Charles then dissolves Parliament before the prime minister can bring either of these plans into effect.\nProtests begin across the country and especially in London. Charles increases the army guard at Buckingham Palace, offers his protection to Jess (whom the press have made the centre of a sex scandal), and agrees to Harry's wish to become a commoner. The duchess of Cambridge (Prince William's wife Catherine) proposes a solution: William will serve as a mediator between Parliament and his father. William announces this plan at a press conference without his father's knowledge or consent. Seeing this as a betrayal, Charles reacts angrily. Ultimately, Charles is forced to abdicate in favour of William, who plans to sign the press bill and restore the status quo between king and Parliament. The play concludes with Harry's rejection of Jess, and William and Catherine's coronation as king and queen consort."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actor-play-03"
+    award: "tony"
+    year: 2016
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Tim Pigott-Smith"
+    recipient_type: "person"
+    person_id: "104984"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actor-featured-role-play-03"
+    award: "tony"
+    year: 2016
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Richard Goulding"
+    recipient_type: "person"
+    person_id: "92769"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-costume-design-play-03"
+    award: "tony"
+    year: 2016
+    category: "Costume Design (Play)"
+    result: "nominated"
+    recipient: "Tom Scutt"
+    recipient_type: "person"
+    person_id: "105605"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-director-play-01"
+    award: "tony"
+    year: 2016
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Rupert Goold"
+    recipient_type: "person"
+    person_id: "96875"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-play-03"
+    award: "tony"
+    year: 2016
+    category: "Play"
+    result: "nominated"
+    recipient: "King Charles III"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: "Author: Mike Bartlett Producers: Stuart Thompson, Sonia Friedman Productions, Almeida Theatre, Robert G. Bartner, Norman Tulchin, Lee Dean & Charles Diamond, Scott M. Delman, Ruth Hendel, Stephanie P. McClelland, Jon B. Platt, Scott Rudin, Richard Winkler, Zeilinger Productions, The Shubert Organization"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -257,7 +332,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -274,6 +349,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # King Charles III
@@ -385,7 +463,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actor (Play) | Tim Pigott-Smith | nominated |
+| 2016 | Actor (Featured Role – Play) | Richard Goulding | nominated |
+| 2016 | Costume Design (Play) | Tom Scutt | nominated |
+| 2016 | Director (Play) | Rupert Goold | nominated |
+| 2016 | Play | King Charles III | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -402,7 +490,7 @@ Protests begin across the country and especially in London. Charles increases th
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -411,3 +499,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Charles III (play)](https://en.wikipedia.org/wiki/King_Charles_III_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

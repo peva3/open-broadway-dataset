@@ -143,7 +143,37 @@ wikipedia:
   summary: "The Reluctant Debutante is a 1955 play by the British playwright William Douglas Home.\nIt was first performed (for a 'try-out' week) at the Theatre Royal Brighton after William Douglas-Home spotted the untrained 17-year-old actress Anna Massey and brought her in to audition for the title role. After she wowed the Brighton audiences the play quickly transferred to the Cambridge Theatre, London on 24 May 1955, where it enjoyed a long run  with Wilfrid Hyde-White continuing to play the father and Celia Johnson the neurotic mother, Sheila Broadbent. The production was directed by Jack Minster.\nOn 30 June 1955 MGM bought the film and stage rights to the play with the aim of taking it to Broadway.\nIn 1956 the play premièred on Broadway at the Henry Miller's Theatre with a mostly changed cast but still with Anna Massey in the lead and Wilfrid Hyde-White playing her father."
   plot: "The plot follows an aristocratic family through one of London's debutante seasons. It is a light-hearted, almost farcical comedy which revolves around the mother's deep anxiety and attempts to avoid scandal after she confuses two men (both called David) and accidentally sets up her daughter with 'David Hoylake-Johnston' (who has a reputation as a philanderer) instead of 'David Bulloch' (whom she believes to be the perfect match for her daughter).\nThe debutante season was designed for aristocratic parents to find well-connected potential suitors for their daughters by throwing (often very expensive) parties and inviting eligible bachelors. 'Sheila Broadbent', the mother of Jane (the eponymous 'Reluctant Debutante'), is terrified that her daughter will lose the chance to meet a good husband if there is a scandal – i.e. 'David Hoylake-Johnston' charming her into having sex, something he is rumoured to have done with other girls. But the rumours are only rumours so she cannot be rude to him, especially after she accidentally invites him to be Jane's date for the night."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1957-actor-play-02"
+    award: "tony"
+    year: 1957
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Wilfred Hyde-White"
+    recipient_type: "person"
+    person_id: "109874"
+    productions:
+      - "The Reluctant Debutante"
+    production_ids:
+      - "bway-322927"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "tony-1957-actress-featured-role-play-01"
+    award: "tony"
+    year: 1957
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anna Massey"
+    recipient_type: "person"
+    person_id: "5634"
+    productions:
+      - "The Reluctant Debutante"
+    production_ids:
+      - "bway-322927"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -158,7 +188,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -172,6 +202,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Reluctant Debutante
@@ -274,7 +307,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Actor (Play) | Wilfred Hyde-White | nominated |
+| 1957 | Actress (Featured Role – Play) | Anna Massey | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -292,7 +332,7 @@ The debutante season was designed for aristocratic parents to find well-connecte
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -300,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Reluctant Debutante (play)](https://en.wikipedia.org/wiki/The_Reluctant_Debutante_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

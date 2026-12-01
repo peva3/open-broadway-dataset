@@ -170,7 +170,22 @@ wikipedia:
   summary: "Shelter is a 1973 stage musical with book and lyrics by Gretchen Cryer, and music by Nancy Ford. The musical tells the story of a man who takes shelter from the real world in the virtual world and how his unhealthy relationship with his computer affects his real-life relationships. Marcia Rodd was nominated for the Tony Award for Best Actress in a Musical for her performance as Maud in the Broadway production.\nIn 2017, a concert production was staged at 54 Below starring Cryer's son, Jon Cryer."
   plot: "Michael is a television writer, who writes commercials, lives in a studio, which is really a special apartment for TV commercials, and shares it with a computer named Arthur. Arthur can sing, do strange things with back projections so that Michael can command his environment, from day to night, from country scene to moonlit stratosphere, and does party tricks. Michael has a wife and seven children. He tries to keep Maud, a distressed actress who has just lost her husband, from growing more distressed. She stays the night, but when morning comes, so does the beautiful cleaning girl who is madly in love with Michael, and then, too, his wife shows up."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1973-actress-musical-03"
+    award: "tony"
+    year: 1973
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Marcia Rodd"
+    recipient_type: "person"
+    person_id: "72184"
+    productions:
+      - "Shelter"
+    production_ids:
+      - "bway-7111"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -185,7 +200,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -199,6 +214,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Shelter
@@ -299,7 +317,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Actress (Musical) | Marcia Rodd | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -316,7 +340,7 @@ Michael is a television writer, who writes commercials, lives in a studio, which
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -324,3 +348,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shelter (musical)](https://en.wikipedia.org/wiki/Shelter_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

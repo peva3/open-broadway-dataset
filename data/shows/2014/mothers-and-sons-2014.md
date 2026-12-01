@@ -230,7 +230,37 @@ wikipedia:
   summary: "Mothers and Sons is a play by Terrence McNally, which is a follow-up to his previous play, Andre's Mother about a mother who lost her son to AIDS. The play premiered in 2013 at Bucks County Playhouse, before opening on Broadway in 2014. The play was nominated for the 2014 Tony Award for Best Play."
   plot: "The play takes place 20 years after the events in McNally's 1990 television play Andre's Mother. Katharine Gerard lost her son to AIDS 20 years ago, and now Katherine visits her son's partner, Cal, who has married Will. The two attempt to reconcile."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actress-play-01"
+    award: "tony"
+    year: 2014
+    category: "Actress (Play)"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Mothers and Sons"
+    production_ids:
+      - "bway-330823"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-play-03"
+    award: "tony"
+    year: 2014
+    category: "Play"
+    result: "nominated"
+    recipient: "Mothers and Sons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mothers and Sons"
+    production_ids:
+      - "bway-330823"
+    note: "Author: Terrence McNally Producers: Tom Kirdahy, Roy Furman, Paula Wagner & Debbie Bisno, Barbara Freitag & Loraine Alterman Boyle, Hunter Arnold, Paul Boskind, Ken Davenport, Lams Productions, Mark Lee & Ed Filipowski, Roberta Pereira/Brunish-Trinchero, Sanford Robertson, Tom Smedes & Peter Stern, Jack Thomas/Susan Dietz"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -243,7 +273,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -260,6 +290,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Mothers and Sons
@@ -369,7 +402,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Play) | Tyne Daly | nominated |
+| 2014 | Play | Mothers and Sons | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -385,7 +425,7 @@ The play takes place 20 years after the events in McNally's 1990 television play
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -394,3 +434,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mothers and Sons (play)](https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

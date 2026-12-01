@@ -168,7 +168,37 @@ wikipedia:
   summary: "Cactus Flower is a farcical play by Abe Burrows. It played for years on Broadway before being adapted by I.A.L. Diamond into a 1969 feature film directed by Gene Saks.\nBased on the play Fleur de cactus by Pierre Barillet and Jean-Pierre Gredy, the comedy focuses on the relationship between young, wild Toni and her older, married lover Julian, a dentist. Convinced the two have no future together, Toni attempts suicide, and a guilt-ridden Julian rashly proposes he leave his wife so the couple can be together.  However, Julian has never revealed to Toni that his \"marriage\" is actually an elaborate lie concocted to keep Toni at arm's length. Toni refuses to break up his household without first meeting and talking with Julian's soon-to-be-ex, so Julian enlists the aid of his shy spinster assistant Stephanie to pose as his non-existent wife. Complications arise when Toni decides the two must find her a new beau so everyone concerned can live happily ever after.\nAfter two previews, the Broadway production, directed by Burrows, opened on December 8, 1965, at the Royale Theatre. There it ran for two years and nine months before transferring to the Longacre, for a total run of 1,234 …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1966-actor-featured-role-play-01"
+    award: "tony"
+    year: 1966
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Burt Brinckerhoff"
+    recipient_type: "person"
+    person_id: "13541"
+    productions:
+      - "Cactus Flower"
+    production_ids:
+      - "bway-323146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "tony-1966-actress-featured-role-play-03"
+    award: "tony"
+    year: 1966
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Brenda Vaccaro"
+    recipient_type: "person"
+    person_id: "12729"
+    productions:
+      - "Cactus Flower"
+    production_ids:
+      - "bway-323146"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -184,7 +214,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -198,6 +228,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Cactus Flower
@@ -308,7 +341,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Actor (Featured Role – Play) | Burt Brinckerhoff | nominated |
+| 1966 | Actress (Featured Role – Play) | Brenda Vaccaro | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -326,7 +366,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -334,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cactus Flower (play)](https://en.wikipedia.org/wiki/Cactus_Flower_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

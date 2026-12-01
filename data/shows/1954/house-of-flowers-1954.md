@@ -355,7 +355,22 @@ wikipedia:
   summary: "House of Flowers is a musical by Harold Arlen (music and lyrics) and Truman Capote (lyrics and book). A short story of the same name was published in Breakfast at Tiffany's (1958)."
   plot: "The story concerns two neighboring bordellos that battle for business in an idealized Haitian setting. One of the sex workers, Ottilie, turns down a rich lord to marry a poor mountain boy named Royal. Her madam plots to keep her by having Royal sealed in a barrel and tossed into the ocean. Royal escapes the watery death by taking refuge on the back of a turtle. The lovers are eventually married and live happily ever after."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1955-scenic-designer-00"
+    award: "tony"
+    year: 1955
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Oliver Messell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "House of Flowers"
+    production_ids:
+      - "bway-5143"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1955/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -370,7 +385,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -384,6 +399,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # House of Flowers
@@ -517,7 +535,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Scenic Designer | Oliver Messell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -534,7 +558,7 @@ The story concerns two neighboring bordellos that battle for business in an idea
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -542,3 +566,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [House of Flowers (musical)](https://en.wikipedia.org/wiki/House_of_Flowers_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -162,7 +162,52 @@ wikipedia:
   summary: "Rashomon (Japanese: 羅生門, Hepburn: Rashōmon) is a 1950 Japanese jidaigeki (period drama) psychological thriller film directed by Akira Kurosawa from a screenplay he co-wrote with Shinobu Hashimoto. Starring Toshiro Mifune, Machiko Kyō, Masayuki Mori, and Takashi Shimura, it follows various people who describe how a samurai was murdered in a forest. The plot and characters are based upon Ryūnosuke Akutagawa's short story \"In a Grove\", with the title and framing story taken from Akutagawa's \"Rashōmon\". Every element is largely identical, from the murdered samurai speaking through a Shinto shaman to the bandit in the forest, the monk, the assault of the wife, and the dishonest retelling of the events in which everyone shows their ideal self by lying.\nProduction began in 1948 at Kurosawa's regular production firm Toho but was canceled as it was viewed as a financial risk. Two years later, Sōjirō Motoki pitched Rashomon to Daiei Film upon the completion of Kurosawa's Scandal. Daiei initially turned it down but eventually agreed to produce and distribute the film. Principal photography lasted from July 7 to August 17, 1950, taking place primarily in Kyoto on an estimated ¥15–20 million …"
   plot: "In Heian-era Kyoto, a woodcutter and a Buddhist monk, taking shelter from a downpour under the Rashōmon gate, have just returned from giving evidence in a trial about the murder of a samurai, and are baffled at the conflicting stories they have heard. They are joined by a commoner, who asks to hear what happened. The film intercuts the discussions of the three men at the gate with flashbacks of witness testimonies and reconstructions of the events described.\nThe woodcutter gives evidence that he had found the body of the samurai three days earlier, alongside the man's cap, his wife's hat, pieces of rope, and an amulet. He had been killed with a sword. The monk states that he had seen the samurai on the day of the murder traveling on foot, accompanying his wife on horseback.\nA policeman presents the main suspect, a captured bandit named Tajōmaru. In Tajōmaru's version of events, he follows the couple after seeing them in the woods, and lures the samurai away with the prospect of buried treasure. Tying the man up, he returns to rape his wife, who tries to defend herself with a dagger, but ultimately submits. Ashamed of her dishonor, the wife asks Tajōmaru to fight with her husband, saying she will belong to the man who wins. Tajōmaru agrees and kills the samurai (supposedly in an honorable way), only to find that the wife has fled.\nThe wife, having been found by the police, tells a different story. In her version, Tajōmaru leaves immediately after raping her. She frees her husband from his bonds, but he stares at her with contempt and loathing. The wife approaches him with her dagger, and then faints. She awakens to find her husband dead, with the dagger in his chest. In shock, she wanders through the forest until coming upon a pond in which she unsuccessfully tries to drown herself.\nThe dead samurai's testimony is heard through a Shinto medium. In his version, after raping the wife, Tajōmaru asks her to marry him. She accepts, but asks Tajōmaru to kill her husband first. Shocked at her fickleness, Tajōmaru gives the samurai the choice to let her go or have her killed. The wife breaks free and flees, with Tajōmaru unsuccessfully giving chase. Some hours later, Tajōmaru returns and releases the samurai, who then kills himself with his wife's dagger. Later, he feels someone remove the dagger from his chest, but cannot tell who.\nBack at the Rashōmon gate, the woodcutter proclaims all three stories to be false, and repeats that the samurai was killed with a sword, not a dagger. Pressed by the commoner, the woodcutter admits that he had actually seen the murder but says that he lied to avoid getting into trouble. In the woodcutter's telling, Tajōmaru promises to marry the wife after raping her. She breaks free and releases her husband, expecting him to kill the assailant. However, the samurai refuses to fight, unwilling to risk his life for a ruined woman. Tajōmaru retracts his promise. The wife taunts them both, demanding that they fight for her. They fight unwillingly and clumsily. When the samurai is disarmed and begs for his life, Tajōmaru kills him. The wife flees, and Tajōmaru steals the samurai's sword and limps away.\nThe woodcutter, the monk, and the commoner are interrupted by the sound of a crying baby. They find a child abandoned at the gate along with a kimono and an amulet. The commoner attempts to steal the items, and the woodcutter rebukes him. The commoner deduces that the woodcutter had lied not because he feared getting into trouble, but because he had stolen the wife's dagger and needed to avoid it appearing as evidence. The commoner leaves, mocking the others.\nThe monk attempts to soothe the baby. Having lost his faith in humanity after the events of the trial, when the woodcutter attempts to take the child, he recoils. The woodcutter explains that he intends to raise the child along with his own children, and the monk softens, his faith restored. As the woodcutter leaves with the child in his arms, the rain …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1959-costume-designer-03"
+    award: "tony"
+    year: 1959
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Oliver Messel"
+    recipient_type: "person"
+    person_id: "85981"
+    productions:
+      - "Rashomon"
+    production_ids:
+      - "bway-8593"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-director-play-or-musical-04"
+    award: "tony"
+    year: 1959
+    category: "Director [Play or Musical]"
+    result: "nominated"
+    recipient: "Peter Glenville"
+    recipient_type: "person"
+    person_id: "89174"
+    productions:
+      - "Rashomon"
+    production_ids:
+      - "bway-8593"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "tony-1959-scenic-designer-04"
+    award: "tony"
+    year: 1959
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Oliver Messel"
+    recipient_type: "person"
+    person_id: "85981"
+    productions:
+      - "Rashomon"
+    production_ids:
+      - "bway-8593"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -177,7 +222,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -191,6 +236,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rashomon
@@ -293,7 +341,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Costume Designer | Oliver Messel | nominated |
+| 1959 | Director [Play or Musical] | Peter Glenville | nominated |
+| 1959 | Scenic Designer | Oliver Messel | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -317,7 +373,7 @@ The monk attempts to soothe the baby. Having lost his faith in humanity after th
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -325,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rashomon](https://en.wikipedia.org/wiki/Rashomon) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

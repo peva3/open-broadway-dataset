@@ -458,7 +458,142 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actor-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Santino Fontana"
+    recipient_type: "person"
+    person_id: "98588"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-musical-04"
+    award: "tony"
+    year: 2013
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-book-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Douglas Carter Beane"
+    recipient_type: "person"
+    person_id: "25646"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-costume-design-musical-00"
+    award: "tony"
+    year: 2013
+    category: "Costume Design (Musical)"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-lighting-design-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-orchestrations-03"
+    award: "tony"
+    year: 2013
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Danny Troob"
+    recipient_type: "person"
+    person_id: "21214"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-revival-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "Rodgers + Hammerstein's Cinderella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: "Producers: Robyn Goodman, Jill Furman, Stephen Kocis, Edward Walson, Venetian Glass Productions, The Araca Group, Luigi Caiola & Rose Caiola, Roy Furman, Walt Grossman, Peter May/Sanford Robertson, Glass Slipper Productions LLC/Eric Schmidt, Ted Liebowitz/James Spry, Blanket Fort Productions, Center Theatre Group"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-sound-design-musical-03"
+    award: "tony"
+    year: 2013
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Nevin Steinberg"
+    recipient_type: "person"
+    person_id: "84483"
+    productions:
+      - "Rodgers + Hammerstein's Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -474,7 +609,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -483,6 +618,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Rodgers + Hammerstein's Cinderella
@@ -652,7 +790,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Musical) | Santino Fontana | nominated |
+| 2013 | Actress (Musical) | Laura Osnes | nominated |
+| 2013 | Actress (Featured Role – Musical) | Victoria Clark | nominated |
+| 2013 | Book (Musical) | Douglas Carter Beane | nominated |
+| 2013 | Costume Design (Musical) | William Ivey Long | won |
+| 2013 | Lighting Design (Musical) | Kenneth Posner | nominated |
+| 2013 | Orchestrations | Danny Troob | nominated |
+| 2013 | Revival (Musical) | Rodgers + Hammerstein's Cinderella | nominated |
+| 2013 | Sound Design (Musical) | Nevin Steinberg | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -669,10 +821,11 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

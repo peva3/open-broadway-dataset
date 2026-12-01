@@ -367,7 +367,112 @@ wikipedia:
   summary: "The Pirates of Penzance; or, The Slave of Duty is a comic opera in two acts, with music by Arthur Sullivan and libretto by W. S. Gilbert. Its official premiere was at the Fifth Avenue Theatre in New York City on 31 December 1879, where it was well received by both audiences and critics. Its London debut was on 3 April 1880, at the Opera Comique, where it ran for 363 performances.\nThe story concerns Frederic, who, having completed his 21st year, is released from his apprenticeship to a band of tender-hearted pirates. He meets the daughters of the incompetent Major-General Stanley, including Mabel, and the two young people fall instantly in love. Frederic learns, however, that he was born on 29 February, and so, technically, he has a birthday only once each leap year. His indenture specifies that he remain apprenticed to the pirates until his \"twenty-first birthday\", meaning that he must serve for another 63 years. Bound by his own sense of duty to honour his bond with the pirates, Frederic's only solace is that Mabel agrees to wait for him faithfully. The pirates' maid-of-all-work, Ruth, eventually reveals a fact that saves the day.\nThe Pirates of Penzance was the fifth Gilbert and …"
   plot: "On the coast of Cornwall, during Queen Victoria's reign, Frederic celebrates the completion of his twenty-first year and the end of his apprenticeship to a gentlemanly band of pirates (\"Pour, oh pour the pirate sherry\"). The pirates' maid of all work, Ruth, appears and reveals that, as Frederic's nursemaid long ago, she made a mistake \"through being hard of hearing\": mishearing Frederic's father's instructions, she apprenticed him to a pirate, instead of to a ship's pilot (\"When Frederic was a little lad\").\nFrederic has never seen any woman other than Ruth, and he believes her to be beautiful. The pirates know better and suggest that Frederic take Ruth with him when he returns to civilisation. Frederic announces that, although it pains him, so strong is his sense of duty that, once free from his apprenticeship, he will be forced to devote himself to the pirates' extermination. He also points out that they are not successful pirates: since they are all orphans, they allow their prey to go free if they too are orphans. Frederic notes that word of this has got about, so captured ships' companies routinely claim to be orphans. Frederic invites the pirates to give up piracy and go with him, so that he need not destroy them, but the Pirate King says that, contrasted with respectability, piracy is comparatively honest (\"Oh! better far to live and die\"). The pirates depart, leaving Frederic and Ruth. Frederic sees a group of beautiful young girls approaching the pirate lair, and realises that Ruth misled him about her appearance (\"Oh false one! You have deceived me!\"). Sending Ruth away, Frederic hides before the girls arrive.\n\nThe girls burst exuberantly upon the secluded spot (\"Climbing over rocky mountain\"). Frederic reveals himself (\"Stop, ladies, pray!\"), startling them. He appeals to them to help him reform (\"Oh! is there not one maiden breast?\"). The girls are fascinated by him, but all reject him, except one: Mabel responds to his plea, chiding her sisters for their lack of charity (\"Oh sisters deaf to pity's name for shame!\"). She offers Frederic her pity (\"Poor wand'ring one\"), and the two quickly fall in love. The other girls discuss whether to eavesdrop or to leave the new couple alone (\"What ought we to do?\"), deciding to \"talk about the weather,\" although they steal glances at the affectionate couple (\"How beautifully blue the sky\").\nFrederic warns the young ladies that his old associates will soon return (\"Stay, we must not lose our senses\"), but before they can flee, the pirates arrive and capture the girls, intending to marry them (\"Here's a first rate opportunity\"). Mabel warns the pirates that the girls' father is a Major-General (\"Hold, monsters!\"), who soon arrives and introduces himself (\"I am the very model of a modern Major-General\"). He appeals to the pirates not to take his daughters, leaving him to face his old age alone. Having heard of the famous Pirates of Penzance, he pretends that he is an orphan to elicit their sympathy (\"Oh, men of dark and dismal fate\"). The soft-hearted pirates release the girls (\"Hail, Poetry!\"), making Major-General Stanley and his daughters honorary members of their band (\"Pray observe the magnanimity\").\n\nThe Major-General sits in a ruined chapel on his estate, surrounded by his daughters. His conscience is tortured by the lie that he told the pirates, and the girls attempt to console him (\"Oh dry the glist'ning tear\"). The Sergeant of Police and his corps arrive to announce their readiness to arrest the pirates (\"When the foeman bares his steel\"). The girls loudly express their admiration of the police for facing likely slaughter by fierce and merciless foes. The police are unnerved by this and leave reluctantly.\n\nLeft alone, Frederic, who is to lead the police, reflects on his opportunity to atone for a life of piracy (\"Now for the pirates' lair\"), at which point he encounters Ruth and the Pirate King. They have realised that Frederic's apprenticeship was worded so as to bind …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1981-actor-musical-00"
+    award: "tony"
+    year: 1981
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actor-musical-02"
+    award: "tony"
+    year: 1981
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "George Rose"
+    recipient_type: "person"
+    person_id: "39328"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actress-musical-03"
+    award: "tony"
+    year: 1981
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Linda Ronstadt"
+    recipient_type: "person"
+    person_id: "67817"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1981
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Tony Azito"
+    recipient_type: "person"
+    person_id: "105837"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-choreographer-01"
+    award: "tony"
+    year: 1981
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-director-musical-00"
+    award: "tony"
+    year: 1981
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Wilford Leach"
+    recipient_type: "person"
+    person_id: "109861"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "tony-1981-revival-00"
+    award: "tony"
+    year: 1981
+    category: "Revival"
+    result: "won"
+    recipient: "The Pirates of Penzance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: "Produced by Joseph Papp and The New York Shakespeare Festival"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -381,7 +486,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -395,6 +500,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Pirates of Penzance
@@ -545,7 +653,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Actor (Musical) | Kevin Kline | won |
+| 1981 | Actor (Musical) | George Rose | nominated |
+| 1981 | Actress (Musical) | Linda Ronstadt | nominated |
+| 1981 | Actor (Featured Role – Musical) | Tony Azito | nominated |
+| 1981 | Choreographer | Graciela Daniele | nominated |
+| 1981 | Director (Musical) | Wilford Leach | won |
+| 1981 | Revival | The Pirates of Penzance | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -569,7 +689,7 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -577,3 +697,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

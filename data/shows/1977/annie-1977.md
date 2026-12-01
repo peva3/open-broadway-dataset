@@ -297,7 +297,157 @@ wikipedia:
   summary: "Annie is a musical with music by Charles Strouse, lyrics by Martin Charnin, and a book by Thomas Meehan. It is based on the 1924 comic strip Little Orphan Annie by Harold Gray (which in turn was inspired from the poem Little Orphant Annie by James Whitcomb Riley). The original Broadway production opened in 1977 and ran for nearly six years, setting a record for the Alvin Theatre (now the Neil Simon Theatre). It spawned numerous productions in many countries, as well as national tours, and won seven Tony Awards, including for Best Musical. The musical's songs \"Tomorrow\" and \"It's the Hard Knock Life\" are among its most popular musical numbers."
   plot: "In 1933 New York City, eleven-year-old Annie sleeps in an orphanage, with many other girls her age. When six-year-old Molly wakes up from a bad dream, Annie comforts her by singing about her own parents; even though they abandoned her at the orphanage as a baby, she holds on to the hope that they will come back for her (\"Maybe\"). Annie decides to escape to find her parents, but is caught by Miss Hannigan, the cruel keeper of the orphanage. To punish Annie's behavior, she forces all the girls to clean, and they lament the terrible conditions of the orphanage (\"It's the Hard Knock Life\"). Later on, Bundles the laundry man comes in to pick up the blankets, allowing Annie to escape in his truck. Miss Hannigan realizes she is gone and chases after the truck. The other orphans cheer her on but await punishment when Hannigan returns (\"It's the Hard Knock Life (Reprise)\").\nAnnie escapes, running into a friendly stray dog. She tells him of better days to come (\"Tomorrow\"). She fools a police officer named Lt. Ward into believing he is her dog, named Sandy. Later, Annie and Sandy stumble upon a Hooverville, a shanty town full of formerly well-off people suddenly rendered homeless by the Great Depression. They sarcastically toast the former president (\"We'd Like to Thank You, Herbert Hoover\"). The shanty town is broken up by the cops and Lt. Ward take Annie back to the orphanage, where Miss Hannigan punishes her with extra chores.\nAt the orphanage, Miss Hannigan vents her frustration at being surrounded by children (\"Little Girls\"). Grace Farrell, the assistant to the billionaire Oliver Warbucks, comes to the orphanage, asking for an orphan to spend Christmas at his mansion. Seeing how poorly Miss Hannigan treats Annie, Grace insists on taking her (\"Little Girls (Reprise)\").\nAt Warbucks's mansion, Grace introduces Annie to the staff and explains that she will have every luxury available (\"I Think I'm Gonna Like It Here\"). Oliver Warbucks returns and is not happy to have Annie in his mansion, having assumed all orphans were boys. Warbucks instructs Grace to take her to a movie while he works, but when he realizes that Annie has never seen New York, he decides to take her there himself, walking the 45 blocks to the Roxy and seeing New York City in all of its glory (\"N.Y.C.\").\nGrace pays Miss Hannigan a visit to tell her that Warbucks wants to officially adopt Annie. Hannigan becomes furiously envious that the orphan she hated so much will suddenly have everything. Her ne'er-do-well brother Rooster and his girlfriend, Lily, drop by, in hopes of a handout. When Miss Hannigan mentions that Annie is going to be adopted by Warbucks, Rooster realizes they can use this situation to their advantage to bring Annie back to Miss Hannigan (\"Easy Street\").\nHaving noticed a broken locket around Annie's neck, Warbucks buys her a new, more expensive one from Tiffany's. When he offers Annie the locket and attempts to take off the old one, Annie bursts into tears, as the locket was the only thing left to her by her parents, and she still holds out hope that they will return for her. Warbucks pledges to find her parents, no matter what it takes, calling J. Edgar Hoover to get the Federal Bureau of Investigation on the job (\"You Won't Be an Orphan for Long\"/\"Maybe (Reprise)\").\n\nAnnie appears on Bert Healy's radio show (\"Maybe (Reprise)\"), where Warbucks announces that he is offering $50,000 to the couple who can prove they are her parents. Healy sings a song with the Boylan Sisters (\"You're Never Fully Dressed Without a Smile\"). At the orphanage, the girls are listening to the show. They joyously sing along (\"You're Never Fully Dressed Without a Smile (Reprise)\").\nA couple claiming to be Annie's parents, Ralph and Shirley Mudge, arrive at the orphanage. In fact, they are Rooster and Lily in disguise. They believe they can pass themselves off as Annie's parents, with Hannigan's help, for which she demands half of the money (\"Easy Street (Reprise)\").\nWarbucks …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actor-musical-03"
+    award: "tony"
+    year: 1977
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Reid Shelton"
+    recipient_type: "person"
+    person_id: "92080"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-musical-00"
+    award: "tony"
+    year: 1977
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Dorothy Loudon"
+    recipient_type: "person"
+    person_id: "25242"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-musical-03"
+    award: "tony"
+    year: 1977
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Andrea McArdle"
+    recipient_type: "person"
+    person_id: "4595"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-book-musical-00"
+    award: "tony"
+    year: 1977
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Annie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: "by Thomas Meehan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-choreographer-00"
+    award: "tony"
+    year: 1977
+    category: "Choreographer"
+    result: "won"
+    recipient: "Peter Gennaro"
+    recipient_type: "person"
+    person_id: "89167"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-costume-designer-00"
+    award: "tony"
+    year: 1977
+    category: "Costume Designer"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: "104224"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-director-musical-02"
+    award: "tony"
+    year: 1977
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Martin Charnin"
+    recipient_type: "person"
+    person_id: "75230"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-musical-00"
+    award: "tony"
+    year: 1977
+    category: "Musical"
+    result: "won"
+    recipient: "Annie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: "Produced by Lewis Allen, Mike Nichols, Irwin Meyer, and Stephen R. Friedman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-original-musical-score-00"
+    award: "tony"
+    year: 1977
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Annie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: "Music by Charles Strouse, lyrics by Martin Charnin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-scenic-designer-00"
+    award: "tony"
+    year: 1977
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "David Mitchell"
+    recipient_type: "person"
+    person_id: "22071"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -312,7 +462,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -326,6 +476,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Annie
@@ -461,7 +614,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Musical) | Reid Shelton | nominated |
+| 1977 | Actress (Musical) | Dorothy Loudon | won |
+| 1977 | Actress (Musical) | Andrea McArdle | nominated |
+| 1977 | Book (Musical) | Annie | won |
+| 1977 | Choreographer | Peter Gennaro | won |
+| 1977 | Costume Designer | Theoni V. Aldredge | won |
+| 1977 | Director (Musical) | Martin Charnin | nominated |
+| 1977 | Musical | Annie | won |
+| 1977 | Original Musical Score | Annie | won |
+| 1977 | Scenic Designer | David Mitchell | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -487,7 +655,7 @@ Warbucks …
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -495,3 +663,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

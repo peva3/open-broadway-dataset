@@ -381,7 +381,37 @@ wikipedia:
   summary: "The Last Ship is an original musical with music and lyrics by Sting.\nInspired by Sting's own childhood experiences and the shipbuilding industry in Wallsend, Tyne and Wear,  the musical with book by John Logan and Brian Yorkey played at the Bank of America Theatre in Chicago, before moving to the Neil Simon Theatre on Broadway in 2014. The musical received two Tony Award nominations in 2015, for Best Original Score and Best Orchestrations.\nThe musical was later significantly revised. Following a UK national tour and subsequent six-week run at the Princess of Wales Theatre in Toronto, it embarked on a US national tour with the official opening at the Ahmanson Theatre, Los Angeles on 22 January 2020."
   plot: "The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and Sting's own childhood experiences, particularly his relationship with his father who had been an engineer in a family of shipwrights. It tells the story about community and the demise of the shipbuilding industry in Wallsend, Tyne and Wear, with the closure of the town's Swan Hunter shipyard. \"I did everything in my power to escape Wallsend... I became successful, but I owe a debt to that community. This play is me trying to honour that community, trying to pay back what they gave me -- a sense of self but also the engine that allowed me to escape. That's the strange paradox. I love where I come from, I'm glad I escaped, at the same time I need to tell that story as a sort of 'soul debt'.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2015-orchestrations-03"
+    award: "tony"
+    year: 2015
+    category: "Orchestrations"
+    result: "nominated"
+    recipient: "Rob Mathes"
+    recipient_type: "person"
+    person_id: "93610"
+    productions:
+      - "The Last Ship"
+    production_ids:
+      - "bway-330716"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-original-musical-score-01"
+    award: "tony"
+    year: 2015
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "The Last Ship"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Last Ship"
+    production_ids:
+      - "bway-330716"
+    note: "Music & Lyrics: Sting"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -394,7 +424,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -411,6 +441,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Last Ship
@@ -542,7 +575,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Orchestrations | Rob Mathes | nominated |
+| 2015 | Original Musical Score | The Last Ship | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -558,7 +598,7 @@ The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and St
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -567,3 +607,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last Ship (musical)](https://en.wikipedia.org/wiki/The_Last_Ship_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

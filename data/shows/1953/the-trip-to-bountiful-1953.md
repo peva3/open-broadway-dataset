@@ -169,7 +169,22 @@ wikipedia:
   summary: "The Trip to Bountiful is a play by American playwright Horton Foote. It was first performed on March 1, 1953, on NBC television before premiering on the Broadway stage in November 1953.\nThe play depicts an elderly woman, Carrie Watts, \"who has to live with a daughter-in-law who hates her and a son who does not dare take her side.\" While residing with this unhappy family in a Houston apartment, Watts dreams of returning to the tiny town of Bountiful, Texas, where she was raised. She manages to escape the apartment and embarks by bus to her destination. She meets several people along the way. Her stay in Bountiful is brief, as she is whisked back to Houston by her son and daughter-in-law.\nThe play was adapted into a film of the same name, released in 1985."
   plot: null
   awards_text: "The Broadway production was recognized with Drama League Award nominations for Outstanding Revival of a Broadway or Off-Broadway Play and with Distinguished Performance Award nominations for both Cicely Tyson and Vanessa L. Williams. The production received four Outer Critics Circle Award nominations: Outstanding Revival of a Play (Broadway or Off-Broadway), Outstanding Director of a Play (Michael Wilson), Outstanding Actress in a Play (Cicely Tyson) and Outstanding Featured Actress in a Play (Vanessa L. Williams), with Tyson winning. The play earned three 58th Drama Desk Award nominations, with Tyson winning for Outstanding Actress in a Play. The play received four Tony Award nominations for the 67th Tony Awards, winning Best Actress in a Play. The show received an Artios Award nomination from The Casting Society of America for Outstanding Achievement in Casting, New York Broadway Theatre – Drama."
-awards: []
+awards:
+  - id: "tony-1954-actress-featured-role-play-00"
+    award: "tony"
+    year: 1954
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Jo Van Fleet"
+    recipient_type: "person"
+    person_id: "55787"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-322857"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -185,7 +200,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -199,6 +214,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Trip to Bountiful
@@ -303,7 +321,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Actress (Featured Role – Play) | Jo Van Fleet | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -321,7 +345,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -329,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

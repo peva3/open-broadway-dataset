@@ -444,7 +444,37 @@ wikipedia:
   summary: "Never Gonna Dance is a Broadway musical featuring the music of Jerome Kern. The musical was based on the 1936 Fred Astaire/Ginger Rogers film Swing Time. Lyricists include Oscar Hammerstein, Ira Gershwin, P. G. Wodehouse, Bernard Dougall, Johnny Mercer, Jimmy McHugh, Otto Harbach, and Dorothy Fields.\nIt opened on Broadway in 2003."
   plot: "John \"Lucky\" Garnett is a dancer in vaudeville. His fiancée's father does not think Lucky can make a living without dancing.  Lucky is determined to prove that he can earn a living without dancing, and so goes to New York on a bet with his lucky quarter to make $25,000. There he meets and falls in love with Penny Carroll, a dance teacher. They enter a dance contest. Meanwhile, Penny's friend Mabel finds romance with a down-on-his-luck stockbroker, Alfred."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2004-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2004
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "tony-2004-choreographer-02"
+    award: "tony"
+    year: 2004
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -457,7 +487,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -474,6 +504,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Never Gonna Dance
@@ -640,7 +673,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Actress (Featured Role – Musical) | Karen Ziemba | nominated |
+| 2004 | Choreographer | Jerry Mitchell | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -656,7 +696,7 @@ John "Lucky" Garnett is a dancer in vaudeville. His fiancée's father does not t
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -665,3 +705,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Never Gonna Dance](https://en.wikipedia.org/wiki/Never_Gonna_Dance) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

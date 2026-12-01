@@ -286,7 +286,37 @@ wikipedia:
   summary: "Good People is a 2011 play by David Lindsay-Abaire. The world premiere was staged by the Manhattan Theatre Club in New York City. At the 65th Tony Awards, the production was nominated for Best Play and Best Lead Actress (Frances McDormand), with the latter winning."
   plot: "Margie Walsh, a lifelong resident of Southie, a blue collar Boston neighborhood, is fired for tardiness from her job as a cashier at a dollar store. A single mother, and knowing that she and her handicapped adult daughter Joyce, \"are only a single paycheck away from desperate straits\", Margie goes to her old high school boyfriend Mike — now a doctor, but formerly from her neighborhood — looking for employment. After a verbal game of chicken, Margie shames Mike into inviting her (however reluctantly) to his birthday party in Chestnut Hill. Margie is looking forward to the party because she views it as a chance to meet potential employers. Her friends, Dottie and Jean, encourage her to tell Mike that her daughter Joyce was not born premature but is his, in hopes of getting support from Mike. When Mike calls to tell her that the party has been cancelled, Margie assumes that he is disinviting her because he's embarrassed to have her mix with his bourgeois doctor friends. She decides to go to the house anyway, with the intent of crashing the party.\nAt the beginning of Act II, Margie arrives at Mike's house only to discover that the party has, in fact, been cancelled.  Mike's elegant young African American wife Kate at first mistakes Margie for a caterer coming to pick up left-over party paraphernalia. Once the misunderstanding is resolved, Kate invites Margie to stay and reminisce about Mike's past (though Mike is clearly less than enthusiastic at the prospect). A discussion begins, in which Mike tells Margie that her current financial problems are her own fault for not trying hard enough, and Margie tries to explain to Mike that he had lucky breaks that most people from Southie didn't. She talks about the time Mike was beating an African American boy and Mike's father intervened to prevent him from possibly killing the boy and ending up in prison.  Then she goes further and tells him that he is Joyce's father, and that she never told the truth about the paternity because she wanted Mike to be able to \"get out\". Mike says that it wouldn't have made a difference if she'd told him, as he had been planning to leave her anyway. Kate, though she had been taking Margie's side, says to Margie that if Joyce was indeed Mike's, it was selfish of her to hide that fact and not do everything she could for her child. Margie finally claims she was encouraged by her friends to try to extort Mike and it was, indeed, a lie, before finally leaving in shame (though not without implying that Mike is cheating on Kate).\nLater, Margie's landlady receives an envelope marked as having Margie's rent inside - thinking it has been sent from Mike, Margie intends to return it to him. At bingo, though, it is revealed that the envelope is from Stevie, her former boss at the dollar store - upon learning this, Margie accepts the money as an indefinite \"loan\" and Stevie agrees to help her find a new job. In a final twist to the plot, Margie asks Jean how she knew that Joyce was indeed Mike's baby, to which Jean replies that \"everybody knows.\""
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2011-actress-play-00"
+    award: "tony"
+    year: 2011
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Frances McDormand"
+    recipient_type: "person"
+    person_id: "34748"
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "tony-2011-play-01"
+    award: "tony"
+    year: 2011
+    category: "Play"
+    result: "nominated"
+    recipient: "Good People"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: "Author: David Lindsay-Abaire; Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -298,7 +328,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -315,6 +345,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Good People
@@ -443,7 +476,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Actress (Play) | Frances McDormand | won |
+| 2011 | Play | Good People | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -460,7 +500,7 @@ Later, Margie's landlady receives an envelope marked as having Margie's rent ins
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -469,3 +509,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good People (play)](https://en.wikipedia.org/wiki/Good_People_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

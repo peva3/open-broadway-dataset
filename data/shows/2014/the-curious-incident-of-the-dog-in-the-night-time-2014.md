@@ -718,7 +718,97 @@ wikipedia:
   summary: "The Curious Incident of the Dog in the Night-Time is a play by Simon Stephens based on the novel of the same name by Mark Haddon. During its 2012 premiere run, the play tied the record for winning the most Olivier Awards (seven), including Best New Play at the 2013 ceremony (this record was surpassed by Harry Potter and the Cursed Child in 2017 with nine wins). The play is a National Theatre Production, in association with Frantic Assembly, who specialised in the movement direction.\nThe play premiered on 2 August 2012 in the Cottesloe Theatre at the Royal National Theatre in London before transferring to the Apollo Theatre in the West End on 12 March 2013. It won seven Olivier Awards in 2013 (including Best New Play), at the time equaling the record with Matilda the Musical in 2012, before both were surpassed by Harry Potter and the Cursed Child in 2017 with nine awards. During a performance on 19 December 2013, the ceiling of the Apollo Theatre collapsed, which forced the production to close. It reopened on 9 July 2014 at the Gielgud Theatre. The play closed at the Gielgud on 3 June 2017.\nThe Broadway production debuted at the Ethel Barrymore Theatre on 5 October 2014 and closed …"
   plot: "The play involves a significant reworking of the source material. Rather than present the story in the first-person narrative as the original novel did, the play is presented as a reading of Boone's own writing, read aloud in segments by his teacher. The result is that the play is presented as a play-within-a-play.\nSet in Swindon and London, the story concerns 15-year-old Christopher John Francis Boone, a mathematical genius with an autism spectrum disorder, although his condition is never specified in the play. The titular curious incident is the mystery surrounding the death of Wellington, his neighbour Mrs. Shears' poodle, after Christopher finds the dog speared with a garden fork.\nWhile trying to discover who killed Wellington, he encounters resistance from many neighbours, but mostly from his widowed father, Ed. Christopher argues to himself that many rules are made to be broken, so he continues to search for an answer. During his investigation, Christopher happens across letters from his mother, Judy, dated after her alleged death. Ed admits that Judy is alive and living in London with their neighbour with whom she had an affair; he had fabricated the story about her dying from a heart attack two years prior. He also admits that he killed Wellington in a fit of fury after an argument with Mrs. Shears.\nDistraught and fearing for his life, Christopher heads to London to find and live with his mother, traveling by himself for the first time in his life. He finds the journey overstimulating and stressful, but eventually succeeds and is welcomed by his mother. His ambitions lead him back to Swindon, where he wants to sit an A Level mathematics exam. Christopher achieves the best possible result and gradually reconciles with his father.\nIn a short scene after the curtain call, Christopher reappears to brilliantly solve his \"favourite question\" from the mathematics exam."
   awards_text: "The nominations for the 2013 Laurence Olivier Awards, which recognise excellence in professional productions staged in London, were announced on 26 March 2013. The production secured the most nominations with eight, including Best New Play, Best Director (Elliott), Best Actor (Treadaway), Best Actress in a Supporting Role, and other categories including Best Set Design, Best Lighting Design, Best Sound Design and Best Choreographer. The production eventually won seven Olivier awards, thereby equalling Matilda the Musical's record win total in 2012. The play was also acclaimed with the Best New Play on 17 February 2013 at the Whatsonstage Awards.\nThe Play also earned 6 Tony Award nominations in 2015, winning 5, the most of any play that year."
-awards: []
+awards:
+  - id: "tony-2015-actor-play-00"
+    award: "tony"
+    year: 2015
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Alex Sharp"
+    recipient_type: "person"
+    person_id: "2547"
+    productions:
+      - "The Curious Incident of the Dog in the Night-Time"
+    production_ids:
+      - "bway-331009"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-choreographer-03"
+    award: "tony"
+    year: 2015
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Scott Graham, Steven Hoggett, Frantic Assembly"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Curious Incident of the Dog in the Night-Time"
+    production_ids:
+      - "bway-331009"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-director-play-00"
+    award: "tony"
+    year: 2015
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Marianne Elliott"
+    recipient_type: "person"
+    person_id: "73279"
+    productions:
+      - "The Curious Incident of the Dog in the Night-Time"
+    production_ids:
+      - "bway-331009"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-lighting-design-play-00"
+    award: "tony"
+    year: 2015
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "The Curious Incident of the Dog in the Night-Time"
+    production_ids:
+      - "bway-331009"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-play-00"
+    award: "tony"
+    year: 2015
+    category: "Play"
+    result: "won"
+    recipient: "The Curious Incident of the Dog in the Night-Time"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Curious Incident of the Dog in the Night-Time"
+    production_ids:
+      - "bway-331009"
+    note: "Author: Simon Stephens Producers: Stuart Thompson, Tim Levy for NT America, Warner Bros. Theatre Ventures, Nick Starr & Chris Harper for NT Productions, Bob Boyett, Roger Berlind, Scott M. Delman, Roy Furman, Glass Half Full Productions, Ruth Hendel, Jon B. Platt, Prime Number Group, Scott Rudin, Triple Play Broadway, The Shubert Organization, The National Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "tony-2015-scenic-design-play-00"
+    award: "tony"
+    year: 2015
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Bunny Christie, Finn Ross"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Curious Incident of the Dog in the Night-Time"
+    production_ids:
+      - "bway-331009"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -730,7 +820,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -747,6 +837,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Curious Incident of the Dog in the Night-Time
@@ -871,7 +964,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Actor (Play) | Alex Sharp | won |
+| 2015 | Choreographer | Scott Graham, Steven Hoggett, Frantic Assembly | nominated |
+| 2015 | Director (Play) | Marianne Elliott | won |
+| 2015 | Lighting Design (Play) | Paule Constable | won |
+| 2015 | Play | The Curious Incident of the Dog in the Night-Time | won |
+| 2015 | Scenic Design (Play) | Bunny Christie, Finn Ross | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -890,7 +994,7 @@ In a short scene after the curtain call, Christopher reappears to brilliantly so
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -899,3 +1003,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Curious Incident of the Dog in the Night-Time (play)](https://en.wikipedia.org/wiki/The_Curious_Incident_of_the_Dog_in_the_Night-Time_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

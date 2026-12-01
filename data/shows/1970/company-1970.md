@@ -323,7 +323,232 @@ wikipedia:
   summary: "Company is a musical with music and lyrics by Stephen Sondheim and book by George Furth. The original 1970 production was nominated for a record-setting 14 Tony Awards, winning six. Company was among the first book musicals to deal with contemporary dating, marriage, and divorce, and is a notable example of a concept musical lacking a linear plot. In a series of vignettes, Company follows bachelor Bobby interacting with his married friends, who throw a party for his 35th birthday."
   plot: "In the early 1990s, Furth and Sondheim revised the libretto, cutting and altering dialogue that had become dated and rewriting the end of act one. This synopsis is based on the revised libretto."
   awards_text: "Source: Internet Broadway database\n\nSource: Internet Broadway Database\n\nDue to a performer only being allowed to win the Drama League Award for Distinguished Performance once in their lifetime, LuPone wasn't able to be officially nominated again; she was however given an honorable mention for her work in Company."
-awards: []
+awards:
+  - id: "tony-1971-actor-musical-02"
+    award: "tony"
+    year: 1971
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Larry Kert"
+    recipient_type: "person"
+    person_id: "64733"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-musical-01"
+    award: "tony"
+    year: 1971
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Susan Browning"
+    recipient_type: "person"
+    person_id: "102044"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-musical-03"
+    award: "tony"
+    year: 1971
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1971
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Charles Kimbrough"
+    recipient_type: "person"
+    person_id: "16566"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1971
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Barbara Barrie"
+    recipient_type: "person"
+    person_id: "8126"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1971
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Pamela Myers"
+    recipient_type: "person"
+    person_id: "86664"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-book-musical-00"
+    award: "tony"
+    year: 1971
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "George Furth"
+    recipient_type: "person"
+    person_id: "38761"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-choreographer-01"
+    award: "tony"
+    year: 1971
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-director-musical-00"
+    award: "tony"
+    year: 1971
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-lighting-designer-01"
+    award: "tony"
+    year: 1971
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Robert Ornbo"
+    recipient_type: "person"
+    person_id: "94623"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-musical-00"
+    award: "tony"
+    year: 1971
+    category: "Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: "Produced by Harold Prince"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-original-musical-score-00"
+    award: "tony"
+    year: 1971
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-original-musical-score-03"
+    award: "tony"
+    year: 1971
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-producer-musical-00"
+    award: "tony"
+    year: 1971
+    category: "Producer (Musical)"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "tony-1971-scenic-designer-00"
+    award: "tony"
+    year: 1971
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -338,7 +563,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -352,6 +577,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Company
@@ -484,7 +712,27 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 7 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Actor (Musical) | Larry Kert | nominated |
+| 1971 | Actress (Musical) | Susan Browning | nominated |
+| 1971 | Actress (Musical) | Elaine Stritch | nominated |
+| 1971 | Actor (Featured Role – Musical) | Charles Kimbrough | nominated |
+| 1971 | Actress (Featured Role – Musical) | Barbara Barrie | nominated |
+| 1971 | Actress (Featured Role – Musical) | Pamela Myers | nominated |
+| 1971 | Book (Musical) | George Furth | won |
+| 1971 | Choreographer | Michael Bennett | nominated |
+| 1971 | Director (Musical) | Harold Prince | won |
+| 1971 | Lighting Designer | Robert Ornbo | nominated |
+| 1971 | Musical | Company | won |
+| 1971 | Original Musical Score | Stephen Sondheim | won |
+| 1971 | Original Musical Score | Stephen Sondheim | won |
+| 1971 | Producer (Musical) | Harold Prince | won |
+| 1971 | Scenic Designer | Boris Aronson | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -501,7 +749,7 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -509,3 +757,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

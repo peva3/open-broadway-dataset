@@ -287,7 +287,22 @@ wikipedia:
   summary: "Angel is a Broadway musical that opened at the Minskoff Theatre in New York on May 4, 1978. It was based on Ketti Frings’ Pulitzer Prize winning 1957 theatrical adaptation of Thomas Wolfe's best-selling 1929 novel, Look Homeward, Angel.\nThe musical features songs with lyrics by Peter Udell and music by Gary Geld—the same team who created the musicals Shenandoah and Purlie. Frings and Udell collaborated on the book. Angel was directed by Philip Rose and choreographed by Robert Tucker. The production featured costumes by Pearl Somner, lighting design by John Gleason and scenery by Ming Cho Lee.\nFor her performance, Frances Sternhagen received a Tony Award nomination for Best Leading Actress in a Musical in 1978. Additionally, Joel Higgins was nominated for a 1978 Drama Desk Award for Outstanding Featured Actor in a Musical.\nThe musical was savaged by the critics, and closed on May 13 after only five performances."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1978-actress-musical-03"
+    award: "tony"
+    year: 1978
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Frances Sternhagen"
+    recipient_type: "person"
+    person_id: "34832"
+    productions:
+      - "Angel"
+    production_ids:
+      - "bway-3189"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -303,7 +318,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -317,6 +332,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Angel
@@ -449,7 +467,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actress (Musical) | Frances Sternhagen | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -467,7 +491,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -475,3 +499,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel (musical)](https://en.wikipedia.org/wiki/Angel_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

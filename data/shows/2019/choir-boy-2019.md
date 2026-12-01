@@ -241,7 +241,67 @@ wikipedia:
   summary: "Choir Boy is a coming-of-age play by American playwright Tarell Alvin McCraney. The play premiered in September 2012 at the Royal Court Theatre, London, before going on to play productions at New York City Center, Alliance Theatre, Geffen Playhouse, and many more regional theaters across the United States. The show opened on Broadway at the Samuel J. Friedman Theatre on January 8, 2019, after entering previews on December 12, 2018."
   plot: "The play begins at the graduation ceremony at the Charles R. Drew Prep School for Boys. As Pharus sings a song for the ceremony, Bobby calls him racial and homophobic slurs, causing Pharus to freeze. Later, Headmaster Stephen Marrow scolds Pharus for freezing, but Pharus refuses to snitch on his peers. Summer passes.\nOn the first day of class, Bobby and Jr serve their punishment for disturbing the ceremony. Bobby accuses Pharus of snitching, but he denies it. This culminates in Pharus kicking Bobby out of choir. Pharus, Jr, David, and AJ continue to sing together. Months later, Headmaster Marrow threatens to remove Pharus as the choir lead for not being able to get along with its members. Pharus says that he will appeal to the board and lightly accuses him of making that choice because he is queer. Headmaster Marrow takes back the threat and allows Pharus to continue as lead. Pharus and Bobby bicker in Mr. Pendleton’s class, leading Bobby to leave class. In the shower room, AJ calls Pharus out for singing loudly. In retaliation, Pharus begins talking about AJ’s penis size. AJ also calls Pharus out for using neutral pronouns when describing who AJ might have sex with. David enters and informs the two that he overheard their conversation, but Pharus explains that they were just joking. Later, inside Pharus and AJ’s dorm room, they begin jokingly arguing. They begin play-fighting, tackling, and tickling, and Pharus becomes aroused and pushes AJ off him. AJ realizes what has happened.\nDuring a call home to Pharus’ mom, he tells her that he will not be singing at Commencement, but he hopes that she will continue to be proud of him. Later in the shower room, Pharus enters and starts talking to someone, but they remain unseen to the audience. Pharus tells the person that he misses him. Jr. reenters, and the audience hears the sound of Pharus getting punched. \nAfterwards, the Headmaster starts to question people about the incident. Pharus insists that he fell and repeats that he is “a Drew man”. AJ and David both deny hitting Pharus, but David is suspended and his scholarship is taken away, causing him to no longer be able to attend the school. When the headmaster and Mr. Pendleton discuss the school, the headmaster says that he never expected to deal with queer issues. The teachers then explain how Pharus cannot sing during commencement because “boys with black eyes” are not allowed to represent the school.\nThe day before commencement, Pharus wakes AJ up with his practicing in hopes that the headmaster will change his mind. AJ cuts Pharus’ hair and tells him the story of the last time he went to the barbershop, where he was called a homophobic slur. After, AJ lets Pharus sleep beside him. In the final scene of the play, Bobby sings the commencement music. Bobby pauses at the same moment where Pharus did at the beginning of the play, turns around to look at him, and then continues the song."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-play-01"
+    award: "tony"
+    year: 2019
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Choir Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Choir Boy"
+    production_ids:
+      - "bway-332550"
+    note: "Author: Tarell Alvin McCraney"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-play-04"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "Jeremy Pope"
+    recipient_type: "person"
+    person_id: "54746"
+    productions:
+      - "Choir Boy"
+    production_ids:
+      - "bway-332550"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-sound-design-of-a-play-00"
+    award: "tony"
+    year: 2019
+    category: "Best Sound Design of a Play"
+    result: "won"
+    recipient: "Fitz Patton"
+    recipient_type: "person"
+    person_id: "33792"
+    productions:
+      - "Choir Boy"
+    production_ids:
+      - "bway-332550"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-choreography-01"
+    award: "tony"
+    year: 2019
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: "14073"
+    productions:
+      - "Choir Boy"
+    production_ids:
+      - "bway-332550"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -254,7 +314,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -271,6 +331,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Choir Boy
@@ -383,7 +446,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Play | Choir Boy | nominated |
+| 2019 | Best Performance by an Actor in a Leading Role in a Play | Jeremy Pope | nominated |
+| 2019 | Best Sound Design of a Play | Fitz Patton | won |
+| 2019 | Best Choreography | Camille A. Brown | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -403,7 +475,7 @@ The day before commencement, Pharus wakes AJ up with his practicing in hopes tha
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -412,3 +484,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Choir Boy](https://en.wikipedia.org/wiki/Choir_Boy) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

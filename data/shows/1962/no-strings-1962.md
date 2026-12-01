@@ -378,7 +378,142 @@ wikipedia:
   summary: "No Strings is a musical drama with book by Samuel A. Taylor and words and music by Richard Rodgers. No Strings is the only Broadway score for which Rodgers wrote both lyrics and music, and the first musical he composed after the death of his long-time collaborator, Oscar Hammerstein II. The musical opened on Broadway in 1962 and ran for 580 performances.  It received six Tony Award nominations, winning three, for Best Leading Actress in a Musical, Best Original Score and Best Choreography."
   plot: "Fashion model Barbara Woodruff, living in Paris, meets and falls in love with expatriate American David Jordan, a Pulitzer Prize-winning novelist who has suffered from an intense case of writer's block since his arrival in France. She attempts to restore his confidence in his creativity, but the easy life he's enjoying, flitting about Monte Carlo, Honfleur, Deauville, and St. Tropez, is too much of a distraction. Concluding that he can work only if he returns home to Maine, he invites her to go with him; but she realizes she could never have the freedom she enjoys living in Paris. Recognizing they have no future together, they part with \"no strings\" attached."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-musical-03"
+    award: "tony"
+    year: 1962
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Richard Kiley"
+    recipient_type: "person"
+    person_id: "92876"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-actress-musical-01"
+    award: "tony"
+    year: 1962
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Diahann Carroll"
+    recipient_type: "person"
+    person_id: "23234"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-choreographer-00"
+    award: "tony"
+    year: 1962
+    category: "Choreographer"
+    result: "won"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-conductor-and-musical-director-03"
+    award: "tony"
+    year: 1962
+    category: "Conductor and Musical Director"
+    result: "nominated"
+    recipient: "Peter Matz"
+    recipient_type: "person"
+    person_id: "89326"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-costume-designer-01"
+    award: "tony"
+    year: 1962
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Donald Brooks"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-director-musical-02"
+    award: "tony"
+    year: 1962
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-musical-03"
+    award: "tony"
+    year: 1962
+    category: "Musical"
+    result: "nominated"
+    recipient: "No Strings"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: "Book by Samuel Taylor, music and lyrics by Richard Rodgers. Produced by Richard Rodgers in association with Samuel Taylor"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-original-musical-score-00"
+    award: "tony"
+    year: 1962
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Richard Rodgers"
+    recipient_type: "person"
+    person_id: "93093"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-scenic-designer-02"
+    award: "tony"
+    year: 1962
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "David Hays"
+    recipient_type: "person"
+    person_id: "21829"
+    productions:
+      - "No Strings"
+    production_ids:
+      - "bway-6276"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -392,7 +527,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -406,6 +541,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # No Strings
@@ -549,7 +687,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Musical) | Richard Kiley | nominated |
+| 1962 | Actress (Musical) | Diahann Carroll | won |
+| 1962 | Choreographer | Joe Layton | won |
+| 1962 | Conductor and Musical Director | Peter Matz | nominated |
+| 1962 | Costume Designer | Donald Brooks | nominated |
+| 1962 | Director (Musical) | Joe Layton | nominated |
+| 1962 | Musical | No Strings | nominated |
+| 1962 | Original Musical Score | Richard Rodgers | won |
+| 1962 | Scenic Designer | David Hays | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -565,7 +717,7 @@ Fashion model Barbara Woodruff, living in Paris, meets and falls in love with ex
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -573,3 +725,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Strings](https://en.wikipedia.org/wiki/No_Strings) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -161,7 +161,93 @@ wikipedia:
   summary: "Middle of the Night may refer to:\n\nMiddle of the Night (novel), a 2024 novel by Riley Sager\nMiddle of the Night, a 1954 play by Paddy Chayefsky\nMiddle of the Night (film), a 1959 film based on the play\n\"Middle of the Night\" (The Vamps and Martin Jensen song), 2017\n\"Middle of the Night\" (Elley Duhé song), 2020\n\"Middle of the Night\", a song by Amy Shark from the 2018 album Love Monster\n\"Middle of the Night\", a song by Brotherhood of Man from the 1978 album Higher Than High\n\"Middle of the Night\", a song by Monsta X from the 2020 album All About Luv\n\"Middle of the Night\", a 1952 B-side to \"One Mint Julep\", by the Clovers"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1956-actor-play-04"
+    award: "tony"
+    year: 1956
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Edward G. Robinson"
+    recipient_type: "person"
+    person_id: "27900"
+    productions:
+      - "Middle of the Night"
+    production_ids:
+      - "bway-312458"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-actress-featured-role-play-02"
+    award: "tony"
+    year: 1956
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Anne Jackson"
+    recipient_type: "person"
+    person_id: "5840"
+    productions:
+      - "Middle of the Night"
+    production_ids:
+      - "bway-312458"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-scenic-designer-03"
+    award: "tony"
+    year: 1956
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Cat on a Hot Tin Roof"
+      - "The Lark"
+      - "Middle of the Night"
+      - "Pipe Dream"
+    production_ids:
+      - "bway-11362"
+      - "bway-322917"
+      - "bway-312458"
+      - "bway-6650"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-stage-technician-00"
+    award: "tony"
+    year: 1956
+    category: "Stage Technician"
+    result: "won"
+    recipient: "Harry Green, electrician and sound man"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Middle of the Night"
+      - "Damn Yankees"
+    production_ids:
+      - "bway-312458"
+      - "bway-4166"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "tony-1956-stage-technician-01"
+    award: "tony"
+    year: 1956
+    category: "Stage Technician"
+    result: "nominated"
+    recipient: "Larry Bland, carpenter"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Middle of the Night"
+      - "The Ponder Heart"
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-312458"
+      - "bway-322922"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -177,7 +263,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -191,6 +277,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Middle of the Night
@@ -301,7 +390,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Actor (Play) | Edward G. Robinson | nominated |
+| 1956 | Actress (Featured Role – Play) | Anne Jackson | nominated |
+| 1956 | Scenic Designer | Jo Mielziner | nominated |
+| 1956 | Stage Technician | Harry Green, electrician and sound man | won |
+| 1956 | Stage Technician | Larry Bland, carpenter | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -319,7 +418,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -327,3 +426,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Middle of the Night](https://en.wikipedia.org/wiki/Middle_of_the_Night) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -658,7 +658,22 @@ wikipedia:
   summary: "Blast! is a Broadway production created by James Mason for Cook Group Incorporated, the director and organization formerly operating the Star of Indiana Drum and Bugle Corps. \nIt was the 2001 winner of the Tony Award for Best Special Theatrical Event, and simultaneously received an Emmy Award nomination for and won the 2001 Primetime Emmy Award for Outstanding Choreography.\nBlast!'s instrumentation is exclusively brass and percussion, a nod to the show's roots in the drum and bugle corps activity. Blast!'s performers use trumpets, flugelhorns, mellophones, baritone horns, tubas, and a full complement of percussion instruments including snare drums, tenor drums, bass drums, xylophones, vibraphones, marimbas, timpani, and other standard percussion equipment. In addition, Blast! adds instruments not normally found in drum corps, such as French horns, concert euphoniums, trombones (including one on a unicycle during \"Gee, Officer Krupke\") and bass trombones, didgeridoos and synthesizers. \nBlast! II Shockwave was written to include woodwind instruments, such as flute and saxophone. Accompanying the wind and percussion is the Visual Ensemble (or VE), a group of dancers who manipulate a …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2001-choreographer-02"
+    award: "tony"
+    year: 2001
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Jim Moore, George Pinney & Jonathan Vanderkolff"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Blast!"
+    production_ids:
+      - "bway-3563"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -672,7 +687,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -689,6 +704,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Blast!
@@ -864,7 +882,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2001 | Choreographer | Jim Moore, George Pinney & Jonathan Vanderkolff | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -881,7 +905,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -890,3 +914,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blast! (musical)](https://en.wikipedia.org/wiki/Blast%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

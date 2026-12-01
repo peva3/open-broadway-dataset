@@ -181,7 +181,67 @@ wikipedia:
   summary: "The Lonesome West is a play by Martin McDonagh, part of his Connemara trilogy, which includes The Beauty Queen of Leenane and A Skull in Connemara.  All three plays depict the murderous occurrences in the western Irish town of Leenane."
   plot: "The Lonesome West features the constantly arguing brothers Coleman and Valene, whose father has just died in a shotgun 'accident.' Valene is only interested in his religious ornaments and drinking poteen. Coleman is only interested in eating, and attends funerals to collect free sausage rolls and vol au vents.\nValene goes out to help drag the body of Garda Thomas Hanlon (character in \"A Skull in Connemara\") out of the lake with Father Welsh. Hanlon had just killed himself. Coleman pretends to follow, delaying to tie his shoelace, despite the fact that he was wearing loafers. While alone in the house, he destroys all of Valene's plastic figurines, by placing them in Valene's new stove. Only Father Welsh, the alcoholic parish priest, attempts to fix their relationship, but his advice mostly goes unheard.\nIt is revealed later in the play that Coleman had shot his father because he insulted Coleman's new haircut. Valene agreed to provide an alibi for Coleman, stating that their father's death was accidental.  In exchange, he demanded Coleman's share of the inheritance money. Neither of the brothers show any grief or remorse at their father's death. The two brothers fight over everything and anything. Valene attacks Coleman over eating his crisps, and they fight over whose turn it is to read the magazine, and who left the top off Valene's pen, leading to both constant bickering and physical violence.  Father Welsh, depressed because of the hatred between the brothers, and with a low self-esteem, writes a letter begging the brothers to get along, asserting that he will stake his soul on it.  Father Welsh then proceeds to drown himself in the lake. This act is significant, as there has already been a lengthy discussion about suicide in the play. The characters believe that damnation follows suicide for the victims, as it is technically a murder of the self, and you don't have the opportunity to repent for it afterwards.\nGirleen, a young lady who briefly appears earlier in the story to sell poteen to Valene, and who was deeply attached to Father Welsh, is devastated by his suicide, and delivers the letter to the brothers, before going away for the rest of the play. When Coleman and Valene read his letter, they attempt to reconcile themselves, and a \"confessions\" scene ensues, in which the brothers take turns to admit the wrongs that they had secretly done to each other in the past, and to forgive each other's \"sins.\" Coleman loses his temper when Valene admits to shoving a pencil down the throat of Coleman's old girlfriend, causing her to then fall in love with the doctor that removed it. Valene says \"Try and top that one for yourself.\" Coleman delivers an even more terrible confession, revealing that he cut the ears off Valene's dog two years previously, presenting the evidence of the severed dog's ears in a brown paper bag. In shock, Valene attempts to murder Coleman with a kitchen knife, but Coleman in turn destroys Valene's stove with multiple shot gun blasts, and smashes his new collection of ceramic religious figurines. After a standoff, they calm down and Coleman apologises sincerely; they concede that \"Maybe Father Welsh's soul'll be all right so.\""
   awards_text: "Tony Award for Best Play nominated\nAlfréd Radok Award for Best Play won\nTony Award for Best Actor (Brían F. O'Byrne) nominated\nTony Award for Direction of a Play nominated\nTony Award for Featured Actress in a Play (Dawn Bradfield) nominated"
-awards: []
+awards:
+  - id: "tony-1999-actor-play-01"
+    award: "tony"
+    year: 1999
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Brí­an F. O'Byrne"
+    recipient_type: "person"
+    person_id: "12850"
+    productions:
+      - "The Lonesome West"
+    production_ids:
+      - "bway-311871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-actress-featured-role-play-03"
+    award: "tony"
+    year: 1999
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Dawn Bradfield"
+    recipient_type: "person"
+    person_id: "22477"
+    productions:
+      - "The Lonesome West"
+    production_ids:
+      - "bway-311871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-director-play-02"
+    award: "tony"
+    year: 1999
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Garry Hynes"
+    recipient_type: "person"
+    person_id: "37653"
+    productions:
+      - "The Lonesome West"
+    production_ids:
+      - "bway-311871"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-play-02"
+    award: "tony"
+    year: 1999
+    category: "Play"
+    result: "nominated"
+    recipient: "The Lonesome West"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lonesome West"
+    production_ids:
+      - "bway-311871"
+    note: "by Martin McDonagh. Produced by Randall L. Wreghitt, Steven M. Levy, Norma Langworthy, Gayle Francis, Dani Davis & Jason Howland, Joan Stein & Susan Dietz, Everett King, The Druid Theatre Company/Royal Court Theatre"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -194,7 +254,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +271,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Lonesome West
@@ -328,7 +391,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actor (Play) | Brí­an F. O'Byrne | nominated |
+| 1999 | Actress (Featured Role – Play) | Dawn Bradfield | nominated |
+| 1999 | Director (Play) | Garry Hynes | nominated |
+| 1999 | Play | The Lonesome West | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -347,7 +419,7 @@ Girleen, a young lady who briefly appears earlier in the story to sell poteen to
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -356,3 +428,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lonesome West](https://en.wikipedia.org/wiki/The_Lonesome_West) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

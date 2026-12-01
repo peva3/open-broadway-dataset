@@ -396,7 +396,112 @@ wikipedia:
   summary: "The Tap Dance Kid is a musical based on the novel Nobody's Family is Going to Change by Louise Fitzhugh. It was written by Charles Blackwell with music by Henry Krieger and lyrics by Robert Lorick."
   plot: "William Sheridan, a successful attorney, lives on Roosevelt Island with his wife Ginnie and their two children: 14-year-old Emma, an outspoken, independent-minded, and overweight girl who wants to be a lawyer more than anything, and 10-year-old Willie, whom William wants to follow in his footsteps. However, all Willie wants is to be a tap dancer. The show opens on a typical morning, with Ginnie making breakfast and preparing for the day, and Emma and Willie arguing (\"Another Day\"). Later that day, Emma returns home from school, angry at her parents and the world for underestimating and mistreating her (\"Four Strikes Against Me\"). Ginnie's brother Dipsey Bates arrives for Willie's tap lesson. The kids urge him to tell stories about the old days when Ginnie, Dipsey, and their late father Daddy Bates performed as a vaudeville trio (\"Class Act\"). The number ends as William returns home from work. Finding his study in disarray, he coolly greets Dipsey, for whom he has little use as a 33-year-old dancer. Dipsey exits, leaving William to examine the children's report cards. He pays scant attention to Emma's exceptional grades, but he is so disappointed by Willie's poor grades that he grounds him and forbids him from dancing.\nThree weeks later, Willie still has not been allowed to dance. He goes to the playground where he is taunted for dancing by Winslow, a local teenage bully. Emma arrives and defends Willie against Winslow, but she still admonishes him for dancing. Emma and Willie fight and complain about their parents before Emma leaves (\"They Never Hear What I Say\"). Willie expresses to Emma what dancing means to him (\"Dancing Is Everything\"). Willie runs away to Manhattan in search of Dipsey (\"Crosstown\").\nDipsey is rehearsing his dancers for an industrial show for a shoe buyers' convention. The performance has been designed to showcase Dipsey's dancing and choreographic talents, which he hopes will impress the producers of an out-of-town Broadway tryout (\"Fabulous Feet\"). Willie arrives during the rehearsal and is uncontrollably drawn into the number, dancing with his uncle. The dancers are so amazed by Willie that they stop dancing to watch him perform. Excited by his nephew's potential, Dipsey rushes the boy home to tell his parents the good news. Dipsey's assistant Carole is left to continue the rehearsal. After the rehearsal, she reflects on her emotions for Dipsey (\"I Could Get Used to Him\").\nDipsey brings Willie back home and excitedly tells Ginnie and William of Willie's raw talent. William interrupts, furious because Willie ran away and risked his life by going alone to New York City. Sensing his authority slipping away due to Ginnie and Emma's protests, William lashes out and forbids Willie from tap dancing and seeing Dipsey. Willie, heartbroken, runs out onto the terrace, and Dipsey follows him and comforts him, telling him he'll have to dance inside of himself (\"Man in the Moon\").\n\nWillie has not danced for weeks and is miserable. During another breakfast in the Sheridan household, an argument ensues, and William storms out. Emma accuses her mother of not asserting herself or caring enough about her children. Ginnie accuses Emma of being exactly like her father. They fight (\"Like Him\"). Dipsey and Carole, now dating and living together, wait in their loft to find out if Dipsey booked the out-of-town tryout in Buffalo, New York. Dipsey has just given up hope when the phone rings with news that he got the job. Dipsey and Carole celebrate, with Dipsey finally succeeding in life (\"My Luck Is Changing\").\nWillie has gone to the playground to be alone, and Emma comes looking for him. This time, instead of arguing, they connect and dream about a day they are understood by their parents (\"Someday\").\nGinnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up Willie. Dipsey tries to convince her to let Willie try out for a role in his new Buffalo show. Ginnie, knowing what the consequences might be, …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1984-actor-featured-role-musical-00"
+    award: "tony"
+    year: 1984
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Hinton Battle"
+    recipient_type: "person"
+    person_id: "47080"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Samuel E. Wright"
+    recipient_type: "person"
+    person_id: "98331"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-actress-featured-role-musical-01"
+    award: "tony"
+    year: 1984
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Martine Allard"
+    recipient_type: "person"
+    person_id: "75397"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-book-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "The Tap Dance Kid"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: "by Charles Blackwell"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-choreographer-00"
+    award: "tony"
+    year: 1984
+    category: "Choreographer"
+    result: "won"
+    recipient: "Danny Daniels"
+    recipient_type: "person"
+    person_id: "21155"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-director-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Vivian Matalon"
+    recipient_type: "person"
+    person_id: "108185"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "tony-1984-musical-03"
+    award: "tony"
+    year: 1984
+    category: "Musical"
+    result: "nominated"
+    recipient: "The Tap Dance Kid"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: "Produced by Stanley White, Evelyn Barron, Harvey J. Klaris, and Michel Stuart"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -409,7 +514,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -426,6 +531,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Tap Dance Kid
@@ -578,7 +686,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Actor (Featured Role – Musical) | Hinton Battle | won |
+| 1984 | Actor (Featured Role – Musical) | Samuel E. Wright | nominated |
+| 1984 | Actress (Featured Role – Musical) | Martine Allard | nominated |
+| 1984 | Book (Musical) | The Tap Dance Kid | nominated |
+| 1984 | Choreographer | Danny Daniels | won |
+| 1984 | Director (Musical) | Vivian Matalon | nominated |
+| 1984 | Musical | The Tap Dance Kid | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -601,7 +721,7 @@ Ginnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up W
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -610,3 +730,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tap Dance Kid](https://en.wikipedia.org/wiki/The_Tap_Dance_Kid) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

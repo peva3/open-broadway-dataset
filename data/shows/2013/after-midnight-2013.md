@@ -581,7 +581,112 @@ wikipedia:
   summary: "After Midnight is a Broadway musical that premiered at the Brooks Atkinson Theatre in 2013. The revue is based on an earlier 2011 revue, titled Cotton Club Parade, which ran in concert at Encores! in 2011 and 2012."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2014-actress-featured-role-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Adriane Lenox"
+    recipient_type: "person"
+    person_id: "1188"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-choreographer-00"
+    award: "tony"
+    year: 2014
+    category: "Choreographer"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-costume-design-musical-03"
+    award: "tony"
+    year: 2014
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Isabel Toledo"
+    recipient_type: "person"
+    person_id: "48944"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-director-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-lighting-design-musical-02"
+    award: "tony"
+    year: 2014
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Musical"
+    result: "nominated"
+    recipient: "After Midnight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: "Producers: Scott Sanders Productions, Wynton Marsalis, Roy Furman, Candy Spelling, Starry Night Entertainment, Hal Newman, Allan S. Gordon/Adam S. Gordon, James L. Nederlander, Robert K. Kraft, Catherine and Fred Adler, Robert Appel, Jeffrey Bolton, Scott M. Delman, James Fantaci, Ted Liebowitz, Stephanie P. McClelland, Sandy Block, Carol Fineman, Marks-Moore-Turnbull Group, Stephen & Ruth Hendel…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "tony-2014-sound-design-musical-01"
+    award: "tony"
+    year: 2014
+    category: "Sound Design (Musical)"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -594,7 +699,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -611,6 +716,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # After Midnight
@@ -783,7 +891,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Actress (Featured Role – Musical) | Adriane Lenox | nominated |
+| 2014 | Choreographer | Warren Carlyle | won |
+| 2014 | Costume Design (Musical) | Isabel Toledo | nominated |
+| 2014 | Director (Musical) | Warren Carlyle | nominated |
+| 2014 | Lighting Design (Musical) | Howell Binkley | nominated |
+| 2014 | Musical | After Midnight | nominated |
+| 2014 | Sound Design (Musical) | Peter Hylenski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -799,7 +919,7 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -808,3 +928,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After Midnight (musical)](https://en.wikipedia.org/wiki/After_Midnight_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

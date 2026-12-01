@@ -599,7 +599,217 @@ wikipedia:
   summary: "Billy Elliot is a coming-of-age stage musical based on the 2000 film of the same name. The music is by Elton John, and the book and lyrics are by Lee Hall, who wrote the film's screenplay. The plot revolves around Billy Elliot, a motherless British boy who begins taking ballet lessons. The story of his personal struggle and fulfillment is balanced against a counter-story of family and community strife caused by the 1984–1985 miners' strike in County Durham, in North East England. Hall's screenplay was inspired in part by A. J. Cronin's 1935 novel about a miners' strike, The Stars Look Down, to which the musical's opening song pays homage.\nThe musical premiered at the Victoria Palace Theatre in London's West End in 2005 and ran through April 2016. The production was nominated for nine Laurence Olivier Awards and won four, including Best New Musical. Its success led to productions—on Broadway, in Australia, and in numerous other countries. The New York production won ten Tony Awards and ten Drama Desk Awards, including, in each case, Best Musical. The production in Australia also won numerous awards, including a record-tying seven Helpmann Awards.\nA live recording of the musical was …"
   plot: "In County Durham, the 1984–85 coal miners' strike is just beginning (\"The Stars Look Down\"). Motherless eleven-year-old Billy Elliot stays behind after his boxing class to give keys to Sandra Wilkinson, who runs a ballet class. The class is all girls, but Billy is attracted to the grace of the dance (\"Shine\"). At first, Billy's interest in dance is easily concealed from his family, as the only person home at the time is his grandmother. She reveals to Billy the abuse she suffered at the hands of her late husband, but that she found great joy in dance (\"Grandma's Song\").\nWhile his father Jackie Elliot, brother Tony Elliot and neighbours are on strike and clash with riot police, Billy secretly takes dance lessons (\"Solidarity\"). During the number, the violent reality of the strike is contrasted with the peaceful practice of ballet.\nEventually, Jackie discovers Billy in the ballet class and forbids him from attending the lessons. Mrs. Wilkinson, who recognizes Billy's potential, privately suggests that he should audition for the Royal Ballet School in London, offering free private lessons to prepare him for the audition. Billy is not sure what he wants to do, so he visits his best friend Michael Caffrey for advice. He finds Michael wearing a dress. Michael persuades Billy to have fun with him by dressing up in woman's clothing, rejecting the restrictive inhibitions of their working class community (\"Expressing Yourself\").\nFor his first private ballet lesson, Billy brings things to inspire a special dance for the audition, including a letter from his mother (\"Dear Billy (Mum's Letter)\"). Through his lessons, he develops an impressive routine for his audition (\"Born to Boogie\"), as he forms a close bond with Mrs. Wilkinson. Her daughter, Debbie Wilkinson, tries to discourage Billy from auditioning because she has a crush on him. Meanwhile, Jackie and Tony are engaged in daily battles with riot police that often turn bloody. They struggle to support the family with very little in strike and union pay, a difficult task as the strike goes on for nearly a year.\nWhen the day of the Royal Ballet School audition comes, the police come through the village, injuring Tony. Billy's family and some members of the community are gathered at the Elliot home, where Mrs. Wilkinson arrives when Billy fails to meet her to leave for the audition. She reveals that she has been teaching Billy in preparation for this audition, which upsets and angers Jackie and Tony. Tony tries to force Billy to dance on the table in front of everyone. Suddenly, the police approach and, as everyone escapes, Billy calls out to his father saying that his mother would have let him dance, to which Jackie says, \"Your Mam's dead!\". Billy goes into a rage (\"Angry Dance\"), and from that moment on, he stays away from anything related to ballet.\n\nSix months later at the miner's annual Christmas show, the children put on a show disparaging Prime Minister Margaret Thatcher, who is seen as the antagonist by the coal miners (\"Merry Christmas, Maggie Thatcher\"). Billy's father gets drunk and sings an old folk song that elicits memories of his deceased wife and the usually stoic man leaves in tears (\"Deep Into the Ground\"). Left alone with Billy in the Community Centre, Michael reveals he has feelings for him, but Billy says that the fact that he likes ballet does not mean that he is gay. Michael gives him a kiss on the cheek. Michael tries to get Billy to show him some dancing, but Billy is sad and tells him to leave.\nMichael departs, but leaves a music player running. Billy feels like dancing for the first time since the day of the aborted audition and dances while dreaming of being a grown-up dancer (\"Swan Lake\"). Unknown to Billy, his father arrives and watches him dance. Overcome with emotion, Jackie goes to Mrs. Wilkinson's house to discuss Billy's prospects as a dancer. She confirms Billy's talent, but is not sure whether or not he would get into the Royal Ballet School after …"
   awards_text: "The West End production was nominated for nine 2006 Laurence Olivier Awards and won four, including Best New Musical. At age thirteen, Liam Mower was the youngest actor to win the award, and the actors playing Billy were the first to win the award in a shared capacity. James Lomas, George Maguire, and Mower also jointly received the Theatre Goers' Choice Award in 2006 for Newcomer of the Year. The production also won Best Musical at the Evening Standard Theatre Awards in 2006, among others. The Sydney production was nominated for eleven 2008 Helpmann Awards and won seven, including Best Musical.\nThe Sydney production was nominated for three 2007 Sydney Theatre Awards and won all three including Best Production of a Musical. The Melbourne production was nominated for twelve 2008 Green Room Awards and won six, including Best Production Music Theatre. The Broadway production received 15 Tony Award nominations in 2009, tied with The Producers for the most nominations ever received by a single show, although this was surpassed in 2016 by Hamilton with 16 nominations. It won ten Tony Awards, including the Best Musical at the 63rd Tony Awards. The lead actor award was shared by David Alvarez, Trent Kowalik and Kiril Kulish, the three boys who opened in the title role, marking the first time in Tony history the award has been shared by three actors. The production also won in all ten of its Drama Desk Awards nominations, including Outstanding Musical. It garnered ten 2008–09 Outer Critics Circle Awards nominations, winning seven, including Outstanding New Broadway Musical, as well as receiving an honorary Special Achievement Award for Alvarez, Kowalik and Kulish. The six juvenile principals (Alvarez, Kowalik, Kulish, David Bologna, Frank Dolce and Erin Whyland) were recognized with an honorary Young Artist Award for Outstanding Broadway Musical Ensemble at the 30th Young Artist Awards."
-awards: []
+awards:
+  - id: "tony-2009-actor-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Actor (Musical)"
+    result: "won"
+    recipient: "David Alvarez, Trent Kowalik, and Kiril Kulish"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actor-featured-role-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Actor (Featured Role – Musical)"
+    result: "won"
+    recipient: "Gregory Jbara"
+    recipient_type: "person"
+    person_id: "41982"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actor-featured-role-musical-01"
+    award: "tony"
+    year: 2009
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "David Bologna"
+    recipient_type: "person"
+    person_id: "21556"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-featured-role-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Haydn Gwynne"
+    recipient_type: "person"
+    person_id: "44679"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-featured-role-musical-04"
+    award: "tony"
+    year: 2009
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Carole Shelley"
+    recipient_type: "person"
+    person_id: "14880"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-book-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Lee Hall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-choreographer-00"
+    award: "tony"
+    year: 2009
+    category: "Choreographer"
+    result: "won"
+    recipient: "Peter Darling"
+    recipient_type: "person"
+    person_id: "89096"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-costume-design-musical-02"
+    award: "tony"
+    year: 2009
+    category: "Costume Design (Musical)"
+    result: "nominated"
+    recipient: "Nicky Gillibrand"
+    recipient_type: "person"
+    person_id: "84737"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-director-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Director (Musical)"
+    result: "won"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-lighting-design-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Lighting Design (Musical)"
+    result: "won"
+    recipient: "Rick Fisher"
+    recipient_type: "person"
+    person_id: "93320"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Musical"
+    result: "won"
+    recipient: "Billy Elliot, The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: "Producers: Universal Pictures Stage Productions, Working Title Films, Old Vic Productions, Weinstein Live Entertainment"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-original-musical-score-01"
+    award: "tony"
+    year: 2009
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Billy Elliot, The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: "Music: Elton John Lyrics: Lee Hall"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-scenic-design-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Scenic Design (Musical)"
+    result: "won"
+    recipient: "Ian MacNeil"
+    recipient_type: "person"
+    person_id: "47936"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-sound-design-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Sound Design (Musical)"
+    result: "won"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "Billy Elliot, The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -613,7 +823,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -627,6 +837,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Billy Elliot
@@ -824,7 +1037,26 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 9 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actor (Musical) | David Alvarez, Trent Kowalik, and Kiril Kulish | won |
+| 2009 | Actor (Featured Role – Musical) | Gregory Jbara | won |
+| 2009 | Actor (Featured Role – Musical) | David Bologna | nominated |
+| 2009 | Actress (Featured Role – Musical) | Haydn Gwynne | nominated |
+| 2009 | Actress (Featured Role – Musical) | Carole Shelley | nominated |
+| 2009 | Book (Musical) | Lee Hall | won |
+| 2009 | Choreographer | Peter Darling | won |
+| 2009 | Costume Design (Musical) | Nicky Gillibrand | nominated |
+| 2009 | Director (Musical) | Stephen Daldry | won |
+| 2009 | Lighting Design (Musical) | Rick Fisher | won |
+| 2009 | Musical | Billy Elliot, The Musical | won |
+| 2009 | Original Musical Score | Billy Elliot, The Musical | nominated |
+| 2009 | Scenic Design (Musical) | Ian MacNeil | won |
+| 2009 | Sound Design (Musical) | Paul Arditti | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -847,7 +1079,7 @@ Michael departs, but leaves a music player running. Billy feels like dancing for
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -855,3 +1087,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy Elliot the Musical](https://en.wikipedia.org/wiki/Billy_Elliot_the_Musical) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

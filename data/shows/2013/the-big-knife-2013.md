@@ -231,7 +231,22 @@ wikipedia:
   summary: "The Big Knife is an American play by Clifford Odets. The original production was directed by Lee Strasberg, who had worked with Odets at the Group Theatre, and starring fellow Group Theatre alumnus John Garfield. The play debuted at Broadway's National Theatre on 24 February 1949 before closing on May 28 after 109 performances. The Big Knife marked the return of Odets to Broadway after a six-year hiatus in which he toiled in Hollywood as a screenwriter and motion picture director. The play concerns the disillusionment of a movie star with Hollywood's studio system and disgust with himself, as he has lost his idealism in the pursuit of success."
   plot: "Garfield played major movie star Charlie Castle, whose idealistic wife Marion has left him. She has warned him not to sign a new contract with studio boss Marcus Hoff, or she will not return to him. Hoff has covered up a fatal hit-and-run committed by Castle, and he threatens Castle with the revelation of his secret if he does not sign the contract. Castle signs the contract, but subsequently commits suicide with the knowledge that he can never reclaim his lost idealism that he had sacrificed for success."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-actor-featured-role-play-02"
+    award: "tony"
+    year: 2013
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Richard Kind"
+    recipient_type: "person"
+    person_id: "92878"
+    productions:
+      - "The Big Knife"
+    production_ids:
+      - "bway-330340"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -244,7 +259,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -261,6 +276,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Big Knife
@@ -373,7 +391,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Actor (Featured Role – Play) | Richard Kind | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -389,7 +413,7 @@ Garfield played major movie star Charlie Castle, whose idealistic wife Marion ha
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -398,3 +422,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Big Knife (play)](https://en.wikipedia.org/wiki/The_Big_Knife_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -288,7 +288,67 @@ wikipedia:
   summary: "Enron (stylised as ENRON) is a 2009 play by the British playwright Lucy Prebble, based on the Enron scandal."
   plot: "The play concerns the financial scandal and collapse of Enron, the American energy corporation, based in Texas. Enron executive Jeffrey Skilling and his boss Kenneth Lay are shown, as well as Skilling's protégé Andy Fastow, who rises to become the chief financial officer."
   awards_text: "Enron won the 2009 Theatrical Management Association award for Best New Play and was also nominated for Best Performance in a Play (Samuel West). In the 2009 Evening Standard Theatre Awards, it won Best Director and was nominated for Best Actor (for West) and Best Play (for Prebble).\nThe play received Tony Award nominations for the 2010 Best Original Score (Music and/or Lyrics) Written for the Theatre, 2010 Best Featured Actor in a Play (Kunken), 2010 Best Lighting Design of a Play (Mark Henderson), and 2010 Best Sound Design of a Play (Adam Cork)."
-awards: []
+awards:
+  - id: "tony-2010-actor-featured-role-play-04"
+    award: "tony"
+    year: 2010
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Stephen Kunken"
+    recipient_type: "person"
+    person_id: "101317"
+    productions:
+      - "Enron"
+    production_ids:
+      - "bway-329645"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-lighting-design-play-02"
+    award: "tony"
+    year: 2010
+    category: "Lighting Design (Play)"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "Enron"
+    production_ids:
+      - "bway-329645"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-original-musical-score-02"
+    award: "tony"
+    year: 2010
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Enron"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Enron"
+    production_ids:
+      - "bway-329645"
+    note: "Music: Adam Cork Lyrics: Lucy Prebble"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "tony-2010-sound-design-play-02"
+    award: "tony"
+    year: 2010
+    category: "Sound Design (Play)"
+    result: "nominated"
+    recipient: "Adam Cork"
+    recipient_type: "person"
+    person_id: "766"
+    productions:
+      - "Enron"
+    production_ids:
+      - "bway-329645"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -300,7 +360,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -317,6 +377,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Enron
@@ -454,7 +517,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Actor (Featured Role – Play) | Stephen Kunken | nominated |
+| 2010 | Lighting Design (Play) | Mark Henderson | nominated |
+| 2010 | Original Musical Score | Enron | nominated |
+| 2010 | Sound Design (Play) | Adam Cork | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -469,7 +541,7 @@ The play concerns the financial scandal and collapse of Enron, the American ener
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -478,3 +550,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enron (play)](https://en.wikipedia.org/wiki/Enron_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

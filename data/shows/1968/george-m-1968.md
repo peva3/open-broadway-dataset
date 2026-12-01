@@ -302,7 +302,37 @@ wikipedia:
   summary: "George M! is a Broadway musical based on the life of George M. Cohan, the biggest Broadway star of his day who was known as \"The Man Who Owned Broadway.\"  The book for the musical was written by Michael Stewart, John Pascal, and Francine Pascal. Music and lyrics were by George M. Cohan himself, with revisions for the musical by Cohan's daughter, Mary Cohan.\nThe story covers the period from the late 1880s until 1937 and focuses on Cohan's life and show business career from his early days in vaudeville with his parents and sister to his later success as a Broadway singer, dancer, composer, lyricist, theatre director and producer.  The show includes such Cohan hit songs as \"Give My Regards To Broadway\", \"You're a Grand Old Flag\", and \"Yankee Doodle Dandy.\""
   plot: "Act I\nJerry and Nellie Cohan waste no time adding their young son to their travelling vaudeville act, \"The Four Cohans\", with sister Josie.  By the time George is 20, they are playing the Columbia Theatre in Cedar Rapids, and George has landed an audition for the family with impresario E. F. Albee.  But Albee doesn't make a good enough offer, and George books the act into the Adams Street Theatre in New York.  There they meet singer Ethel Levey, and soon George and Ethel get married.  Now George is determined to move \"The Five Cohans\" from vaudeville to musical comedy, and so he writes his first full-length show, The Governor's Son.  The musical is a flop, but George is undeterred and opens his next show, Little Johnny Jones.  After a momentary crisis of confidence, the company is on stage as George begins the song \"Give My Regards to Broadway\".  By the time the song is over, the Yankee Doodle Kid is a hit.\n\nAct II\nGeorge's career soars higher and higher.  He is now a producer, and he and his partner, Sam H. Harris sign Fay Templeton to appear in their show, and we hear some of Cohan's most famous songs, \"Mary\", \"Forty-Five Minutes from Broadway\", and \"So Long Mary\".  Ethel feels neglected by her high-flying husband, and the two are divorced.  George is crushed, but later meets Agnes Nolan from the cast of Little Johnny Jones.  Soon they are married and, together with Agnes, George writes some of his most enduring work, including the songs \"Yankee Doodle Dandy\", \"Harrigan\", \"Over There\", and \"You're a Grand Old Flag.\"  But George loses family members, and Broadway is changing – actors are unionizing, and Actors Equity is making demands.  George first resists evolving and then retreats from the stage for many years. Eventually, though, Harris offers him a role in I'd Rather Be Right, and, lonely for the stage, he accepts.  But his old style is no longer right for 1937, and George is used to being the boss, not just another actor.  On stage, alone, George remembers his former glory, singing \"Give My Regards to Broadway.\"  He can still tap, after all, and his wife Agnes joins him to reprise \"Yankee Doodle Dandy\" before he leaves the theatre – at least he's on Broadway."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1969-actor-musical-03"
+    award: "tony"
+    year: 1969
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "George M!"
+    production_ids:
+      - "bway-4749"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "tony-1969-choreographer-00"
+    award: "tony"
+    year: 1969
+    category: "Choreographer"
+    result: "won"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "George M!"
+    production_ids:
+      - "bway-4749"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -317,7 +347,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -331,6 +361,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # George M!
@@ -461,7 +494,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Actor (Musical) | Joel Grey | nominated |
+| 1969 | Choreographer | Joe Layton | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -482,7 +522,7 @@ George's career soars higher and higher.  He is now a producer, and he and his p
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -490,3 +530,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George M!](https://en.wikipedia.org/wiki/George_M%21) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

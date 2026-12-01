@@ -473,7 +473,52 @@ wikipedia:
   summary: "Metamorphoses is a play by the American playwright and director Mary Zimmerman, adapted from the classic Ovid poem Metamorphoses. The play premiered in 1996 as Six Myths at Northwestern University and later the Lookingglass Theatre Company in Chicago. The play opened off-Broadway in October 2001 at the Second Stage Theatre. It transferred to Broadway on 21 February 2002 at the Circle in the Square Theatre produced by Roy Gabay and Robyn Goodman. It won several Tony Awards that same year.\nIt was revived at the Lookingglass Theatre Company in Chicago on 19 September 2012 and was produced in Washington, DC at the Arena Stage in 2013."
   plot: null
   awards_text: "Awards\n2002 Drama Desk Award for Outstanding Play\n2002 Drama Desk Award for Outstanding Music in a Play\n2002 Drama League Award for Best Play\n2002 Lucille Lortel Award for Outstanding Play\n2002 Tony Award for Best Direction of a Play (Mary Zimmerman)\nNominations\n2002 Tony Award for Best Play"
-awards: []
+awards:
+  - id: "tony-2002-director-play-00"
+    award: "tony"
+    year: 2002
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Mary Zimmerman"
+    recipient_type: "person"
+    person_id: "76358"
+    productions:
+      - "Metamorphoses"
+    production_ids:
+      - "bway-11529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-play-02"
+    award: "tony"
+    year: 2002
+    category: "Play"
+    result: "nominated"
+    recipient: "Metamorphoses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Metamorphoses"
+    production_ids:
+      - "bway-11529"
+    note: "by Mary Zimmerman. Producers: Roy Gabay, Robyn Goodman, Allan S. Gordon, É‰lan V. McAllister, D. Harris/M. Swinsky, Ruth Hendel, Sharon Karmazin, R.L. Wreghitt/J. Berg?re, Second Stage Theatre, Carole Rothman, Carol Fishman"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "tony-2002-scenic-designer-01"
+    award: "tony"
+    year: 2002
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Daniel Ostling"
+    recipient_type: "person"
+    person_id: "21030"
+    productions:
+      - "Metamorphoses"
+    production_ids:
+      - "bway-11529"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -487,7 +532,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -504,6 +549,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Metamorphoses
@@ -633,7 +681,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Director (Play) | Mary Zimmerman | won |
+| 2002 | Play | Metamorphoses | nominated |
+| 2002 | Scenic Designer | Daniel Ostling | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -650,7 +706,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -659,3 +715,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Metamorphoses (play)](https://en.wikipedia.org/wiki/Metamorphoses_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

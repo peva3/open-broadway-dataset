@@ -253,7 +253,37 @@ wikipedia:
   summary: "Amy's View is a play written by British playwright David Hare.  It premiered in London at the Royal National Theatre's Lyttelton Theatre on 13 June 1997, directed by Richard Eyre and starring Judi Dench, Ronald Pickup and Samantha Bond in the title role. It transferred to the Aldwych Theatre in the West End from January to April 1998, then moved to Broadway on 15 April 1999 for a limited run at the Ethel Barrymore Theatre, again directed by Eyre. Dench, Pickup and Bond reprised their original roles, resulting in a Tony nomination for Best Featured Actress in a Play, to Bond, and the Tony Award for Best Leading Actress in a Play, to Dench. In addition, Hare received a special citation from the New York Drama Critics' Circle. The play was revived in November 2006 at the Garrick Theatre, with Felicity Kendal and Jenna Russell in the lead roles, and ran until February 2007.\nThe play takes place in Berkshire, near Pangbourne, and in London, from 1979 to 1995. Over the course of these sixteen years, \"a running argument about the respective virtues of traditional theater and the media arts weaves its way through espoused opinions on marriage, love, fame, fidelity, betrayal, personal and …"
   plot: "Act 1 \nWe are introduced to Amy, Dominic, Evelyn, and Esme (all the characters except Frank and Toby). Esme and Dominic immediately dislike one another because of their differing views: Dominic supports new media and aspires to become a filmmaker, while Esme defends the importance of the theater. We learn that Amy is pregnant, and Esme reveals this to Dominic – despite Amy's wishes that she says nothing of it.\nAct 2 \nWe are introduced to Frank, Esme's neighbour and financial consultant, and their relationship is hinted at. Amy and Dominic are still together, with children, but Esme continues to disapprove. There is also a continuation of Esme and Dominic's argument over popular culture and theater. The argument turns into one over Dominic's right to be with Amy and there is such frustration that the couple end up leaving Esme's home abruptly.\nAct 3 \nAmy comes back to visit her mother, and we learn that Dominic has left Amy for a young actress. Esme has also lost all her savings in an investment scandal, and continues to refuse Frank's love interest. Amy and Esme again quarrel over her choice to be with Dominic, discussing her view that love should be given unconditionally. She does not want to admit that her mother was partially right, but is still frustrated that Esme cannot see why she loved Dominic.\nAct 4 \nAmy and Dominic have separated and Amy has died. Dominic, now a film director, goes to Esme (who is once again a successful actress) seeking peace between them in order to honor what Amy was constantly trying to achieve.\n\nAmy's View is a four-act play set over the course of sixteen years.\nAct One begins in 1979, in the living-room of Amy's mother's home, which is decorated with paintings done by her late father, an obscure artist. Amy and her then-boyfriend, Dominic, are waiting for Amy's mother, Esme, to return from her theater performance in London. Esme's mother-in-law, Evelyn, is keeping them company while they wait. We quickly learn of a small publication Amy sold when she was a young girl called Amy's View, as well as Dominic's intense interest in cinema. Dominic has started a publication as well, called Noir et Blanc in which he reviews films, and which he hopes will lead him to a career in filmmaking. Amy realizes Noir et Blanc is quite like Amy's View, \"except this time the view is Dominic's.\"\nWhen Esme does finally return, she is instantly concerned about Amy's wellbeing, a foreshadowing of the reason Amy has come to visit. Esme and Dominic are introduced for the first time, and each has a tentatively awkward and distant demeanor towards the other. Dominic explains more about his magazine: \"we ring people up and we’re terribly nice to them. Then we write something horrid which appears the next day.\" He and Esme somehow share a good laugh over this, but it worries Amy nonetheless. He continues, adding that \"these are well-known people. You think perhaps by now they’d be more secure. But not at all… It almost shocks me how much,\" which clearly irritates Esme, a prominent West End actress. Amy tries to ease the tension by inquiring about her mother's current play, but this quickly bores Dominic who is much more interested in discussing television or movies. He goes off in a huff to get some work done, leaving Amy and her mother to have a more private conversation.\nAfter a short while of discussing Amy's career and relationship with Dominic, Esme suddenly announces that she knows Amy is expecting a child. This is clearly the reason for Amy's visit, to get her mother's advice on the situation, since she feels as though she cannot reveal the situation to Dominic. Esme spends time attempting to figure out just why this is, and why Amy would want to be with this sort of man. In the end, Dominic comes back down to ask a quick question, but Esme, unexpectedly and under Amy's protest, informs Dominic of Amy's pregnancy.\nAct Two takes place six years later, in 1985, in the same living-room. Amy and Dominic, as well as …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1999-actress-play-00"
+    award: "tony"
+    year: 1999
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Judi Dench"
+    recipient_type: "person"
+    person_id: "60654"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "tony-1999-actress-featured-role-play-02"
+    award: "tony"
+    year: 1999
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Samantha Bond"
+    recipient_type: "person"
+    person_id: "98243"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -266,7 +296,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -283,6 +313,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Amy's View
@@ -401,7 +434,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Actress (Play) | Judi Dench | won |
+| 1999 | Actress (Featured Role – Play) | Samantha Bond | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -430,7 +470,7 @@ Act Two takes place six years later, in 1985, in the same living-room. Amy and D
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -439,3 +479,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amy's View](https://en.wikipedia.org/wiki/Amy%27s_View) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

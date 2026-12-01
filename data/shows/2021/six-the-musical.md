@@ -1410,7 +1410,127 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2022-best-musical-05"
+    award: "tony"
+    year: 2022
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "SIX: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-original-score-music-and-or-lyrics-written-for-the-theatre-00"
+    award: "tony"
+    year: 2022
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "won"
+    recipient: "SIX: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: "Music and Lyrics: Toby Marlow & Lucy Moss"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-costume-design-of-a-musical-00"
+    award: "tony"
+    year: 2022
+    category: "Best Costume Design of a Musical"
+    result: "won"
+    recipient: "Gabriella Slade"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-lighting-design-of-a-musical-02"
+    award: "tony"
+    year: 2022
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Tim Deiling"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-sound-design-of-a-musical-03"
+    award: "tony"
+    year: 2022
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Paul Gatehouse"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-direction-of-a-musical-01"
+    award: "tony"
+    year: 2022
+    category: "Best Direction of a Musical"
+    result: "nominated"
+    recipient: "Lucy Moss & Jamie Armitage"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-choreography-03"
+    award: "tony"
+    year: 2022
+    category: "Best Choreography"
+    result: "nominated"
+    recipient: "Carrie-Anne Ingrouille"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "tony-2022-best-orchestrations-02"
+    award: "tony"
+    year: 2022
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Tom Curran"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SIX: The Musical"
+    production_ids:
+      - "pb-sixthemusical-2021-09-19"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1433,7 +1553,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
 sources:
   - id: "playbill-weekly"
@@ -1444,6 +1564,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # SIX: The Musical
@@ -1521,7 +1644,20 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Best Musical | SIX: The Musical | nominated |
+| 2022 | Best Original Score (Music and/or Lyrics) Written for the Theatre | SIX: The Musical | won |
+| 2022 | Best Costume Design of a Musical | Gabriella Slade | won |
+| 2022 | Best Lighting Design of a Musical | Tim Deiling | nominated |
+| 2022 | Best Sound Design of a Musical | Paul Gatehouse | nominated |
+| 2022 | Best Direction of a Musical | Lucy Moss & Jamie Armitage | nominated |
+| 2022 | Best Choreography | Carrie-Anne Ingrouille | nominated |
+| 2022 | Best Orchestrations | Tom Curran | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1542,7 +1678,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 
 Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
@@ -1551,3 +1687,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

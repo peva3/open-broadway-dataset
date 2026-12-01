@@ -396,7 +396,82 @@ wikipedia:
   summary: "Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. The plot deals with the Jordan family, who are planning a society dinner, and what they, as well as various friends and acquaintances—all of whom have their own problems and ambitions—do as they prepare for the event. The film adaptation Dinner at Eight followed, and Mentone Productions released a spoof, Supper at Six. Several revivals, a made-for-TV movie, and an opera followed."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2003-actress-featured-role-play-01"
+    award: "tony"
+    year: 2003
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "Dinner at Eight"
+    production_ids:
+      - "bway-311689"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-actress-featured-role-play-04"
+    award: "tony"
+    year: 2003
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Marian Seldes"
+    recipient_type: "person"
+    person_id: "73238"
+    productions:
+      - "Dinner at Eight"
+    production_ids:
+      - "bway-311689"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-costume-designer-03"
+    award: "tony"
+    year: 2003
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Dinner at Eight"
+    production_ids:
+      - "bway-311689"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-revival-play-02"
+    award: "tony"
+    year: 2003
+    category: "Revival (Play)"
+    result: "nominated"
+    recipient: "Dinner at Eight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dinner at Eight"
+    production_ids:
+      - "bway-311689"
+    note: "Producers: Lincoln Center Theater, André Bishop, Bernard Gersten"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "tony-2003-scenic-designer-01"
+    award: "tony"
+    year: 2003
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Dinner at Eight"
+    production_ids:
+      - "bway-311689"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -410,7 +485,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -427,6 +502,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dinner At Eight
@@ -574,7 +652,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Actress (Featured Role – Play) | Christine Ebersole | nominated |
+| 2003 | Actress (Featured Role – Play) | Marian Seldes | nominated |
+| 2003 | Costume Designer | Catherine Zuber | nominated |
+| 2003 | Revival (Play) | Dinner at Eight | nominated |
+| 2003 | Scenic Designer | John Lee Beatty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -591,7 +679,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -600,3 +688,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

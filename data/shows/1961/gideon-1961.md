@@ -263,7 +263,67 @@ wikipedia:
   summary: "Gideon, a play by Paddy Chayefsky, is a seriocomic treatment of the story of Gideon, a judge in the Old Testament. The play had a successful Broadway run in 1961 and was broadcast on NBC in 1971 as a Hallmark Hall of Fame special."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1962-actor-play-01"
+    award: "tony"
+    year: 1962
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Fredric March"
+    recipient_type: "person"
+    person_id: "37122"
+    productions:
+      - "Gideon"
+    production_ids:
+      - "bway-323056"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-director-play-01"
+    award: "tony"
+    year: 1962
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Tyrone Guthrie"
+    recipient_type: "person"
+    person_id: "106367"
+    productions:
+      - "Gideon"
+    production_ids:
+      - "bway-323056"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-play-01"
+    award: "tony"
+    year: 1962
+    category: "Play"
+    result: "nominated"
+    recipient: "Gideon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gideon"
+    production_ids:
+      - "bway-323056"
+    note: "by Paddy Chayefsky. Produced by Fred Coe and Arthur Cantor"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "tony-1962-producer-play-02"
+    award: "tony"
+    year: 1962
+    category: "Producer (Play)"
+    result: "nominated"
+    recipient: "Fred Coe and Arthur Cantor"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gideon"
+    production_ids:
+      - "bway-323056"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -279,7 +339,7 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -293,6 +353,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Gideon
@@ -408,7 +471,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Actor (Play) | Fredric March | nominated |
+| 1962 | Director (Play) | Tyrone Guthrie | nominated |
+| 1962 | Play | Gideon | nominated |
+| 1962 | Producer (Play) | Fred Coe and Arthur Cantor | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -426,7 +498,7 @@ No plot summary recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -434,3 +506,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gideon (play)](https://en.wikipedia.org/wiki/Gideon_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -345,7 +345,97 @@ wikipedia:
   summary: "The Pillowman is a 2003 play by Martin McDonagh. It received its first public reading in an early version at the Finborough Theatre, London, in 1995, also a final and completed version of the play was publicly read in 1998 and then finished and released as a book in some places in 1999. Production started in 2000 for the eventual 2003 performance. It tells the tale of Katurian, a fiction writer living in a police state, who is interrogated about the gruesome content of his short stories and their similarities to a number of bizarre child murders occurring in his town. The play received the 2004 Olivier Award for Best New Play, the 2004-5 New York Drama Critics' Circle Award for Best New Foreign Play, and two Tony Awards for production. It was nominated for the 2004 Evening Standard Award for Best New Play."
   plot: "Ariel and Tupolski interrogate Katurian in a police room, adopting a good cop/bad cop routine with Ariel happily playing the bad cop. At first Katurian does not know why he is being questioned, and thinks he is under suspicion of running political messages against the totalitarian dictatorship through his stories. The detectives and Katurian discuss grisly stories involving children. Ariel leaves the room, and soon after Michal is heard screaming in the next room. Ariel returns, his hand covered in blood from apparently torturing Michal, and tells Katurian that Michal has just confessed to killing three children, in association with Katurian. The first two children were murdered according to the patterns of the stories \"The Little Apple Men\" and \"The Tale of the Town on the River.\" Katurian denies the allegations, stating that although his stories are gruesome it is the job of a storyteller to tell a story.\nIn his own narrative, Katurian describes being raised by loving parents who encouraged him to write, and for many years he wrote very happy stories. However, at night he began to hear sounds of torture from the next room, and as a result he began to write more disturbing stories. One night, a note is slipped under the door, claiming that Katurian's brother has been tortured nightly for seven years as part of an artistic experiment to get Katurian to become a great writer. Katurian breaks down the door, only to find his parents, who were playing a trick on him, pretending to be torturing a child. However, when Katurian returns years later, he discovers his brother's dead body hidden under the mattress, clutching the manuscript of a beautiful story, better than any of Katurian's, which Katurian burns. Katurian interrupts his narrative to say that this ending was fabricated when he wrote the story: when he broke down the door, he found Michal still alive. Katurian smothered his parents with a pillow that very night in vengeance for his disabled brother and the abuse he suffered.\n\nKaturian and Michal are together in a cell, Katurian just having been tortured. Michal reveals that he had not been tortured, but rather cooperated entirely with Ariel, even screaming when Ariel asked him to. At Michal's request, Katurian tells him the story of \"The Pillowman\", about a man made of pillows who convinces children to kill themselves so they can be spared a horrible future. Michal admits to having killed the children, claiming that Katurian told him to do it through his stories. Michal says that he murdered the third child after hearing Katurian's story \"The Little Jesus\", one of his most violent. Michal tells Katurian that he had read the written version of \"The Writer and the Writer's Brother\", and resented the changes from their lives, wishing that Katurian had written a happy ending for the two brothers. Katurian lulls Michal to sleep by telling him one of his happier stories, \"The Little Green Pig\", then smothers him to save him the pain of being executed. Katurian calls to the detectives, announcing his intention to confess to the crimes on the condition that his stories are preserved.\nKaturian tells the others the story of \"The Little Jesus\", which was thought to inspire the third murder. A young girl believes that she is the second coming of Jesus, and blesses unsavory characters, to the dismay of her parents and annoyance of others. When her parents are killed in a horrific accident, she is sent to live with abusive foster parents. Annoyed by her pretensions, the foster parents crucify her and bury her alive so that she might rise again in three days, but she does not.\n\nKaturian writes out a false confession and adds the names of his mother and father to the list of people he has killed. When Katurian sees how eager Ariel is to torture him, he guesses that Ariel was sexually abused by his father. Before Ariel can begin the torture, Tupolski tells them that the third child might still be alive and Ariel leaves to find her. When …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2005-actor-play-02"
+    award: "tony"
+    year: 2005
+    category: "Actor (Play)"
+    result: "nominated"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: "11488"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-actor-featured-role-play-04"
+    award: "tony"
+    year: 2005
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Michael Stuhlbarg"
+    recipient_type: "person"
+    person_id: "79217"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-director-play-01"
+    award: "tony"
+    year: 2005
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "John Crowley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-lighting-design-play-00"
+    award: "tony"
+    year: 2005
+    category: "Lighting Design (Play)"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-play-03"
+    award: "tony"
+    year: 2005
+    category: "Play"
+    result: "nominated"
+    recipient: "The Pillowman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: "Author: Martin McDonagh; Producers: Boyett Ostar Productions, Robert Fox, Arielle Tepper, Stephanie P. McClelland, Debra Black, Dede Harris/Morton Swinsky, Roy Furman/Jon Avnet, Joyce Schweickert, The National Theatre of Great Britain"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "tony-2005-scenic-design-play-00"
+    award: "tony"
+    year: 2005
+    category: "Scenic Design (Play)"
+    result: "won"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -358,7 +448,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -375,6 +465,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Pillowman
@@ -507,7 +600,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Actor (Play) | Billy Crudup | nominated |
+| 2005 | Actor (Featured Role – Play) | Michael Stuhlbarg | nominated |
+| 2005 | Director (Play) | John Crowley | nominated |
+| 2005 | Lighting Design (Play) | Brian MacDevitt | won |
+| 2005 | Play | The Pillowman | nominated |
+| 2005 | Scenic Design (Play) | Scott Pask | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -529,7 +633,7 @@ Katurian writes out a false confession and adds the names of his mother and fath
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -538,3 +642,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pillowman](https://en.wikipedia.org/wiki/The_Pillowman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

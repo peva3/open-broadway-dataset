@@ -423,7 +423,22 @@ wikipedia:
   summary: "The Best Little Whorehouse Goes Public is a 1994 musical with a book by Larry L. King and Peter Masterson and music and lyrics by Carol Hall, a sequel to The Best Little Whorehouse in Texas."
   plot: "Hoping to recover $26 million in back taxes owed them by Las Vegas whorehouse Stallion Fields, the IRS lures former brothel madam Mona Stangley out of retirement to run the operation. Complications arise when billionaire Sam Dallas arranges the sale of shares in the enterprise on the stock exchange and right-wing politician Senator A. Harry Hardast objects to his plan.\nThe Vegas locale allows for an ongoing parade of barely dressed showgirls in glitzy Bob Mackie costumes, Sonny and Cher, Elvis Presley, Liberace, and Siegfried and Roy impersonators, and a two-bit stand-up comic acting as emcee against a background of flashing neon lights and accompanied by the sound of ever-jangling slot machines."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1994-actress-musical-02"
+    award: "tony"
+    year: 1994
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Dee Hoty"
+    recipient_type: "person"
+    person_id: "22768"
+    productions:
+      - "The Best Little Whorehouse Goes Public"
+    production_ids:
+      - "bway-3479"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -437,7 +452,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -451,6 +466,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Best Little Whorehouse Goes Public
@@ -609,7 +627,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Actress (Musical) | Dee Hoty | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -626,7 +650,7 @@ The Vegas locale allows for an ongoing parade of barely dressed showgirls in gli
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -634,3 +658,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse Goes Public](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

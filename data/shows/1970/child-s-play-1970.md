@@ -203,7 +203,97 @@ wikipedia:
   summary: "Child's Play is a stage play written by Robert Marasco. It opened on Broadway on 12 February 1970 at the Royale Theatre and ran for 342 performances, closing on 12 December.  The play was produced by David Merrick and directed by Joseph Hardy, with settings by Jo Mielziner. The leading roles were taken by Pat Hingle, Fritz Weaver and Ken Howard.\nMarasco's only produced play, he initially wrote the script in 1966 under the title The Dark. The atmosphere of the play, although not the plot, was derived from Marasco's experiences as a teacher of Latin and Greek at Regis High School, a highly regarded Jesuit school in Manhattan.\nThe play was presented in London's West End in 1971, opening at the Queen's Theatre on 16 March. As on Broadway, the director and designer were, respectively, Hardy and Mielziner, with Laurence Harvey, Rupert Davies and Derek Fowlds in the cast.\nIn 1972, Sidney Lumet directed a screen adaptation under the same title, starring James Mason, Robert Preston and Beau Bridges."
   plot: "Joe Dobbs is speaking to McArdle, one of his students, who was caught calling Jerome Malley in the middle of the night and who is trying to get Dobbs to intervene on his behalf. Dobbs makes no promises to McArdle and the latter heads to the headmaster for a meeting. Paul Reese, an alumnus of the school, now teaching history and PE, leaves the faculty room to act as a referee for a basketball game played by the boys. As Reese is heading toward the gym, he runs into Fr. Griffin, who tells him to keep an eye on the boys because they have been having disciplinary issues lately.\nBack in the faculty room, Dobbs confronts Reese about McArdle and implores him to go easy on him. After Malley leaves, Fr. Griffin asks Dobbs to see if he can understand why the boys have been violent (as they have had more fights and injuries in the past few weeks than ever) since he and the headmaster can't seem to get anything out of the students. They are hoping that Dobbs, the \"grand old man\" of the faculty, can get the students to cooperate. Fr. Griffin leaves to patrol the halls when Malley returns, and Malley and Dobbs talk about McArdle's punishment, which is an indefinite suspension. During this conversation, Malley says all the students hate him because Dobbs is setting them against him, a charge which Dobbs vehemently denies. It is at this time that Reese comes running into the room carrying a bloody Freddy Banks and screaming for help.\nA couple of hours later, Dobbs and Fr. Griffin return from the hospital and meet with Reese and Fr. Mozian, the headmaster. As a result of the incident, Freddy loses his eye, and his mother takes him out of the school, accusing the administration of being negligent in their duties. Fr. Mozian and Fr. Griffin interrogate Reese on what happened: Reese claims that the boys got in a circle around Freddy while playing dodgeball and one of them threw the ball full force at Freddy from close range.\nFreddy did nothing to protect himself; then the boys started to beat up Freddy, and once again Freddy did nothing to protect himself. Reese claims that the seniors tried to hold him and that he had to actually fight his way to Freddy, and that Freddy actually tried to get away from him. After the meeting, Fr. Mozian confronts Malley about his strict methods, imploring him to lighten up on the boys. As proof of how much the students hate him, Fr. Mozian shows Malley an unflattering note that he caught students passing in class about Malley, who claims Dobbs wrote the note and that he is manipulating everybody in the school against him.\nAfter the meeting, Dobbs goes to the school chapel to pray for the boys. Several minutes later, Malley follows to pray for his sick and dying mother. Once again Dobbs and Malley talk. Malley accuses Dobbs of calling his mother every night and telling her terrible lies about Malley, and he begs Dobbs to stop for his mother's sake to ease her passing. Dobbs once again denies the charges and leaves the chapel.\nMalley follows several minutes later. During this time the students arrive near the chapel. Once the chapel is empty, McArdle, Wilson, Carre, and Banks carry a bleeding Travis into the chapel and tie him onto the cross. They flee. Fr. Griffin and Fr. Mozian enter a few moments later and discover Travis. They take him down from the cross, and the headmaster orders the chapel closed until further notice.\nThe next morning word comes down from the headmaster's office that the chapel is closed, all extracurricular activities are canceled, and the gym is off-limits except for gym class. Reese and Malley talk when Fr. Griffin and Dobbs go to class, and Reese realizes that he was wrong about Malley all along — not only was he a good teacher, but he was not as mean as they thought he was. Malley admits that he can be too hard on the students at times, but he says that's just the way he is. During this conversation, Malley gets a phone call from his mother's nurse informing him of his mother's …"
   awards_text: "Tony Award for Best Play (nominee)\nTony Award for Best Actor in Play (Fritz Weaver, winner)\nTony Award for Best Featured Actor in a Play (Ken Howard, winner)\nTony Award for Best Scenic Design (Jo Mielziner, winner)\nTony Award for Best Lighting Design (Jo Mielziner, winner)\nTony Award for Best Direction of a Play (Joseph Hardy, winner)\nTheatre World Award (David Rounds, winner)\nDrama Desk Award for Outstanding Set Design (Jo Mielziner, winner)\nDrama Desk Award for Outstanding Performance (Fritz Weaver, winner)\nDrama Desk Award for Outstanding Director (Joseph Hardy, winner)"
-awards: []
+awards:
+  - id: "tony-1970-actor-play-00"
+    award: "tony"
+    year: 1970
+    category: "Actor (Play)"
+    result: "won"
+    recipient: "Fritz Weaver"
+    recipient_type: "person"
+    person_id: "37218"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-actor-featured-role-play-00"
+    award: "tony"
+    year: 1970
+    category: "Actor (Featured Role – Play)"
+    result: "won"
+    recipient: "Ken Howard"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-director-play-00"
+    award: "tony"
+    year: 1970
+    category: "Director (Play)"
+    result: "won"
+    recipient: "Joseph Hardy"
+    recipient_type: "person"
+    person_id: "59653"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-lighting-designer-00"
+    award: "tony"
+    year: 1970
+    category: "Lighting Designer"
+    result: "won"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-play-01"
+    award: "tony"
+    year: 1970
+    category: "Play"
+    result: "nominated"
+    recipient: "Child's Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: "by Robert Marasco. Produced by David Merrick"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "tony-1970-scenic-designer-00"
+    award: "tony"
+    year: 1970
+    category: "Scenic Designer"
+    result: "won"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -218,7 +308,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -232,6 +322,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Child's Play
@@ -345,7 +438,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 5 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Actor (Play) | Fritz Weaver | won |
+| 1970 | Actor (Featured Role – Play) | Ken Howard | won |
+| 1970 | Director (Play) | Joseph Hardy | won |
+| 1970 | Lighting Designer | Jo Mielziner | won |
+| 1970 | Play | Child's Play | nominated |
+| 1970 | Scenic Designer | Jo Mielziner | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -368,7 +472,7 @@ The next morning word comes down from the headmaster's office that the chapel is
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -376,3 +480,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Child's Play (play)](https://en.wikipedia.org/wiki/Child%27s_Play_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

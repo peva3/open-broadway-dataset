@@ -298,7 +298,142 @@ wikipedia:
   summary: "Raisin is a musical with music by Judd Woldin, lyrics by Robert Brittan, and a book by Robert Nemiroff and Charlotte Zaltzberg. It is an adaptation of the Lorraine Hansberry play A Raisin in the Sun; the musical's book was co-written by Hansberry's husband, Robert Nemiroff. Ernestine Jackson participated also in the Raisin musical in 1973, she originated the role of Ruth Younger.   \nThe story concerns an African-American family in Chicago in 1951. The musical was nominated for nine Tony Awards, winning two, including Best Musical, and the Broadway production ran for 847 performances."
   plot: "In Chicago in 1951, an African-American family – Ruth Younger, her husband Walter Lee Younger, their son Travis, and Walter's mother Mama Lena – are living in a cramped apartment. Walter is a chauffeur but thinks that his father's life insurance policy proceeds will buy a way to a better life. He plans on buying a liquor store, but his mother is against the selling of liquor. Tensions arise as Walter tries to convince Mama Lena to forget her dream of buying the family its own small house (\"A Whole Lotta Sunlight\").\nWalter decides to make the deal for the liquor store and signs the papers with his partners Bobo Jones and Willie Harris. Beneatha, Walter's sister, is in college and is romantically involved with an African exchange student, Asagai. When Walter comes home drunk he joins Beneatha in a celebratory dance, picturing himself as a chieftain (\"African Dance\"). Ruth and Walter fight about their future but they reconcile (\"Sweet Time\"). Mama arrives to announce that she has bought a house in the white neighborhood of Clybourne Park, and Walter leaves in anger (\"You Done Right\").\nWalter has not returned home and Mama finds him in a bar. She apologizes and gives him an envelope filled with money. She asks him to deposit $3,000 for Beneatha's college education, and tells him the rest is for him. As the family packs to move, a representative of Clybourne Park, Karl Lindner, arrives and offers to buy back the house. Walter, Ruth and Beneatha mockingly tell Mama of the enlightened attitude of their new neighbors. Just then Bobo arrives to tell the family the bad news that Willie has run off with the money. This forces Walter to contact Lindner and accept the offer to buy back the house. Although Beneatha berates her brother for not standing up for principles, Mama shows compassion and understanding (\"Measure the Valleys\").\nWhen Lindner arrives, Walter announces that the family will, after all, move to the new house."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1974-actor-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Joe Morton"
+    recipient_type: "person"
+    person_id: "56436"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-musical-00"
+    award: "tony"
+    year: 1974
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Virginia Capers"
+    recipient_type: "person"
+    person_id: "107822"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actor-featured-role-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ralph Carter"
+    recipient_type: "person"
+    person_id: "91026"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-actress-featured-role-musical-04"
+    award: "tony"
+    year: 1974
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ernestine Jackson"
+    recipient_type: "person"
+    person_id: "31617"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-book-musical-01"
+    award: "tony"
+    year: 1974
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Raisin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: "by Robert Nemiroff and Charlotte Zaltzberg"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-choreographer-02"
+    award: "tony"
+    year: 1974
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Donald McKayle"
+    recipient_type: "person"
+    person_id: "24327"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-director-musical-02"
+    award: "tony"
+    year: 1974
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Donald McKayle"
+    recipient_type: "person"
+    person_id: "24327"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-musical-00"
+    award: "tony"
+    year: 1974
+    category: "Musical"
+    result: "won"
+    recipient: "Raisin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: "Produced by Robert Nemiroff"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "tony-1974-original-musical-score-02"
+    award: "tony"
+    year: 1974
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Raisin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: "Music by Judd Woldin, lyrics by Robert Brittan"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -313,7 +448,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -327,6 +462,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Raisin
@@ -450,7 +588,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 7 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Actor (Musical) | Joe Morton | nominated |
+| 1974 | Actress (Musical) | Virginia Capers | won |
+| 1974 | Actor (Featured Role – Musical) | Ralph Carter | nominated |
+| 1974 | Actress (Featured Role – Musical) | Ernestine Jackson | nominated |
+| 1974 | Book (Musical) | Raisin | nominated |
+| 1974 | Choreographer | Donald McKayle | nominated |
+| 1974 | Director (Musical) | Donald McKayle | nominated |
+| 1974 | Musical | Raisin | won |
+| 1974 | Original Musical Score | Raisin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -470,7 +622,7 @@ When Lindner arrives, Walter announces that the family will, after all, move to 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -478,3 +630,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Raisin (musical)](https://en.wikipedia.org/wiki/Raisin_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

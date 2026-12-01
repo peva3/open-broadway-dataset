@@ -237,7 +237,52 @@ wikipedia:
   summary: "A Christmas Story: The Musical is a stage musical with music and lyrics written by Benj Pasek and Justin Paul, and a book by Joseph Robinette. It is based on the 1983 film A Christmas Story, itself based on the 1966 book In God We Trust: All Others Pay Cash by Jean Shepherd. The musical takes place in the 1940s in Indiana and focuses on a child named Ralphie, who wants a Red Ryder BB Gun for Christmas.\nAfter numerous regional productions, out of town tryouts and national tours, this version of the musical originally officially opened on Broadway in November 19, 2012 at the Lunt Fontanne Theatre for a limited engagement that ran through December 30, 2012."
   plot: "Act 1\nAfter passing a Salvation Army Santa Claus, radio disc jockey Jean Shepherd tells his audience that it reminds him of a highly important Christmas from his childhood in Indiana, told through the eyes of young Ralphie Parker. In December 1940, Ralphie plans to convince his parents to get him his dream present (\"It All Comes Down To Christmas\"). The family goes to Higbees department store where, in the window, Ralphie sees the present in person, a \"Red Ryder Carbine Action BB Gun\".\nThe next day, while Ralphie's father struggles with his entry in a crossword puzzle contest (\"Genius On Cleveland Street\"), Ralphie accidentally blurts out what he wants, which his mother promptly shuts down with the classic excuse \"You'll shoot your eye out\". On the way to school, Ralphie, his brother Randy and his friends are accosted by bully Scut Farkus and his toady Grover Dill (\"When You're A Wimp\").\nIn class, Ralphie's teacher, Ms. Shields, assigns a theme on what the class wants for Christmas. This makes Ralphie think he can use his theme to get Ms. Shields to talk his parents into getting the gun for him (\"Ralphie To The Rescue\"), but he starts to lose heart as the weeks pass without the paper being graded. \nOne night during dinner (\"That's What A Mother Does\"), Mr. Parker is informed by telegram that he's won an award in the contest. Soon after, the award arrives: a lamp shaped like a woman's leg. Despite Mrs. Parker's clear disgust, Mr. Parker puts it in the front window for all to see (\"A Major Award\").\nWhile going to get a tree, the family car gets a flat. Ralphie helps his father change the tire by carrying a hubcap full of the tire's bolts. When it's accidentally knocked out of his hands, he seemingly says, \"Oh fudge\", though Shepherd clarifies he actually said \"the F--- word\". He gets in huge trouble for this, and though he claims he heard it from his friend Schwartz - he really heard it from his father - which in turn gets Schwartz in trouble with his mom, he becomes worried that this incident will doom his Christmas (\"Act 1 Finale\").\n\nAct 2\nDetermined to save his Christmas, Ralphie tries to behave the rest of the month, but this is jeopardized on the last day before winter break when Schwartz \"triple dog dares\" their friend Flick to stick his tongue to a pole to see if it will stick (\"Sticky Situation\"). It does, and though no one is caught, the fire department is called to free him. Worse, when the themes are finally returned, Ralphie only gets a C+ instead of the expected A and a note repeating the dreaded phrase (\"You'll Shoot Your Eye Out\").\nOn the way home, Ralphie is again accosted by Scut and Grover. Finally snapping, he attacks them in a blind rage, spewing curses all the while. His mother eventually pulls him off and takes him home, and though he's frightened of what will happen, she reassures him and lets the matter drop (\"Just Like That\").\nStill with no way to get the gun, Ralphie next tries the Santa working \"At Higbees\". This is also a failure, as he's once again told, \"You'll shoot your eye out\" (\"Up On Santa's Lap\"). On Christmas Eve, Mrs. Parker \"accidentally\" breaks the lamp, leading to a big argument with her husband, though they soon make up (\"Before The Old Man Comes Home\"). That night, all the kids struggle to sleep as they anticipate the coming morning (\"Somewhere Hovering Over Indiana\").\nOn Christmas morning, the family receives gifts of varying quality, including a humiliating pair of pink bunny pajamas for Ralphie. At the last moment, Mr. Parker reveals he got Ralphie the gun, but when he goes outside, the first shot ricochets and hits his glasses, breaking them. Luckily, he makes up a story about a fallen icicle and his mother doesn't learn the truth. \nWhen the neighbor's dogs eat the family's Christmas turkey, they go to a Chinese restaurant for dinner. Despite the setbacks, they and other families have a great Christmas, and that night, Ralphie falls asleep with his cherished gun in his arms (\"A …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2013-book-musical-01"
+    award: "tony"
+    year: 2013
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Joseph Robinette"
+    recipient_type: "person"
+    person_id: "59967"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-musical-02"
+    award: "tony"
+    year: 2013
+    category: "Musical"
+    result: "nominated"
+    recipient: "A Christmas Story, The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: "Producers: Gerald Goehring, Roy Miller, Michael F. Mitri, Pat Flicker Addiss, Peter Billingsley, Timothy Laczynski, Mariano Tolentino, Jr., Louise H. Beard, Michael Filerman, Scott Hart, Alison Eckert, Bob Bartner, Michael Jenkins, Angela Milonas, Bradford W. Smith"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "tony-2013-original-musical-score-01"
+    award: "tony"
+    year: 2013
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "A Christmas Story, The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: "Music and Lyrics: Benj Pasek and Justin Paul"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -250,7 +295,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -267,6 +312,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # A Christmas Story, The Musical
@@ -388,7 +436,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Book (Musical) | Joseph Robinette | nominated |
+| 2013 | Musical | A Christmas Story, The Musical | nominated |
+| 2013 | Original Musical Score | A Christmas Story, The Musical | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -416,7 +472,7 @@ When the neighbor's dogs eat the family's Christmas turkey, they go to a Chinese
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -425,3 +481,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Christmas Story: The Musical](https://en.wikipedia.org/wiki/A_Christmas_Story%3A_The_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

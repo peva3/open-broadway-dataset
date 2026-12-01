@@ -125,7 +125,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-revival-of-a-musical-01"
+    award: "tony"
+    year: 2025
+    category: "Best Revival of a Musical"
+    result: "nominated"
+    recipient: "Floyd Collins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: "Music & Lyrics: Adam Guettel; Book/Additional Lyrics: Tina Landau"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actor-in-a-leading-role-in-a-musical-05"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Jeremy Jordan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-performance-by-an-actor-in-a-featured-role-in-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Featured Role in a Musical"
+    result: "nominated"
+    recipient: "Taylor Trensch"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-lighting-design-of-a-musical-03"
+    award: "tony"
+    year: 2025
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Zielinski and Ruey Horng Sun"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-sound-design-of-a-musical-04"
+    award: "tony"
+    year: 2025
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-orchestrations-02"
+    award: "tony"
+    year: 2025
+    category: "Best Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -147,7 +237,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -159,6 +249,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Floyd Collins
@@ -237,7 +330,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 6 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Revival of a Musical | Floyd Collins | nominated |
+| 2025 | Best Performance by an Actor in a Leading Role in a Musical | Jeremy Jordan | nominated |
+| 2025 | Best Performance by an Actor in a Featured Role in a Musical | Taylor Trensch | nominated |
+| 2025 | Best Lighting Design of a Musical | Scott Zielinski and Ruey Horng Sun | nominated |
+| 2025 | Best Sound Design of a Musical | Dan Moses Schreier | nominated |
+| 2025 | Best Orchestrations | Bruce Coughlin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -257,7 +361,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -267,3 +371,4 @@ Flags: `missing-opening-date`, `no-cast`, `no-credits`, `no-understudies`, `no-w
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

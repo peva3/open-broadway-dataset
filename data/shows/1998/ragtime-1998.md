@@ -1165,7 +1165,202 @@ wikipedia:
   summary: "Ragtime is a musical with music by Stephen Flaherty, lyrics by Lynn Ahrens, and a book by Terrence McNally. It is based on the 1975 novel by E. L. Doctorow.\nSet in the early 20th century, Ragtime tells the story of three groups in the United States: African Americans, represented by Coalhouse Walker Jr., a Harlem musician; upper-class suburbanites, represented by Mother, the matriarch of a white upper-class family in New Rochelle, New York; and Eastern European immigrants, represented by Tateh, a Jewish immigrant from Latvia. The show also incorporates historical figures such as Harry Houdini, Evelyn Nesbit, Booker T. Washington, J. P. Morgan, Henry Ford, Stanford White, Harry Kendall Thaw, Admiral Peary, Matthew Henson, and Emma Goldman."
   plot: "Narration by J. P. Morgan, Henry Ford, Booker T. Washington, Emma Goldman, Harry Houdini, and Evelyn Nesbit connects three families: an upper-class White family from New Rochelle – Little Boy (Edgar), his Father (who runs a fireworks factory), Mother, Mother's Younger Brother, and Grandfather; a Black couple from Harlem in New York City – Sarah, who adores the pianist Coalhouse Walker Jr.; and Jewish immigrants from Europe on the Lower East Side – Latvian artist Tateh and his young daughter (“Prologue: Ragtime”).\nAs Father leaves on Robert Peary's 1909 expedition to the North Pole, he asks Mother to oversee his affairs and assures her that nothing will change in his absence, but Mother feels adrift without her husband to guide her (“Goodbye, My Love”). A \"rag ship\" arrives, carrying a hopeful Tateh and his Little Girl to America, while Mother wishes Father safe passage (“Journey On”). Meanwhile, Mother's Younger Brother, an intense and awkward young man yearning for purpose who works at Father's fireworks factory, attends the vaudeville act of Evelyn Nesbit, a young woman who became famous after her wealthy lover Stanford White was killed by her millionaire husband Harry K. Thaw (“Crime of the Century”). After her show ends, Younger Brother confesses his love to Evelyn. She kisses him, but only for the benefit of a press photographer, then cheerfully rejects him afterward.\nAt home in New Rochelle, Mother discovers a still-living newborn Black baby, partly buried alive in her garden. The police arrive with Sarah, the baby's mother. Pitying her, Mother takes responsibility for Sarah and her child. Brother thanks her. Surprised at herself, she remarks that her husband would never have allowed her to make such a decision (“What Kind of Woman”). At Ellis Island, the immigrants arrive (“A Shtetl Iz Amereke”). Tateh eagerly begins his new life, drawing silhouettes and selling them on the street. He and Little Girl quickly descend into poverty. Emma attempts to get him to join the Socialist movement, but he refuses. A wealthy man even offers to purchase Little Girl, whom Tateh now keeps on a leash for safety. Inspired by immigrant magician Harry Houdini, Tateh resolves to begin again somewhere else (“Success”). In Harlem, Coalhouse, a popular pianist, informs his audience that he's finally found his lost love, Sarah, and is going to win her back (“His Name Was Coalhouse”/“Gettin' Ready Rag”). He then purchases a Model T while Henry Ford and his workers glorify industry (“Henry Ford”).\nTateh and Little Girl leave for Boston; en route, they meet Mother and Edgar in New Rochelle and politely make conversation (“Nothing Like the City”). At Mother's home, Sarah explains her desperate actions to her baby (“Your Daddy's Son”). Also en route to New Rochelle, Coalhouse is harassed by a racist fire squad led by Chief Willie Conklin, who taunt him for driving his own car. He arrives at Mother's house, where he has heard a Black woman is living. He is stunned to learn of the baby's existence, and when Sarah refuses to see him, he returns weekly (“The Courtship”) until Mother invites him inside. Grandfather asks Coalhouse to play a minstrel song on the parlor piano; instead, Coalhouse plays a ragtime song. Father returns home while Coalhouse is playing, and is stunned by the changes to his family's life, while Mother and Younger Brother are proud of her choices. Eventually, Sarah reconciles with Coalhouse (“New Music”). The two go on an idyllic picnic where, inspired by the words of Booker T. Washington, he dreams of a just, future America that their son will grow up in (“Wheels of a Dream”).\nAt a worker's hall, Younger Brother hears Emma speak passionately about a textile mills strike in Lawrence, Massachusetts, where Tateh and his daughter are among those targeted by federal troops and strikebreakers. Younger Brother imagines that Emma is speaking directly to him (“The Night That Goldman Spoke at Union Square”). Emma is arrested, prompting a …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1998-actor-musical-01"
+    award: "tony"
+    year: 1998
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Peter Friedman"
+    recipient_type: "person"
+    person_id: "89159"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actor-musical-02"
+    award: "tony"
+    year: 1998
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actress-musical-02"
+    award: "tony"
+    year: 1998
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Marin Mazzie"
+    recipient_type: "person"
+    person_id: "73897"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-actress-featured-role-musical-00"
+    award: "tony"
+    year: 1998
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-book-musical-00"
+    award: "tony"
+    year: 1998
+    category: "Book (Musical)"
+    result: "won"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-choreographer-01"
+    award: "tony"
+    year: 1998
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-costume-designer-02"
+    award: "tony"
+    year: 1998
+    category: "Costume Designer"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-director-musical-02"
+    award: "tony"
+    year: 1998
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Frank Galati"
+    recipient_type: "person"
+    person_id: "35473"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-lighting-designer-03"
+    award: "tony"
+    year: 1998
+    category: "Lighting Designer"
+    result: "nominated"
+    recipient: "Jules Fisher and Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-musical-01"
+    award: "tony"
+    year: 1998
+    category: "Musical"
+    result: "nominated"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: "Produced by Livent, Inc"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-orchestrations-00"
+    award: "tony"
+    year: 1998
+    category: "Orchestrations"
+    result: "won"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-original-musical-score-00"
+    award: "tony"
+    year: 1998
+    category: "Original Musical Score"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: "Music by Stephen Flaherty, lyrics by Lynn Ahrens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "tony-1998-scenic-designer-02"
+    award: "tony"
+    year: 1998
+    category: "Scenic Designer"
+    result: "nominated"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1177,7 +1372,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1194,6 +1389,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Ragtime
@@ -1402,7 +1600,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 4 wins, 9 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Actor (Musical) | Peter Friedman | nominated |
+| 1998 | Actor (Musical) | Brian Stokes Mitchell | nominated |
+| 1998 | Actress (Musical) | Marin Mazzie | nominated |
+| 1998 | Actress (Featured Role – Musical) | Audra McDonald | won |
+| 1998 | Book (Musical) | Terrence McNally | won |
+| 1998 | Choreographer | Graciela Daniele | nominated |
+| 1998 | Costume Designer | Santo Loquasto | nominated |
+| 1998 | Director (Musical) | Frank Galati | nominated |
+| 1998 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | nominated |
+| 1998 | Musical | Ragtime | nominated |
+| 1998 | Orchestrations | William David Brohn | won |
+| 1998 | Original Musical Score | Ragtime | won |
+| 1998 | Scenic Designer | Eugene Lee | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1421,7 +1637,7 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -1430,3 +1646,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ragtime (musical)](https://en.wikipedia.org/wiki/Ragtime_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

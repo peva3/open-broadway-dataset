@@ -1041,7 +1041,67 @@ wikipedia:
   summary: "West Side Story is a musical conceived by Jerome Robbins with music by Leonard Bernstein, lyrics by Stephen Sondheim, and a book by Arthur Laurents.\nInspired by William Shakespeare's play Romeo and Juliet, the story is set in the mid-1950s on the Upper West Side of Manhattan in New York City, then a multiracial, blue-collar neighborhood. The musical explores the rivalry between the Jets and the Sharks, two teenage street gangs of different ethnic backgrounds. The Sharks, who are recent migrants from Puerto Rico, and the Jets, who are white, vie for dominance of the neighborhood, and the police try to keep order. The young protagonist, Tony, a former member of the Jets and best friend of the gang's leader, Riff, falls in love with Maria, the sister of Bernardo, the leader of the Sharks. The dark theme, sophisticated music, extended dance scenes, tragic love story, and focus on social problems marked a turning point in musical theatre.\nThe original 1957 Broadway production, directed and choreographed by Robbins, marked Sondheim's Broadway debut. It ran for 732 performances before going on tour. The production was nominated for six Tony Awards, winning two. The show had an even …"
   plot: "Two rival teenage gangs, the Jets (white Americans) and the Sharks (Puerto Ricans), struggle for control of the San Juan Hill neighborhood on the Upper West Side of Manhattan (Prologue). Police officers Krupke and Lt. Schrank warn them to stop fighting on their beat. The police chase the Sharks off, and then the Jets plan how they can assure their continued dominance of the street. The Jets' leader, Riff, suggests setting up a rumble with the Sharks. He plans to make the challenge to Bernardo, the Sharks' leader, that night at the neighborhood dance. Riff wants to convince his best friend and former member of the Jets, Tony, to meet the Jets at the dance. Some of the Jets are unsure of his loyalty, but Riff is adamant that Tony is still one of them (\"Jet Song\"). Riff meets Tony while he's working at Doc's Drugstore to persuade him to come. Tony initially refuses, but Riff wins him over. Tony is convinced that something important is round the corner (\"Something's Coming\").\nMaria works in a bridal shop with Anita, the girlfriend of her brother, Bernardo. Maria has just arrived from Puerto Rico for her arranged marriage to Chino, a friend of Bernardo's. Maria confesses to Anita that she is not in love with Chino. Anita makes Maria a dress to wear to the neighborhood dance.\n\nAt the dance, after introductions, the teenagers begin to dance; soon a challenge dance is called (\"Dance at the Gym\"), during which Tony and Maria (who aren't taking part in the challenge dance) see each other across the room and are drawn to each other. They dance together, forgetting the tension in the room, and fall in love. Bernardo pulls his sister from Tony and sends her home. Riff and Bernardo agree to meet for a War Council at Doc's, a drug store which is considered neutral ground, but meanwhile, an infatuated and happy Tony finds Maria's building and serenades her outside her bedroom (\"Maria\"). She appears on her fire escape, and the two profess their love for one another (\"Tonight\"). Meanwhile, Anita, Rosalia, and the other Shark girls discuss the differences between the territory of Puerto Rico and the mainland United States of America, with Anita defending America, and Rosalia yearning for Puerto Rico (\"America\").\nThe Jets get antsy while waiting for the Sharks inside Doc's drugstore. Riff helps them let out their aggression (\"Cool\"). The Sharks arrive to discuss weapons to use in the rumble. Tony suggests \"a fair fight\" (fists only), which the leaders agree to, despite the other members' protests. Bernardo believes that he will fight Tony, but must settle for fighting Diesel, Riff's second-in-command, instead. This is followed by a monologue by the ineffective Lt. Schrank trying to find out the location of the rumble. Tony tells Doc about Maria. Doc is worried for them while Tony is convinced that nothing can go wrong; he is in love.\n\nThe next day, Maria is in a very happy mood at the bridal shop, as she anticipates seeing Tony again, but she is dismayed when she learns about the upcoming rumble from Anita. When Tony arrives, Maria insists that he must stop the fight altogether, which he agrees to do. Before he goes, they dream of their wedding (\"One Hand, One Heart\"). Tony, Maria, Anita, Bernardo and the Sharks, and Riff and the Jets all anticipate the events to come that night (\"Tonight Quintet\"). The gangs meet under the highway and, as the fight between Bernardo and Diesel begins, Tony arrives and tries to stop it. Though Bernardo taunts and provokes Tony, ridiculing his attempt to make peace, Tony keeps his composure. When Bernardo pushes Tony, Riff punches him in Tony's defense. The two draw their switchblades and get in a fight (\"The Rumble\"). Tony attempts to intervene, inadvertently leading to Riff being fatally stabbed by Bernardo. Tony kills Bernardo in a fit of rage, which in turn provokes an all-out fight like the fight in the Prologue. The sound of approaching police sirens is heard, and everyone scatters, except Tony, who stands …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2009-actress-musical-04"
+    award: "tony"
+    year: 2009
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Josefina Scaglione"
+    recipient_type: "person"
+    person_id: "59358"
+    productions:
+      - "West Side Story"
+    production_ids:
+      - "bway-7795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-actress-featured-role-musical-00"
+    award: "tony"
+    year: 2009
+    category: "Actress (Featured Role – Musical)"
+    result: "won"
+    recipient: "Karen Olivo"
+    recipient_type: "person"
+    person_id: "61822"
+    productions:
+      - "West Side Story"
+    production_ids:
+      - "bway-7795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-lighting-design-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Lighting Design (Musical)"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "West Side Story"
+    production_ids:
+      - "bway-7795"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "tony-2009-revival-musical-03"
+    award: "tony"
+    year: 2009
+    category: "Revival (Musical)"
+    result: "nominated"
+    recipient: "West Side Story"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "West Side Story"
+    production_ids:
+      - "bway-7795"
+    note: "Producers: Kevin McCollum, James L. Nederlander, Jeffrey Seller, Terry Allen Kramer, Sander Jacobs, Roy Furman/Jill Furman Willis, Freddy DeMann, Robyn Goodman/Walt Grossman, Hal Luftig, Roy Miller, The Weinstein Company, Broadway Across America"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -1055,7 +1115,7 @@ gaps:
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
@@ -1073,6 +1133,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # West Side Story
@@ -1284,7 +1347,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 3 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Actress (Musical) | Josefina Scaglione | nominated |
+| 2009 | Actress (Featured Role – Musical) | Karen Olivo | won |
+| 2009 | Lighting Design (Musical) | Howell Binkley | nominated |
+| 2009 | Revival (Musical) | West Side Story | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -1306,7 +1378,7 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
 Flags: `non-new-york-venue`, `no-understudies`
@@ -1316,3 +1388,4 @@ Flags: `non-new-york-venue`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

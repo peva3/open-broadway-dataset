@@ -596,7 +596,52 @@ wikipedia:
   summary: "Master Class is a 1995 play by American playwright Terrence McNally, presented as a fictional master class by opera singer Maria Callas near the end of her life, in the 1970s. The play features incidental vocal music by Giuseppe Verdi, Giacomo Puccini, and Vincenzo Bellini. The play opened on Broadway in 1995, with stars Zoe Caldwell and Audra McDonald winning Tony Awards."
   plot: "The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher, is holding a singing master class. Alternately dismayed and impressed by the students before her, she retreats into recollections about her own life and career. Included in her musings are her fierce hatred of her rivals, the unforgiving press that savaged her early performances, her triumphs at La Scala, and her relationship with Aristotle Onassis. The play culminates in a monologue about the sacrifices made in the name of art."
   awards_text: "Master Class won both the 1996 Drama Desk Award for Outstanding New Play and the 1996 Tony Award for Best Play. Zoe Caldwell won the 1996 Tony Award for Actress in a Play, and Audra McDonald won the 1996 Tony Award for Featured Actress in a Play.\nThe 2011 Broadway production was nominated for Best Revival of a Play at the 66th Tony Awards."
-awards: []
+awards:
+  - id: "tony-1996-actress-play-00"
+    award: "tony"
+    year: 1996
+    category: "Actress (Play)"
+    result: "won"
+    recipient: "Zoe Caldwell"
+    recipient_type: "person"
+    person_id: "112614"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-actress-featured-role-play-00"
+    award: "tony"
+    year: 1996
+    category: "Actress (Featured Role – Play)"
+    result: "won"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "tony-1996-play-00"
+    award: "tony"
+    year: 1996
+    category: "Play"
+    result: "won"
+    recipient: "Master Class"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: "by Terrence McNally. Produced by Robert Whitehead, Lewis Allen, Spring Sirkin"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -609,7 +654,7 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -626,6 +671,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Master Class
@@ -744,7 +792,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 3 wins, 0 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Actress (Play) | Zoe Caldwell | won |
+| 1996 | Actress (Featured Role – Play) | Audra McDonald | won |
+| 1996 | Play | Master Class | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -760,7 +816,7 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -769,3 +825,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

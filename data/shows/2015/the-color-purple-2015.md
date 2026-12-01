@@ -536,7 +536,67 @@ wikipedia:
   summary: "The Color Purple is a musical with music and lyrics by Brenda Russell, Allee Willis, and Stephen Bray, and book by Marsha Norman. Based on the 1982 novel The Color Purple by Alice Walker and its 1985 film adaptation, the musical follows the journey of Celie, an African American woman in the American South from the early to mid-20th century.\nThe original Broadway production ran from 2005 to 2008, earning eleven Tony Award nominations in 2006. An enthusiastically acclaimed Broadway revival opened in late 2015 and ran through early 2017, winning two 2016 Tony Awards—including Best Revival of a Musical.\nA film adaptation of the musical was released on December 25, 2023."
   plot: "On a Sunday morning in 1909, fourteen-year-old Celie – who has had one child by her father Alphonso and is now pregnant with her second – plays a clapping game with her younger sister Nettie (\"Huckleberry Pie\"). While attending services with the other members of their rural Georgia community, Celie goes into labor and is dragged out of the church as the congregation quietly looks on (\"Mysterious Ways\"). After Celie gives birth to a son, her father takes the child away and bluntly tells her he is going to get rid of it like the last one. Celie quietly says goodbye to her newborn and asks God for a sign (\"Somebody Gonna Love You\").\nFour years later, local farmer and widower Albert \"Mister\" Johnson approaches Alphonso and asks permission to marry one of his daughters. Alphonso agrees, offering him Celie, instead of Nettie, and throwing a cow into the bargain. Although the girls promise never to be separated, Celie goes with Mister to save Nettie's dreams of becoming a teacher (\"Our Prayer\"). The local Church Ladies cluck their approval (\"That Fine Mister\") while Mister's field hands introduce Celie to a life of hard work (\"Big Dog\").\nOne day, Nettie arrives, explaining that she is tired of Alphonso's lecherous attentions and asking if she can stay. Mister agrees, but later attacks Nettie while she is walking to school. She fights back, prompting Mister to kick her out (\"Mister / Nettie\"). Celie protests, but Mister swears they will never see each other again. As she leaves Mister's property, Nettie promises to write to Celie. But when she goes to the mailbox the next day, Mister slams the mailbox shut, threatening to kill her if he ever sees her touch it (\"Lily of the Field\").\nIn 1920, Mister's son Harpo brings home Sofia, a strong-willed woman whom he later marries (\"Dear God - Sofia\"). When he complains that he is tired of Sofia bossing him around, Mister and Celie tell him the only way to get her to listen is to beat her. Harpo attempts to do so but ends up being beaten by Sofia (\"A Tree Named Sofia\"). After confronting Celie, Sofia learns the extent of Mister's cruelty and tells Celie to stand up for herself before leaving home to spend time with her sisters (\"Hell No!\").\nHarpo decides to turn his house into a juke joint and engages in an affair with a waitress named Squeak, who moves in with him (\"Brown Betty\"). Sometime later, the community prepares for the arrival of jazz singer Shug Avery, who is revealed to be Mister's longtime lover (\"Shug Avery Comin' to Town\"). But when Shug arrives with her band, she is in such bad shape that Celie nurses her back to health despite local disapproval (\"All We've Got to Say\").\nWhile tailoring a dress for Shug's debut, Celie experiences feelings of warmth and tenderness for the first time (\"Dear God - Shug\"). Shug, meanwhile, learns more about Celie's relationship with Mister and encourages her to find her inner strength (\"Too Beautiful for Words\"').\nThat night, at Harpo's Juke Joint, Shug brings down the house with a raucous blues number (\"Push Da Button\"). Sofia arrives with her new boyfriend Buster and dances with Harpo, prompting Squeak to pick a fight with her (\"Uh-Oh!\"). The fight eventually escalates into a bar brawl, prompting Shug and Celie to escape.\nAfter returning to Mister's house, Shug and Celie explore their newfound relationship (\"What About Love?\"). Shug uncovers several letters for Celie that have come from Africa. Celie recognizes Nettie's handwriting and realizes her sister is alive (\"Act I Finale\").\n\nWhile reading the letters that Mister has hidden from her, Celie learns Nettie is in Africa and is living with the missionary family that adopted her children (\"African Homeland\"). In Georgia, Sofia is arrested for assaulting the mayor after refusing to work for his wife. When Celie goes to visit her, she learns Sofia will serve out her sentence in the Mayor's custody.\nIn 1932, Shug brings her lover Grady over for Easter. After learning the extent of Celie's anger …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-actress-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Actress (Musical)"
+    result: "won"
+    recipient: "Cynthia Erivo"
+    recipient_type: "person"
+    person_id: "20198"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-actress-featured-role-musical-01"
+    award: "tony"
+    year: 2016
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: "21111"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-director-musical-02"
+    award: "tony"
+    year: 2016
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "tony-2016-revival-musical-00"
+    award: "tony"
+    year: 2016
+    category: "Revival (Musical)"
+    result: "won"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: "Producers: Scott Sanders Productions, Roy Furman, Oprah Winfrey, David Babani, Tom Siracusa, Caiola Productions, James Fantaci, Ted Liebowitz, Stephanie P. McClelland, James L. Nederlander, Darren Bagert, Candy Spelling, Adam Zotovich, Eric Falkenstein/Morris Berchard, Just for Laughs Theatricals/Tanya Link Productions, Adam S. Gordon, Jam Theatricals, Kelsey Grammer, Independent Presenters Netwo…"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -549,7 +609,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -566,6 +626,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # The Color Purple
@@ -690,7 +753,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 2 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Actress (Musical) | Cynthia Erivo | won |
+| 2016 | Actress (Featured Role – Musical) | Danielle Brooks | nominated |
+| 2016 | Director (Musical) | John Doyle | nominated |
+| 2016 | Revival (Musical) | The Color Purple | won |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -716,7 +788,7 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -725,3 +797,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

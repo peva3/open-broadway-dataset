@@ -220,7 +220,22 @@ wikipedia:
   summary: "Dames at Sea is a 1966 musical with book and lyrics by George Haimsohn and Robin Miller and music by Jim Wise.\nThe musical is a parody of large, flashy 1930s Busby Berkeley-style movie musicals in which a chorus girl, newly arrived off the bus from the Midwest to New York City, steps into a role on Broadway and becomes a star. It originally played Off-Off-Broadway in 1966 at the Caffe Cino and then played Off-Broadway, starring newcomer Bernadette Peters, beginning in 1968 for a successful run. The show has enjoyed a London run, a television adaptation and a number of revivals, before its Broadway premiere in October 2015."
   plot: "In the early 1930s, a Broadway musical is in rehearsal. Mona Kent is its temperamental diva star, Joan a wise-cracking chorus girl, and Hennesy the producer/manager/director. The naive Ruby arrives from Utah, with \"nothing but tap shoes in her suitcase and a prayer in her heart\", determined to be a Broadway star. She promptly faints into the arms of Dick, a sailor and aspiring songwriter (\"It's You\"). Ruby gets a job in the chorus, but Hennesy informs the cast that the theater must be torn down, and they must find another place, which turns out to be a ship, for the show. Joan and Lucky, another sailor and her former boyfriend, renew their romance (\"Choo-Choo Honeymoon\") while Ruby admits her feelings for Dick (\"The Sailor of My Dreams\"). Dick and Lucky persuade their Captain to volunteer the use of their ship (\"Dames at Sea\"). Mona recognizes the Captain as a former boyfriend (\"The Beguine\"). When Mona kisses Dick, to persuade him to give her one of his songs, Ruby notices and becomes despondent (\"Raining In My Heart\"). Dick explains the misunderstanding and the couple make up (\"There's Something About You\"). While rehearsing on the actual ship, Mona becomes seasick (\"The Echo Waltz\"); Ruby steps in to save the show and becomes a star (\"Star Tar\"). The three couples decide to marry (\"Let's Have A Simple Wedding\")."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2016-choreographer-03"
+    award: "tony"
+    year: 2016
+    category: "Choreographer"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -233,7 +248,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -250,6 +265,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Dames at Sea
@@ -361,7 +379,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Choreographer | Randy Skinner | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -377,7 +401,7 @@ In the early 1930s, a Broadway musical is in rehearsal. Mona Kent is its tempera
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -386,3 +410,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dames at Sea](https://en.wikipedia.org/wiki/Dames_at_Sea) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

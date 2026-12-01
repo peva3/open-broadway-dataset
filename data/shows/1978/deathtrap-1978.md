@@ -134,7 +134,67 @@ wikipedia:
   summary: "Deathtrap is a 1978 American play written by Ira Levin with multiple plot twists driving its play within a play story. It is in two acts with one set and five characters. It holds the record for the longest-running comedy-thriller on Broadway, and was nominated for four Tony Awards, including Best Play. Deathtrap was well received by many and has been frequently revived. It was adapted into a film starring Michael Caine, Christopher Reeve and Dyan Cannon in 1982."
   plot: "Act I, Scene 1\nSidney Bruhl, a previously successful playwright, has had a series of box office flops and is having trouble writing. Sidney mimics reading a play that he tells his wife, Myra, he has received from a student of his, Clifford Anderson. Sidney asserts that the student's play is a certain hit. Interspersed with reassurances that he is only kidding, he frightens Myra with suggestions that he may kill Clifford in order to steal the script. Sidney telephones Clifford to invite him over to give him suggestions on improving the play. Clifford's play is, like the actual play itself, entitled Deathtrap, and is also a one set, five character thriller.\n\nScene 2\nSidney arrives back at his den, having picked up Clifford at the train station. After socializing briefly, Sidney determines that there are no other carbon copies or xeroxes of the play in existence and escalates the sense that he may kill Clifford. To Myra's horror, Sidney chokes the young man to death and drags him off to bury him.\n\nScene 3\nAs Sidney returns from disposing of Clifford's body, psychic Helga ten Dorp comes to the Bruhl home to warn Sidney and Myra that she is having visions of terrible pain coming from the Bruhl home. Helga wanders around the house revealing visions that appear to be only partially correct. Sidney, relieved that Helga has not accurately envisioned the murder, reassures Myra to the point that she admits her own secret wish that Sidney was going to go through with the murder to steal the script. As Sidney and Myra are about to go to bed, Clifford, covered in mud, snatches Sidney from behind, and apparently beats Sidney to death. Myra, shocked and terrified, collapses and dies from a heart attack. Clifford confirms Myra's death and exclaims to Sidney that their plan has been successful:  Clifford's murder had been staged to shock and kill Myra.\n\nAct II, Scene 1\nTwo weeks have elapsed, Clifford is working on his manuscript but Sidney continues to suffer from writer's block. Porter Milgrim, Sidney's attorney, throws suspicions on Clifford by alerting Sidney that he has seen Clifford locking his manuscript in his desk drawer. Sidney surreptitiously reads Clifford's manuscript and discovers that Clifford is writing a play called Deathtrap based directly on the plot that caused Myra's heart attack. Sidney confronts Clifford, who threatens to move out and write the play regardless of whether Sidney wants him to or not. Sidney agrees to help Clifford write his play.\n\nScene 2\nHelga comes again to warn Sidney that Clifford is going to attack him. Sidney tells Clifford that he has completed work on the second act but needs to see if what he has written will be believable. By \"trying out\" these bits, Sidney believes that he is laying the groundwork to make his intended murder of Clifford (to stop Clifford from actually writing the play about Myra's murder) look like self-defense. Clifford, however, is several steps ahead of Sidney. He has put blanks in Sidney's gun and now forces Sidney to handcuff himself to a chair. Sidney's attempt to kill Clifford has given Clifford the plot details he needs to complete his play. The handcuffs prove to be fake, and Sidney escapes and shoots Clifford with a crossbow. Sidney starts to telephone the police, but Clifford rises up behind him, pulls the arrow from his own body, and stabs Sidney. Both die.\n\nScene 3\nHelga and Porter return to Sidney's den. She envisions what has actually occurred and tells Porter. Both realize simultaneously that the story would make an excellent thriller and that the title Deathtrap is ideal, but immediately argue and threaten each other over whether they will share in the rewards their \"one set, five character\" play will undoubtedly reap."
   awards_text: "Deathtrap was nominated for 1978 Tony Awards for Best Play, Featured Actor, Featured Actress, and Best Director. Deathtrap also won Levin his third Edgar Award in 1980 (Best Play), following his 1954 award for Best First Novel (A Kiss Before Dying) and his 1968 award for Best Novel (Rosemary's Baby)."
-awards: []
+awards:
+  - id: "tony-1978-actor-featured-role-play-02"
+    award: "tony"
+    year: 1978
+    category: "Actor (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Victor Garber"
+    recipient_type: "person"
+    person_id: "107161"
+    productions:
+      - "Deathtrap"
+    production_ids:
+      - "bway-323777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-actress-featured-role-play-03"
+    award: "tony"
+    year: 1978
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Marian Seldes"
+    recipient_type: "person"
+    person_id: "73238"
+    productions:
+      - "Deathtrap"
+    production_ids:
+      - "bway-323777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-director-play-01"
+    award: "tony"
+    year: 1978
+    category: "Director (Play)"
+    result: "nominated"
+    recipient: "Robert Moore"
+    recipient_type: "person"
+    person_id: "94564"
+    productions:
+      - "Deathtrap"
+    production_ids:
+      - "bway-323777"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "tony-1978-play-02"
+    award: "tony"
+    year: 1978
+    category: "Play"
+    result: "nominated"
+    recipient: "Deathtrap"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Deathtrap"
+    production_ids:
+      - "bway-323777"
+    note: "by Ira Levin. Produced by Alfred De Liagre, Jr., and Roger L. Stevens"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -149,7 +209,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -163,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Deathtrap
@@ -265,7 +328,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Actor (Featured Role – Play) | Victor Garber | nominated |
+| 1978 | Actress (Featured Role – Play) | Marian Seldes | nominated |
+| 1978 | Director (Play) | Robert Moore | nominated |
+| 1978 | Play | Deathtrap | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -298,7 +370,7 @@ Helga and Porter return to Sidney's den. She envisions what has actually occurre
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -306,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Deathtrap (play)](https://en.wikipedia.org/wiki/Deathtrap_%28play%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

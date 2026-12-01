@@ -182,7 +182,82 @@ wikipedia:
   summary: "Side by Side by Sondheim is a musical revue featuring the songs of composer Stephen Sondheim. Its title is derived from the song \"Side by Side by Side\" from Company."
   plot: "The musical is in the form of a revue, with various sections tied together by being from a particular Sondheim musical, or having a common theme, and all of it is tied together by the Narrator. He explains what show the songs are from, and in some cases provides background on why a song was written. He also highlights comparable and contrasting Sondheim themes for the audience. As the cast enters, they sing \"Comedy Tonight\", and then \"Love Is in the Air\"; the Narrator explains that the latter song was the original opener for A Funny Thing Happened on the Way to the Forum, but was dropped in favor of the more explicit lyrics of \"Comedy Tonight\". The Narrator notes that a theme that Sondheim has explored in many of his works is marriage, which introduces the next set of songs. Next are the unknown songs, one cut and one from a television program (\"I Remember\"). The medley from Company follows, and Act One closes with Follies, with the Narrator pointing out the different musical styles Sondheim has used in these songs, such as Vaudeville (\"Buddy's Blues\"). The female trio sing \"You Could Drive a Person Crazy\" as the act ends."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1977-actor-featured-role-musical-01"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "David Kernan"
+    recipient_type: "person"
+    person_id: "21913"
+    productions:
+      - "Side by Side by Sondheim"
+    production_ids:
+      - "bway-7161"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actor-featured-role-musical-03"
+    award: "tony"
+    year: 1977
+    category: "Actor (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Ned Sherrin"
+    recipient_type: "person"
+    person_id: "84066"
+    productions:
+      - "Side by Side by Sondheim"
+    production_ids:
+      - "bway-7161"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-featured-role-musical-02"
+    award: "tony"
+    year: 1977
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Millicent Martin"
+    recipient_type: "person"
+    person_id: "79987"
+    productions:
+      - "Side by Side by Sondheim"
+    production_ids:
+      - "bway-7161"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-actress-featured-role-musical-03"
+    award: "tony"
+    year: 1977
+    category: "Actress (Featured Role – Musical)"
+    result: "nominated"
+    recipient: "Julie N. McKenzie"
+    recipient_type: "person"
+    person_id: "61222"
+    productions:
+      - "Side by Side by Sondheim"
+    production_ids:
+      - "bway-7161"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "tony-1977-musical-03"
+    award: "tony"
+    year: 1977
+    category: "Musical"
+    result: "nominated"
+    recipient: "Side by Side by Sondheim"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Side by Side by Sondheim"
+    production_ids:
+      - "bway-7161"
+    note: "Produced by Harold Prince in association with Ruth Mitchell"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -197,7 +272,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +286,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Side by Side by Sondheim
@@ -322,7 +400,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Actor (Featured Role – Musical) | David Kernan | nominated |
+| 1977 | Actor (Featured Role – Musical) | Ned Sherrin | nominated |
+| 1977 | Actress (Featured Role – Musical) | Millicent Martin | nominated |
+| 1977 | Actress (Featured Role – Musical) | Julie N. McKenzie | nominated |
+| 1977 | Musical | Side by Side by Sondheim | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -339,7 +427,7 @@ The musical is in the form of a revue, with various sections tied together by be
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -347,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side by Side by Sondheim](https://en.wikipedia.org/wiki/Side_by_Side_by_Sondheim) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

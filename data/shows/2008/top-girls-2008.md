@@ -264,7 +264,22 @@ wikipedia:
   summary: "Top Girls is a 1982 play by Caryl Churchill. It centres on Marlene, a career-driven woman who is heavily invested in women's success in business. The play examines the roles available to women in old society, and what it means or takes for a woman to succeed. It also dwells heavily on the cost of ambition and the influence of Thatcherite politics on feminism.\nTop Girls has been included on a variety of \"greatest plays\" lists by critics and publications."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2008-actress-featured-role-play-04"
+    award: "tony"
+    year: 2008
+    category: "Actress (Featured Role – Play)"
+    result: "nominated"
+    recipient: "Martha Plimpton"
+    recipient_type: "person"
+    person_id: "75148"
+    productions:
+      - "Top Girls"
+    production_ids:
+      - "bway-11390"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -278,7 +293,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -295,6 +310,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Top Girls
@@ -428,7 +446,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 1 nomination.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Actress (Featured Role – Play) | Martha Plimpton | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -445,7 +469,7 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -454,3 +478,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Top Girls](https://en.wikipedia.org/wiki/Top_Girls) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

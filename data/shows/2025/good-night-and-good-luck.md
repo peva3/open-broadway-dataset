@@ -125,7 +125,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2025-best-performance-by-an-actor-in-a-leading-role-in-a-play-01"
+    award: "tony"
+    year: 2025
+    category: "Best Performance by an Actor in a Leading Role in a Play"
+    result: "nominated"
+    recipient: "George Clooney"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-scenic-design-of-a-play-04"
+    award: "tony"
+    year: 2025
+    category: "Best Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-costume-design-of-a-play-01"
+    award: "tony"
+    year: 2025
+    category: "Best Costume Design of a Play"
+    result: "nominated"
+    recipient: "Brenda Abbandandolo"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-lighting-design-of-a-play-01"
+    award: "tony"
+    year: 2025
+    category: "Best Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Heather Gilbert and David Bengali"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "tony-2025-best-sound-design-of-a-play-02"
+    award: "tony"
+    year: 2025
+    category: "Best Sound Design of a Play"
+    result: "nominated"
+    recipient: "Daniel Kluger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -149,7 +224,7 @@ gaps:
   - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
@@ -162,6 +237,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Good Night, and Good Luck
@@ -244,7 +322,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Best Performance by an Actor in a Leading Role in a Play | George Clooney | nominated |
+| 2025 | Best Scenic Design of a Play | Scott Pask | nominated |
+| 2025 | Best Costume Design of a Play | Brenda Abbandandolo | nominated |
+| 2025 | Best Lighting Design of a Play | Heather Gilbert and David Bengali | nominated |
+| 2025 | Best Sound Design of a Play | Daniel Kluger | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -265,7 +353,7 @@ No plot summary recorded.
 - No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
@@ -276,3 +364,4 @@ Flags: `missing-opening-date`, `non-new-york-venue`, `no-cast`, `no-credits`, `n
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

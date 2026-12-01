@@ -336,7 +336,82 @@ wikipedia:
   summary: "Merlin is a musical based on a concept by popular illusionist Doug Henning and Barbara De Angelis, written by Richard Levinson and William Link, with music (and incidental music) written by Elmer Bernstein and lyrics by Don Black."
   plot: "The story focuses on the legendary wizard Merlin, not as an elderly man as he is usually depicted, but as a young apprentice still learning the rules of magic. Merlin must overcome the evil Queen and her attempts to install her son Fergus as the King of England over the rightful future King Arthur."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1983-actress-musical-02"
+    award: "tony"
+    year: 1983
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-book-musical-03"
+    award: "tony"
+    year: 1983
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Merlin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: "by Richard Levinson and William Link"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-director-musical-02"
+    award: "tony"
+    year: 1983
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Ivan Reitman"
+    recipient_type: "person"
+    person_id: "49127"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-musical-02"
+    award: "tony"
+    year: 1983
+    category: "Musical"
+    result: "nominated"
+    recipient: "Merlin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: "Produced by Ivan Reitman, Columbia Pictures Stage Productions, Inc., Marvin A. Krauss, and James M. Nederlander"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "tony-1983-original-musical-score-02"
+    award: "tony"
+    year: 1983
+    category: "Original Musical Score"
+    result: "nominated"
+    recipient: "Merlin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: "Music by Elmer Bernstein, lyrics by Don Black"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -351,7 +426,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -365,6 +440,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Merlin
@@ -499,7 +577,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 5 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Actress (Musical) | Chita Rivera | nominated |
+| 1983 | Book (Musical) | Merlin | nominated |
+| 1983 | Director (Musical) | Ivan Reitman | nominated |
+| 1983 | Musical | Merlin | nominated |
+| 1983 | Original Musical Score | Merlin | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -516,7 +604,7 @@ The story focuses on the legendary wizard Merlin, not as an elderly man as he is
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -524,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merlin (musical)](https://en.wikipedia.org/wiki/Merlin_%28musical%29) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

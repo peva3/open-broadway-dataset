@@ -335,7 +335,37 @@ wikipedia:
   summary: "Once Upon a Mattress is a musical comedy with music by Mary Rodgers, lyrics by Marshall Barer, and book by Jay Thompson, Dean Fuller, and Barer. It opened off-Broadway in May 1959, and then moved to Broadway. The play was written as a humorous adaptation of the 1835 Hans Christian Andersen fairy tale \"The Princess and the Pea\".\nOnce Upon a Mattress was written as a shorter play at the Tamiment adult summer camp resort. The play was later expanded for the Broadway stage. Initial reviews of the play were mixed, but critics and actors alike were surprised by the show's enduring popularity, as Once Upon a Mattress became a popular choice for high school and university music and drama programs."
   plot: "A fictional medieval kingdom in 15th-century Europe is ruled by the devious Queen Aggravain and the mute King Sextimus the Silent. King Sextimus suffers from a curse cast by a witch that can only be reversed \"when the mouse devours the hawk.\" The Minstrel sings of the Princess and the Pea (\"Many Moons Ago\"), but reveals the story to be fake, though he knows the true tale because he was there when it happened. The princess in the story is not the first princess tested to see if she is worthy of marrying Prince Dauntless the Drab—she is the thirteenth princess. The day the Minstrel arrives at court, the Queen, alongside her confidant, the Wizard, is testing Princess #12 with an unfair quiz. To the Queen's delight, the princess misses the last question: \"What was the middle name of the daughter-in-law of the best friend of the blacksmith who forged the sword that killed the Beast?\" and is given a rubber chicken by Sir Studley. The populace of the castle complains about an unjust law levied by Queen Aggravain: \"Throughout the land no one may wed, 'till Dauntless shares his wedding bed.\"  However, every petitioning princess is sent away after failing unfair tests devised by the Queen. It seems that no one is good enough to marry Prince Dauntless (\"An Opening for a Princess\").\nThe crisis escalates when the leading knight of the realm, Sir Harry, discovers that his girlfriend, Lady Larken, is pregnant. Though Lady Larken says that she will run away so he will never have to face embarrassment and the loss of his station, Sir Harry decides that he will set out to find a princess himself (\"In a Little While\"). He petitions the Queen who immediately refuses, but when Dauntless manages to speak up and beg, she gives in.\nThe Minstrel tells the audience that in the original story, the princess arrived at the castle on a stormy night (\"Many Moons Ago - Reprise\"), but in the true story, it was not night at all—and the princess only looked as though she went through a storm. Princess Winnifred the Woebegone, a brash and unrefined princess from the Marshlands, was so eager to arrive that she swam the castle moat. She immediately charms Dauntless, Studley, and the knights and most of the kingdom (\"Shy\"). However, she also earns the utter loathing of the evil Queen, who vows to stop her.\nThe King discovers Larken's pregnancy and pantomimes this to his confidants, the Minstrel and the Jester. He tells them not to say a word, but they both are more worried about the King letting it slip, because even though he is mute, he can still communicate (\"The Minstrel, the Jester, and I\"). Later, the Queen, assisted by the Wizard, designs a test for Winnifred based on something they are sure she doesn’t have at all—sensitivity. They will place a tiny pea beneath twenty thick downy mattresses. If Winnifred is unable to sleep due to the pea, then she will be sensitive enough to marry Dauntless (\"Sensitivity\").\nMeanwhile, Winnifred tells Dauntless and the ladies in waiting about her home in the swamp (\"The Swamps of Home\") and meets the King, and they immediately like each other. Then, after spilling a purple vase filled with fresh new baby's breath, Winnifred is caught cleaning the mess by Lady Larken who mistakes her for a chambermaid. Soon Harry gets mad at Larken for her mistake and they get in a fight. Larken vows that she will run far, far away where she will never see him again.\nThe King, the Minstrel and the Jester catch Larken trying to run away, and they try to stop her but in the end decide to help her escape to Normandy (\"Normandy\"). Later that night, the Queen throws a ball so Winnifred can dance the most exhausting dance in the world: \"The Spanish Panic\".  The Queen hopes that Winnifred will tire herself, but the plan fails. Winnifred is the last one standing as everyone collapses from exhaustion at the dance's climax. She asks Dauntless to try to give her a clue as to what the test might be, but he's not sure. He brings out a huge barbell that …"
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1960-actress-musical-01"
+    award: "tony"
+    year: 1960
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Carol Burnett"
+    recipient_type: "person"
+    person_id: "14680"
+    productions:
+      - "Once Upon a Mattress"
+    production_ids:
+      - "bway-6402"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "tony-1960-musical-03"
+    award: "tony"
+    year: 1960
+    category: "Musical"
+    result: "nominated"
+    recipient: "Once Upon a Mattress"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Once Upon a Mattress"
+    production_ids:
+      - "bway-6402"
+    note: "Book by Jay Thompson, Marshall Barer, and Dean Fuller. Lyrics by Marshall Barer, music by Mary Rodgers. Produced by T. Edward Hambleton, Norris Houghton, and William and Jean Eckart"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -350,7 +380,7 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -364,6 +394,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Once Upon a Mattress
@@ -502,7 +535,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1960 | Actress (Musical) | Carol Burnett | nominated |
+| 1960 | Musical | Once Upon a Mattress | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -524,7 +564,7 @@ The King, the Minstrel and the Jester catch Larken trying to run away, and they 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -532,3 +572,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once Upon a Mattress](https://en.wikipedia.org/wiki/Once_Upon_a_Mattress) (CC BY-SA).
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

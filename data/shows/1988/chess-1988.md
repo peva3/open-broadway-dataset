@@ -468,7 +468,37 @@ wikipedia:
   summary: "Chess is a 1986 musical with music by Benny Andersson and Björn Ulvaeus of the pop group ABBA, lyrics by Ulvaeus and Tim Rice, and book by Rice. The story involves a politically charged, Cold War–era chess tournament between two grandmasters, one American and the other Soviet, and their fight over a woman who manages one and falls in love with the other. Although the protagonists were not intended to represent any real individuals, the character of the American grandmaster was loosely based on Bobby Fischer, while elements of the story may have been inspired by the chess careers of Russian grandmasters Viktor Korchnoi and Anatoly Karpov.\nChess allegorically reflected the Cold War tensions present in the 1980s. The musical has been referred to as a metaphor for the Cold War, with the insinuation that the Cold War is itself a manipulative game. Released and staged at the height of the strong anti-communist agenda that came to be known as the \"Reagan Doctrine\", Chess addressed and satirized the hostility of the international political atmosphere of the 1980s.\nAs with other productions such as Jesus Christ Superstar and Evita—both of which Rice developed with Andrew Lloyd Webber—a …"
   plot: "The musical's American incarnation has noticeably different settings, lyrics, song orders, and a completely different Act 2 from the British version. In particular, in the American Chess the entire show is about one chess match, not two. Act 1 involves the first part of the match, which is held in Bangkok, Thailand, while Act 2 handles the conclusion, and is set in Budapest, Hungary. Also, the incumbent champion is switched in the American version (that is, to Anatoly Sergievsky rather than Freddie Trumper) as is the winner of the Sergievsky–Trumper tournament."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1988-actor-musical-02"
+    award: "tony"
+    year: 1988
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "David Carroll"
+    recipient_type: "person"
+    person_id: "21604"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "tony-1988-actress-musical-02"
+    award: "tony"
+    year: 1988
+    category: "Actress (Musical)"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -480,7 +510,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -497,6 +527,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Chess
@@ -669,7 +702,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 0 wins, 2 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1988 | Actor (Musical) | David Carroll | nominated |
+| 1988 | Actress (Musical) | Judy Kuhn | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -684,7 +724,7 @@ The musical's American incarnation has noticeably different settings, lyrics, so
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -693,3 +733,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chess (musical)](https://en.wikipedia.org/wiki/Chess_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

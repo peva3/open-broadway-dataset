@@ -401,7 +401,82 @@ wikipedia:
   summary: "Big Deal is a musical with a book by Bob Fosse using songs from various composers such as Ray Henderson, Eubie Blake, and Jerome Kern. It was based on the 1958 film Big Deal on Madonna Street by Mario Monicelli. The musical received five Tony Award nominations, with Fosse winning for Choreography. The production was Fosse's final work, as he died the next year."
   plot: "In Chicago in the 1930s a group of small-time unemployed African-American men plan to rob a pawn shop. Their leader, Charlie, is a former boxer. But the hapless would-be thieves run into many obstacles along the way."
   awards_text: null
-awards: []
+awards:
+  - id: "tony-1986-actor-musical-02"
+    award: "tony"
+    year: 1986
+    category: "Actor (Musical)"
+    result: "nominated"
+    recipient: "Cleavant Derricks"
+    recipient_type: "person"
+    person_id: "18944"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-book-musical-01"
+    award: "tony"
+    year: 1986
+    category: "Book (Musical)"
+    result: "nominated"
+    recipient: "Big Deal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: "by Bob Fosse"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-choreographer-00"
+    award: "tony"
+    year: 1986
+    category: "Choreographer"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-director-musical-01"
+    award: "tony"
+    year: 1986
+    category: "Director (Musical)"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "tony-1986-musical-01"
+    award: "tony"
+    year: 1986
+    category: "Musical"
+    result: "nominated"
+    recipient: "Big Deal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: "Produced by The Shubert Organization, Roger Berlind, Jerome Minskoff, and Jonathan Farkas"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -413,7 +488,7 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
-  - "Awards, source material, adaptations and recordings are not imported yet."
+  - "Source material, adaptations and recordings are not imported yet."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -430,6 +505,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Big Deal
@@ -584,7 +662,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+Tony Awards: 1 win, 4 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Actor (Musical) | Cleavant Derricks | nominated |
+| 1986 | Book (Musical) | Big Deal | nominated |
+| 1986 | Choreographer | Bob Fosse | won |
+| 1986 | Director (Musical) | Bob Fosse | nominated |
+| 1986 | Musical | Big Deal | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -599,7 +687,7 @@ In Chicago in the 1930s a group of small-time unemployed African-American men pl
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
-- Awards, source material, adaptations and recordings are not imported yet.
+- Source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
@@ -608,3 +696,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Deal (musical)](https://en.wikipedia.org/wiki/Big_Deal_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
