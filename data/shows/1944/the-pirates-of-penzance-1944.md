@@ -108,6 +108,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic [Alternate]"
+      performer: "James Gerard"
+      person_id: "51557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic [Alternate]"
+      performer: "Allen Stewart"
+      person_id: "3820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Tom Bennett"
+      person_id: "105295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lucille Benon"
+      person_id: "69851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gerald Bercier"
+      person_id: "39850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edward Bird"
+      person_id: "27703"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "David Bogart"
+      person_id: "21554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jean Davis"
+      person_id: "53510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Dewey"
+      person_id: "57269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Joseph Filos"
+      person_id: "59591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Walter George"
+      person_id: "109073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Jayson"
+      person_id: "45307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Florence Keezel"
+      person_id: "34105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louise King"
+      person_id: "69507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lillian Koniver"
+      person_id: "67435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charlotte Kremla"
+      person_id: "17329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "August Loring"
+      person_id: "7673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Barry Lyndall"
+      person_id: "8561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Chester MaDan"
+      person_id: "17555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edwin Marsh"
+      person_id: "28536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Maxine Masseretto"
+      person_id: "77497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Victoria Mayer"
+      person_id: "107301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Louise Miller"
+      person_id: "69557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Larry O'Dell"
+      person_id: "64764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Athena Pappas"
+      person_id: "7533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Doris Parker"
+      person_id: "24737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Prentiss"
+      person_id: "45527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Ruth D Sinclair"
+      person_id: "97114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edith Sterling"
+      person_id: "27205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Virginia Tyre"
+      person_id: "108051"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,10 +333,21 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
   producers:
     - role: "producer"
       name: "RH Burnside"
       person_id: "90787"
+    - role: "Producer"
+      name: "The Gilbert and Sullivan Opera Company"
+      person_id: "pbp-thegilbertandsullivanoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -210,12 +438,43 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chorus | Tom Bennett |
+| Chorus | Victoria Mayer |
+| Chorus | Virginia Tyre |
+| Chorus | Walter George |
+| Chorus | Charlotte Kremla |
+| Chorus | Chester MaDan |
+| Chorus | David Bogart |
+| Chorus | Doris Parker |
+| Chorus | Edith Sterling |
+| Chorus | Edward Bird |
+| Chorus | Edwin Marsh |
+| Chorus | Florence Keezel |
+| Chorus | Gerald Bercier |
+| Chorus | Helen Jayson |
+| Chorus | Helen Prentiss |
+| Chorus | Jean Davis |
+| Chorus | John Dewey |
+| Chorus | Joseph Filos |
+| Chorus | Larry O'Dell |
+| Chorus | Lillian Koniver |
+| Chorus | Louise King |
+| Chorus | Louise Miller |
+| Chorus | Lucille Benon |
+| Chorus | Athena Pappas |
+| Chorus | August Loring |
+| Chorus | Maxine Masseretto |
+| Chorus | Barry Lyndall |
+| Chorus | Ruth D Sinclair |
 | Edith | Kathryn Reece |
 | Frederic | Allen Stewart |
 | Frederic | James Gerard |
+| Frederic [Alternate] | Allen Stewart |
+| Frederic [Alternate] | James Gerard |
 | Isabel | Mary Lundon |
 | Kate | Marie Valdez |
 | Mabel | Kathleen Roche |
+| Major General Stanley | Florenz Ames |
 | Major-General Stanley | Florenz Ames |
 | Ruth | Catherine Judah |
 | Samuel | Bertram Peacock |
@@ -236,11 +495,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | RH Burnside |
 
 ## Design
 
@@ -250,6 +512,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Gilbert and Sullivan Opera Company |
 | producer | RH Burnside |
 
 ## Stage Crew
@@ -264,6 +527,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

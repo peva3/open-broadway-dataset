@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New Century Theatre"
+    - name: "City Center"
       city: "New York"
       start: "1946-06-03"
       end: "1946-06-15"
@@ -381,7 +381,7 @@ sources:
 
 # Hamlet
 
-*Revival play · opened 03 June 1946 at the New Century Theatre, New York*
+*Revival play · opened 03 June 1946 at the City Center, New York*
 
 ## Summary
 
@@ -400,7 +400,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | New Century Theatre, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway

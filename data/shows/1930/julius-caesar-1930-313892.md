@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Sam S. Shubert Theatre"
+    - name: "Ambassador Theatre"
       city: "New York"
       start: "1930-12-25"
       end: null
@@ -104,7 +104,7 @@ sources:
 
 # Julius Caesar
 
-*Revival play · opened 25 December 1930 at the Sam S. Shubert Theatre, New York*
+*Revival play · opened 25 December 1930 at the Ambassador Theatre, New York*
 
 ## Summary
 
@@ -123,7 +123,7 @@ Julius Caesar was among the first plays performed at the Globe Theatre and has r
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway

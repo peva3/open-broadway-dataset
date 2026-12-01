@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-09"
-  closing: null
+  closing: "1936-07-17"
 counts:
   previews: null
   performances: 56
@@ -22,7 +22,7 @@ venues:
     - name: "Lafayette Theatre"
       city: "New York"
       start: "1936-04-09"
-      end: null
+      end: "1936-07-17"
       note: null
   pre_broadway:
     flagged: false
@@ -268,12 +268,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Witch Doctor"
+      performer: "Abdul"
+      person_id: "pbp-abdul"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain"
+      performer: "Gabriel Brown"
+      person_id: "pbp-gabrielbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Macbeth; The Duchess"
+      performer: "Alma Dickson"
+      person_id: "3923"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "direction"
+      role: "Staging"
       name: "Orson Welles"
       person_id: "86176"
     - department: "design"
@@ -284,10 +309,28 @@ people:
       role: "scenic designer"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -324,7 +367,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -355,12 +397,12 @@ sources:
 | Opened | 1936-04-09 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1936-07-17 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lafayette Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -374,6 +416,7 @@ No pre-Broadway engagement recorded.
 | Attendant | George Thomas |
 | Banquo | Canada Lee |
 | Captain | Lisle Grenidge |
+| Captain | Gabriel Brown |
 | Chamberlain | William Cumberbatch |
 | Chamberlain | Halle Howard |
 | Doctor | Laurence Chenault |
@@ -384,6 +427,7 @@ No pre-Broadway engagement recorded.
 | Fleance | Carl Crawford |
 | Hecate | Eric Burroughs |
 | Lady Macbeth | Edna Thomas |
+| Lady Macbeth; The Duchess | Alma Dickson |
 | Lady Macduff | Marie Young |
 | Lennox | Thomas Anderson |
 | Lord | Charles Collins |
@@ -403,6 +447,7 @@ No pre-Broadway engagement recorded.
 | The Nurse | Virginia Girvin |
 | The Priest | Al Watts |
 | Third Witch | Zola King |
+| Witch Doctor | Abdul |
 | Young Macduff | Bertram Holmes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -423,12 +468,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Orson Welles |
 | director (staging) | Orson Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nat Karson |
+| Lighting Design | Feder |
+| Scenic Design | Nat Karson |
 | lighting designer | A H Feder |
 | scenic designer | Nat Karson |
 
@@ -436,6 +485,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John Houseman, Negro Theatre Unit of the Federal Theatre Project of the WPA |
 | producer | John Houseman |
 
 ## Stage Crew
@@ -450,6 +500,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangement in Three Acts and Eight Scenes | Orson Welles |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -470,7 +522,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -11,10 +11,10 @@ status: "closed"
 dates:
   preview_start: "2019-09-13"
   opening: "2019-10-02"
-  closing: "2020-01-12"
+  closing: "2022-01-02"
 counts:
   previews: null
-  performances: 188
+  performances: 84
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Booth Theatre"
       city: "New York"
       start: "2019-10-02"
-      end: "2020-01-12"
+      end: "2022-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -311,13 +311,13 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-09-15"
-  last_week: "2020-01-12"
-  weeks: 18
-  total_gross: 13324016
-  total_attendance: 97152
-  total_performances: 117
-  average_ticket: 137.15
-  average_capacity_pct: 90.7
+  last_week: "2022-01-02"
+  weeks: 31
+  total_gross: 17714156
+  total_attendance: 152071
+  total_performances: 201
+  average_ticket: 116.49
+  average_capacity_pct: 83.6
   best_week: "2020-01-12"
   best_week_gross: 1062219
   coverage_end: "2026-11-22"
@@ -412,6 +412,71 @@ box_office:
       attendance: 6218
       capacity_pct: 101.6
       performances: 8
+    - week: "2021-10-10"
+      gross: 435389
+      attendance: 3244
+      capacity_pct: 84.59
+      performances: 0
+    - week: "2021-10-17"
+      gross: 510873
+      attendance: 4706
+      capacity_pct: 76.69
+      performances: 0
+    - week: "2021-10-24"
+      gross: 308081
+      attendance: 4780
+      capacity_pct: 77.9
+      performances: 7
+    - week: "2021-10-31"
+      gross: 246635
+      attendance: 4408
+      capacity_pct: 71.84
+      performances: 8
+    - week: "2021-11-07"
+      gross: 297786
+      attendance: 4062
+      capacity_pct: 66.2
+      performances: 8
+    - week: "2021-11-14"
+      gross: 277265
+      attendance: 4153
+      capacity_pct: 67.68
+      performances: 8
+    - week: "2021-11-21"
+      gross: 249627
+      attendance: 4666
+      capacity_pct: 76.04
+      performances: 8
+    - week: "2021-11-28"
+      gross: 368112
+      attendance: 3952
+      capacity_pct: 64.41
+      performances: 8
+    - week: "2021-12-05"
+      gross: 240283
+      attendance: 4331
+      capacity_pct: 70.58
+      performances: 8
+    - week: "2021-12-12"
+      gross: 215576
+      attendance: 3881
+      capacity_pct: 84.33
+      performances: 6
+    - week: "2021-12-19"
+      gross: 486956
+      attendance: 5031
+      capacity_pct: 93.7
+      performances: 7
+    - week: "2021-12-26"
+      gross: 340620
+      attendance: 3555
+      capacity_pct: 57.94
+      performances: 8
+    - week: "2022-01-02"
+      gross: 412937
+      attendance: 4150
+      capacity_pct: 67.63
+      performances: 8
 wikipedia:
   title: "Freestyle Love Supreme"
   url: "https://en.wikipedia.org/wiki/Freestyle_Love_Supreme"
@@ -468,8 +533,8 @@ Freestyle Love Supreme is an improvisational hip-hop (also known as freestyle ra
 | Opened | 2019-10-02 |
 | Previewed from | 2019-09-13 |
 | Previews | unknown |
-| Closed | 2020-01-12 |
-| Performances | 188 |
+| Closed | 2022-01-02 |
+| Performances | 84 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Booth Theatre, New York |
@@ -594,14 +659,14 @@ No cast replacements recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 18 |
+| Reported weeks | 31 |
 | First report | 2019-09-15 |
-| Last report | 2020-01-12 |
-| Total gross | $13,324,016 |
-| Paid attendance | 97,152 |
-| Reported performances | 117 |
-| Average ticket | $137.15 |
-| Average capacity | 90.7% |
+| Last report | 2022-01-02 |
+| Total gross | $17,714,156 |
+| Paid attendance | 152,071 |
+| Reported performances | 201 |
+| Average ticket | $116.49 |
+| Average capacity | 83.6% |
 | Best week | 2020-01-12 · $1,062,219 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.

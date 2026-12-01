@@ -16,6 +16,7 @@ OBD CSV export            ──▶  obd.Dataset (in memory)   ──▶  data/s
 Playbill Vault show index ──▶  playbill_shows.search/choose
 Playbill person lists     ──▶  playbill_shows.fill/apply
 Drama Nerds CC0 export    ──▶  dramanerds.choose/apply
+BroadwayWorld show pages  ──▶  broadwayworld.apply
 Wikipedia API             ──▶  wikipedia.resolve_all    ──┐
 Playbill weekly grosses   ──▶  grosses.load_playbill    ──┼─▶  render.render_show
 CORGIS weekly grosses     ──▶  grosses.load_corgis      ──┤
@@ -144,13 +145,13 @@ substring variant of a still-running show, or whose dates overlap a seed run,
 is not duplicated. A variant of a production that closed decades ago does not
 suppress a new show of a similar name (for example *The Outsiders*, 2024). Discovered records carry `discovered-from-box-office` and no seed
 credits; their opening date is only filled when a dated Wikipedia sentence
-confirms it; Playbill's dated production record fills the rest, leaving 187 of
-the 188 rendered discovered runs with an opening date.
+confirms it; Playbill's dated production record fills the rest, leaving 181 of
+the 182 rendered discovered runs with an opening date.
 
 ### 2026-12-01 — Playbill Vault fills credits, not just grosses
 
 The seed's credit depth is uneven: understudies are effectively absent, and the
-188 discovered runs have no seed credits at all. Playbill's
+182 discovered runs have no seed credits at all. Playbill's
 public show index identifies the matching Broadway production, and its person
 list supplies the original cast, replacements, standbys/understudies/swings,
 music team and production team with character or job labels. That is the only
@@ -159,6 +160,15 @@ Playbill's dated theatre also overrides a seed venue that names only the
 pre-Broadway tryout house. Credits are merged, never replaced; a person is
 matched by normalised name to an existing id, otherwise a deterministic
 `pbp-<name>` id is created so reruns are stable.
+
+### 2026-12-01 — BroadwayWorld is a last-resort credit supplement
+
+BroadwayWorld reuses the seed's IBDB-style show ids, so a cast page can be
+fetched by id without another identity match. It is applied only after
+Playbill and Drama Nerds: cast is added only to productions with no cast at
+all, and production-team lines only when the person/role pair is missing. Its
+old-show coverage is thin — 88 of 624 gap pages had data — so it is a supplement,
+never a primary source, and it never overwrites a Playbill credit.
 
 ### 2026-12-01 — Drama Nerds is a CC0 gap-filler, not a rival index
 
@@ -200,7 +210,7 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
 - **No billing order.** The seed sorts credits alphabetically; "top billing" is
   not recoverable from it.
 - **Seed ends in 2020.** Productions opening 2021–2026 are absent from the seed;
-  `discover.py` adds the runs that appear in weekly grosses (188 rendered after
+  `discover.py` adds the runs that appear in weekly grosses (182 rendered after
   merging 19 back into the seed), but a short run with no reported week can
   still be missing.
 - **Credit depth is uneven.** Playbill supplies understudies and replacements for

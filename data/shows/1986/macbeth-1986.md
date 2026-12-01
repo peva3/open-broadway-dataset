@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Estelle Parsons"
       person_id: "31796"
+    - department: "direction"
+      role: "Director"
+      name: "Estelle Parsons"
+      person_id: "31796"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -57,8 +61,23 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Victor En Yu Tan"
+      person_id: "pbp-victorenyutan"
   producers:
     - role: "producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Producer"
       name: "Joseph Papp"
       person_id: "59906"
   crew: []
@@ -162,12 +181,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Estelle Parsons |
 | director | Estelle Parsons |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Victor En Yu Tan |
+| Scenic Design | Loren Sherman |
 | costume designer | Ruth Morley |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Loren Sherman |
@@ -176,6 +199,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Papp |
 | producer | Joseph Papp |
 
 ## Stage Crew
@@ -190,6 +214,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

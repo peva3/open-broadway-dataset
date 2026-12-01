@@ -311,12 +311,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Isabel"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "William Danforth"
+      person_id: "110467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Anne Yago"
+      person_id: "5949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Bernard J. Lane"
+      person_id: "pbp-bernardjlane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Pirates, Police and General Stanley's Da"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
     - department: "direction"
@@ -327,7 +408,18 @@ people:
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+  producers:
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -420,6 +512,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chorus of Pirates, Police and General Stanley's Da | Adele Story |
 | Chorus of Pirates, Police and General Stanley's Da | Charlotte La Rose |
+| Chorus of Pirates, Police and General Stanley's Da | Charlotte LaRose |
 | Chorus of Pirates, Police and General Stanley's Da | Edith Artley |
 | Chorus of Pirates, Police and General Stanley's Da | Edward Taylor |
 | Chorus of Pirates, Police and General Stanley's Da | Eleanor Gilmore |
@@ -439,17 +532,25 @@ No pre-Broadway engagement recorded.
 | Chorus of Pirates, Police and General Stanley's Da | Mabel Thompson |
 | Chorus of Pirates, Police and General Stanley's Da | Marie Pittman |
 | Chorus of Pirates, Police and General Stanley's Da | Martin Lilienfield |
+| Chorus of Pirates, Police and General Stanley's Da | Mary Jo Matthews |
 | Chorus of Pirates, Police and General Stanley's Da | Mary Joe Matthews |
 | Chorus of Pirates, Police and General Stanley's Da | Marynia Apel |
 | Chorus of Pirates, Police and General Stanley's Da | Olga Schumacher |
 | Chorus of Pirates, Police and General Stanley's Da | Patricia Clark |
 | Chorus of Pirates, Police and General Stanley's Da | Ramon Recalde |
 | Chorus of Pirates, Police and General Stanley's Da | Rosa Rubenstein |
+| Chorus of Pirates, Police and General Stanley's Da | Rosalind Shaw |
 | Chorus of Pirates, Police and General Stanley's Da | Rosalyn Shaw |
 | Chorus of Pirates, Police and General Stanley's Da | Bernard Lane |
 | Chorus of Pirates, Police and General Stanley's Da | Bert Melrose |
+| Chorus of Pirates, Police and General Stanley's Da | Bernard J. Lane |
 | Edith | Frances Moore |
+| Edward | William Danforth |
 | Frederic | Howard Marsh |
+| Isabel | Frances Baviello |
+| Kate | Georgina Dieter |
+| Mabel | Vivian Hart |
+| Major General Stanley | Frank Moulan |
 | Performer | Vivian Hart |
 | Performer | William Danforth |
 | Performer | Frances Baviello |
@@ -457,6 +558,8 @@ No pre-Broadway engagement recorded.
 | Performer | Georgina Dieter |
 | Performer | Anne Yago |
 | Richard | Herbert Waterous |
+| Richard | Herbert Waterous |
+| Ruth | Anne Yago |
 | Samuel | Sano Marco |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -473,22 +576,28 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | art director | John C Baatz |
 | director (staging) | Milton Aborn |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Eaves Costume Company |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The Civic Light Opera Company |
 
 ## Stage Crew
 
@@ -502,6 +611,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | John C Baatz |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

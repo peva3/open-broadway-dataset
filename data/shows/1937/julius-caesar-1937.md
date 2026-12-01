@@ -11,7 +11,7 @@ status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-11"
-  closing: "1938-05-28"
+  closing: "1938-03-28"
 counts:
   previews: null
   performances: 157
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "National Theatre"
+    - name: "Mercury Theatre"
       city: "New York"
       start: "1937-11-11"
-      end: "1938-05-28"
+      end: "1938-03-28"
       note: null
   pre_broadway:
     flagged: false
@@ -163,12 +163,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alice Frost"
+      person_id: "3272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Decius Brutus"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Elliott Reid"
+      person_id: "30083"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Marc Blitzstein"
+      person_id: "71981"
+    - department: "music"
+      role: "Incidental Music"
       name: "Marc Blitzstein"
       person_id: "71981"
     - department: "direction"
@@ -179,11 +218,25 @@ people:
       role: "director"
       name: "Orson Welles"
       person_id: "86176"
+    - department: "direction"
+      role: "Director"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+  producers:
+    - role: "Producer"
+      name: "Orson Welles"
+      person_id: "86176"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
   crew:
     - role: "production manager"
       name: "Jean Rosenthal"
@@ -192,6 +245,15 @@ people:
       name: "Walter Ash"
       person_id: "108920"
     - role: "assistant stage manager"
+      name: "William Alland"
+      person_id: "110173"
+    - role: "Production Manager"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "Stage Manager"
+      name: "Walter Thompson Ash"
+      person_id: "109331"
+    - role: "Assistant Stage Manager"
       name: "William Alland"
       person_id: "110173"
   orchestra: []
@@ -252,7 +314,7 @@ sources:
 
 # Julius Caesar
 
-*Revival play · opened 11 November 1937 at the National Theatre, New York*
+*Revival play · opened 11 November 1937 at the Mercury Theatre, New York*
 
 ## Summary
 
@@ -267,11 +329,11 @@ Julius Caesar was among the first plays performed at the Globe Theatre and has r
 | Opened | 1937-11-11 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | 1938-05-28 |
+| Closed | 1938-03-28 |
 | Performances | 157 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | National Theatre, New York |
+| Broadway theatre | Mercury Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -289,6 +351,7 @@ No pre-Broadway engagement recorded.
 | Cinna | Ted Reid |
 | Cinna, the Poet | Norman Lloyd |
 | Decius Brutus | John Hoysradt |
+| Decius Brutus | John Hoyt |
 | Flavius | William Mowry |
 | Julius Caesar | Joseph Holland |
 | Ligarius | Grover Burgess |
@@ -298,9 +361,13 @@ No pre-Broadway engagement recorded.
 | Marullus | William Alland |
 | Metellus Cimber | Stefan Schnabel |
 | Octavius Caesar | Francis Carpenter |
+| Performer | Elliott Reid |
 | Portia | Muriel Brassler |
 | Publius | Joseph Cotten |
 | Trebonius | John A Willard |
+| Unnamed role | Alice Frost |
+| Unnamed role | Edmond O'Brien |
+| Unnamed role | Polly Rowles |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -316,12 +383,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Marc Blitzstein |
 | composer (incidental music) | Marc Blitzstein |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Orson Welles |
 | assistant director | Hiram Sherman |
 | director | Orson Welles |
 
@@ -329,18 +398,24 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Samuel Leve |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Henry Senber |
+| Producer | John Houseman, Orson Welles |
 | press representative | Henry Senber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Alland |
+| Production Manager | Jean Rosenthal |
+| Stage Manager | Walter Thompson Ash |
 | assistant stage manager | William Alland |
 | production manager | Jean Rosenthal |
 | stage manager | Walter Ash |
@@ -353,6 +428,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer; Sailor"
+      performer: "Paul Menard"
+      person_id: "87840"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer; Valentine"
+      performer: "Winston Ross"
+      person_id: "112046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Sea Captain"
+      performer: "Tom Emlyn Williams"
+      person_id: "105377"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,16 +185,35 @@ people:
       role: "musical director"
       name: "Harold R Coletta"
       person_id: "43404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold R Coletta"
+      person_id: "43404"
     - department: "direction"
       role: "director"
+      name: "Valentine Windt"
+      person_id: "106570"
+    - department: "direction"
+      role: "Director"
       name: "Valentine Windt"
       person_id: "106570"
     - department: "design"
       role: "scenic designer"
       name: "Louis Kennel"
       person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Design"
+      name: "Louis Kennel"
+      person_id: "69152"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
@@ -181,6 +221,12 @@ people:
       name: "John Paul"
       person_id: "58315"
     - role: "assistant stage manager"
+      name: "Joseph Leon"
+      person_id: "59762"
+    - role: "Production Stage Manager"
+      name: "John Paul"
+      person_id: "58315"
+    - role: "Assistant Stage Manager"
       name: "Joseph Leon"
       person_id: "59762"
   orchestra: []
@@ -279,8 +325,11 @@ No pre-Broadway engagement recorded.
 | Malvolio | Arnold Moss |
 | Maria | Ruth Enders |
 | Officer | Winston Ross |
+| Officer; Sailor | Paul Menard |
+| Officer; Valentine | Winston Ross |
 | Olivia | Nina Foch |
 | Orsino | Henry Brandon |
+| Priest; Sea Captain | Tom Emlyn Williams |
 | Sailor | Paul Menard |
 | Sea Captain | Tom Emlyn Williams |
 | Sebastian | William Bromfield |
@@ -303,24 +352,32 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Harold R Coletta |
 | musical director | Harold R Coletta |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Valentine Windt |
 | director | Valentine Windt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Louis Kennel |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Jane Broder |
+| General Manager | J Charles Gilbert |
+| Press Representative | Richard Maney |
+| Producer | Roger L Stevens |
 | casting consultant | Jane Broder |
 | general manager | J Charles Gilbert |
 | press representative | Richard Maney |
@@ -330,6 +387,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Leon |
+| Production Stage Manager | John Paul |
 | assistant stage manager | Joseph Leon |
 | production stage manager | John Paul |
 
@@ -341,6 +400,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Management | Michael Myerberg |
+| Playwright | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-02-18"
   opening: "1973-03-01"
   closing: "1973-04-07"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1973-03-01"
       end: "1973-04-07"
@@ -247,12 +247,120 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Launcelot Gobbo"
+      performer: "Daniel Sullivan"
+      person_id: "21069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Duke of Venice; Prince of Aragon"
+      performer: "Michael Clarke Laurence"
+      person_id: "78540"
+      covers: null
+      start: null
+      end: null
+    - character: "Gratiano"
+      performer: "Richard Council"
+      person_id: "92622"
+      covers: null
+      start: null
+      end: null
+    - character: "Leonardo"
+      performer: "Calvin Culver"
+      person_id: "14012"
+      covers: null
+      start: null
+      end: null
+    - character: "Shylock"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Nerissa"
+      performer: "Caroline Kava"
+      person_id: "14923"
+      covers: null
+      start: null
+      end: null
+    - character: "Launcelot Gobbo"
+      performer: "Robert La Tourneaux"
+      person_id: "94375"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorenzo"
+      performer: "Joseph Lambie"
+      person_id: "59746"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica; Salaria"
+      performer: "Amy Levitt"
+      person_id: "4396"
+      covers: null
+      start: null
+      end: null
+    - character: "Bassanio"
+      performer: "Everett McGill"
+      person_id: "33071"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Ellen Newman"
+      person_id: "29985"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Stephano"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince of Morocco"
+      performer: "Sterling St Jacques"
+      person_id: "101460"
+      covers: null
+      start: null
+      end: null
+    - character: "Court Clerk"
+      performer: "Jimmie Ray Weeks"
+      person_id: "55624"
+      covers: null
+      start: null
+      end: null
+    - character: "Tubal"
+      performer: "Peter Weller"
+      person_id: "89471"
+      covers: null
+      start: null
+      end: null
+    - character: "Salarino"
+      performer: "William Wright"
+      person_id: "111732"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Cathy MacDonald"
       person_id: "15523"
     - department: "direction"
@@ -263,6 +371,14 @@ people:
       role: "assistant to the director"
       name: "Joan Houseman"
       person_id: "55932"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Lincoln Center Public Relations Director"
+      name: "Susan Bloch"
+      person_id: "102039"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -275,7 +391,34 @@ people:
       role: "hair designer"
       name: "Jim Sullivan"
       person_id: "55570"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Projection Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Jim Sullivan"
+      person_id: "55570"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -284,6 +427,15 @@ people:
       name: "Bruce Hoover"
       person_id: "13186"
     - role: "stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Production Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
   orchestra: []
@@ -317,11 +469,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -344,7 +493,7 @@ sources:
 
 # The Merchant of Venice
 
-*Revival play · opened 01 March 1973 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 01 March 1973 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -357,13 +506,13 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | Field | Value |
 | --- | --- |
 | Opened | 1973-03-01 |
-| Previewed from | — |
+| Previewed from | 1973-02-18 |
 | Previews | 12 |
 | Closed | 1973-04-07 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -387,6 +536,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Amy Levitt |
 | Ensemble | James Ray Weeks |
 | Ensemble | James Whittle |
+| Ensemble | Jimmie Ray Weeks |
 | Ensemble | Joseph Lambie |
 | Ensemble | Peter Weller |
 | Ensemble | Richard Council |
@@ -394,6 +544,7 @@ No pre-Broadway engagement recorded.
 | Gratiano | Philip Bosco |
 | Jessica | Roberta Maxwell |
 | Launcelot Gobbo | Dan Sullivan |
+| Launcelot Gobbo | Daniel Sullivan |
 | Leonardo | Robert Phalen |
 | Lorenzo | Peter Coffield |
 | Nerissa | Olivia Cole |
@@ -410,7 +561,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio; Stephano | Casper Roos | Understudy/Swing |
+| Bassanio | Everett McGill | Understudy/Swing |
+| Court Clerk | Jimmie Ray Weeks | Understudy/Swing |
+| Duke of Venice; Prince of Aragon | Michael Clarke Laurence | Understudy/Swing |
+| Gratiano | Richard Council | Understudy/Swing |
+| Jessica; Salaria | Amy Levitt | Understudy/Swing |
+| Launcelot Gobbo | Robert La Tourneaux | Understudy/Swing |
+| Leonardo | Calvin Culver | Understudy/Swing |
+| Lorenzo | Joseph Lambie | Understudy/Swing |
+| Nerissa | Caroline Kava | Understudy/Swing |
+| Portia | Ellen Newman | Understudy/Swing |
+| Prince of Morocco | Sterling St Jacques | Understudy/Swing |
+| Salarino | William Wright | Understudy/Swing |
+| Shylock | Ray Fry | Understudy/Swing |
+| Tubal | Peter Weller | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -420,12 +587,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Cathy MacDonald |
 | musical supervisor | Cathy MacDonald |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
+| Lincoln Center Public Relations Director | Susan Bloch |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
 
@@ -433,6 +603,12 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | Jim Sullivan |
+| Lighting Design | James Tilton |
+| Make-Up Design | Jim Sullivan |
+| Projection Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Ann Roth |
 | hair designer | Jim Sullivan |
 | lighting designer | James Tilton |
@@ -441,6 +617,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Hy Jacobs, Lawrence Weiner |
+| Casting | Frederick Brahms |
+| General Manager | Alan Mandell |
+| Producer | Lincoln Center Theater |
 | advertising | Hy Jacobs |
 | general manager | Alan Mandell |
 
@@ -448,6 +628,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Bruce A Hoover |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Patrick Horrigan |
 | production manager | Bruce Hoover |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Patrick Horrigan |
@@ -460,6 +643,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lincoln Center Public Relations Assistant | Norman J F Lombino |
+| Lincoln Center Public Relations Associate | William Schelble |
+| Photographer | Martha Swope |
+| Production Supervisor | Frank Bayer |
+| Writer | William Shakespeare |
 | assistant to miss roth | David Charles |
 | playwright | William Shakespeare |
 | production photographer | Martha Swope |
@@ -491,15 +679,13 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

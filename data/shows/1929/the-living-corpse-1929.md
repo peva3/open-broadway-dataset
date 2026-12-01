@@ -364,6 +364,10 @@ people:
       role: "Staging"
       name: "Jacob Ben Ami"
       person_id: "50863"
+    - department: "direction"
+      role: "Director"
+      name: "Jacob Ben Ami"
+      person_id: "50863"
   producers: []
   crew: []
   orchestra: []
@@ -518,6 +522,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jacob Ben Ami |
 | Staging | Jacob Ben Ami |
 | director (staging) | Jacob Ben Ami |
 

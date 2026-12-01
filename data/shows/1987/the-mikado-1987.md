@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-03-31"
   opening: "1987-04-02"
   closing: "1987-05-03"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "Virginia Theatre"
       city: "New York"
       start: "1987-04-02"
       end: "1987-05-03"
@@ -290,7 +290,103 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ko-Ko"
+      performer: "Eric Donkin"
+      person_id: "31143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat"
+      performer: "David Gonzales"
+      person_id: "21781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Glori Gage"
+      person_id: "41015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Herbert"
+      person_id: "64719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lyndsay Richardson"
+      person_id: "70389"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joy Thompson Allen"
+      person_id: "60473"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Katisha"
+      performer: "Elizabeth Adams"
+      person_id: "29478"
+      covers: null
+      start: null
+      end: null
+    - character: "Pish-Tush; Pooh-Bah"
+      performer: "Stephen Beamish"
+      person_id: "101198"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mikado of Japan"
+      performer: "Timothy Cruickshank"
+      person_id: "105042"
+      covers: null
+      start: null
+      end: null
+    - character: "Nanki-Poo"
+      performer: "Paul D Gatchell"
+      person_id: "87532"
+      covers: null
+      start: null
+      end: null
+    - character: "Nanki-Poo"
+      performer: "Richard March"
+      person_id: "92957"
+      covers: null
+      start: null
+      end: null
+    - character: "Yum-Yum"
+      performer: "Janet Martin"
+      person_id: "52908"
+      covers: null
+      start: null
+      end: null
+    - character: "Pitti-Sing"
+      performer: "Karen Skidmore"
+      person_id: "61835"
+      covers: null
+      start: null
+      end: null
+    - character: "Peep-Bo"
+      performer: "Marcia Tratt"
+      person_id: "72190"
+      covers: null
+      start: null
+      end: null
+    - character: "Ko-Ko"
+      performer: "Jim White"
+      person_id: "55592"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -304,6 +400,14 @@ people:
       person_id: "18218"
     - department: "music"
       role: "conductor"
+      name: "Fen Watkin"
+      person_id: "33645"
+    - department: "music"
+      role: "Musical Director"
+      name: "Berthold Carrière"
+      person_id: "10057"
+    - department: "music"
+      role: "Conductor"
       name: "Fen Watkin"
       person_id: "33645"
     - department: "direction"
@@ -322,6 +426,26 @@ people:
       role: "assistant director"
       name: "Kelly Robinson"
       person_id: "63106"
+    - department: "direction"
+      role: "Director"
+      name: "Brian Macdonald"
+      person_id: "12903"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Brian Macdonald"
+      person_id: "12903"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kelly Robinson"
+      person_id: "63106"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Kelly Robinson"
+      person_id: "63106"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremy Lach"
+      person_id: "54740"
     - department: "design"
       role: "assistant costume designer"
       name: "Lisa Hughes"
@@ -338,6 +462,42 @@ people:
       role: "scenic designer"
       name: "Susan Benson"
       person_id: "102031"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Susan Benson"
+      person_id: "102031"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Benson"
+      person_id: "102031"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael J Whitfield"
+      person_id: "78803"
+    - department: "design"
+      role: "Wig Styling"
+      name: "Doreen Freeman"
+      person_id: "pbp-doreenfreeman"
+    - department: "design"
+      role: "Wigmaster"
+      name: "Paul Elliot"
+      person_id: "pbp-paulelliot"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Douglas McLean"
+      person_id: "25713"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lisa Hughes"
+      person_id: "67998"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lisa Hughes"
+      person_id: "67998"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Robert Bosworth"
+      person_id: "93789"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -345,11 +505,32 @@ people:
     - role: "producer"
       name: "David Mirvish"
       person_id: "22070"
+    - role: "Executive Producer"
+      name: "Brian Macdonald"
+      person_id: "12903"
+    - role: "Producer"
+      name: "David Mirvish"
+      person_id: "22070"
+    - role: "Producer"
+      name: "Ed Mirvish"
+      person_id: "26601"
+    - role: "Producer"
+      name: "Brian Macdonald Productions"
+      person_id: "pbp-brianmacdonaldproductions"
+    - role: "Original Producer"
+      name: "The Stratford Festival of Canada"
+      person_id: "pbp-thestratfordfestivalofcanada"
   crew:
     - role: "stage manager"
       name: "Pat Thomas"
       person_id: "86874"
     - role: "assistant stage manager"
+      name: "Shirley Third"
+      person_id: "99959"
+    - role: "Stage Manager"
+      name: "Pat Thomas"
+      person_id: "86874"
+    - role: "Assistant Stage Manager"
       name: "Shirley Third"
       person_id: "99959"
   orchestra: []
@@ -409,7 +590,7 @@ awards:
     result: "nominated"
     recipient: "Brian Macdonald"
     recipient_type: "person"
-    person_id: "12902"
+    person_id: null
     productions:
       - "The Mikado"
     production_ids:
@@ -424,7 +605,7 @@ awards:
     result: "nominated"
     recipient: "Brian Macdonald"
     recipient_type: "person"
-    person_id: "12902"
+    person_id: null
     productions:
       - "The Mikado"
     production_ids:
@@ -437,11 +618,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -468,7 +646,7 @@ sources:
 
 # The Mikado
 
-*Revival musical · opened 02 April 1987 at the New York City Center, New York*
+*Revival musical · opened 02 April 1987 at the Virginia Theatre, New York*
 
 ## Summary
 
@@ -480,13 +658,13 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | Field | Value |
 | --- | --- |
 | Opened | 1987-04-02 |
-| Previewed from | — |
+| Previewed from | 1987-03-31 |
 | Previews | 3 |
 | Closed | 1987-05-03 |
 | Performances | 37 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -498,6 +676,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Acrobat | Walter Quigley |
+| Acrobat | David Gonzales |
 | Chorus | Timothy Cruikshank |
 | Chorus | Bradley C Rudy |
 | Chorus | Aggie Gekuta Elliot |
@@ -519,12 +698,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Debora Joy |
 | Ensemble | Elizabeth Adams |
 | Ensemble | Gerald Smuin |
+| Ensemble | Glori Gage |
 | Ensemble | Janet Martin |
 | Ensemble | Jim White |
+| Ensemble | Joy Thompson Allen |
+| Ensemble | Larry Herbert |
+| Ensemble | Lyndsay Richardson |
 | Ensemble | Marcia Tratt |
 | Ensemble | Paul D Gatchell |
 | Ensemble | Richard March |
 | Katisha | Arlene Meadows |
+| Ko-Ko | Eric Donkin |
 | KoKo | Eric Donkin |
 | Nanki-Poo | John Keane |
 | Peep-Bo | Karen Skidmore |
@@ -539,7 +723,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Katisha | Elizabeth Adams | Understudy/Swing |
+| Ko-Ko | Jim White | Understudy/Swing |
+| Nanki-Poo | Paul D Gatchell | Understudy/Swing |
+| Nanki-Poo | Richard March | Understudy/Swing |
+| Peep-Bo | Marcia Tratt | Understudy/Swing |
+| Pish-Tush; Pooh-Bah | Stephen Beamish | Understudy/Swing |
+| Pitti-Sing | Karen Skidmore | Understudy/Swing |
+| The Mikado of Japan | Timothy Cruickshank | Understudy/Swing |
+| Yum-Yum | Janet Martin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -549,6 +743,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Fen Watkin |
+| Musical Director | Berthold Carrière |
 | assistant musical director | Chuck Homewood |
 | conductor | Fen Watkin |
 | musical director | Berthold Carrière |
@@ -557,6 +753,11 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Kelly Robinson |
+| Assistant Director | Kelly Robinson |
+| Choreographer | Brian Macdonald |
+| Director | Brian Macdonald |
+| Technical Director | Jeremy Lach |
 | assistant director | Kelly Robinson |
 | assistant to the director | Anne Wooten |
 | director | Brian MacDonald |
@@ -566,6 +767,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Lisa Hughes |
+| Assistant Lighting Design | Robert Bosworth |
+| Assistant Scenic Design | Lisa Hughes |
+| Associate Scenic Design | Douglas McLean |
+| Costume Design | Susan Benson |
+| Lighting Design | Michael J Whitfield |
+| Scenic Design | Susan Benson |
+| Wig Styling | Doreen Freeman |
+| Wigmaster | Paul Elliot |
 | assistant costume designer | Lisa Hughes |
 | assistant lighting designer | Robert Bosworth |
 | lighting designer | Michael J Whitfield |
@@ -575,6 +785,12 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lynn McKay |
+| Executive Producer | Brian Macdonald |
+| General Manager | Frank Scardino Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Original Producer | The Stratford Festival of Canada |
+| Producer | Brian Macdonald Productions, David Mirvish, Ed Mirvish |
 | company manager | Lynn McKay |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
@@ -585,6 +801,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Shirley Third |
+| Stage Manager | Pat Thomas |
 | assistant stage manager | Shirley Third |
 | stage manager | Pat Thomas |
 
@@ -596,6 +814,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | John Banks |
+| Additional musical arrangements | Berthold Carrière |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 | settings | Douglas McLean |
@@ -647,13 +869,9 @@ Yum-Yum's friends are preparing her for her wedding ("Braid the raven hair"). Sh
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

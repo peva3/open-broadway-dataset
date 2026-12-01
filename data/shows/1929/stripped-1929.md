@@ -98,6 +98,10 @@ people:
       role: "Staging"
       name: "Lionel Atwill"
       person_id: "67895"
+    - department: "direction"
+      role: "Director"
+      name: "Lionel Atwill"
+      person_id: "67895"
   producers: []
   crew: []
   orchestra: []
@@ -207,6 +211,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lionel Atwill |
 | Staging | Lionel Atwill |
 | director (staging) | Lionel Atwill |
 

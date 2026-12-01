@@ -864,8 +864,8 @@ people:
       person_id: "63833"
       character: "Swing"
     - role: "Replacement Performer"
-      name: "Jessie Hooker Bailey"
-      person_id: "pbd-jessiehookerbailey"
+      name: "Jessie Hooker-Bailey"
+      person_id: "pbp-jessiehookerbailey"
       character: "Swing"
     - role: "Replacement Performer"
       name: "Kris Roberts"
@@ -2723,7 +2723,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Aisha Jackson | Replacement Performer |
 | Swing | Kevin Duda | Replacement Performer |
 | Swing | Kimber Elayne Sprawl | Replacement Performer |
-| Swing | Jessie Hooker Bailey | Replacement Performer |
+| Swing | Jessie Hooker-Bailey | Replacement Performer |
 | Swing | Kris Roberts | Replacement Performer |
 | Swing | Tynia Brandon | Replacement Performer |
 | Swing; Barry Mann; Don Kirshner; Gerry Goffin | Rob Marnell | Replacement Performer |

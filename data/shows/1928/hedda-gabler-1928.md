@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-26"
-  closing: null
+  closing: "1928-04-01"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1928-03-26"
-      end: null
+      end: "1928-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Thea Elvstead"
+      performer: "Josephine Hutchinson"
+      person_id: "60205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hedda Tesman"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,14 +101,29 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "costume designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew:
     - role: "assistant stage manager"
       name: "Francoise Du Moulin"
@@ -102,6 +131,15 @@ people:
     - role: "stage manager"
       name: "Walter Tupper Jones"
       person_id: "109341"
+    - role: "Stage Manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+    - role: "Assistant Stage Manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "Assistant Stage Manager"
+      name: "Landon Herrick"
+      person_id: "64569"
   orchestra: []
   replacements: []
 box_office:
@@ -136,7 +174,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,12 +213,12 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | Opened | 1928-03-26 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1928-04-01 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,8 +232,10 @@ No pre-Broadway engagement recorded.
 | Eilert Lovborg | Donald Cameron |
 | George Tesman | Paul Leyssac |
 | Hedda Tesman | Eva Le Gallienne |
+| Hedda Tesman | Eva LeGallienne |
 | Judge Brack | Sayre Crawley |
 | Miss Julia Tesman | Alma Kruger |
+| Thea Elvstead | Josephine Hutchinson |
 | Thea Elvsted | Josephine Hutchinson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -217,18 +256,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | costume designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | business manager | Caroline King Drum |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -236,6 +279,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
 | stage manager | Walter Tupper Jones |
 
@@ -247,6 +292,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Aline Bernstein | Irene Sharaff |
+| Manager | Caroline King Drum |
+| Revised Translation | Eva LeGallienne, Paul Leyssac |
+| Writer | Henrik Ibsen |
 | assistant to aline bernstein | Irene Sharaff |
 | playwright | Henrik Ibsen |
 
@@ -272,7 +321,6 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

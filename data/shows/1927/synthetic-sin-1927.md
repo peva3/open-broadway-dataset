@@ -147,6 +147,10 @@ people:
       role: "Staging"
       name: "Franklyn Underwood"
       person_id: "36231"
+    - department: "direction"
+      role: "Director"
+      name: "Franklyn Underwood"
+      person_id: "36231"
   producers: []
   crew: []
   orchestra: []
@@ -270,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Franklyn Underwood |
 | Staging | Franklyn Underwood |
 | director (staging) | Franklyn Underwood |
 

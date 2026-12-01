@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-02-20"
   opening: "1972-03-02"
   closing: "1972-04-08"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1972-03-02"
       end: "1972-04-08"
@@ -191,7 +191,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Curio"
+      performer: "Caryll Coan"
+      person_id: "15224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor; Soldier"
+      performer: "Richard Kline"
+      person_id: "92881"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Orsino"
+      performer: "Robert Christian"
+      person_id: "93879"
+      covers: null
+      start: null
+      end: null
+    - character: "Curio; Maria"
+      performer: "Kathleen Doyle"
+      person_id: "62468"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Toby Belch"
+      performer: "Richard Greene"
+      person_id: "92777"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian; Sir Andrew Aguecheek"
+      performer: "Richard Kline"
+      person_id: "92881"
+      covers: null
+      start: null
+      end: null
+    - character: "Olivia"
+      performer: "Marilyn Meyers"
+      person_id: "73861"
+      covers: null
+      start: null
+      end: null
+    - character: "Malvolio"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,8 +253,20 @@ people:
       role: "vocal music arranger"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "direction"
       role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
     - department: "design"
@@ -219,10 +281,25 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -230,8 +307,22 @@ people:
     - role: "stage manager"
       name: "Craig Anderson"
       person_id: "19949"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Craig Anderson"
+      person_id: "19949"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stuart Pankin"
+      person_id: "101862"
+      character: "Priest"
+    - role: "Replacement Performer"
+      name: "Charles Turner"
+      person_id: "17067"
+      character: "Valentine"
 box_office:
   source: null
   first_week: null
@@ -261,11 +352,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -288,7 +376,7 @@ sources:
 
 # Twelfth Night
 
-*Revival play · opened 02 March 1972 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 02 March 1972 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -300,13 +388,13 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | Field | Value |
 | --- | --- |
 | Opened | 1972-03-02 |
-| Previewed from | — |
+| Previewed from | 1972-02-20 |
 | Previews | 12 |
 | Closed | 1972-04-08 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -318,6 +406,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antonio | Philip Bosco |
+| Curio | Caryll Coan |
 | Curio | Crickett Coan |
 | Fabian | Harold Miller |
 | Feste | George Pentecost |
@@ -333,6 +422,7 @@ No pre-Broadway engagement recorded.
 | Orsino | Moses Gunn |
 | Priest | Ray Fry |
 | Sailor | Richard Kline |
+| Sailor; Soldier | Richard Kline |
 | Sea Captain | Richard Greene |
 | Sebastian | Stephen McHattie |
 | Sir Andrew Aguecheek | Leonard Frey |
@@ -345,16 +435,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Curio; Maria | Kathleen Doyle | Understudy/Swing |
+| Malvolio | Robert Phalen | Understudy/Swing |
+| Olivia | Marilyn Meyers | Understudy/Swing |
+| Orsino | Robert Christian | Understudy/Swing |
+| Sebastian; Sir Andrew Aguecheek | Richard Kline | Understudy/Swing |
+| Sir Toby Belch | Richard Greene | Understudy/Swing |
 
 ## Cast Replacements
 
-No cast replacements recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Priest | Stuart Pankin | Replacement Performer |
+| Valentine | Charles Turner | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Cathy MacDonald |
+| Vocal Arrangements | Roland Gagnon |
 | composer (incidental music) | Cathy MacDonald |
 | vocal music arranger | Roland Gagnon |
 
@@ -362,12 +464,16 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -376,12 +482,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Craig Anderson |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Craig Anderson |
 
@@ -393,6 +502,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -422,15 +532,13 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

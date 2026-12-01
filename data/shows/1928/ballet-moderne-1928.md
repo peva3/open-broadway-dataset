@@ -310,6 +310,14 @@ people:
       role: "Music Orchestrations"
       name: "Arthur Gutman"
       person_id: "7037"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sir Paul Dukes"
+      person_id: "pbp-sirpauldukes"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eugene Fuerst"
+      person_id: "32355"
     - department: "direction"
       role: "choreographer"
       name: "Alexandre Gavrilov"
@@ -366,6 +374,22 @@ people:
       role: "Costume Design"
       name: "Alexis Vasilchikov"
       person_id: "2823"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fishbach Atelier"
+      person_id: "pbp-fishbachatelier"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eugene Dunkel"
+      person_id: "bww-eugenedunkel"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hugo Rumbold"
+      person_id: "47778"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mme. Bertha Studio"
+      person_id: "pbp-mmeberthastudio"
   producers: []
   crew: []
   orchestra: []
@@ -502,6 +526,7 @@ No cast replacements recorded.
 | Conductor | Eugene Fuerst |
 | Guest Conductor | Sir Paul Dukes |
 | Music Orchestrations | Arthur Gutman, Eugene Fuerst, Sir Paul Dukes |
+| Orchestrator | Eugene Fuerst, Sir Paul Dukes |
 | orchestrator | Arthur Gutman |
 
 ## Direction and Choreography
@@ -518,6 +543,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexis Vasilchikov, Eugene B Dunkel, Fishbach Atelier, Hugo Rumbold, Mme. Bertha Studio |
+| Costume Designer | Eugene Dunkel, Fishbach Atelier, Hugo Rumbold, Mme. Bertha Studio |
 | Scenic Design | Dunkel Saulter Studio, Eugene B Dunkel, Hugo Rumbold |
 | costume designer | Alexis Vasilchikov |
 | scenic designer | Dunkel Saulter Studio |

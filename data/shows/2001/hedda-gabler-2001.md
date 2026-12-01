@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-09-19"
   opening: "2001-10-04"
   closing: "2002-01-13"
 counts:
@@ -107,7 +107,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hedda Tesman"
+      performer: "Tina Benko"
+      person_id: "105120"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Julia Tesman"
+      performer: "Maria Cellario"
+      person_id: "73065"
+      covers: null
+      start: null
+      end: null
+    - character: "Eilert Lovborg; George Tesman; Servant"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Brack"
+      performer: "Martin LaPlatney"
+      person_id: "75295"
+      covers: null
+      start: null
+      end: null
+    - character: "Bertha; Thea Elvsted"
+      performer: "Claire Lautier"
+      person_id: "18371"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +149,14 @@ people:
       role: "director"
       name: "Nicholas Martin"
       person_id: "84592"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Martin"
+      person_id: "84592"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Robert Emmet Finn"
+      person_id: "pbp-robertemmetfinn"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -143,6 +181,46 @@ people:
       role: "hair and wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "John Pollard"
+      person_id: "pbp-johnpollard"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Kurt Kellenberger"
+      person_id: "64223"
   producers:
     - role: "associate producer"
       name: "Cheryl Wiesenfeld"
@@ -153,6 +231,36 @@ people:
     - role: "producer"
       name: "Randall L Wreghitt"
       person_id: "91297"
+    - role: "Producer"
+      name: "Randall L Wreghitt"
+      person_id: "91297"
+    - role: "Producer"
+      name: "Harriet Newman Leve"
+      person_id: "43578"
+    - role: "Producer"
+      name: "Gallin Productions"
+      person_id: "pbp-gallinproductions"
+    - role: "Producer"
+      name: "USA OSTAR Theatricals"
+      person_id: "106380"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Associate Producer"
+      name: "IOM Associates"
+      person_id: "pbp-iomassociates"
+    - role: "Associate Producer"
+      name: "Mary Lu Roffe"
+      person_id: "pbp-maryluroffe"
+    - role: "Associate Producer"
+      name: "Cheryl Wiesenfeld"
+      person_id: "17520"
+    - role: "Associate Producer"
+      name: "Temple Gill"
+      person_id: "pbp-templegill"
+    - role: "Original Producer"
+      name: "Geffen Playhouse"
+      person_id: "37872"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -160,6 +268,12 @@ people:
     - role: "production stage manager"
       name: "Kelley Kirkpatrick"
       person_id: "63048"
+    - role: "Production Stage Manager"
+      name: "Kelley Kirkpatrick"
+      person_id: "63048"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
   orchestra: []
   replacements: []
 box_office:
@@ -290,11 +404,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -334,7 +445,7 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-10-04 |
-| Previewed from | — |
+| Previewed from | 2001-09-19 |
 | Previews | 17 |
 | Closed | 2002-01-13 |
 | Performances | 117 |
@@ -367,7 +478,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bertha; Thea Elvsted | Claire Lautier | Understudy/Swing |
+| Eilert Lovborg; George Tesman; Servant | Patrick Boll | Understudy/Swing |
+| Hedda Tesman | Tina Benko | Understudy/Swing |
+| Judge Brack | Martin LaPlatney | Understudy/Swing |
+| Miss Julia Tesman | Maria Cellario | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -383,12 +500,23 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Robert Emmet Finn |
+| Director | Nicholas Martin |
 | director | Nicholas Martin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Designer | Ben Stanton, Chris Akins |
+| Assistant Scenic Designer | John Pollard |
+| Assistant Sound Designer | Kurt Kellenberger |
+| Costume Design | Michael Krass |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kevin Adams |
+| Scenic Design | Alexander Dodge |
+| Sound Design | Jerry M Yager |
 | assistant lighting designer | Ben Stanton |
 | costume designer | Michael Krass |
 | hair and wig designer | Paul Huntley |
@@ -400,6 +528,16 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Stuart Levy |
+| Associate Producer | Cheryl Wiesenfeld, IOM Associates, Mary Lu Roffe, Temple Gill |
+| Casting | Amy Christopher |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | Pro-Marketing |
+| Original Producer | Geffen Playhouse |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Ellen Levene, Jackie Green, Jim Byk |
+| Producer | Bob Boyett, Gallin Productions, Harriet Newman Leve, Randall L Wreghitt, USA OSTAR Theatricals |
 | advertising | Inc. Serino Coyne |
 | associate general manager | David Auster |
 | associate producer | Cheryl Wiesenfeld |
@@ -416,6 +554,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kelley Kirkpatrick |
+| Stage Manager | Alex Lyu Volckhausen |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Alex Lyu Volckhausen |
 
@@ -427,6 +567,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Jon Robin Baitz |
+| East Coast Premiere | Bay Street Theatre, Huntington Theatre Company, The Williamstown Theatre Festival |
+| Original Music | Peter Golub |
+| Playwright | Henrik Ibsen |
+| Technical Supervisor | Tech Production Services, Inc. |
+| Translation | Anne Charlotte Hanes Harvey |
 | playwright | Henrik Ibsen |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -472,13 +618,9 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

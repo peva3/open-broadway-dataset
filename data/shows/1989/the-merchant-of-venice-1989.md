@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-11-29"
   opening: "1989-12-19"
   closing: "1990-03-10"
 counts:
@@ -247,12 +247,123 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Balthasar; Ensemble"
+      performer: "Neal Benari"
+      person_id: "84002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer - Soprano"
+      performer: "Margery Daley"
+      person_id: "72772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer - Soprano"
+      performer: "Elisabeth Engan"
+      person_id: "29394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Singer - Bass"
+      performer: "Wilbur Pauley"
+      person_id: "109844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stephano"
+      performer: "John Wojda"
+      person_id: "58854"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Balthazar; Salerio"
+      performer: "William Beckwith"
+      person_id: "110243"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince of Arragon; Shylock"
+      performer: "Neal Benari"
+      person_id: "84002"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorenzo; Stephano"
+      performer: "Ben Browder"
+      person_id: "9149"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio"
+      performer: "Michael Carter"
+      person_id: "78525"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessica; Nerissa"
+      performer: "Dale Dickey"
+      person_id: "20512"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Venice; Old Gobbo; Tubal"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      covers: null
+      start: null
+      end: null
+    - character: "Singer - Soprano"
+      performer: "Margaret Poyner"
+      person_id: "72617"
+      covers: null
+      start: null
+      end: null
+    - character: "Gratiano; Solanio"
+      performer: "Gary Rayppy"
+      person_id: "37757"
+      covers: null
+      start: null
+      end: null
+    - character: "Launcelot Gobbo; Singer - Bass"
+      performer: "John Norman Thomas"
+      person_id: "58244"
+      covers: null
+      start: null
+      end: null
+    - character: "Leonardo; Prince of Morocco"
+      performer: "Isiah Whitlock Jr."
+      person_id: "49026"
+      covers: null
+      start: null
+      end: null
+    - character: "Bassanio"
+      performer: "John Wojda"
+      person_id: "58854"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Taylor Young"
+      person_id: "103147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Robert Lockhart"
+      person_id: "94436"
+    - department: "music"
+      role: "Incidental Music"
       name: "Robert Lockhart"
       person_id: "94436"
     - department: "direction"
@@ -263,6 +374,14 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Giles Block"
+      person_id: "40538"
     - department: "design"
       role: "costume designer"
       name: "Chris Dyer"
@@ -273,6 +392,22 @@ people:
       person_id: "84161"
     - department: "design"
       role: "sound designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chris Dyer"
+      person_id: "17698"
+    - department: "design"
+      role: "Costume Design"
+      name: "Chris Dyer"
+      person_id: "17698"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
       name: "Paul Arditti"
       person_id: "87427"
   producers:
@@ -288,6 +423,18 @@ people:
     - role: "executive producer"
       name: "Thelma Holt"
       person_id: "104036"
+    - role: "Producer"
+      name: "Duncan C Weldon"
+      person_id: "25925"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Original Producer"
+      name: "The Peter Hall Company"
+      person_id: "pbp-thepeterhallcompany"
+    - role: "Executive Producer"
+      name: "Thelma Holt"
+      person_id: "104036"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -295,7 +442,17 @@ people:
     - role: "production stage manager"
       name: "Thomas A Kelly"
       person_id: "104325"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Thomas A Kelly"
+      person_id: "104325"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+  orchestra:
+    - instrument: "Violin"
+      performer: "Christina Sunnerstam"
+      person_id: "17880"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -455,12 +612,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -499,7 +652,7 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | Field | Value |
 | --- | --- |
 | Opened | 1989-12-19 |
-| Previewed from | — |
+| Previewed from | 1989-11-29 |
 | Previews | 19 |
 | Closed | 1990-03-10 |
 | Performances | 84 |
@@ -517,6 +670,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Antonio | Leigh Lawson |
+| Balthasar; Ensemble | Neal Benari |
 | Balthazar | Neal Ben Ari |
 | Bassanio | Nathaniel Parker |
 | Duke of Venice | Basil Henson |
@@ -531,6 +685,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Wojda |
 | Ensemble | Margaret Poyner |
 | Ensemble | Margery Daley |
+| Ensemble; Singer - Bass | Wilbur Pauley |
+| Ensemble; Singer - Soprano | Elisabeth Engan |
+| Ensemble; Singer - Soprano | Margery Daley |
+| Ensemble; Stephano | John Wojda |
 | Gratiano | Michael Siberry |
 | Jessica | Francesca Buller |
 | Launcelot Gobbo | Peter Hugo Daly |
@@ -552,7 +710,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio | Michael Carter | Understudy/Swing |
+| Balthazar; Salerio | William Beckwith | Understudy/Swing |
+| Bassanio | John Wojda | Understudy/Swing |
+| Duke of Venice; Old Gobbo; Tubal | Denis Holmes | Understudy/Swing |
+| Gratiano; Solanio | Gary Rayppy | Understudy/Swing |
+| Jessica; Nerissa | Dale Dickey | Understudy/Swing |
+| Launcelot Gobbo; Singer - Bass | John Norman Thomas | Understudy/Swing |
+| Leonardo; Prince of Morocco | Isiah Whitlock Jr. | Understudy/Swing |
+| Lorenzo; Stephano | Ben Browder | Understudy/Swing |
+| Portia | Taylor Young | Understudy/Swing |
+| Prince of Arragon; Shylock | Neal Benari | Understudy/Swing |
+| Singer - Soprano | Margaret Poyner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -562,12 +733,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Robert Lockhart |
 | composer (incidental music) | Robert Lockhart |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Giles Block |
+| Director | Peter Hall |
 | associate director | Giles Block |
 | director | Peter Hall |
 
@@ -575,6 +749,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Chris Dyer |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Chris Dyer |
+| Sound Design | Paul Arditti |
 | costume designer | Chris Dyer |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Paul Arditti |
@@ -583,6 +761,13 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting Consultant | Johnson Liff Associates |
+| Executive Producer | Thelma Holt |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | The Joshua Ellis Office |
+| Original Producer | The Peter Hall Company |
+| Producer | Duncan C Weldon, Jerome Minskoff |
 | advertising | Lawrence Weiner And Associates |
 | casting consultant | Johnson Liff  Zerman |
 | executive producer | Thelma Holt |
@@ -596,17 +781,27 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas A Kelly |
+| Stage Manager | Charles Kindl |
 | production stage manager | Thomas A Kelly |
 | stage manager | Charles Kindl |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Violin | Christina Sunnerstam |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | John Miller |
+| Original Lighting | Mark Henderson |
+| Photographer | John Haynes |
+| Produced in Association with | Punch Productions |
+| Technical Supervisor | Jeremiah Harris Associates |
+| Writer | William Shakespeare |
 | costume supervisor | Barbara Forbes |
 | music contractor | John Miller |
 | playwright | William Shakespeare |
@@ -661,13 +856,8 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

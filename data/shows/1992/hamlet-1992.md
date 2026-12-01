@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-11"
   opening: "1992-04-02"
   closing: "1992-05-10"
 counts:
@@ -177,7 +177,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Priest; Reynaldo"
+      performer: "Torben Brooks"
+      person_id: "106011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Captain"
+      performer: "James Colby"
+      person_id: "51345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Player Queen"
+      performer: "David Comstock"
+      person_id: "21631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court; Soldier"
+      performer: "Robert Driscoll"
+      person_id: "94003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Lucianus; Sailor; Soldier"
+      performer: "Bruce Faulk"
+      person_id: "13167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost; Player King"
+      performer: "Robert Hogan"
+      person_id: "94253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Court; Soldier"
+      performer: "Joe Latimore"
+      person_id: "56377"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Horatio; Rosencrantz"
+      performer: "Torben Brooks"
+      person_id: "106011"
+      covers: null
+      start: null
+      end: null
+    - character: "Ophelia"
+      performer: "Kathleen Christal"
+      person_id: "62452"
+      covers: null
+      start: null
+      end: null
+    - character: "Gravedigger; Guildenstern"
+      performer: "James Colby"
+      person_id: "51345"
+      covers: null
+      start: null
+      end: null
+    - character: "Laertes"
+      performer: "David Comstock"
+      person_id: "21631"
+      covers: null
+      start: null
+      end: null
+    - character: "Fortinbras"
+      performer: "Bruce Faulk"
+      person_id: "13167"
+      covers: null
+      start: null
+      end: null
+    - character: "Hamlet"
+      performer: "Michael Galardi"
+      person_id: "78683"
+      covers: null
+      start: null
+      end: null
+    - character: "Osric"
+      performer: "Tim McGee"
+      person_id: "104969"
+      covers: null
+      start: null
+      end: null
+    - character: "Polonius"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +298,34 @@ people:
       role: "director"
       name: "Paul Weidner"
       person_id: "88080"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Weidner"
+      person_id: "88080"
+    - department: "direction"
+      role: "Fight Director"
+      name: "David S Leong"
+      person_id: "22237"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Mitch Christenson"
+      person_id: "81162"
+    - department: "direction"
+      role: "Roundabout Director of Press and Marketing"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Producing Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Chris Barreca"
@@ -217,15 +342,40 @@ people:
       role: "lighting designer"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Kathy J Faul"
       person_id: "62721"
     - role: "assistant stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+    - role: "Production Stage Manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "Assistant Stage Manager"
       name: "Matthew T Mundinger"
       person_id: "76783"
   orchestra: []
@@ -303,11 +453,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -345,7 +492,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-02 |
-| Previewed from | — |
+| Previewed from | 1992-03-11 |
 | Previews | 26 |
 | Closed | 1992-05-10 |
 | Performances | 45 |
@@ -363,10 +510,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | James Colby |
+| Bernardo; Captain | James Colby |
 | Claudius | Michael Cristofer |
 | Fortinbras | David Comstock |
+| Fortinbras; Player Queen | David Comstock |
+| Francisco; Lucianus; Sailor; Soldier | Bruce Faulk |
 | Gertrude | Kathleen Widdoes |
 | Ghost | Robert Hogan |
+| Ghost; Player King | Robert Hogan |
 | Gravedigger | John Newton |
 | Guildenstern | MichaelJohn McGann |
 | Hamlet | Stephen Lang |
@@ -377,9 +528,12 @@ No pre-Broadway engagement recorded.
 | Marcellus | Thomas Schall |
 | Member of the Court | Tim McGee |
 | Member of the Court | Robert Driscoll |
+| Member of the Court; Soldier | Joe Latimore |
+| Member of the Court; Soldier | Robert Driscoll |
 | Ophelia | Elizabeth McGovern |
 | Osric | Charles E Gerber |
 | Polonius | James Cromwell |
+| Priest; Reynaldo | Torben Brooks |
 | Reynaldo | Torben Brooks |
 | Rosencrantz | Michael Galardi |
 | Soldier | Joe Latimore |
@@ -388,7 +542,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Fortinbras | Bruce Faulk | Understudy/Swing |
+| Gravedigger; Guildenstern | James Colby | Understudy/Swing |
+| Hamlet | Michael Galardi | Understudy/Swing |
+| Horatio; Rosencrantz | Torben Brooks | Understudy/Swing |
+| Laertes | David Comstock | Understudy/Swing |
+| Ophelia | Kathleen Christal | Understudy/Swing |
+| Osric | Tim McGee | Understudy/Swing |
+| Polonius | John Newton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -402,6 +565,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Weidner |
+| Fight Director | David S Leong |
+| Roundabout Director of Development | Julia C Levy |
+| Roundabout Director of Press and Marketing | Joshua Ellis |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Producing Director | Todd Haimes |
+| Technical Director | Mitch Christenson |
 | director | Paul Weidner |
 | fight director | David Leong |
 | roundabout director of development | Julia C Levy |
@@ -412,6 +582,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Natasha Katz |
+| Scenic Design | Chris Barreca |
+| Sound Design | Douglas J Cuomo |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Natasha Katz |
 | scenic designer | Chris Barreca |
@@ -421,6 +595,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Renée Mandis |
+| Casting | McCorkleCole Casting |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Renée Mandis |
 | casting | McCorkleCole Casting |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -430,6 +608,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew T Mundinger |
+| Production Stage Manager | Kathy J Faul |
 | assistant stage manager | Matthew T Mundinger |
 | production stage manager | Kathy J Faul |
 
@@ -441,6 +621,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Mary Lowry |
+| Fight Captain | Thomas Schall |
+| Literary Advisor | Isiah Sheffer |
+| Production Supervisor | Jay Adler |
+| Roundabout Artistic Associate | Gloria Muzio |
+| Writer | William Shakespeare |
 | dialect coach | Mary Lowry |
 | fight captain | Thomas Schall |
 | playwright | William Shakespeare |
@@ -493,14 +679,10 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

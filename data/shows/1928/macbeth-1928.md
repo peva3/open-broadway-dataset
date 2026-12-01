@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-11-19"
-  closing: null
+  closing: "1929-01-12"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Knickerbocker Theatre"
       city: "New York"
       start: "1928-11-19"
-      end: null
+      end: "1929-01-12"
       note: null
   pre_broadway:
     flagged: false
@@ -450,6 +450,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Young Seyward; Malcolm"
+      performer: "Burford Hampden"
+      person_id: "13489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleance; Third Apparition"
+      performer: "Gloria Kelly"
+      person_id: "41087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Manning"
+      person_id: "pbp-tommanning"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Witch; Lennox"
+      performer: "Leonard Mudie"
+      person_id: "66423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain; Ensemble"
+      performer: "Moliclare Oliphant"
+      person_id: "81484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan; Siward"
+      performer: "Douglas Ross"
+      person_id: "25741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Apparition; Singer"
+      performer: "Evelyn Ross"
+      person_id: "32994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Messenger; Ensemble"
+      performer: "Tom Rutherfurd"
+      person_id: "105595"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -458,8 +514,16 @@ people:
       role: "musical director"
       name: "Evelyn Ross"
       person_id: "32994"
+    - department: "music"
+      role: "Musical Director"
+      name: "Evelyn Ross"
+      person_id: "32994"
     - department: "direction"
       role: "director"
+      name: "Douglas Ross"
+      person_id: "25741"
+    - department: "direction"
+      role: "Director"
       name: "Douglas Ross"
       person_id: "25741"
     - department: "design"
@@ -470,8 +534,19 @@ people:
       role: "costume designer"
       name: "Helene Pons Studio"
       person_id: "45825"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gates &amp; Morange"
+      person_id: "pbp-gatesampmorange"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "producer"
+      name: "George C Tyler"
+      person_id: "38477"
+    - role: "Producer"
       name: "George C Tyler"
       person_id: "38477"
   crew:
@@ -481,6 +556,15 @@ people:
     - role: "stage manager"
       name: "Percival Vivian"
       person_id: "88830"
+    - role: "Stage Manager"
+      name: "Percival Vivian"
+      person_id: "88830"
+    - role: "Assistant Stage Manager"
+      name: "Virginia Murray"
+      person_id: "107977"
+    - role: "Assistant Stage Manager"
+      name: "Harold Thomas"
+      person_id: "43452"
   orchestra: []
   replacements: []
 box_office:
@@ -516,7 +600,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -546,12 +629,12 @@ sources:
 | Opened | 1928-11-19 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1929-01-12 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Knickerbocker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -565,6 +648,8 @@ No pre-Broadway engagement recorded.
 | Angus | Edwin Lawson |
 | Banquo | William Farnum |
 | Caithness | Bryan Hughes |
+| Donalbain; Ensemble | Moliclare Oliphant |
+| Duncan; Siward | Douglas Ross |
 | Ensemble | Tod Nurmi |
 | Ensemble | Tom Rutherfurd |
 | Ensemble | Tully Millet |
@@ -598,9 +683,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Lange |
 | Ensemble | Sarah Armes |
 | First Apparition | Clayton Fielding |
+| First Messenger; Ensemble | Tom Rutherfurd |
 | First Murderer | Bernard Savage |
 | First Witch | Leonard Mudie |
+| First Witch; Lennox | Leonard Mudie |
 | Fleance | Gloria Kelly |
+| Fleance; Third Apparition | Gloria Kelly |
 | Gentlewoman | Olive Oliver |
 | Lady Macbeth | Florence Reed |
 | Lord | Alfred Dickens |
@@ -613,6 +701,7 @@ No pre-Broadway engagement recorded.
 | Ross | William Probert Carleton |
 | Scottish Doctor | Stephen Parker |
 | Second Apparition | Evelyn Ross |
+| Second Apparition; Singer | Evelyn Ross |
 | Second Messenger | Frank Raymond |
 | Second Murderer | Harold Thomas |
 | Second Witch | Gerald Lindgard |
@@ -620,7 +709,9 @@ No pre-Broadway engagement recorded.
 | Siward | Douglas Ross |
 | Third Apparition | Mary Rose |
 | Third Witch | Arthur Barry |
+| Unnamed role | Tom Manning |
 | Young Seyward | Burford Hampden |
+| Young Seyward; Malcolm | Burford Hampden |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -636,18 +727,22 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Evelyn Ross |
 | musical director | Evelyn Ross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Douglas Ross |
 | director | Douglas Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Gates &amp; Morange |
 | costume designer | Helene Pons Studio |
 | scenic designer | Gates  Morange |
 
@@ -655,12 +750,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George C Tyler |
 | producer | George C Tyler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harold Thomas, Virginia Murray |
+| Stage Manager | Percival Vivian |
 | assistant stage manager | Harold Thomas |
 | stage manager | Percival Vivian |
 
@@ -672,6 +770,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Designment | Gordon Craig |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -692,7 +792,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

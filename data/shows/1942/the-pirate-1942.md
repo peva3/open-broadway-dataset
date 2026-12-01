@@ -303,12 +303,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maid to Manuela"
+      performer: "Anna Jackson"
+      person_id: "pbp-annajackson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eloise C Uggams"
+      person_id: "30192"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Herbert Kingsley"
+      person_id: "46647"
+    - department: "music"
+      role: "Incidental Music"
       name: "Herbert Kingsley"
       person_id: "46647"
     - department: "direction"
@@ -319,6 +337,18 @@ people:
       role: "director (staging)"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Staging"
+      name: "John C Wilson"
+      person_id: "57054"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Felicia Sorel"
+      person_id: "33588"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
@@ -327,10 +357,24 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
       name: "Charva Chester"
@@ -338,6 +382,15 @@ people:
     - role: "assistant stage manager"
       name: "Guy Moneypenny"
       person_id: "42358"
+    - role: "Stage Manager"
+      name: "Charva Chester"
+      person_id: "17421"
+    - role: "Assistant Stage Manager"
+      name: "Guy Moneypenny"
+      person_id: "42358"
+    - role: "Assistant Stage Manager"
+      name: "Peter Garey"
+      person_id: "89166"
   orchestra: []
   replacements: []
 box_office:
@@ -424,6 +477,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Charles Swain |
 | Ensemble | Clare Keith |
 | Ensemble | David Bethe |
+| Ensemble | Eloise C Uggams |
 | Ensemble | Eloise Uggams |
 | Ensemble | Fredye Marshall |
 | Ensemble | Jeffery Etheridge |
@@ -438,6 +492,7 @@ No pre-Broadway engagement recorded.
 | Maid to Isabella | Inez Matthews |
 | Maid to Manuela | Lavinia White |
 | Maid to Manuela | Ruby Greene |
+| Maid to Manuela | Anna Jackson |
 | Mango Seller | Juanita Hall |
 | Manuela | Lynn Fontanne |
 | Musician | Wilbur De Paris |
@@ -471,12 +526,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Kingsley |
 | composer (incidental music) | Herbert Kingsley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Felicia Sorel |
+| Staging | Alfred Lunt, John C Wilson |
 | choreographer | Felicia Sorel |
 | director (staging) | John C Wilson |
 
@@ -484,6 +542,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
@@ -491,6 +551,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Company Manager | Lawrence Farrell |
+| Press Representative | Phil Stevenson, William Fields |
+| Producer | The Playwrights' Company, The Theatre Guild |
 | business manager | Victor Samrock |
 | company manager | Lawrence Farrell |
 | press representative | Phil Stevenson |
@@ -500,6 +564,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Guy Moneypenny, Peter Garey |
+| Stage Manager | Charva Chester |
 | assistant stage manager | Guy Moneypenny |
 | stage manager | Charva Chester |
 
@@ -511,6 +577,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Suggested by an Idea in a Play | Ludwig Fulda |
+| Writer | SN Behrman |
 | assistant to mr. white | Sylvia Saal |
 | playwright | SN Behrman |
 

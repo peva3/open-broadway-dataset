@@ -12,7 +12,7 @@ status: "closed"
 dates:
   preview_start: null
   opening: "1935-07-22"
-  closing: "1936-04-30"
+  closing: "1935-08-24"
 counts:
   previews: null
   performances: 12
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre"
+    - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-07-22"
-      end: "1936-04-30"
+      end: "1935-08-24"
       note: null
   pre_broadway:
     flagged: false
@@ -521,7 +521,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 22 July 1935 at the Majestic Theatre, New York*
+*Revival musical · opened 22 July 1935 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -536,11 +536,11 @@ The Pirates of Penzance was the fifth Gilbert and …
 | Opened | 1935-07-22 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | 1936-04-30 |
+| Closed | 1935-08-24 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre, New York |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway

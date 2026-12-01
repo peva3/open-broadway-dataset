@@ -101,6 +101,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -109,14 +116,29 @@ people:
       role: "director (staging)"
       name: "Anna Bethell"
       person_id: "5504"
+    - department: "direction"
+      role: "Staging"
+      name: "Anna Bethell"
+      person_id: "5504"
     - department: "design"
       role: "scenic designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Design"
       name: "Charles Ricketts"
       person_id: "16900"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -215,6 +237,7 @@ No pre-Broadway engagement recorded.
 | Pitti-Sing | Denise Findlay |
 | Pooh-Bah | Richard Watson |
 | The Mikado of Japan | Darrell Fancourt |
+| Unnamed role | D'Oyly Carte Opera Company |
 | Yum-Yum | Margaret Mitchell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -235,18 +258,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Anna Bethell |
 | director (staging) | Anna Bethell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Ricketts |
+| Scenic Design | Charles Ricketts |
 | scenic designer | Charles Ricketts |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -261,6 +288,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

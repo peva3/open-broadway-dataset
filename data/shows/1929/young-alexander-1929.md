@@ -196,6 +196,10 @@ people:
       role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Hards"
+      person_id: "48355"
   producers: []
   crew: []
   orchestra: []
@@ -319,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Hards |
 | Staging | Ira Hards |
 | director (staging) | Ira Hards |
 

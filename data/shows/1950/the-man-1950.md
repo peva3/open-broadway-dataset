@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "Martin Ritt"
       person_id: "75343"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -95,8 +99,23 @@ people:
       role: "costume designer"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -106,6 +125,12 @@ people:
     - role: "stage manager"
       name: "Robert Caldwell"
       person_id: "93843"
+    - role: "Stage Manager"
+      name: "Robert Caldwell"
+      person_id: "93843"
+    - role: "Assistant Stage Manager"
+      name: "Richard Boone"
+      person_id: "92542"
   orchestra: []
   replacements: []
 box_office:
@@ -211,12 +236,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Ritt |
 | director | Martin Ritt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Julia Sze |
 | scenic designer | Jo Mielziner |
 
@@ -224,6 +253,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Anne Sloper |
+| Company Manager | Jack Schlissel |
+| General Manager | Max Allentuck |
+| Press Representative | Ben Kornzweig, James D Proctor |
+| Producer | Kermit Bloomgarden |
 | assistant press representative | Anne Sloper |
 | company manager | Jack Schlissel |
 | general manager | Max Allentuck |
@@ -234,6 +268,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Boone |
+| Stage Manager | Robert Caldwell |
 | assistant stage manager | Richard Boone |
 | stage manager | Robert Caldwell |
 
@@ -245,6 +281,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Del Hughes |
+| Writer | Mel Dinelli |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Mel Dinelli |
 | production supervisor | Del Hughes |

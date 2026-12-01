@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-06-09"
   opening: "2000-06-15"
   closing: "2000-06-25"
 counts:
@@ -163,7 +163,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Porter; Seyton"
+      performer: "Peter Gerety"
+      person_id: "89169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duncan; English Doctor; Old Man; Siward"
+      performer: "Peter Michael Goetz"
+      person_id: "89337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murderer; Scottish Doctor"
+      performer: "John Ahlin"
+      person_id: "56746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman; Witch"
+      performer: "Kelly Hutchinson"
+      person_id: "63087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain; Young Siward"
+      performer: "Austin Lysy"
+      person_id: "7788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Servant; Fleance"
+      performer: "Jacob Pitts"
+      person_id: "50895"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lady Macbeth; Witch"
+      performer: "Kate Forbes"
+      person_id: "62031"
+      covers: null
+      start: null
+      end: null
+    - character: "A Porter; Duncan; English Doctor; Old Man; Ross; Seyton; Siward"
+      performer: "John Ahlin"
+      person_id: "56746"
+      covers: null
+      start: null
+      end: null
+    - character: "Banquo; Lennox"
+      performer: "Mark Mineart"
+      person_id: "74733"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Macduff; Witch"
+      performer: "Starla Benford"
+      person_id: "100997"
+      covers: null
+      start: null
+      end: null
+    - character: "Macduff"
+      performer: "Ty Burrell"
+      person_id: "106330"
+      covers: null
+      start: null
+      end: null
+    - character: "Donalbain; Malcolm; Young Siward"
+      performer: "Jacob Pitts"
+      person_id: "50895"
+      covers: null
+      start: null
+      end: null
+    - character: "A Servant; Fleance; Malcolm"
+      performer: "Austin Lysy"
+      person_id: "7788"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,6 +255,14 @@ people:
       role: "fight director"
       name: "B H Barry"
       person_id: "7920"
+    - department: "direction"
+      role: "Director"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "special effects designer"
       name: "Gregory Meeh"
@@ -187,11 +279,46 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "Costume Design"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Julie Duro"
+      person_id: "61166"
   producers:
     - role: "associate producer"
       name: "Ginger Chodorov Montel"
       person_id: "40613"
     - role: "executive producer"
+      name: "Lynn Landis"
+      person_id: "70447"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Executive Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "Executive Producer"
       name: "Lynn Landis"
       person_id: "70447"
   crew:
@@ -201,6 +328,12 @@ people:
     - role: "production stage manager"
       name: "John M Galo"
       person_id: "58017"
+    - role: "Production Stage Manager"
+      name: "John M Galo"
+      person_id: "58017"
+    - role: "Stage Manager"
+      name: "Jenny Dewar"
+      person_id: "54645"
   orchestra: []
   replacements: []
 box_office:
@@ -247,11 +380,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -279,7 +409,7 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2000-06-15 |
-| Previewed from | — |
+| Previewed from | 2000-06-09 |
 | Previews | 8 |
 | Closed | 2000-06-25 |
 | Performances | 13 |
@@ -296,9 +426,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Porter; Seyton | Peter Gerety |
+| A Servant; Fleance | Jacob Pitts |
 | Banquo | Stephen Markle |
+| Donalbain; Young Siward | Austin Lysy |
+| Duncan; English Doctor; Old Man; Siward | Peter Michael Goetz |
 | Fleance | Jacob Pitts |
 | Gentlewoman | Kelly Hutchinson |
+| Gentlewoman; Witch | Kelly Hutchinson |
 | Lady Macbeth | Diane Venora |
 | Lady Macduff | Kate Forbes |
 | Lennox | Ty Burrell |
@@ -309,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Malcolm | Sam Breslin Wright |
 | Murderer | John Ahlin |
 | Murderer | Mark Mineart |
+| Murderer; Scottish Doctor | John Ahlin |
 | Old Man | Peter Michael Goetz |
 | Porter | Peter Gerety |
 | Ross | Michael Gross |
@@ -320,7 +456,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Porter; Duncan; English Doctor; Old Man; Ross; Seyton; Siward | John Ahlin | Understudy/Swing |
+| A Servant; Fleance; Malcolm | Austin Lysy | Understudy/Swing |
+| Banquo; Lennox | Mark Mineart | Understudy/Swing |
+| Donalbain; Malcolm; Young Siward | Jacob Pitts | Understudy/Swing |
+| Lady Macbeth; Witch | Kate Forbes | Understudy/Swing |
+| Lady Macduff; Witch | Starla Benford | Understudy/Swing |
+| Macduff | Ty Burrell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -334,12 +478,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Terry Hands |
+| Fight Director | BH Barry |
 | fight director | B H Barry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Lighting Design | Julie Duro |
+| Costume Design | Timothy O'Brien |
+| Lighting Design | Terry Hands |
+| Sound Design | Thomas Morse |
 | lighting designer | Terry Hands |
 | scenic designer | Timothy O'Brien |
 | sound designer | Tom Morse |
@@ -349,6 +500,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Ginger Montel |
+| Casting | Jay Binder |
+| Company Manager | Edward J Nelson |
+| Executive Producer | Clear Channel Entertainment, Lynn Landis |
+| General Manager | Abbie M Strassler |
+| General Press Representative | Barlow Hartman |
+| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Clear Channel Entertainment, Emanuel Azenberg |
 | associate producer | Ginger Chodorov Montel |
 | casting | Jay Binder |
 | company manager | Edward J Nelson |
@@ -359,6 +519,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John M Galo |
+| Stage Manager | Jenny Dewar |
 | production stage manager | John M Galo |
 | stage manager | Jenny Dewar |
 
@@ -370,6 +532,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Bruce A Young |
+| Original Music | Colin Towns |
+| Photographer | Joan Marcus |
+| Playwright | William Shakespeare |
+| Set Design | Timothy O'Brien |
+| Special Effects | Gregory Meeh |
+| Technical Supervision | Unitech II, Corp |
 | fight captain | Bruce A Young |
 | playwright | William Shakespeare |
 | public relations | Barlow Hartman Public Relations |
@@ -407,15 +576,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

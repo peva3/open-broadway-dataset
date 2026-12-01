@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-02-11"
   opening: "2004-03-04"
   closing: "2004-04-18"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2004-03-04"
       end: "2004-04-18"
@@ -233,12 +233,148 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cornwall's Servant; Ensemble"
+      performer: "Jay Edwards"
+      person_id: "53267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Cornwall's Servant; Ensemble"
+      performer: "David Furr"
+      person_id: "21748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Herald"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornwall's Servant; Ensemble"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of France"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curan; Ensemble"
+      performer: "Eric Sheffer Stevens"
+      person_id: "31251"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cordelia"
+      performer: "Caroline Bootle"
+      person_id: "14895"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Gloucester; Old Man"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "King Lear of Britain"
+      performer: "Benedict Campbell"
+      person_id: "9357"
+      covers: null
+      start: null
+      end: null
+    - character: "Edgar"
+      performer: "Douglas Harmsen"
+      person_id: "25682"
+      covers: null
+      start: null
+      end: null
+    - character: "Curan; Herald"
+      performer: "Matt Loney"
+      person_id: "76601"
+      covers: null
+      start: null
+      end: null
+    - character: "Edmund"
+      performer: "Quentin Maré"
+      person_id: "90590"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; Doctor"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Albany"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Cornwall"
+      performer: "Guy Paul"
+      person_id: "42363"
+      covers: null
+      start: null
+      end: null
+    - character: "Oswald"
+      performer: "Andy Prosky"
+      person_id: "4895"
+      covers: null
+      start: null
+      end: null
+    - character: "King of France"
+      performer: "Christopher Randolph"
+      person_id: "18138"
+      covers: null
+      start: null
+      end: null
+    - character: "Earl of Kent"
+      performer: "Stephen Russell"
+      person_id: "101392"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Burgundy"
+      performer: "Eric Sheffer Stevens"
+      person_id: "31251"
+      covers: null
+      start: null
+      end: null
+    - character: "Fool"
+      performer: "Brian Tree"
+      person_id: "12965"
+      covers: null
+      start: null
+      end: null
+    - character: "Goneril; Regan"
+      performer: "Susan Wilder"
+      person_id: "102222"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Berthold Carrière"
+      person_id: "10057"
+    - department: "music"
+      role: "Composer"
       name: "Berthold Carrière"
       person_id: "10057"
     - department: "direction"
@@ -261,6 +397,34 @@ people:
       role: "director"
       name: "Jonathan Miller"
       person_id: "59170"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Miller"
+      person_id: "59170"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Elena Manuela Araoz"
+      person_id: "29250"
+    - department: "direction"
+      role: "Fight Director"
+      name: "John Stead"
+      person_id: "58600"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Joel Harris"
+      person_id: "pbp-joelharris"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "costume designer"
       name: "Clare Mitchell"
@@ -289,6 +453,42 @@ people:
       role: "assistant lighting designer"
       name: "Sharon Reid"
       person_id: "99546"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Scenic design based on the design of the Stratford Festival of Canada's Festival Theatre stage by"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Clare Mitchell"
+      person_id: "18580"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Thomson"
+      person_id: "94896"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott T Anderson"
+      person_id: "99069"
+    - department: "design"
+      role: "Wig Design"
+      name: "Jerry Altenburg"
+      person_id: "54879"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sharon Reid"
+      person_id: "99546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,6 +496,12 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Brian Scott"
@@ -303,6 +509,18 @@ people:
     - role: "lct production manager"
       name: "Jeff Hamlin"
       person_id: "54180"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Brian Scott"
+      person_id: "12947"
+    - role: "Assistant Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
   orchestra: []
   replacements: []
 box_office:
@@ -413,11 +631,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -444,7 +659,7 @@ sources:
 
 # King Lear
 
-*Revival play · opened 04 March 2004 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 04 March 2004 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -457,13 +672,13 @@ In 1681, after the English Restoration, Nahum Tate produced a revised version wi
 | Field | Value |
 | --- | --- |
 | Opened | 2004-03-04 |
-| Previewed from | — |
+| Previewed from | 2004-02-11 |
 | Previews | 16 |
 | Closed | 2004-04-18 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -474,9 +689,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Captain; Cornwall's Servant; Ensemble | David Furr |
 | Cordelia | Claire Jullien |
 | Cornwall's Servant | Jay Edwards |
+| Cornwall's Servant; Ensemble | Christopher McHale |
+| Cornwall's Servant; Ensemble | Jay Edwards |
 | Curan | Eric Sheffer Stevens |
+| Curan; Ensemble | Eric Sheffer Stevens |
 | Doctor | William Cain |
 | Duke of Albany | Ian Deakin |
 | Duke of Burgundy | Guy Paul |
@@ -495,11 +714,13 @@ No pre-Broadway engagement recorded.
 | Ensemble | Andy Prosky |
 | Ensemble | Matt Loney |
 | Ensemble | Baylen Thomas |
+| Ensemble; Herald | Quentin Maré |
 | Fool | Barry MacGregor |
 | Goneril | Domini Blythe |
 | Herald | Quentin Maré |
 | King Lear of Britain | Christopher Plummer |
 | King of France | Paul O'Brien |
+| King of France | Paul O’Brien |
 | Old Man | Leo Leyden |
 | Oswald | Brian Tree |
 | Regan | Lucy Peacock |
@@ -508,7 +729,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain; Doctor | Christopher McHale | Understudy/Swing |
+| Cordelia | Caroline Bootle | Understudy/Swing |
+| Curan; Herald | Matt Loney | Understudy/Swing |
+| Duke of Albany | Paul O’Brien | Understudy/Swing |
+| Duke of Burgundy | Eric Sheffer Stevens | Understudy/Swing |
+| Duke of Cornwall | Guy Paul | Understudy/Swing |
+| Earl of Gloucester; Old Man | William Cain | Understudy/Swing |
+| Earl of Kent | Stephen Russell | Understudy/Swing |
+| Edgar | Douglas Harmsen | Understudy/Swing |
+| Edmund | Quentin Maré | Understudy/Swing |
+| Fool | Brian Tree | Understudy/Swing |
+| Goneril; Regan | Susan Wilder | Understudy/Swing |
+| King Lear of Britain | Benedict Campbell | Understudy/Swing |
+| King of France | Christopher Randolph | Understudy/Swing |
+| Oswald | Andy Prosky | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -518,12 +755,20 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Berthold Carrière |
 | composer (incidental music) | Berthold Carrière |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Elena Manuela Araoz |
+| Assistant Fight Director | Joel Harris |
+| Director | Jonathan Miller |
+| Fight Director | John Stead |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Andrew Flatt |
 | assistant director | Elena Manuela Araoz |
 | director | Jonathan Miller |
 | fight director | John Stead |
@@ -534,6 +779,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Dale Knoth, Sharon Reid |
+| Associate Costume Designer | Michael Sharpe |
+| Costume Design | Clare Mitchell |
+| Lighting Design | Robert Thomson |
+| Scenic Design | Ralph Funicello |
+| Scenic design based on the design of the Stratford Festival of Canada's Festival Theatre stage by | Tanya Moiseiwitsch |
+| Sound Design | Scott T Anderson |
+| Wig Design | Jerry Altenburg |
 | assistant lighting designer | Sharon Reid |
 | associate costume designer | Michael Sharpe |
 | costume designer | Clare Mitchell |
@@ -546,6 +799,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
+| U.S. Casting | Daniel Swee |
 | advertising | James Russek |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
@@ -558,6 +820,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Julie Baldauff |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Brian Scott |
 | lct production manager | Jeff Hamlin |
 | stage manager | Brian Scott |
 
@@ -569,6 +835,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Jay Edwards |
+| In Association with | The Stratford Festival of Canada |
+| LCT Dramaturg | Anne Cattaneo |
+| Photographer | Joan Marcus, V. Tony Hauser |
+| Writer | William Shakespeare |
 | fight captain | Jay Edwards |
 | playwright | William Shakespeare |
 | production photographer | Joan Marcus |
@@ -616,13 +887,9 @@ Regan declares she will marry Edmund, not knowing she has been poisoned by Goner
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

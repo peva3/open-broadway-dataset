@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-12-09"
       end: "1959-01-10"
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Officer"
+      performer: "James Mellor"
+      person_id: "51913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sir Andrew Aguecheek"
+      performer: "John Neville"
+      person_id: "58233"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,16 +224,41 @@ people:
       role: "music arranger"
       name: "Gordon Jacob"
       person_id: "41297"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Lief"
+      person_id: "7147"
     - department: "direction"
       role: "director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Director"
       name: "Michael Benthall"
       person_id: "78461"
     - department: "design"
       role: "scenic designer"
       name: "Desmond Heeley"
       person_id: "23182"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Old Vic Trust, Ltd."
+      person_id: "pbp-oldvictrustltd"
+    - role: "Producer"
+      name: "Arts Council of Great Britain"
+      person_id: "pbp-artscouncilofgreatbritain"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew:
@@ -232,6 +271,18 @@ people:
     - role: "production manager"
       name: "William Downing"
       person_id: "110516"
+    - role: "Production Manager"
+      name: "William Downing"
+      person_id: "110516"
+    - role: "Stage Manager"
+      name: "Peter Smith"
+      person_id: "pbp-petersmith"
+    - role: "Stage Manager"
+      name: "Maurice Stewart"
+      person_id: "77237"
+    - role: "Assistant Stage Manager"
+      name: "Wolfe Kaufman"
+      person_id: "112078"
   orchestra: []
   replacements: []
 box_office:
@@ -290,7 +341,7 @@ sources:
 
 # Twelfth Night
 
-*Revival play · opened 09 December 1958 at the Broadway Theatre (Broadway), New York*
+*Revival play · opened 09 December 1958 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -308,7 +359,7 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -328,6 +379,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Culver |
 | Ensemble | Peggy Butt |
 | Ensemble | Peter Hodgson |
+| Ensemble; Officer | James Mellor |
+| Ensemble; Sir Andrew Aguecheek | John Neville |
 | Fabian | James Culliford |
 | Feste | Dudley Jones |
 | Malvolio | Richard Wordsworth |
@@ -358,6 +411,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Arthur Lief |
 | music arranger | Gordon Jacob |
 | musical director | Arthur Lief |
 
@@ -365,18 +419,26 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Benthall |
 | director | Michael Benthall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Desmond Heeley |
+| Scenic Design | Desmond Heeley |
 | scenic designer | Desmond Heeley |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Roy Parker |
+| General Manager | Douglas Morris |
+| General Manager for S. Hurok | Wolfe Kaufman |
+| General Press Representative | Martin Feinstein |
+| Producer | Arts Council of Great Britain, Old Vic Trust, Ltd., S Hurok |
 | company manager | Roy Parker |
 | general manager | Douglas Morris |
 | general press representative | Martin Feinstein |
@@ -386,6 +448,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wolfe Kaufman |
+| Production Manager | William Downing |
+| Stage Manager | Maurice Stewart, Peter Smith |
 | assistant stage manager | Andrew Laird |
 | production manager | William Downing |
 | stage manager | Maurice Stewart |
@@ -398,6 +463,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arranged by | Gordon Jacob |
+| Playwright | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

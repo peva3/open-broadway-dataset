@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2009-09-12"
   opening: "2009-10-06"
   closing: "2009-12-06"
 counts:
@@ -170,12 +170,124 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "1st Gravedigger; Polonius"
+      performer: "Ron Cook"
+      person_id: "95608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Hamlet's Father; Player King"
+      performer: "Peter Eyre"
+      person_id: "89132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barnardo; Captain; Priest"
+      performer: "Michael Hadley"
+      person_id: "78742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosencrantz"
+      performer: "John Macmillan"
+      person_id: "90521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Gravedigger; 3rd Player; English Ambassador; Marcellus"
+      performer: "Henry Pettigrew"
+      person_id: "46318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Player; Fortinbras; Francisco"
+      performer: "Alan Turkington"
+      person_id: "1948"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Laertes; Osric; Rosencrantz"
+      performer: "Ross Armstrong"
+      person_id: "96380"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudius; Polonius"
+      performer: "Ian Drysdale"
+      person_id: "47909"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude"
+      performer: "Jenny Funnell"
+      person_id: "54650"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Gravedigger; Barnardo; Ghost of Hamlet's Father"
+      performer: "Colin Haigh"
+      person_id: "19316"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; Marcellus; Priest"
+      performer: "Sean Jackson"
+      person_id: "99141"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Gravedigger; 3rd Player; 4th Player; Cornelius; English Ambassador; Francisco; Guildenstern; Reynaldo"
+      performer: "James Le+Feuvre"
+      person_id: "51793"
+      covers: null
+      start: null
+      end: null
+    - character: "Horatio"
+      performer: "John Macmillan"
+      person_id: "90521"
+      covers: null
+      start: null
+      end: null
+    - character: "Fortinbras"
+      performer: "Henry Pettigrew"
+      person_id: "46318"
+      covers: null
+      start: null
+      end: null
+    - character: "Hamlet"
+      performer: "Matt Ryan"
+      person_id: "76624"
+      covers: null
+      start: null
+      end: null
+    - character: "Player King"
+      performer: "Alan Turkington"
+      person_id: "1948"
+      covers: null
+      start: null
+      end: null
+    - character: "Ophelia; Player Queen"
+      performer: "Faye Winter"
+      person_id: "33564"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "music"
+      role: "Composer"
       name: "Adam Cork"
       person_id: "766"
     - department: "direction"
@@ -186,6 +298,22 @@ people:
       role: "associate director"
       name: "Sam Yates"
       person_id: "98239"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Donmar Artistic Director"
+      name: "Michael Grandage"
+      person_id: "78724"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sam Yates"
+      person_id: "98239"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "associate scenic designer"
       name: "Andrew D Edwards"
@@ -214,11 +342,79 @@ people:
       role: "hair and wig designer"
       name: "Richard Mawby"
       person_id: "92967"
+    - department: "design"
+      role: "Sound Design"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Costume Design"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Wig and Hair Design"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Andrew D Edwards"
+      person_id: "4682"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
     - role: "donmar executive producer"
+      name: "James Bierman"
+      person_id: "51221"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
+    - role: "Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Original Producer"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Producer"
+      name: "Matthew Byam Shaw"
+      person_id: "76670"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Neal Street Productions"
+      person_id: "84020"
+    - role: "Producer"
+      name: "Caro Newling"
+      person_id: "pbp-caronewling"
+    - role: "Producer"
+      name: "Carl Moellenberg"
+      person_id: "pbp-carlmoellenberg"
+    - role: "Producer"
+      name: "Ruth Hendel/Barbara Whitman"
+      person_id: "pbp-ruthhendelbarbarawhitman"
+    - role: "Producer"
+      name: "Philip Morgaman/Frankie J. Grande"
+      person_id: "pbp-philipmorgamanfrankiejgrande"
+    - role: "Donmar Executive Producer"
       name: "James Bierman"
       person_id: "51221"
   crew:
@@ -228,6 +424,12 @@ people:
     - role: "production stage manager"
       name: "Frank Lombardi"
       person_id: "35687"
+    - role: "Production Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Stage Manager"
+      name: "Diane DiVita"
+      person_id: "23367"
   orchestra: []
   replacements: []
 box_office:
@@ -289,11 +491,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -331,7 +530,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Field | Value |
 | --- | --- |
 | Opened | 2009-10-06 |
-| Previewed from | — |
+| Previewed from | 2009-09-12 |
 | Previews | 25 |
 | Closed | 2009-12-06 |
 | Performances | 72 |
@@ -348,11 +547,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Gravedigger; Polonius | Ron Cook |
+| 2nd Gravedigger; 3rd Player; English Ambassador; Marcellus | Henry Pettigrew |
+| 4th Player; Fortinbras; Francisco | Alan Turkington |
 | Barnardo | Michael Hadley |
+| Barnardo; Captain; Priest | Michael Hadley |
 | Claudius | Kevin R McNally |
 | Cornelius | Ross Armstrong |
 | Fortinbras | Alan Turkington |
 | Gertrude | Geraldine James |
+| Ghost of Hamlet's Father; Player King | Peter Eyre |
 | Gravedigger | Henry Pettigrew |
 | Guildenstern | Harry Attwell |
 | Hamlet | Jude Law |
@@ -368,12 +572,25 @@ No pre-Broadway engagement recorded.
 | Polonius | Ron Cook |
 | Reynaldo | Sean Jackson |
 | Rosencrantz | John MacMillan |
+| Rosencrantz | John Macmillan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Gravedigger; Barnardo; Ghost of Hamlet's Father | Colin Haigh | Understudy/Swing |
+| 2nd Gravedigger; 3rd Player; 4th Player; Cornelius; English Ambassador; Francisco; Guildenstern; Reynaldo | James Le+Feuvre | Understudy/Swing |
+| Captain; Marcellus; Priest | Sean Jackson | Understudy/Swing |
+| Claudius; Polonius | Ian Drysdale | Understudy/Swing |
+| Fortinbras | Henry Pettigrew | Understudy/Swing |
+| Gertrude | Jenny Funnell | Understudy/Swing |
+| Hamlet | Matt Ryan | Understudy/Swing |
+| Horatio | John Macmillan | Understudy/Swing |
+| Laertes; Osric; Rosencrantz | Ross Armstrong | Understudy/Swing |
+| Ophelia; Player Queen | Faye Winter | Understudy/Swing |
+| Player King | Alan Turkington | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -383,12 +600,17 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Adam Cork |
 | composer (incidental music) | Adam Cork |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Sam Yates |
+| Director | Michael Grandage |
+| Donmar Artistic Director | Michael Grandage |
+| Marketing Director | Eric Schnall |
 | associate director | Sam Yates |
 | director | Michael Grandage |
 
@@ -396,6 +618,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Barry Doss |
+| Associate Lighting Designer | Pamela Kupper |
+| Associate Scenic Designer | Andrew D Edwards |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Christopher Oram |
+| Lighting Design | Neil Austin |
+| Sound Design | Adam Cork |
+| Wig and Hair Design | Richard Mawbey |
 | associate costume designer | Barry Doss |
 | associate lighting designer | Pamela Kupper |
 | associate scenic designer | Andrew D Edwards |
@@ -408,6 +638,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Anne McNulty |
+| Company Manager | Beverly Edwards |
+| Donmar Executive Producer | James Bierman |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | The Donmar Warehouse |
+| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
+| Producer | Arielle Tepper, Carl Moellenberg, Caro Newling, Matthew Byam Shaw, Neal Street Productions, Philip Morgaman/Frankie J. Grande, Ruth Hendel/Barbara Whitman, Scott M. Delman, Stephanie P McClelland, The Donmar Warehouse |
 | advertising | Inc. Spotco |
 | casting | Anne McNulty |
 | company manager | Beverly Edwards |
@@ -422,6 +661,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Lombardi |
+| Stage Manager | Diane DiVita |
 | production stage manager | Frank Lombardi |
 | stage manager | Diane DiVita |
 
@@ -433,6 +674,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | William Shakespeare |
+| Photographer | Joan Marcus |
+| Set Design | Christopher Oram |
+| The company of <i>Hamlet</i> appeared with the permission of | Actors' Equity Association |
+| U.K. Technical Supervisor | Patrick Molony |
+| U.S. Technical Supervisor | Aurora Productions |
 | playwright | William Shakespeare |
 | production photographer | Joan Marcus |
 | technical supervisor (u.k.) | Patrick Molony |
@@ -478,14 +725,12 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

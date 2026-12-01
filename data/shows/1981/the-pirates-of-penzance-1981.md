@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-12-22"
   opening: "1981-01-08"
   closing: "1982-11-28"
 counts:
@@ -255,10 +255,224 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jim Belushi"
+      person_id: "55440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Sandy"
+      person_id: "37760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marsha Bagwell"
+      person_id: "74941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kaye Ballard"
+      person_id: "62903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pam Dawber"
+      person_id: "pbp-pamdawber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maureen McGovern"
+      person_id: "77072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karla DeVito"
+      person_id: "61942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joe Pichette"
+      person_id: "56468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robby Benson"
+      person_id: "93651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patrick Cassidy"
+      person_id: "87156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Noone"
+      person_id: "pbp-peternoone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Garrison"
+      person_id: "21761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louis Valenzi"
+      person_id: "pbp-louisvalenzi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Alix Korey"
+      person_id: "3629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Heikin"
+      person_id: "83498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Piacenti"
+      person_id: "pbp-valeriepiacenti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate and Policeman"
+      performer: "Ellis E Williams"
+      person_id: "30097"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Roy Alan"
+      person_id: "96477"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Laurie Beechman"
+      person_id: "65175"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederic"
+      performer: "Scott Burkholder"
+      person_id: "98942"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Karla DeVito"
+      person_id: "61942"
+      covers: null
+      start: null
+      end: null
+    - character: "The Pirate King"
+      performer: "Ray Gill"
+      person_id: "91518"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith"
+      performer: "Nancy Heikin"
+      person_id: "83498"
+      covers: null
+      start: null
+      end: null
+    - character: "The Sergeant of Police"
+      performer: "Daniel Marcus"
+      person_id: "20997"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel"
+      performer: "G Eugene Moose"
+      person_id: "37298"
+      covers: null
+      start: null
+      end: null
+    - character: "Major General Stanley"
+      performer: "Joe Pichette"
+      person_id: "56468"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Bonnie Simmons"
+      person_id: "12449"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth"
+      performer: "Wendy Wolfe"
+      person_id: "109719"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "William Elliott"
+      person_id: "110566"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dan Berlinghoff"
+      person_id: "pbp-danberlinghoff"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -271,6 +485,18 @@ people:
       role: "director"
       name: "Wilford Leach"
       person_id: "109861"
+    - department: "direction"
+      role: "Director"
+      name: "Wilford Leach"
+      person_id: "109861"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
     - department: "design"
       role: "scenic designer"
       name: "Bob Shaw"
@@ -291,6 +517,34 @@ people:
       role: "costume designer"
       name: "Patricia McGourty"
       person_id: "87050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Wilford Leach"
+      person_id: "109861"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Design"
+      name: "Don Ketteler"
+      person_id: "24010"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -298,6 +552,12 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -311,6 +571,18 @@ people:
     - role: "production stage manager"
       name: "Zane Weiner"
       person_id: "112519"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Zane Weiner"
+      person_id: "112519"
+    - role: "Stage Manager"
+      name: "Frank di Filia"
+      person_id: "36119"
+    - role: "Assistant Stage Manager"
+      name: "Roy Alan"
+      person_id: "96477"
   orchestra:
     - instrument: "keyboard"
       performer: "Allen Shawn"
@@ -344,7 +616,163 @@ people:
       performer: "Simeon Westbrooke"
       person_id: "100267"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Dan Berlinghoff"
+      person_id: "pbp-danberlinghoff"
+      chair: null
+    - instrument: "Bass"
+      performer: "Denniz Masuzzo"
+      person_id: "pbp-dennizmasuzzo"
+      chair: null
+    - instrument: "Bass"
+      performer: "Michael Tomasula"
+      person_id: "79235"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Simeon Westbrooke"
+      person_id: "100267"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Steven Hartman"
+      person_id: "101657"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Richard Cohen"
+      person_id: "92606"
+      chair: null
+    - instrument: "Flute"
+      performer: "Keith Underwood"
+      person_id: "63031"
+      chair: null
+    - instrument: "Flute"
+      performer: "Sheryl Henze"
+      person_id: "99845"
+      chair: null
+    - instrument: "Flute"
+      performer: "Gary Shocker"
+      person_id: "pbp-garyshocker"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Ada Janik"
+      person_id: "690"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Allen Shawn"
+      person_id: "3816"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Sue Anderson"
+      person_id: "101902"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Larry Spivack"
+      person_id: "64804"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dick Koff"
+      person_id: "pbp-dickkoff"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith Green"
+      person_id: "62980"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ron Stinson"
+      person_id: "95694"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lauren Draper"
+      person_id: "pbp-laurendraper"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Larry French"
+      person_id: "64697"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Phil LaDuca"
+      person_id: "89590"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Susan Goodman"
+      person_id: "102096"
+      character: "Ensemble; Kate"
+    - role: "Replacement Performer"
+      name: "Spring Fairbank"
+      person_id: "100711"
+      character: "Ensemble; Ruth"
+    - role: "Replacement Performer"
+      name: "Louis Valenzi"
+      person_id: "pbp-louisvalenzi"
+      character: "Frederic"
+    - role: "Replacement Performer"
+      name: "Maria Guida"
+      person_id: "73093"
+      character: "Isabel"
+    - role: "Replacement Performer"
+      name: "Donna Lee Marshall"
+      person_id: "24455"
+      character: "Major-General Stanley's Daughter; Edith"
+    - role: "Replacement Performer"
+      name: "Cheryl Hodges"
+      person_id: "pbp-cherylhodges"
+      character: "Major-General Stanley's Daughter; Isabel"
+    - role: "Replacement Performer"
+      name: "Kathy Morath"
+      person_id: "62727"
+      character: "Major-General Stanley's Daughter; Mabel"
+    - role: "Replacement Performer"
+      name: "Janene Lovullo"
+      person_id: "pbp-janenelovullo"
+      character: "Major-General Stanley's Daughter; Mabel"
+    - role: "Replacement Performer"
+      name: "Dean Regan"
+      person_id: "pbp-deanregan"
+      character: "Pirate and Policeman"
+    - role: "Replacement Performer"
+      name: "Gary T. Ragland"
+      person_id: "pbp-garytragland"
+      character: "Pirate and Policeman"
+    - role: "Replacement Performer"
+      name: "James Caddell"
+      person_id: "pbp-jamescaddell"
+      character: "Pirate and Policeman"
+    - role: "Replacement Performer"
+      name: "Morgan McKay"
+      person_id: "pbp-morganmckay"
+      character: "Pirate and Policeman"
+    - role: "Replacement Performer"
+      name: "Thom Fielder"
+      person_id: "pbp-thomfielder"
+      character: "Pirate and Policeman"
+    - role: "Replacement Performer"
+      name: "Robert Polenz"
+      person_id: "94673"
+      character: "Pirate and Policeman; Frederic"
+    - role: "Replacement Performer"
+      name: "Martin Walsh"
+      person_id: "75388"
+      character: "Pirate and Policeman; Major General Stanley"
+    - role: "Replacement Performer"
+      name: "Nick Jolley"
+      person_id: "84674"
+      character: "Pirate and Policeman; Samuel"
+    - role: "Replacement Performer"
+      name: "Michael Scott"
+      person_id: "79152"
+      character: "Pirate and Policeman; The Pirate King"
+    - role: "Replacement Performer"
+      name: "Wally Kurth"
+      person_id: "pbp-wallykurth"
+      character: "Pirate and Policeman; The Pirate King; The Sergeant of Police"
+    - role: "Replacement Performer"
+      name: "Iris Revson"
+      person_id: "48633"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Treat Williams"
+      person_id: "106114"
+      character: "The Pirate King"
 box_office:
   source: null
   first_week: null
@@ -479,11 +907,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -520,7 +946,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | Field | Value |
 | --- | --- |
 | Opened | 1981-01-08 |
-| Previewed from | — |
+| Previewed from | 1980-12-22 |
 | Previews | unknown |
 | Closed | 1982-11-28 |
 | Performances | 787 |
@@ -538,11 +964,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edith | Alexandra Korey |
+| Edith | Alix Korey |
 | Frederic | Rex Smith |
 | Isabel | Wendy Wolfe |
 | Kate | Marcie Shaw |
 | Mabel | Karla DeVito |
 | Mabel | Linda Ronstadt |
+| Major General Stanley | George Rose |
 | Major-General Stanley | George Rose |
 | Major-General Stanley's Daughter | Bonnie Simmons |
 | Major-General Stanley's Daughter | Maria Guida |
@@ -557,6 +985,7 @@ No pre-Broadway engagement recorded.
 | Pirate and Policeman | Daniel Marcus |
 | Pirate and Policeman | Dean Badolato |
 | Pirate and Policeman | "Skeeter" Ellis Williams |
+| Pirate and Policeman | Ellis E Williams |
 | Pirate and Policeman | G Eugene Moose |
 | Pirate and Policeman | George Kmeck |
 | Pirate and Policeman | Joe Pichette |
@@ -569,25 +998,83 @@ No pre-Broadway engagement recorded.
 | Samuel | Stephen Hanan |
 | The Pirate King | Kevin Kline |
 | The Sergeant of Police | Tony Azito |
+| Unnamed role | Daniel Marcus |
+| Unnamed role | David Garrison |
+| Unnamed role | Gary Sandy |
+| Unnamed role | George S Irving |
+| Unnamed role | Jim Belushi |
+| Unnamed role | Joe Pichette |
+| Unnamed role | Karla DeVito |
+| Unnamed role | Kaye Ballard |
+| Unnamed role | Marsha Bagwell |
+| Unnamed role | Maureen McGovern |
+| Unnamed role | Nancy Heikin |
+| Unnamed role | Patrick Cassidy |
+| Unnamed role | Robby Benson |
+| Unnamed role | Louis Valenzi |
+| Unnamed role | Pam Dawber |
+| Unnamed role | Peter Noone |
+| Unnamed role | Valerie Piacenti |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edith | Nancy Heikin | Understudy/Swing |
+| Frederic | Scott Burkholder | Understudy/Swing |
+| Kate | Bonnie Simmons | Understudy/Swing |
+| Mabel | Karla DeVito | Understudy/Swing |
+| Major General Stanley | Joe Pichette | Understudy/Swing |
+| Ruth | Wendy Wolfe | Understudy/Swing |
+| Samuel | G Eugene Moose | Understudy/Swing |
+| Swing | Laurie Beechman | Understudy/Swing |
+| Swing | Roy Alan | Understudy/Swing |
+| The Pirate King | Ray Gill | Understudy/Swing |
+| The Sergeant of Police | Daniel Marcus | Understudy/Swing |
 
 ## Cast Replacements
 
-No cast replacements recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Larry French | Replacement Performer |
+| Ensemble | Phil LaDuca | Replacement Performer |
+| Ensemble; Kate | Susan Goodman | Replacement Performer |
+| Ensemble; Ruth | Spring Fairbank | Replacement Performer |
+| Frederic | Louis Valenzi | Replacement Performer |
+| Isabel | Maria Guida | Replacement Performer |
+| Major-General Stanley's Daughter; Edith | Donna Lee Marshall | Replacement Performer |
+| Major-General Stanley's Daughter; Isabel | Cheryl Hodges | Replacement Performer |
+| Major-General Stanley's Daughter; Mabel | Kathy Morath | Replacement Performer |
+| Major-General Stanley's Daughter; Mabel | Janene Lovullo | Replacement Performer |
+| Pirate and Policeman | Dean Regan | Replacement Performer |
+| Pirate and Policeman | Gary T. Ragland | Replacement Performer |
+| Pirate and Policeman | James Caddell | Replacement Performer |
+| Pirate and Policeman | Morgan McKay | Replacement Performer |
+| Pirate and Policeman | Thom Fielder | Replacement Performer |
+| Pirate and Policeman; Frederic | Robert Polenz | Replacement Performer |
+| Pirate and Policeman; Major General Stanley | Martin Walsh | Replacement Performer |
+| Pirate and Policeman; Samuel | Nick Jolley | Replacement Performer |
+| Pirate and Policeman; The Pirate King | Michael Scott | Replacement Performer |
+| Pirate and Policeman; The Pirate King; The Sergeant of Police | Wally Kurth | Replacement Performer |
+| Swing | Iris Revson | Replacement Performer |
+| The Pirate King | Treat Williams | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Dan Berlinghoff |
+| Conductor | William Elliott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Graciela Daniele |
+| Director | Wilford Leach |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | choreographer | Graciela Daniele |
 | director | Wilford Leach |
 | nysf technical director | Mervyn Haines Jr. |
@@ -596,6 +1083,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia McGourty |
+| Hair Design | J Roy Helland |
+| Lighting Design | Jennifer Tipton |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Bob Shaw, Wilford Leach |
+| Sound Design | Don Ketteler |
 | costume designer | Patricia McGourty |
 | hair designer | J Roy Helland |
 | lighting designer | Jennifer Tipton |
@@ -606,6 +1099,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case &amp; McGrath |
+| Assistant Company Manager | Rheba Flegelman |
+| Company Manager | Charles Willard, Mitzi C Harder |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Richard Kornberg |
+| Producer | Joseph Papp |
 | advertising | Case  McGrath |
 | assistant company manager | Rheba Flegelman |
 | company manager | Charles Willard |
@@ -620,6 +1122,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Roy Alan |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Zane Weiner |
+| Stage Manager | Frank di Filia |
 | assistant stage manager | Roy Alan |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Zane Weiner |
@@ -629,6 +1135,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Denniz Masuzzo, Michael Tomasula |
+| Bassoon | Simeon Westbrooke |
+| Clarinet | Richard Cohen, Steven Hartman |
+| Flute | Gary Shocker, Keith Underwood, Sheryl Henze |
+| Keyboard | Ada Janik, Allen Shawn, Dan Berlinghoff, Sue Anderson |
+| Percussion | Dick Koff, Larry Spivack |
+| Trombone | Keith Green |
+| Trumpet | Lauren Draper, Ron Stinson |
 | bass | Michael Tomasula |
 | bassoon | Simeon Westbrooke |
 | clarinet | Richard Cohen |
@@ -642,6 +1156,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cover Design | Paul Davis |
+| Dance Captain | Dean Badolato |
+| Mallets | Bill Moersch |
+| Music | Sir Arthur Sullivan |
+| Music Adaptation | William Elliott |
+| NYSF Production Supervisor | Jason Steven Cohen |
+| Photographer | Martha Swope |
+| Pirate Boat Designed | Jack Chandler |
+| Restoration of part of the original New York finale (1879) | Richard Traubner |
+| Scenery Supervisor | Paul Eads |
+| Tympani | Bill Ruyle |
+| Vocal Coach | Marjorie Rivingston |
+| Words | W S Gilbert |
 | dance captain | Dean Badolato |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
@@ -690,13 +1217,12 @@ Left alone, Frederic, who is to lead the police, reflects on his opportunity to 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

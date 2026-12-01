@@ -194,7 +194,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Hugh Ford"
+      person_id: "47663"
   producers:
     - role: "producer (in association with)"
       name: "Hugh Ford"
@@ -326,7 +330,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Hugh Ford |
 
 ## Design
 

@@ -161,6 +161,10 @@ people:
       role: "Staging"
       name: "William Hodge"
       person_id: "110859"
+    - department: "direction"
+      role: "Director"
+      name: "William Hodge"
+      person_id: "110859"
   producers: []
   crew: []
   orchestra: []
@@ -279,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Hodge |
 | Staging | William Hodge |
 | director (staging) | William Hodge |
 

@@ -69,6 +69,7 @@ class Show:
     box_start: date | None = None
     box_end: date | None = None
     previews: int | None = None
+    returning: bool = False
 
     @property
     def opening_year(self) -> int | None:

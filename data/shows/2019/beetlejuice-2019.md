@@ -1,20 +1,20 @@
 ---
 schema_version: 2
-id: "pb-beetlejuice-2022-04-10"
+id: "pb-beetlejuice-2025-10-12"
 title: "Beetlejuice"
 slug: "beetlejuice-2019"
 aliases: []
 show_type: "musical"
-production_type: "return engagement"
-is_revival: false
+production_type: "revival"
+is_revival: true
 status: "closed"
 dates:
   preview_start: null
   opening: "2019-04-25"
-  closing: "2023-01-08"
+  closing: "2026-01-04"
 counts:
   previews: null
-  performances: 312
+  performances: 103
   intermissions: null
 runtime_minutes: null
 venues:
@@ -25,7 +25,7 @@ venues:
       - name: "Winter Garden Theatre"
         city: "London"
         start: "2019-04-25"
-        end: "2023-01-08"
+        end: "2026-01-04"
         note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
   tours: []
 people:
@@ -167,13 +167,13 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-31"
-  last_week: "2023-01-08"
-  weeks: 90
-  total_gross: 97142204
-  total_attendance: 924455
-  total_performances: 676
-  average_ticket: 105.08
-  average_capacity_pct: 85.9
+  last_week: "2026-01-04"
+  weeks: 103
+  total_gross: 109051076
+  total_attendance: 1050178
+  total_performances: 779
+  average_ticket: 103.84
+  average_capacity_pct: 84.4
   best_week: "2023-01-01"
   best_week_gross: 2462831
   coverage_end: "2026-11-22"
@@ -628,6 +628,71 @@ box_office:
       attendance: 12944
       capacity_pct: 101.0
       performances: 8
+    - week: "2025-10-12"
+      gross: 1163234
+      attendance: 10772
+      capacity_pct: 93.38
+      performances: 7
+    - week: "2025-10-19"
+      gross: 875435
+      attendance: 8940
+      capacity_pct: 67.81
+      performances: 8
+    - week: "2025-10-26"
+      gross: 843687
+      attendance: 9224
+      capacity_pct: 69.96
+      performances: 8
+    - week: "2025-11-02"
+      gross: 802794
+      attendance: 8846
+      capacity_pct: 67.1
+      performances: 8
+    - week: "2025-11-09"
+      gross: 1018510
+      attendance: 11418
+      capacity_pct: 86.6
+      performances: 8
+    - week: "2025-11-16"
+      gross: 950138
+      attendance: 10885
+      capacity_pct: 82.56
+      performances: 8
+    - week: "2025-11-23"
+      gross: 969317
+      attendance: 10868
+      capacity_pct: 82.43
+      performances: 8
+    - week: "2025-11-30"
+      gross: 792257
+      attendance: 8331
+      capacity_pct: 63.19
+      performances: 8
+    - week: "2025-12-07"
+      gross: 624784
+      attendance: 7474
+      capacity_pct: 56.69
+      performances: 8
+    - week: "2025-12-14"
+      gross: 663040
+      attendance: 7671
+      capacity_pct: 58.18
+      performances: 8
+    - week: "2025-12-21"
+      gross: 769578
+      attendance: 8512
+      capacity_pct: 64.56
+      performances: 8
+    - week: "2025-12-28"
+      gross: 1062408
+      attendance: 10063
+      capacity_pct: 76.33
+      performances: 8
+    - week: "2026-01-04"
+      gross: 1373690
+      attendance: 12719
+      capacity_pct: 96.47
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -636,7 +701,127 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "tony-2019-best-musical-02"
+    award: "tony"
+    year: 2019
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Beetlejuice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-book-of-a-musical-02"
+    award: "tony"
+    year: 2019
+    category: "Best Book of a Musical"
+    result: "nominated"
+    recipient: "Beetlejuice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-original-score-music-and-or-lyrics-written-for-the-theatre-02"
+    award: "tony"
+    year: 2019
+    category: "Best Original Score (Music and/or Lyrics) Written for the Theatre"
+    result: "nominated"
+    recipient: "Beetlejuice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: "Music & Lyrics: Eddie Perfect"
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-musical-03"
+    award: "tony"
+    year: 2019
+    category: "Best Performance by an Actor in a Leading Role in a Musical"
+    result: "nominated"
+    recipient: "Alex Brightman"
+    recipient_type: "person"
+    person_id: "2461"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-scenic-design-of-a-musical-04"
+    award: "tony"
+    year: 2019
+    category: "Best Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-costume-design-of-a-musical-02"
+    award: "tony"
+    year: 2019
+    category: "Best Costume Design of a Musical"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-lighting-design-of-a-musical-04"
+    award: "tony"
+    year: 2019
+    category: "Best Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Kenneth Posner and Peter Nigrini"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "tony-2019-best-sound-design-of-a-musical-01"
+    award: "tony"
+    year: 2019
+    category: "Best Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "pb-beetlejuice-2025-10-12"
+    note: null
+    source: "tonyawards"
+    url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
 source_material:
   work: null
   author: null
@@ -647,7 +832,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
-  - "return-engagement"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No verified New York theatre recorded."
@@ -657,9 +841,7 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
-  - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -671,11 +853,14 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "tonyawards"
+    fields:
+      - "awards"
 ---
 
 # Beetlejuice
 
-*Return engagement musical · opened 25 April 2019 at the Winter Garden Theatre, London*
+*Revival musical · opened 25 April 2019 at the Winter Garden Theatre, London*
 
 ## Run
 
@@ -684,8 +869,8 @@ sources:
 | Opened | 2019-04-25 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | 2023-01-08 |
-| Performances | 312 |
+| Closed | 2026-01-04 |
+| Performances | 103 |
 | Intermissions | unknown |
 | Runtime | unknown |
 | Broadway theatre | pre-Broadway venue only |
@@ -697,7 +882,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 
 | Venue | City | Start | End | Note |
 | --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 2019-04-25 | 2023-01-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+| Winter Garden Theatre | London | 2019-04-25 | 2026-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
 
 ## Cast
 
@@ -764,14 +949,14 @@ No other credits credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 90 |
+| Reported weeks | 103 |
 | First report | 2019-03-31 |
-| Last report | 2023-01-08 |
-| Total gross | $97,142,204 |
-| Paid attendance | 924,455 |
-| Reported performances | 676 |
-| Average ticket | $105.08 |
-| Average capacity | 85.9% |
+| Last report | 2026-01-04 |
+| Total gross | $109,051,076 |
+| Paid attendance | 1,050,178 |
+| Reported performances | 779 |
+| Average ticket | $103.84 |
+| Average capacity | 84.4% |
 | Best week | 2023-01-01 · $2,462,831 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -779,7 +964,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Tony Awards: 0 wins, 8 nominations.
+
+| Year | Category | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Best Musical | Beetlejuice | nominated |
+| 2019 | Best Book of a Musical | Beetlejuice | nominated |
+| 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Beetlejuice | nominated |
+| 2019 | Best Performance by an Actor in a Leading Role in a Musical | Alex Brightman | nominated |
+| 2019 | Best Scenic Design of a Musical | David Korins | nominated |
+| 2019 | Best Costume Design of a Musical | William Ivey Long | nominated |
+| 2019 | Best Lighting Design of a Musical | Kenneth Posner and Peter Nigrini | nominated |
+| 2019 | Best Sound Design of a Musical | Peter Hylenski | nominated |
+
+Only Tony Awards are imported so far; other awards are not yet covered.
 
 ## Adaptations and Recordings
 
@@ -799,15 +997,14 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - The only recorded venue is outside New York; the Broadway house and opening date need verification.
-- This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`, `return-engagement`
+Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

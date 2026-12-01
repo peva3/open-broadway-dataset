@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-12-05"
   opening: "1975-12-17"
   closing: "1976-01-25"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1975-12-17"
       end: "1976-01-25"
@@ -240,12 +240,242 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Technical Director"
+      performer: "Ernest Austin"
+      person_id: "31444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marcellus; Player"
+      performer: "Richard Brestoff"
+      person_id: "92552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apprentice Actor; Player Prologue"
+      performer: "Nancy Campbell"
+      person_id: "83438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stagehand"
+      performer: "Michael Cutt"
+      person_id: "78571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Reynaldo"
+      performer: "Erik Fredricksen"
+      person_id: "31339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gravedigger; Polonius"
+      performer: "Larry Gates"
+      person_id: "64701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stagehand"
+      performer: "David Howard"
+      person_id: "21860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stagehand"
+      performer: "Ronald Hunter"
+      person_id: "95770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Ensemble; Player; Priest"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gravedigger; Stagehand"
+      performer: "Jack R Marks"
+      person_id: "50578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Osric"
+      performer: "Bruce McGill"
+      person_id: "13217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Company Manager; Ensemble"
+      performer: "Vance Mizelle"
+      person_id: "106698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Francisco; Player Queen"
+      performer: "David Naughton"
+      person_id: "22095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Player King"
+      performer: "Mandy Patinkin"
+      person_id: "71856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Player Queen"
+      performer: "Hannibal Penney Jr."
+      person_id: "43085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stagehand"
+      performer: "Reginald VelJohnson"
+      person_id: "92068"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Francisco"
+      performer: "Ernest Austin"
+      person_id: "31444"
+      covers: null
+      start: null
+      end: null
+    - character: "Guildenstern; Player King"
+      performer: "Richard Brestoff"
+      person_id: "92552"
+      covers: null
+      start: null
+      end: null
+    - character: "Ophelia"
+      performer: "Nancy Campbell"
+      person_id: "83438"
+      covers: null
+      start: null
+      end: null
+    - character: "Gravedigger; Marcellus"
+      performer: "Michael Cutt"
+      person_id: "78571"
+      covers: null
+      start: null
+      end: null
+    - character: "Gravedigger; Polonius"
+      performer: "James Gallery"
+      person_id: "51543"
+      covers: null
+      start: null
+      end: null
+    - character: "Hamlet"
+      performer: "John Heard"
+      person_id: "57684"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude"
+      performer: "Ruby Holbrook"
+      person_id: "96734"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; Player King"
+      performer: "David Howard"
+      person_id: "21860"
+      covers: null
+      start: null
+      end: null
+    - character: "Horatio; Player Queen; Technical Director"
+      performer: "Ronald Hunter"
+      person_id: "95770"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudius"
+      performer: "James Hurdle"
+      person_id: "51674"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo; Player"
+      performer: "Henson Keys"
+      person_id: "46472"
+      covers: null
+      start: null
+      end: null
+    - character: "Prologue; Rosencrantz"
+      performer: "Stephen Lang"
+      person_id: "101319"
+      covers: null
+      start: null
+      end: null
+    - character: "Voltemand"
+      performer: "Jack R Marks"
+      person_id: "50578"
+      covers: null
+      start: null
+      end: null
+    - character: "Laertes"
+      performer: "Bruce McGill"
+      person_id: "13217"
+      covers: null
+      start: null
+      end: null
+    - character: "Priest"
+      performer: "Vance Mizelle"
+      person_id: "106698"
+      covers: null
+      start: null
+      end: null
+    - character: "Osric"
+      performer: "David Naughton"
+      person_id: "22095"
+      covers: null
+      start: null
+      end: null
+    - character: "Fortinbras"
+      performer: "Hannibal Penney Jr."
+      person_id: "43085"
+      covers: null
+      start: null
+      end: null
+    - character: "Ghost; Player Queen"
+      performer: "Richard Sanders"
+      person_id: "93116"
+      covers: null
+      start: null
+      end: null
+    - character: "Company Manager"
+      performer: "Reginald VelJohnson"
+      person_id: "92068"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
     - department: "direction"
@@ -254,6 +484,10 @@ people:
       person_id: "31339"
     - department: "direction"
       role: "director"
+      name: "Michael Rudman"
+      person_id: "79134"
+    - department: "direction"
+      role: "Director"
       name: "Michael Rudman"
       person_id: "79134"
     - department: "design"
@@ -268,11 +502,29 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -283,6 +535,15 @@ people:
       name: "D W Koehler"
       person_id: "20376"
     - role: "stage manager"
+      name: "Michael Chambers"
+      person_id: "78531"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
       name: "Michael Chambers"
       person_id: "78531"
   orchestra: []
@@ -316,11 +577,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -343,7 +601,7 @@ sources:
 
 # Hamlet
 
-*Revival play · opened 17 December 1975 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 17 December 1975 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -356,13 +614,13 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Field | Value |
 | --- | --- |
 | Opened | 1975-12-17 |
-| Previewed from | — |
+| Previewed from | 1975-12-05 |
 | Previews | 14 |
 | Closed | 1976-01-25 |
 | Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -374,9 +632,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Apprentice Actor | Nancy Campbell |
+| Apprentice Actor; Player Prologue | Nancy Campbell |
+| Bernardo; Ensemble; Player; Priest | Stephen Lang |
 | Captain | Hannibal Penney Jr. |
+| Captain; Player Queen | Hannibal Penney Jr. |
 | Claudius | Charles Cioffi |
 | Company Manager | Vance Mizelle |
+| Company Manager; Ensemble | Vance Mizelle |
 | Ensemble | David Howard |
 | Ensemble | David Naughton |
 | Ensemble | Ernest Austin |
@@ -384,11 +646,23 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Cutt |
 | Ensemble | Reginald Vel Johnson |
 | Ensemble | Richard Sanders |
+| Ensemble; Francisco; Player Queen | David Naughton |
+| Ensemble; Gravedigger; Stagehand | Jack R Marks |
+| Ensemble; Marcellus; Player | Richard Brestoff |
+| Ensemble; Osric | Bruce McGill |
+| Ensemble; Reynaldo | Erik Fredricksen |
+| Ensemble; Stagehand | David Howard |
+| Ensemble; Stagehand | Michael Cutt |
+| Ensemble; Stagehand | Reginald VelJohnson |
+| Ensemble; Stagehand | Ronald Hunter |
+| Ensemble; Technical Director | Ernest Austin |
+| Fortinbras; Player King | Mandy Patinkin |
 | Gertrude | Jane Alexander |
 | Gertrude | Ruby Holbrook |
 | Ghost | Robert Burr |
 | Gravedigger | Jack R Marks |
 | Gravedigger | Larry Gates |
+| Gravedigger; Polonius | Larry Gates |
 | Guildenstern | John Heard |
 | Hamlet | Sam Waterston |
 | Horatio | George Hearn |
@@ -408,7 +682,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernardo; Player | Henson Keys | Understudy/Swing |
+| Captain; Player King | David Howard | Understudy/Swing |
+| Claudius | James Hurdle | Understudy/Swing |
+| Company Manager | Reginald VelJohnson | Understudy/Swing |
+| Fortinbras | Hannibal Penney Jr. | Understudy/Swing |
+| Francisco | Ernest Austin | Understudy/Swing |
+| Gertrude | Ruby Holbrook | Understudy/Swing |
+| Ghost; Player Queen | Richard Sanders | Understudy/Swing |
+| Gravedigger; Marcellus | Michael Cutt | Understudy/Swing |
+| Gravedigger; Polonius | James Gallery | Understudy/Swing |
+| Guildenstern; Player King | Richard Brestoff | Understudy/Swing |
+| Hamlet | John Heard | Understudy/Swing |
+| Horatio; Player Queen; Technical Director | Ronald Hunter | Understudy/Swing |
+| Laertes | Bruce McGill | Understudy/Swing |
+| Ophelia | Nancy Campbell | Understudy/Swing |
+| Osric | David Naughton | Understudy/Swing |
+| Priest | Vance Mizelle | Understudy/Swing |
+| Prologue; Rosencrantz | Stephen Lang | Understudy/Swing |
+| Voltemand | Jack R Marks | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -418,12 +712,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Morris |
 | composer (incidental music) | John Morris |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Rudman |
 | director | Michael Rudman |
 | fight director | Erik Fredricksen |
 
@@ -431,6 +727,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hal George |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Santo Loquasto |
 | costume designer | Hal George |
 | lighting designer | Martin Aronstein |
 | scenic designer | Santo Loquasto |
@@ -439,6 +738,12 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Robert Kamlot |
+| NYSF Press Representative | Merle Debuskey |
+| NYSF at Lincoln Center Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
 | nysf at lincoln center press representative | Faith Geer |
 | nysf casting | Rosemarie Tichler |
@@ -450,6 +755,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | D W Koehler |
+| Stage Manager | Michael Chambers |
 | nysf production manager | Andrew Mihok |
 | production stage manager | D W Koehler |
 | stage manager | Michael Chambers |
@@ -462,6 +770,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Erik Fredricksen |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -496,15 +806,13 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Court Clerk; Prince of Aragon"
+      performer: "David Dodimead"
+      person_id: "21673"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,15 +171,26 @@ people:
       role: "director (staging)"
       name: "Donald Wolfit"
       person_id: "24408"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Wolfit"
+      person_id: "24408"
     - department: "design"
       role: "costume designer"
       name: "Sheila Harris Jackson"
       person_id: "99635"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sheila Jackson"
+      person_id: "pbp-sheilajackson"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Hall Shelton"
+      person_id: "42980"
+    - role: "Producer"
       name: "Hall Shelton"
       person_id: "42980"
   crew: []
@@ -268,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Antonio | Alexander Gauge |
 | Balthazar | George Bradford |
 | Bassanio | John Wynyard |
+| Court Clerk; Prince of Aragon | David Dodimead |
 | Duke of Venice | Eric Adeney |
 | Gratiano | Josef Shear |
 | Jessica | Penelope Chandler |
@@ -302,18 +321,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Donald Wolfit |
 | director (staging) | Donald Wolfit |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sheila Jackson |
 | costume designer | Sheila Harris Jackson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Hall Shelton |
 | producer | Hall Shelton |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -329,6 +351,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | Advance Players Association, Ltd. |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

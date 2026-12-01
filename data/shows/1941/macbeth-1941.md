@@ -226,6 +226,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Page; Ensemble"
+      performer: "Jackie Ayers"
+      person_id: "50784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Witch; Gentlewoman"
+      performer: "Grace Coppin"
+      person_id: "41450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleance; Soldier"
+      performer: "Alex Courtnay"
+      person_id: "2470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Third Witch"
+      performer: "William Hansen"
+      person_id: "110801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Murderer; Sergeant"
+      performer: "John Ireland"
+      person_id: "57782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Duncan"
+      performer: "Harry Irvine"
+      person_id: "44079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Witch; Ensemble"
+      performer: "Abby Lewis"
+      person_id: "537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Parish"
+      person_id: "58300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain; Ensemble"
+      performer: "William Nichols"
+      person_id: "111238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man; Ensemble"
+      performer: "John Parish"
+      person_id: "58300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger; Second Murderer"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,8 +311,16 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
@@ -246,6 +331,14 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer (in association with)"
       name: "John Haggott"
@@ -253,6 +346,15 @@ people:
     - role: "producer"
       name: "Maurice Evans"
       person_id: "77141"
+    - role: "Producer"
+      name: "Judith Anderson"
+      person_id: "60668"
+    - role: "Producer"
+      name: "Maurice Evans"
+      person_id: "77141"
+    - role: "Associated Producer"
+      name: "John Haggott"
+      person_id: "57634"
   crew:
     - role: "stage manager"
       name: "Paul A Foley"
@@ -260,6 +362,15 @@ people:
     - role: "assistant stage manager"
       name: "Walter Williams"
       person_id: "109368"
+    - role: "Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Assistant Stage Manager"
+      name: "Walter Williams"
+      person_id: "109368"
+    - role: "Assistant Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
   orchestra: []
   replacements: []
 box_office:
@@ -343,6 +454,8 @@ No pre-Broadway engagement recorded.
 | Banquo | Staats Cotsworth |
 | Boy | Richard Tyler |
 | Caithness | Walter Williams |
+| Doctor; Duncan | Harry Irvine |
+| Donalbain; Ensemble | William Nichols |
 | Duncan | Harry Irvine |
 | Ensemble | William Nichols |
 | Ensemble | Alfred Paschall |
@@ -351,8 +464,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Abby Lewis |
 | Ensemble | Ada McFarland |
 | Ensemble | Melvin Parks |
+| First Murderer; Sergeant | John Ireland |
 | First Witch | Grace Coppin |
+| First Witch; Gentlewoman | Grace Coppin |
 | Fleance | Alex Courtnay |
+| Fleance; Soldier | Alex Courtnay |
 | Lady Macbeth | Judith Anderson |
 | Lady Macduff | Viola Keats |
 | Lennox | Erford Gage |
@@ -360,13 +476,19 @@ No pre-Broadway engagement recorded.
 | Macduff | Herbert Rudley |
 | Malcolm | Ralph Clanton |
 | Menteith | Ernest Graves |
+| Messenger; Second Murderer | John Straub |
 | Old Man | John Parish |
+| Old Man; Ensemble | John Parish |
+| Page; Ensemble | Jackie Ayers |
 | Porter | William Hansen |
+| Porter; Third Witch | William Hansen |
 | Ross Aide | Harry Brandon |
 | Second Murderer | John Straub |
+| Second Witch; Ensemble | Abby Lewis |
 | Sergeant | John Ireland |
 | Seton | Irving Morrow |
 | Siward | Gregory Morton |
+| Unnamed role | John Parish |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -382,18 +504,22 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Samuel Leve |
 | costume designer | Lemuel Ayers |
 | scenic designer | Samuel Leve |
 
@@ -401,6 +527,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | John Haggott |
+| Business Manager | Edgar Runkle |
+| Press Representative | Richard Maney, Sol Jacobson |
+| Producer | Judith Anderson, Maurice Evans |
 | business manager | Edgar Runkle |
 | press representative | Richard Maney |
 | producer | Maurice Evans |
@@ -410,6 +540,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Thelma Chandler, Walter Williams |
+| Stage Manager | Paul Foley |
 | assistant stage manager | Walter Williams |
 | stage manager | Paul A Foley |
 
@@ -421,6 +553,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fencing Arrangement | George Santelli |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

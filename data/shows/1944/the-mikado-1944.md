@@ -193,14 +193,25 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
       name: "RH Burnside"
       person_id: "90787"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Gilbert and Sullivan Opera Company"
+      person_id: "pbp-thegilbertandsullivanoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -327,12 +338,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | director | RH Burnside |
 
 ## Design
@@ -343,6 +356,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Gilbert and Sullivan Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -357,6 +371,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

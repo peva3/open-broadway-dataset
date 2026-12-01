@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-07"
-  closing: null
+  closing: "1935-10-12"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1935-10-07"
-      end: null
+      end: "1935-10-12"
       note: null
   pre_broadway:
     flagged: false
@@ -198,12 +198,65 @@ people:
       start: null
       end: null
       note: null
+    - character: "Old Man; Third Witch"
+      performer: "Edward Broadley"
+      person_id: "27725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Second Witch"
+      performer: "Hannam Clark"
+      person_id: "43083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain; Messenger"
+      performer: "Staats Cotsworth"
+      person_id: "100737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Witch; Siward"
+      performer: "Harold Gould"
+      person_id: "43290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Seton"
+      performer: "Maurice Manson"
+      person_id: "77191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Duncan"
+      performer: "Henry Morrell"
+      person_id: "46289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; First Murderer"
+      performer: "Bram Nossen"
+      person_id: "12631"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Henry Herbert"
+      person_id: "46180"
+    - department: "direction"
+      role: "Staging"
       name: "Henry Herbert"
       person_id: "46180"
     - department: "design"
@@ -214,8 +267,19 @@ people:
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Design"
+      name: "C B Falls"
+      person_id: "13677"
   producers:
     - role: "producer (crosby gaige, inc.)"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
   crew: []
@@ -254,7 +318,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -285,12 +348,12 @@ sources:
 | Opened | 1935-10-07 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1935-10-12 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,12 +366,16 @@ No pre-Broadway engagement recorded.
 | Angus | Roland Bottomley |
 | Banquo | Charles Francis |
 | Boy | Margaret English |
+| Captain; First Murderer | Bram Nossen |
 | Court Lady | Betty Bourjaily |
 | Court Lady | Catherine Cale |
+| Doctor; Duncan | Henry Morrell |
 | Donalbain | Staats Cotsworth |
+| Donalbain; Messenger | Staats Cotsworth |
 | Duncan | Henry Morrell |
 | First Murderer | Bram Nossen |
 | First Witch | Harold Gould |
+| First Witch; Siward | Harold Gould |
 | Fleance | Connie Lent |
 | Gentlewoman | Constance Pelissier |
 | Lady Macbeth | Gladys Cooper |
@@ -317,11 +384,14 @@ No pre-Broadway engagement recorded.
 | Macbeth | Philip Merivale |
 | Macduff | Kenneth MacKenna |
 | Malcolm | Jerome Lawler |
+| Old Man; Third Witch | Edward Broadley |
+| Porter; Second Witch | Hannam Clark |
 | Ross | Kenneth Hunter |
 | Second Murderer | Edward Oldfield |
 | Second Witch | Hannam Clark |
 | Servant | Thomas Bate |
 | Seton | Maurice F Manson |
+| Seton | Maurice Manson |
 | Third Witch | Edward Broadley |
 | Young Seyward | Ralph Nelson |
 
@@ -343,12 +413,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Henry Herbert |
 | director (staging) | Henry Herbert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | C B Falls |
+| Scenic Design | P Dodd Ackerman |
 | costume designer | C B Falls |
 | scenic designer | P Dodd Ackerman |
 
@@ -356,6 +429,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | producer (crosby gaige, inc.) | Crosby Gaige |
 
 ## Stage Crew
@@ -370,6 +444,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -390,7 +465,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

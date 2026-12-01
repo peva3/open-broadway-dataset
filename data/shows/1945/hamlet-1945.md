@@ -247,6 +247,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reynaldo"
+      performer: "France Bendtsen"
+      person_id: "34516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Francisco"
+      performer: "John Bryant"
+      person_id: "56983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osric"
+      performer: "Morton DaCosta"
+      person_id: "81930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Player Villian"
+      performer: "Alan Dreeben"
+      person_id: "1803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Norwegian Captain; Player King"
+      performer: "Nelson Leigh"
+      person_id: "84395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Ensemble"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -259,8 +301,16 @@ people:
       role: "conductor"
       name: "William Brooks"
       person_id: "110304"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Roger Adams"
+      person_id: "95337"
     - department: "direction"
       role: "director (staging)"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Staging"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -271,7 +321,18 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers:
+    - role: "Producer"
+      name: "Michael Todd"
+      person_id: "79229"
   crew:
     - role: "stage manager"
       name: "George Cotton"
@@ -288,6 +349,24 @@ people:
     - role: "production manager"
       name: "Walter Williams"
       person_id: "109368"
+    - role: "Production Manager"
+      name: "Walter Williams"
+      person_id: "109368"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Stage Manager"
+      name: "George Cotton"
+      person_id: "38545"
+    - role: "General Stage Manager"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Assistant Stage Manager"
+      name: "Robert Hartung"
+      person_id: "94222"
+    - role: "Assistant Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
   orchestra: []
   replacements: []
 box_office:
@@ -377,6 +456,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | William Weber |
+| Bernardo; Ensemble | William Weber |
 | Claudius | Thomas Gomez |
 | Ensemble | Bill Levitt |
 | Ensemble | Charles Goff |
@@ -390,6 +470,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Hartung |
 | Ensemble | Robert Pastene |
 | Ensemble | Bernard Gersten |
+| Ensemble; Francisco | John Bryant |
+| Ensemble; Player Villian | Alan Dreeben |
 | Fortinbras | Leon Shaw |
 | Francisco | John Bryant |
 | Gertrude | Lili Darvas |
@@ -399,12 +481,15 @@ No pre-Broadway engagement recorded.
 | Horatio | Walter Coy |
 | Laertes | Emmett Rogers |
 | Marcellus | Alexander Lockwood |
+| Norwegian Captain; Player King | Nelson Leigh |
 | Ophelia | Frances Reid |
 | Osric | Morton Da Costa |
+| Osric | Morton DaCosta |
 | Player King | Nelson Leigh |
 | Player Prologue | Alan Masters |
 | Player Queen | Blanche Collins |
 | Polonius | Thomas Chalmers |
+| Reynaldo | France Bendtsen |
 | Reynaldo | Franz Bendtsen |
 | Rosencrantz | Howard Morris |
 
@@ -422,6 +507,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Roger Adams |
 | composer (incidental music) | Roger Adams |
 | conductor | William Brooks |
 
@@ -429,12 +515,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Scenic Design | Frederick Stover |
 | costume designer | Irene Sharaff |
 | scenic designer | Frederick Stover |
 
@@ -442,6 +531,13 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Sidney Piermont |
+| Company Manager | William G Norton |
+| Company Press Representative | Dick Williams, Mort Nathanson |
+| General Manager | James Colligan |
+| General Press Representative | Bill Doll |
+| Producer | Michael Todd |
 | advertising | Lawrence Weiner |
 | casting | Sidney Piermont |
 | company manager | William G Norton |
@@ -453,6 +549,11 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bernard Gersten, Robert Hartung |
+| General Stage Manager | Sammy Lambert |
+| Production Manager | Walter Williams |
+| Production Stage Manager | Robert Downing |
+| Stage Manager | George Cotton |
 | assistant stage manager | Robert Hartung |
 | general stage manager | Sammy Lambert |
 | production manager | Walter Williams |
@@ -467,6 +568,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | William Brooks |
+| Musical Contractor | Charles Kunen |
+| Writer | William Shakespeare |
 | music contractor | Charles Kunen |
 | playwright | William Shakespeare |
 | theatre owner / operator | Michael Todd |

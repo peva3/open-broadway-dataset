@@ -17,7 +17,7 @@ closing the 2021–2026 gap in the production index.
 - [x] Markdown renderer (`render.py`) + role classifier (`roles.py`)
 - [x] CLI: `generate`, `enrich`, `stats`
 - [x] Tests for parsing, matching, rendering, name recovery
-- [x] Generate one data file per production, 1927+ (7,366 files incl. 188 discovered runs)
+- [x] Generate one data file per production, 1927+ (7,360 files incl. 182 discovered runs)
 
 ## Phase 1 — Source inventory and licensing ✅
 
@@ -37,7 +37,7 @@ compiled dataset does not have.
 
 - [x] Seed index of productions with an opening date, 1927-01-01 → 2020 (7,114)
 - [x] Stable ids (`bway-<seed id>`) and file slugs (`<slug>-<year>`)
-- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 207 runs discovered, 19 merged back into cancelled seed records, 188 rendered
+- [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 207 runs discovered, 25 merged back into cancelled seed records, 182 rendered
 - [ ] Verify the *Show Boat* 1927 opening house (seed says National Theatre, Washington DC; opened at the Ziegfeld)
 - [x] Find and merge an authoritative list of openings 2021–2026 (Playbill weekly reports; 24 openings confirmed from article text)
 - [ ] Deduplicate productions that the seed splits or merges (revivals vs. transfers)
@@ -91,6 +91,8 @@ compiled dataset does not have.
 - [x] Understudies/swings: import Playbill person lists (`type=op` full history for every run)
 - [x] Cast and production-team credits from Playbill, with character and job labels
 - [x] Cast-name fallback from the CC0 Drama Nerds export when no cast credits exist
+- [x] Playbill search depth raised to 100 hits per title, recovering pre-1950 productions
+- [x] BroadwayWorld cast/production-team supplement for records still missing credits
 - [x] Separate Playbill's main cast list from "Other Cast Replacements"
 - [ ] Replacement cast dates: Playbill notes carry dates, but they are not normalised yet
 - [ ] Orchestra rosters from Playbill music credits and pit reports
@@ -101,7 +103,7 @@ compiled dataset does not have.
 
 - [x] Unit tests for CSV parsing, role classification, Wikipedia scoring, gross matching, rendering, CLI
 - [x] YAML front matter parsed back in tests (schema completeness)
-- [x] Full-corpus check: all 7,366 files parse and match `schema/show.schema.json` keys
+- [x] Full-corpus check: all 7,360 files parse and match `schema/show.schema.json` keys
 - [x] Tony record invariants: every rendered award references a rendered production id
 - [ ] Invariants: closing ≥ opening, previews ≤ opening, performances > 0
 - [ ] Theatre must be a New York house for a Broadway production

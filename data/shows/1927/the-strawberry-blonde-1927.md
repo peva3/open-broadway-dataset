@@ -126,6 +126,10 @@ people:
       role: "Director"
       name: "George Anderson"
       person_id: "pbp-georgeanderson"
+    - department: "direction"
+      role: "Director"
+      name: "George Anderson (i)"
+      person_id: "bww-georgeandersoni"
   producers: []
   crew: []
   orchestra: []
@@ -248,7 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | George Anderson |
+| Director | George Anderson, George Anderson (i) |
 | director | "i" George Anderson |
 
 ## Design

@@ -161,6 +161,10 @@ people:
       role: "Staging"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Director"
+      name: "John Cromwell"
+      person_id: "57187"
   producers: []
   crew: []
   orchestra: []
@@ -279,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cromwell |
 | Staging | John Cromwell |
 | director (staging) | John Cromwell |
 

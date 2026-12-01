@@ -12,7 +12,7 @@ status: "closed"
 dates:
   preview_start: null
   opening: "1936-04-10"
-  closing: "1936-09-30"
+  closing: "1936-05-01"
 counts:
   previews: null
   performances: 19
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Martin Beck Theatre"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1936-04-10"
-      end: "1936-09-30"
+      end: "1936-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -439,7 +439,7 @@ sources:
 
 # The Mikado
 
-*Musical · opened 10 April 1936 at the Martin Beck Theatre, New York*
+*Musical · opened 10 April 1936 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -453,11 +453,11 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | Opened | 1936-04-10 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | 1936-09-30 |
+| Closed | 1936-05-01 |
 | Performances | 19 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Martin Beck Theatre, New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway

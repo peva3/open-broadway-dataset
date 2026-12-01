@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1958-12-16"
       end: "1959-01-10"
@@ -275,6 +275,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain; Ensemble; Player"
+      performer: "Robert Algar"
+      person_id: "93682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Player Prologue"
+      performer: "James Culliford"
+      person_id: "51376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fortinbras"
+      performer: "David Gardner"
+      person_id: "21756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sailor"
+      performer: "Douglas Harris"
+      person_id: "25683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Priest; Sailor"
+      performer: "Harold Innocent"
+      person_id: "43323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gravedigger"
+      performer: "Thomas Johnston"
+      person_id: "104575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost; Player King"
+      performer: "Richard Wordsworth"
+      person_id: "93272"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,16 +332,45 @@ people:
       role: "musical director"
       name: "Arthur Lief"
       person_id: "7147"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Lief"
+      person_id: "7147"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
       person_id: "78461"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Dueling Director"
+      name: "Bernard Hepton"
+      person_id: "9616"
     - department: "design"
       role: "scenic designer"
       name: "Audrey Cruddas"
       person_id: "7606"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Old Vic Trust, Ltd."
+      person_id: "pbp-oldvictrustltd"
+    - role: "Producer"
+      name: "Arts Council of Great Britain"
+      person_id: "pbp-artscouncilofgreatbritain"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew:
@@ -305,6 +383,18 @@ people:
     - role: "production manager"
       name: "William Downing"
       person_id: "110516"
+    - role: "Production Manager"
+      name: "William Downing"
+      person_id: "110516"
+    - role: "Stage Manager"
+      name: "Peter Smith"
+      person_id: "pbp-petersmith"
+    - role: "Stage Manager"
+      name: "Maurice Stewart"
+      person_id: "77237"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Laird"
+      person_id: "4741"
   orchestra: []
   replacements: []
 box_office:
@@ -363,7 +453,7 @@ sources:
 
 # Hamlet
 
-*Revival play · opened 16 December 1958 at the Broadway Theatre (Broadway), New York*
+*Revival play · opened 16 December 1958 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -382,7 +472,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -395,6 +485,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bernardo | Roy Patrick |
 | Captain | Robert Algar |
+| Captain; Ensemble; Player | Robert Algar |
 | Claudius | Oliver Neville |
 | Ensemble | Simon Fraser |
 | Ensemble | Thomas Johnston |
@@ -410,10 +501,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Gay |
 | Ensemble | Peggy Butt |
 | Ensemble | Peter Hodgson |
+| Ensemble; Fortinbras | David Gardner |
+| Ensemble; Gravedigger | Thomas Johnston |
+| Ensemble; Player Prologue | James Culliford |
+| Ensemble; Priest; Sailor | Harold Innocent |
+| Ensemble; Sailor | Douglas Harris |
 | Fortinbras | David Gardner |
 | Francisco | James Mellor |
 | Gertrude | Margaret Courtenay |
 | Ghost | Richard Wordsworth |
+| Ghost; Player King | Richard Wordsworth |
 | Gravedigger | Dudley Jones |
 | Guildenstern | Gerald Harper |
 | Hamlet | John Neville |
@@ -443,24 +540,36 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Arthur Lief |
 | musical director | Arthur Lief |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Benthall |
+| Dueling Director | Bernard Hepton |
 | director | Michael Benthall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audrey Cruddas |
+| Scenic Design | Audrey Cruddas |
 | scenic designer | Audrey Cruddas |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Company Manager | Roy Parker |
+| General Manager | Douglas Morris |
+| General Manager for S. Hurok | Wolfe Kaufman |
+| General Press Representative | Martin Feinstein |
+| Press Associate | Michael Sweeley |
+| Producer | Arts Council of Great Britain, Old Vic Trust, Ltd., S Hurok |
 | advertising | Lawrence Weiner |
 | company manager | Roy Parker |
 | general manager | Douglas Morris |
@@ -472,6 +581,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Andrew Laird |
+| Production Manager | William Downing |
+| Stage Manager | Maurice Stewart, Peter Smith |
 | assistant stage manager | Andrew Laird |
 | production manager | William Downing |
 | stage manager | Maurice Stewart |
@@ -484,6 +596,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Accompaniment | Gordon Jacob |
+| Playwright | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

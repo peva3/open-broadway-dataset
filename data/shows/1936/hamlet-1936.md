@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "Empire Theatre"
       city: "New York"
       start: "1936-10-08"
       end: "1937-01-30"
@@ -254,6 +254,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hamlet"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Polonius"
+      performer: "AS Byron"
+      person_id: "431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claudius; Ghost"
+      performer: "Malcolm Keen"
+      person_id: "71768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius; Lucianus"
+      performer: "Whitner Bissell"
+      person_id: "109799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Gould"
+      person_id: "100878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Voltemand"
+      performer: "James Dinan"
+      person_id: "51410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Fortinbras"
+      performer: "Reed Herring"
+      person_id: "91946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gravedigger; Marcellus"
+      performer: "Barry Kelley"
+      person_id: "8551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guildenstern"
+      performer: "William Roerick"
+      person_id: "111408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Whitner Bissell"
+      person_id: "109799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor Dave"
+      performer: "William Stanley"
+      person_id: "111529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Prologue"
+      performer: "Ivan Triesault"
+      person_id: "49139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Reynaldo"
+      performer: "Murvyn Vye"
+      person_id: "83085"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,11 +367,26 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "Producer"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   crew:
     - role: "assistant stage manager"
       name: "Kurt Steinbart"
@@ -274,8 +394,36 @@ people:
     - role: "stage manager"
       name: "William Richardson"
       person_id: "111392"
+    - role: "Stage Manager"
+      name: "William Richardson"
+      person_id: "111392"
+    - role: "Assistant Stage Manager"
+      name: "John Cornell"
+      person_id: "57168"
+    - role: "Assistant Stage Manager"
+      name: "Kurt Steinbart"
+      person_id: "64237"
+    - role: "Assistant Stage Manager"
+      name: "Donaldson Murphy"
+      person_id: "24414"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Sands"
+      person_id: "pbp-davidsands"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Edward Mason"
+      person_id: "pbp-edwardmason"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gustave Tweer"
+      person_id: "pbp-gustavetweer"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Reymond"
+      person_id: "pbp-johnreymond"
+      character: "Ensemble"
 box_office:
   source: null
   first_week: null
@@ -332,7 +480,7 @@ sources:
 
 # Hamlet
 
-*Revival play · opened 08 October 1936 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 08 October 1936 at the Empire Theatre, New York*
 
 ## Summary
 
@@ -351,7 +499,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Performances | 132 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | Empire Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -363,7 +511,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | Reed Herring |
+| Bernardo; Fortinbras | Reed Herring |
 | Captain | George Vincent |
+| Claudius; Ghost | Malcolm Keen |
+| Cornelius; Lucianus | Whitner Bissell |
 | Ensemble | Stanley Gould |
 | Ensemble | Sydna Scott |
 | Ensemble | Donaldson Murphy |
@@ -375,12 +526,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Lee Logan |
 | Ensemble | Neal Berry |
 | Ensemble | Peter Gray |
+| Ensemble; Voltemand | James Dinan |
 | Francisco | Murvyn Vye |
+| Francisco; Reynaldo | Murvyn Vye |
 | Gertrude | Judith Anderson |
 | Ghost | Malcolm Keen |
 | Gravedigger | George Nash |
 | Gravedigger | Barry Kelly |
+| Gravedigger; Marcellus | Barry Kelley |
 | Guildenstern | William Roehrick |
+| Guildenstern | William Roerick |
+| Hamlet | John Gielgud |
 | Hamlet | John Gielgud |
 | Horatio | Harry Andrews |
 | Laertes | John Emery |
@@ -389,10 +545,17 @@ No pre-Broadway engagement recorded.
 | Osric | Morgan Farley |
 | Player King | Harry Mestayer |
 | Player Queen | Ruth March |
+| Polonius | AS Byron |
 | Polonius | Arthur Byron |
 | Priest | Ivan Triesault |
+| Priest; Prologue | Ivan Triesault |
 | Rosencrantz | John Cromwell |
 | Sailor | William Stanley |
+| Sailor Dave | William Stanley |
+| Unnamed role | Stanley Gould |
+| Unnamed role | Whitner Bissell |
+| Unnamed role | William Roerick |
+| Unnamed role | Edmond O'Brien |
 | Voltemand | James Dinan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -403,7 +566,12 @@ No understudies, standbys or swings recorded.
 
 ## Cast Replacements
 
-No cast replacements recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | David Sands | Replacement Performer |
+| Ensemble | Edward Mason | Replacement Performer |
+| Ensemble | Gustave Tweer | Replacement Performer |
+| Ensemble | John Reymond | Replacement Performer |
 
 ## Music
 
@@ -413,18 +581,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | Stanley Gilkey |
+| Producer | Guthrie McClintic |
 | company manager | William G Tisdale |
 | general manager | Stanley Gilkey |
 
@@ -432,6 +606,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donaldson Murphy, John Cornell, Kurt Steinbart |
+| Stage Manager | William Richardson |
 | assistant stage manager | Kurt Steinbart |
 | stage manager | William Richardson |
 
@@ -443,6 +619,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Assistant to Jo Mielziner | Rose Bogdanoff |
+| Theatre Owned / Operated | Nesca Realty Co., Inc. |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

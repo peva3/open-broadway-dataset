@@ -334,7 +334,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Jordin Sparks"
-      person_id: "pbd-jordinsparks"
+      person_id: "pbp-jordinsparks"
       billing: null
       start: null
       end: null
@@ -2111,11 +2111,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Olga Merediz |
 | Unnamed role | Seth Stewart |
 | Unnamed role | Shaun Taylor Corbett |
-| Unnamed role | Jordin Sparks |
 | Unnamed role | Arielle Jacobs |
 | Unnamed role | Clifton Oliver |
 | Unnamed role | David Del Rio |
 | Unnamed role | Gabrielle Ruiz |
+| Unnamed role | Jordin Sparks |
 | Unnamed role | Rick Negron |
 | Unnamed role | Will Wingfield |
 | Usnavi | Lin Manuel Miranda |

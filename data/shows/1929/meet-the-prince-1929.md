@@ -119,6 +119,10 @@ people:
       role: "Staging"
       name: "Basil Sydney"
       person_id: "8683"
+    - department: "direction"
+      role: "Director"
+      name: "Basil Sydney"
+      person_id: "8683"
   producers: []
   crew: []
   orchestra: []
@@ -231,6 +235,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Basil Sydney |
 | Staging | Basil Sydney |
 | director (staging) | Basil Sydney |
 

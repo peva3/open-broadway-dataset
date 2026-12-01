@@ -261,12 +261,100 @@ people:
       start: null
       end: null
       note: null
+    - character: "Biondello; A Singer"
+      performer: "Alex Courtnay"
+      person_id: "2470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grumio"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Horse"
+      performer: "Harry Be Gar"
+      person_id: "43750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lord"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantaloon; Tailor"
+      performer: "Charles Bowden"
+      person_id: "15994"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huntsman; Servant to Petruchio"
+      performer: "Gilmore Bush"
+      person_id: "40572"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwarf"
+      performer: "Thomas F Keenan"
+      person_id: "104455"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Curtis; Widow"
+      performer: "Edith King"
+      person_id: "27110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Prisoner; Haberdasher; Huntsman"
+      performer: "Cameron Mitchell"
+      person_id: "14050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acrobat; Horse"
+      performer: "Don Morrell"
+      person_id: "24049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer; Servant to Petruchio"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huntsman; Servant to Petruchio"
+      performer: "Brooks West"
+      person_id: "13100"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Harry Wagstaff Gribble"
+      person_id: "44489"
+    - department: "direction"
+      role: "Staging"
       name: "Harry Wagstaff Gribble"
       person_id: "44489"
     - department: "design"
@@ -277,6 +365,14 @@ people:
       role: "scenic designer"
       name: "Carolyn Hancock"
       person_id: "15016"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cagett Wilson"
+      person_id: "13962"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Carolyn Hancock"
+      person_id: "15016"
   producers:
     - role: "producer (in association with)"
       name: "John C Wilson"
@@ -284,6 +380,9 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -375,29 +474,41 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Lord | Philip Bourneuf |
+| A Lord | Philip Bourneuf |
 | A Pedant | William LeMassena |
+| A Prisoner; Haberdasher; Huntsman | Cameron Mitchell |
 | Acrobat | Eddo Porto |
 | Acrobat | Freddie Goodrow |
 | Acrobat | Harry Be Gar |
+| Acrobat; Horse | Don Morrell |
+| Acrobat; Horse | Harry Be Gar |
 | Baptista | Sydney Greenstreet |
 | Bartholomew | Donald Buka |
 | Bianca | Fay Baker |
 | Biondello | Alex Courtnay |
+| Biondello; A Singer | Alex Courtnay |
 | Christopher Sly | Richard Whorf |
 | Curtis | Edith King |
+| Curtis; Widow | Edith King |
+| Dwarf | Thomas F Keenan |
 | Dwarf | Thomas Keenan |
 | Dwarf | Charles Silvers |
 | Dwarf | Ray Holgate |
 | Gremio | Francis Compton |
+| Grumio | Thomas Gomez |
 | Grumio | S Thomas Gomez |
 | Horse | Don Morrell |
 | Hortensio | Byron McGrath |
 | Huntsman | Cameron Mitchell |
+| Huntsman; Servant to Petruchio | Brooks West |
+| Huntsman; Servant to Petruchio | Gilmore Bush |
 | Katharina | Lynn Fontanne |
 | Lucentio | Alan Hewitt |
 | Maid | Grace McGrath |
 | Officer | Ralph Nelson |
+| Officer; Servant to Petruchio | Ralph Nelson |
 | Pantaloon | Charles Bowden |
+| Pantaloon; Tailor | Charles Bowden |
 | Petruchio | Alfred Lunt |
 | Servant to Petruchio | Brooks West |
 | Servant to Petruchio | Gilmore Bush |
@@ -426,12 +537,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harry Wagstaff Gribble |
 | director (staging) | Harry Wagstaff Gribble |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cagett Wilson |
+| Scenic Design | Carolyn Hancock |
 | production designer | Cagett Wilson |
 | scenic designer | Carolyn Hancock |
 
@@ -439,6 +553,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | John C Wilson |
 
@@ -454,6 +569,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Alfred Lunt, Lynn Fontanne |
+| Produced in Association with | John C Wilson |
+| Production Design | Cagett Wilson |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

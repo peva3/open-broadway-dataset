@@ -259,6 +259,34 @@ def merge_cancelled(dataset: Dataset, discovered: dict[str, Show]) -> int:
         seed.box_end = candidate.box_end
         del discovered[key]
         merged += 1
+
+    # A long-running show that shut down in 2020 and reopened is the same
+    # production, not a revival.  Discovery splits the weekly series at the
+    # shutdown gap, so fold the returning run back into the seed record instead
+    # of rendering Beetlejuice three times.
+    for key, candidate in list(discovered.items()):
+        if not candidate.returning or candidate.box_start is None:
+            continue
+        title_key = normalise_title(candidate.title)
+        targets = [
+            show
+            for show in dataset.shows.values()
+            if show.closing_date
+            and not show.never_opened
+            and normalise_title(show.title) == title_key
+            and candidate.box_start - _RETURN_GAP
+            <= show.closing_date
+            < candidate.box_start
+        ]
+        if not targets:
+            continue
+        seed = max(targets, key=lambda show: show.closing_date)
+        seed.closing_date = candidate.closing_date
+        seed.box_end = candidate.box_end
+        if candidate.performances:
+            seed.performances = (seed.performances or 0) + candidate.performances
+        del discovered[key]
+        merged += 1
     return merged
 
 
@@ -299,6 +327,7 @@ def build(
                 else "original"
             ),
             revival=candidate.revival,
+            returning=candidate.returning,
             performances=candidate.performances,
             intermissions=None,
             run_minutes=None,

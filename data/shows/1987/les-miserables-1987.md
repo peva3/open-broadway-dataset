@@ -964,7 +964,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Chris Diamantopoulos"
-      person_id: "pbd-chrisdiamantopoulos"
+      person_id: "pbp-chrisdiamantopoulos"
       billing: null
       start: null
       end: null
@@ -7713,10 +7713,10 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ron Bohmer |
 | Unnamed role | Rona Figueroa |
 | Unnamed role | Sarah Uriarte Berry |
-| Unnamed role | Chris Diamantopoulos |
 | Unnamed role | Brian Herriott |
 | Unnamed role | Candese Marchese |
 | Unnamed role | Catherine Hickland |
+| Unnamed role | Chris Diamantopoulos |
 | Unnamed role | Christeena Michelle Riggs |
 | Unnamed role | Christopher Mark Peterson |
 | Unnamed role | Christy Baron |

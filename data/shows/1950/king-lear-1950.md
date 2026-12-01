@@ -226,12 +226,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Knight; Loyal Knight"
+      performer: "Guy Arbury"
+      person_id: "42305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Earl Simmons"
+      person_id: "26440"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Staging"
       name: "John Houseman"
       person_id: "57753"
     - department: "design"
@@ -242,12 +260,33 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
       name: "Robert L Joseph"
       person_id: "94368"
+    - role: "Producer"
+      name: "Robert L Joseph"
+      person_id: "94368"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "general stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "General Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -349,6 +388,7 @@ No pre-Broadway engagement recorded.
 | Edmund | Joseph Weiseman |
 | Ensemble | Ted Baden |
 | Ensemble | Earl F Simmons |
+| Ensemble | Earl Simmons |
 | Ensemble | Henry Leonard |
 | Ensemble | Jack Ramsey |
 | Ensemble | Keith Taylor |
@@ -360,6 +400,7 @@ No pre-Broadway engagement recorded.
 | Herald | Thomas Poston |
 | King Lear of Britain | Louis Calhern |
 | King of France | Martin Waldron |
+| Knight; Loyal Knight | Guy Arbury |
 | Loyal Knight | Guy Arbury |
 | Oswald | Kurt Richards |
 | Regan | Jo Van Fleet |
@@ -385,12 +426,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Houseman |
 | director (staging) | John Houseman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Dorothy Jeakins |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Dorothy Jeakins |
 | scenic designer | Ralph Alswang |
 
@@ -398,6 +443,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Harvey B Sabinson |
+| Producer | Alexander H Cohen, Robert L Joseph |
 | press representative | Harvey B Sabinson |
 | producer | Robert L Joseph |
 
@@ -405,6 +452,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Edward McHugh |
 | general stage manager | Edward McHugh |
 
 ## Orchestra
@@ -415,6 +463,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Marc Blitzstein |
+| Featured Songs with Lyrics | Marc Blitzstein |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

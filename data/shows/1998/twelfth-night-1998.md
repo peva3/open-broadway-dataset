@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-06-19"
   opening: "1998-07-16"
   closing: "1998-08-30"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1998-07-16"
       end: "1998-08-30"
@@ -177,7 +177,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lady in Olivia's House"
+      performer: "Kim Awon"
+      person_id: "63779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord in Orsino's House; Officer"
+      performer: "Kevin Daniels"
+      person_id: "63625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord in Orsino's House; Officer"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Olivia's House"
+      performer: "Ryan Dunn"
+      person_id: "97529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord in Orsino's House"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria"
+      performer: "Amy Hill"
+      person_id: "pbp-amyhill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Viola (later disguised as Cesario)"
+      performer: "Helen Hunt"
+      person_id: "45299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sea Captain"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord in Orsino's House; Officer"
+      performer: "Matte Osian"
+      person_id: "76649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Olivia's House"
+      performer: "Robin Weigert"
+      person_id: "95192"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Orsino"
+      performer: "Daniel Sunjata"
+      person_id: "21073"
+      covers: null
+      start: null
+      end: null
+    - character: "Curio; Feste"
+      performer: "Adam Dannheisser"
+      person_id: "767"
+      covers: null
+      start: null
+      end: null
+    - character: "Viola"
+      performer: "Robin Weigert"
+      person_id: "95192"
+      covers: null
+      start: null
+      end: null
+    - character: "A Sea Captain; Valentine; A Priest; Antonio"
+      performer: "Kevin Daniels"
+      person_id: "63625"
+      covers: null
+      start: null
+      end: null
+    - character: "Olivia"
+      performer: "Kim Awon"
+      person_id: "63779"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Toby Belch"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Ryan Dunn"
+      person_id: "97529"
+      covers: null
+      start: null
+      end: null
+    - character: "Priest; Sir Andrew Aguecheek"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian"
+      performer: "Steven Ochoa"
+      person_id: "101693"
+      covers: null
+      start: null
+      end: null
+    - character: "Malvolio"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Fabian"
+      performer: "Matte Osian"
+      person_id: "76649"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -187,6 +330,18 @@ people:
       person_id: "63848"
     - department: "music"
       role: "orchestrator"
+      name: "Rick Bassett"
+      person_id: "93309"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Orchestrations"
       name: "Rick Bassett"
       person_id: "93309"
     - department: "direction"
@@ -209,6 +364,42 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Drew Barr"
+      person_id: "25813"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Steve Rankin"
+      person_id: "101574"
+    - department: "direction"
+      role: "Assistant to the Fight Director"
+      name: "Wayne Kohanek"
+      person_id: "pbp-waynekohanek"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Dramaturg and Director, LCT Directors Lab"
+      name: "Anne Cattaneo"
+      person_id: "5791"
+    - department: "direction"
+      role: "LCT Director of Marketing & Special Projects"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -237,6 +428,50 @@ people:
       role: "sound designer"
       name: "Scott Stauffer"
       person_id: "99066"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Linda Ross"
+      person_id: "67818"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Chris Todd"
+      person_id: "pbp-christodd"
+    - department: "design"
+      role: "Associate Special Effects Designer"
+      name: "Dominic McGill"
+      person_id: "pbp-dominicmcgill"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -244,6 +479,12 @@ people:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "stage manager"
       name: "Erica Schwartz"
@@ -252,6 +493,18 @@ people:
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "assistant stage manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Erica Schwartz"
+      person_id: "31308"
+    - role: "Assistant Stage Manager"
       name: "Lisa Iacucci"
       person_id: "67999"
   orchestra:
@@ -272,6 +525,30 @@ people:
       person_id: "85242"
       chair: null
     - instrument: "woodwinds"
+      performer: "Steven Silverstein"
+      person_id: "101710"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Kimberly Grigsby"
+      person_id: "63848"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anik Oulianine"
+      person_id: "5064"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Mark Stewart"
+      person_id: "74810"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Norbert Goldberg"
+      person_id: "85242"
+      chair: null
+    - instrument: "Violin/Counter-Tenor"
+      performer: "Marshall Coid"
+      person_id: "74977"
+      chair: null
+    - instrument: "Woodwinds"
       performer: "Steven Silverstein"
       person_id: "101710"
       chair: null
@@ -434,11 +711,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -464,7 +738,7 @@ sources:
 
 # Twelfth Night
 
-*Revival play · opened 16 July 1998 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 16 July 1998 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -476,13 +750,13 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | Field | Value |
 | --- | --- |
 | Opened | 1998-07-16 |
-| Previewed from | — |
+| Previewed from | 1998-06-19 |
 | Previews | 30 |
 | Closed | 1998-08-30 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -493,16 +767,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Priest | Jack Davidson |
+| A Sea Captain | Paul O’Brien |
 | Antonio | Julio Monge |
 | Curio | Steven Ochoa |
 | Fabian | Skipp Sudduth |
 | Feste | David Patrick Kelly |
 | Lady in Olivia's house | Kim Awon |
+| Lady in Olivia's House | Kim Awon |
 | Lady in Olivia's house | Robin Weigert |
+| Lady in Olivia's House | Robin Weigert |
 | Lady in Olivia's house | Ryan Dunn |
+| Lady in Olivia's House | Ryan Dunn |
 | Lord in Orsino's house | John Michael Gilbert |
+| Lord in Orsino's House | John Michael Gilbert |
 | Lord in Orsino's house | Matte Osian |
+| Lord in Orsino's House; Officer | Kevin Daniels |
+| Lord in Orsino's House; Officer | Matte Osian |
+| Lord in Orsino's House; Officer | Adam Dannheisser |
 | Malvolio | Philip Bosco |
+| Maria | Amy Hill |
 | Officer | Kevin Daniels |
 | Officer | Adam Dannheisser |
 | Olivia | Kyra Sedgwick |
@@ -514,12 +798,25 @@ No pre-Broadway engagement recorded.
 | Sir Toby Belch | Brian Murray |
 | Valentine | Daniel Sunjata |
 | Viola | Helen Hunt |
+| Viola (later disguised as Cesario) | Helen Hunt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Sea Captain; Valentine; A Priest; Antonio | Kevin Daniels | Understudy/Swing |
+| Antonio; Fabian | Matte Osian | Understudy/Swing |
+| Curio; Feste | Adam Dannheisser | Understudy/Swing |
+| Malvolio | Paul O’Brien | Understudy/Swing |
+| Maria | Ryan Dunn | Understudy/Swing |
+| Olivia | Kim Awon | Understudy/Swing |
+| Orsino | Daniel Sunjata | Understudy/Swing |
+| Priest; Sir Andrew Aguecheek | John Michael Gilbert | Understudy/Swing |
+| Sebastian | Steven Ochoa | Understudy/Swing |
+| Sir Toby Belch | Jack Davidson | Understudy/Swing |
+| Viola | Robin Weigert | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -529,6 +826,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Kimberly Grigsby |
+| Musical Director | Kimberly Grigsby |
+| Orchestrations | Rick Bassett |
 | conductor | Kimberly Grigsby |
 | orchestrator | Rick Bassett |
 
@@ -536,6 +836,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Drew Barr |
+| Assistant to the Fight Director | Wayne Kohanek |
+| Director | Nicholas Hytner |
+| Fight Director | Steve Rankin |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing & Special Projects | Thomas Cott |
+| LCT Dramaturg and Director, LCT Directors Lab | Anne Cattaneo |
 | director | Nicholas Hytner |
 | fight director | Steve Rankin |
 | lct casting director | Daniel Swee |
@@ -546,6 +855,16 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Clint Ramos, Linda Ross |
+| Assistant Lighting Design | Jeffrey Whitsett |
+| Assistant Sound Design | Chris Todd |
+| Associate Special Effects Designer | Dominic McGill |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Natasha Katz |
+| Make-Up Consultant | Naomi Donne |
+| Scenic Design | Bob Crowley |
+| Sound Design | Scott Stauffer |
+| Wig Design | Paul Huntley |
 | costume designer | Catherine Zuber |
 | lighting designer | Natasha Katz |
 | make-up consultant | Naomi Donne |
@@ -558,6 +877,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | M. Asher Richelli |
+| Assistant General Manager | Andrew Flatt |
+| Company Manager | Mala Yee Mosher |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Mala Mosher |
 | general press representative | Philip+Rinaldi+Publicity |
@@ -569,6 +896,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Production Manager | Paul Smithyman |
+| Assistant Stage Manager | Lisa Iacucci |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Erica Schwartz |
 | assistant stage manager | Lisa Iacucci |
 | lct production manager | Jeff Hamlin |
 | stage manager | Erica Schwartz |
@@ -577,6 +908,12 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Anik Oulianine |
+| Guitar | Mark Stewart |
+| Keyboards | Kimberly Grigsby |
+| Percussion | Norbert Goldberg |
+| Violin/Counter-Tenor | Marshall Coid |
+| Woodwinds | Steven Silverstein |
 | cello | Anik Oulianine |
 | guitar | Mark Stewart |
 | percussion | Norbert Goldberg |
@@ -587,6 +924,17 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Sequences | Joey McKneely |
+| LCT Musical Theater Consultant | Ira Weitzman |
+| Management Assistant | Michael Buchanan |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| Original Music | Jeanine Tesori |
+| Photographer | Joan Marcus |
+| Playwright | William Shakespeare |
+| Produced in Association with | Lincoln Center Festival |
+| Special Effects | Gregory Meeh |
+| Vocal Coach | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
@@ -643,12 +991,8 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

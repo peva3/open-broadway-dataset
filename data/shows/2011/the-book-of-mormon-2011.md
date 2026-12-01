@@ -1258,10 +1258,6 @@ people:
       person_id: "90129"
       character: "Ensemble"
     - role: "Replacement Performer"
-      name: "Dayna Jarae Dantzler"
-      person_id: "pbd-daynajaraedantzler"
-      character: "Ensemble"
-    - role: "Replacement Performer"
       name: "Amanda Felicia Foote"
       person_id: "pbp-amandafeliciafoote"
       character: "Ensemble"
@@ -1272,6 +1268,10 @@ people:
     - role: "Replacement Performer"
       name: "Bryonha Marie"
       person_id: "pbp-bryonhamarie"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dayna Jarae Dantzler"
+      person_id: "pbp-daynajaraedantzler"
       character: "Ensemble"
     - role: "Replacement Performer"
       name: "Jacob Haren"
@@ -5756,10 +5756,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elder Price | Ryan Bondy | Replacement Performer |
 | Ensemble | Arica Jackson | Replacement Performer |
 | Ensemble | Phyre Hawkins | Replacement Performer |
-| Ensemble | Dayna Jarae Dantzler | Replacement Performer |
 | Ensemble | Amanda Felicia Foote | Replacement Performer |
 | Ensemble | Ben Estus | Replacement Performer |
 | Ensemble | Bryonha Marie | Replacement Performer |
+| Ensemble | Dayna Jarae Dantzler | Replacement Performer |
 | Ensemble | Jacob Haren | Replacement Performer |
 | Ensemble | Jimmy Bain | Replacement Performer |
 | Ensemble | Josh Daniel | Replacement Performer |

@@ -226,7 +226,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hamlet"
+      performer: "Richard Burton"
+      person_id: "92567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Francisco"
+      performer: "Michael Ebert"
+      person_id: "78624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Osric; Osrica"
+      performer: "Dillon Evans"
+      person_id: "23581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Giannini"
+      person_id: "2489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcellus; Priest"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cornelius; English Ambassador; Second Gravedigger"
+      performer: "Hugh Alexander"
+      person_id: "47634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Ensemble"
+      performer: "Robert Burr"
+      person_id: "93825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frederick Young"
+      person_id: "37102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost [Recorded voice only]"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Player Prologue"
+      performer: "John Hetherington"
+      person_id: "57713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hamlet"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      covers: null
+      start: null
+      end: null
+    - character: "Polonius"
+      performer: "Philip Coolidge"
+      person_id: "89693"
+      covers: null
+      start: null
+      end: null
+    - character: "Gravedigger; Reynaldo"
+      performer: "Geoff Garland"
+      person_id: "38168"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucianus; Marcellus; Priest"
+      performer: "Alex Giannini"
+      person_id: "2489"
+      covers: null
+      start: null
+      end: null
+    - character: "Guildenstern; Reynaldo"
+      performer: "Claude Harz"
+      person_id: "18784"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosencrantz"
+      performer: "John Hetherington"
+      person_id: "57713"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudius"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      covers: null
+      start: null
+      end: null
+    - character: "Horatio"
+      performer: "Gerome Ragni"
+      person_id: "40080"
+      covers: null
+      start: null
+      end: null
+    - character: "Ophelia"
+      performer: "Linda Seff"
+      person_id: "67821"
+      covers: null
+      start: null
+      end: null
+    - character: "Laertes"
+      performer: "Richard Sterne"
+      person_id: "93169"
+      covers: null
+      start: null
+      end: null
+    - character: "Francisco; Player King"
+      performer: "Frederick Young"
+      person_id: "37102"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -238,6 +380,14 @@ people:
       role: "director"
       name: "John Gielgud"
       person_id: "57551"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jessica Levy"
+      person_id: "55180"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -250,6 +400,18 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -257,6 +419,12 @@ people:
     - role: "producer (in association with)"
       name: "Frenman Productions"
       person_id: "37147"
+    - role: "Original Producer"
+      name: "John Gielgud"
+      person_id: "100351"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew:
     - role: "stage manager"
       name: "Harry Young"
@@ -267,8 +435,28 @@ people:
     - role: "assistant stage manager"
       name: "Nathaniel White"
       person_id: "83979"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
+      name: "Nathaniel White"
+      person_id: "83979"
+    - role: "Assistant Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Bogert"
+      person_id: "110270"
+      character: "Horatio"
+    - role: "Replacement Performer"
+      name: "Alex Giannini"
+      person_id: "2489"
+      character: "Messenger"
 box_office:
   source: null
   first_week: null
@@ -299,7 +487,7 @@ awards:
     result: "nominated"
     recipient: "Richard Burton"
     recipient_type: "person"
-    person_id: "92566"
+    person_id: null
     productions:
       - "Hamlet"
     production_ids:
@@ -328,11 +516,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -388,43 +574,69 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | Robert Burr |
+| Bernardo; Ensemble | Robert Burr |
 | Claudius | Alfred Drake |
+| Cornelius; English Ambassador; Second Gravedigger | Hugh Alexander |
 | Ensemble | Carol Teitel |
 | Ensemble | Claude Harz |
 | Ensemble | Alex Giannini |
 | Ensemble | Frederick Young |
 | Ensemble | Gerome Ragni |
 | Ensemble | Linda Seff |
+| Ensemble; Player Prologue | John Hetherington |
 | First Gravedigger | George Rose |
 | Fortinbras | Michael Ebert |
+| Fortinbras; Francisco | Michael Ebert |
 | Gentleman | Richard Sterne |
 | Gertrude | Eileen Herlie |
 | Ghost | John Gielgud |
+| Ghost [Recorded voice only] | John Gielgud |
 | Guildenstern | William Redfield |
+| Hamlet | Richard Burton |
 | Hamlet | Richard Burton |
 | Horatio | Robert Milli |
 | Laertes | John Cullum |
 | Lucianus | Geoff Garland |
 | Marcellus | Barnard Hughes |
+| Marcellus; Priest | Barnard Hughes |
 | Ophelia | Linda Marsh |
 | Osric | Dillon Evans |
+| Osric; Osrica | Dillon Evans |
 | Player King | George Voskovec |
 | Player Prologue | John Hetherington |
 | Player Queen | Christopher Culkin |
 | Polonius | Hume Cronyn |
 | Rosencrantz | Clement Fowler |
 | Second Gravedigger | Hugh Alexander |
+| Unnamed role | Alex Giannini |
+| Unnamed role | Frederick Young |
 | Voltemand | Philip Coolidge |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claudius | Barnard Hughes | Understudy/Swing |
+| Francisco; Player King | Frederick Young | Understudy/Swing |
+| Gertrude | Carol Teitel | Understudy/Swing |
+| Gravedigger; Reynaldo | Geoff Garland | Understudy/Swing |
+| Guildenstern; Reynaldo | Claude Harz | Understudy/Swing |
+| Hamlet | Robert Burr | Understudy/Swing |
+| Horatio | Gerome Ragni | Understudy/Swing |
+| Laertes | Richard Sterne | Understudy/Swing |
+| Lucianus; Marcellus; Priest | Alex Giannini | Understudy/Swing |
+| Ophelia | Linda Seff | Understudy/Swing |
+| Polonius | Philip Coolidge | Understudy/Swing |
+| Rosencrantz | John Hetherington | Understudy/Swing |
 
 ## Cast Replacements
 
-No cast replacements recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Horatio | William Bogert | Replacement Performer |
+| Messenger | Alex Giannini | Replacement Performer |
 
 ## Music
 
@@ -434,6 +646,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jessica Levy |
+| Director | John Gielgud |
 | assistant to the director | Jessica Levy |
 | director | John Gielgud |
 
@@ -441,6 +655,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ben Edwards |
@@ -449,6 +666,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | Seymour Herscher |
+| General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg, James D Proctor |
+| Original Producer | John Gielgud |
+| Press Associate | Louise Weiner, Michael Alpert |
+| Producer | Alexander H Cohen |
 | advertising | Ingram Ash |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
@@ -461,6 +685,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jake Hamilton, Nathaniel White |
+| Production Manager | Jean Barrere |
+| Stage Manager | Harry Young |
 | assistant stage manager | Nathaniel White |
 | production manager | Jean Barrere |
 | stage manager | Harry Young |
@@ -473,6 +700,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jane Greenwood | Jack Edwards |
+| Fencing Master | Charles Bellin |
+| Produced in Association with | Frenman Productions, John Heyman |
+| Production Assistant to Jean Rosenthal | Marian Kinsella |
+| Production Associate | Andre Goulston, Annette Segal, Gabriel Katzka, Robin Rudd |
+| Writer | William Shakespeare |
 | assistant to jane greenwood | Jack Edwards |
 | music contractor | Vincent Rifici |
 | playwright | William Shakespeare |
@@ -520,13 +753,12 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

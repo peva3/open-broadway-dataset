@@ -289,6 +289,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Romeo"
+      performer: "Douglass Watson"
+      person_id: "25774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marshall Flaum"
+      person_id: "74982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Watchman"
+      performer: "Alan Furlan"
+      person_id: "1821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Russell Gold"
+      person_id: "pbp-russellgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frederic B. Vogel"
+      person_id: "pbp-fredericbvogel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -305,6 +340,14 @@ people:
       role: "musical director"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Diamond"
+      person_id: "21671"
     - department: "direction"
       role: "assistant to the director"
       name: "Hardy William Smith"
@@ -313,12 +356,43 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
+    - department: "direction"
+      role: "Fencing choreographer"
+      name: "Edward F. Lucia"
+      person_id: "pbp-edwardflucia"
     - department: "design"
       role: "costume designer"
       name: "Oliver Messel"
       person_id: "85981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Hair styling and coiffures"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Business Manager for Dwight Deere Wiman"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - department: "design"
+      role: "Business Manager for Dwight Deere Wiman"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -328,6 +402,15 @@ people:
     - role: "production stage manager"
       name: "John E Sola"
       person_id: "57357"
+    - role: "Production Stage Manager"
+      name: "John E Sola"
+      person_id: "57357"
+    - role: "Stage Manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Stage Manager"
+      name: "Edmund Bayliss"
+      person_id: "pbp-edmundbayliss"
   orchestra: []
   replacements: []
 box_office:
@@ -436,6 +519,9 @@ No pre-Broadway engagement recorded.
 | Chorus | Patricia Roe |
 | Chorus | Robert Burr |
 | Chorus | "i" Russell Gold |
+| Chorus | Frederic B. Vogel |
+| Chorus | Russell Gold |
+| Chorus; Watchman | Alan Furlan |
 | Escalus | Gregory Morton |
 | Friar John | Carl Harbord |
 | Friar Laurence | James Hayter |
@@ -450,8 +536,10 @@ No pre-Broadway engagement recorded.
 | Paris | Robert Duke |
 | Peter | Jack Fletcher |
 | Romeo | Douglas Watson |
+| Romeo | Douglass Watson |
 | Sampson | Buck Kartalian |
 | Tybalt | William Smithers |
+| Unnamed role | Marshall Flaum |
 | Watchman | Alan Furlan |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -468,6 +556,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Diamond |
+| Musical Director | Robert Stanley |
 | composer | Michael Friedman |
 | composer (incidental music) | David Diamond |
 | musical director | Robert Stanley |
@@ -476,6 +566,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
+| Fencing choreographer | Edward F. Lucia |
 | assistant to the director | Hardy William Smith |
 | director | Peter Glenville |
 
@@ -483,12 +575,18 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager for Dwight Deere Wiman | Forrest C Haring, John H. Del Bondio |
+| Costume Design | Oliver Messel |
+| Hair styling and coiffures | Ronald Demann |
+| Scenic Design | Oliver Messel |
 | costume designer | Oliver Messel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Tebet, Willard Keefe |
+| Producer | Dwight Deere Wiman |
 | press representative | David Tebet |
 | producer | Dwight Deere Wiman |
 
@@ -496,6 +594,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John E Sola |
+| Stage Manager | Arthur Marlowe, Edmund Bayliss |
 | production stage manager | John E Sola |
 | stage manager | Arthur Marlowe |
 
@@ -507,6 +607,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | assistant to mr. messel | Charles Lisanby |
 | music | Jonathan Sanborn |

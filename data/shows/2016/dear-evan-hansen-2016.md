@@ -172,7 +172,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Noah Galvin"
-      person_id: "pbd-noahgalvin"
+      person_id: "pbp-noahgalvin"
       billing: null
       start: null
       end: null
@@ -2232,7 +2232,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Olivia Puckett |
 | Unnamed role | Phoenix Best |
 | Unnamed role | Samantha Williams |
-| Unnamed role | Noah Galvin |
 | Unnamed role | Andrew Barth Feldman |
 | Unnamed role | Ben Levi Ross |
 | Unnamed role | Ciara Alyse Harris |
@@ -2242,6 +2241,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Ivan Hernandez |
 | Unnamed role | Jared Goldsmith |
 | Unnamed role | Mallory Bechtel |
+| Unnamed role | Noah Galvin |
 | Unnamed role | Noah Kieserman |
 | Unnamed role | Phoebe Koyabe |
 | Unnamed role | Sam Primack |

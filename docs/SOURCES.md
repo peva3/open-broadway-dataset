@@ -29,7 +29,7 @@ carries one open licence.
   understudies/swings are essentially absent; orchestra credits cover ~6% of
   productions; closing dates cover 67%; duplicate person records exist.
 - **Gap:** the export ends in 2020, so 2021–2026 openings are missing; those
-  are discovered from Playbill weekly reports instead (188 runs after merging 19 back into seed records).
+  are discovered from Playbill weekly reports instead (182 runs after merging 25 back into seed records).
 
 ### Wikipedia (English)
 
@@ -57,7 +57,7 @@ carries one open licence.
 - **Licence:** `robots.txt` has no restrictive directive; the records are facts
   used as reference data for the database, not for model training.
 - **Use here:** 6,387 parsed records (1,641 wins, 4,686 nominations, 60 honorary).
-  6,029 link to 1,649 rendered productions (3,962 of those records carry a person id);
+  6,029 link to 1,648 rendered productions (3,962 of those records carry a person id);
   discovered 2021+ runs are linked when their title and run window match.
 - **Limits:** matching uses the printed title plus a ceremony-year window
   (opening in the ceremony year or the year before), so a revival and an
@@ -129,6 +129,20 @@ carries one open licence.
   so matching is title + opening-year only. It is not used to add titles absent
   from the seed: ~257 Drama Nerds titles have no local match and most are
   variants, concerts or ballets.
+
+### BroadwayWorld — per-show cast and production-team supplement
+
+- **What:** cast cards with character names and a Production Team block for a
+  show, keyed by the same production ids as the seed (`/shows/x-<id>/cast`).
+- **Where:** `https://www.broadwayworld.com`; parsed pages cached as
+  `data/cache/broadwayworld/<id>.json.gz`. `robots.txt` allows show/people pages.
+- **Use here:** last-resort supplement. Cast is added only when a production has
+  no cast credits, and staff lines only when that person/role pair is absent.
+  It reuses Playbill/seed person ids by normalised name and creates `bww-` ids
+  otherwise.
+- **Limits:** very uneven for old or obscure shows. Of the 624 productions that
+  were missing cast, creative or producer credits, only 88 pages carried data;
+  the other 536 were empty or absent. It never overrides Playbill.
 
 ### CORGIS — Broadway weekly grosses
 

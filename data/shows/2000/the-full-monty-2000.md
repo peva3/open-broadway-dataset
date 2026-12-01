@@ -291,7 +291,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Chris Diamantopoulos"
-      person_id: "pbd-chrisdiamantopoulos"
+      person_id: "pbp-chrisdiamantopoulos"
       billing: null
       start: null
       end: null
@@ -1446,9 +1446,9 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jane Connell |
 | Unnamed role | Jay Douglas |
 | Unnamed role | Larry Marshall |
-| Unnamed role | Chris Diamantopoulos |
 | Unnamed role | Aaron Nutter |
 | Unnamed role | Carol Linnea Johnson |
+| Unnamed role | Chris Diamantopoulos |
 | Unnamed role | Connor Paolo |
 | Unnamed role | Dennis Michael Hall |
 | Vicki Nichols | Emily Skinner |

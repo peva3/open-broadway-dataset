@@ -11,10 +11,10 @@ status: "closed"
 dates:
   preview_start: "2019-09-10"
   opening: "2019-10-06"
-  closing: "2020-01-19"
+  closing: "2022-01-23"
 counts:
   previews: 29
-  performances: 121
+  performances: 57
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "2019-10-06"
-      end: "2020-01-19"
+      end: "2022-01-23"
       note: null
   pre_broadway:
     flagged: false
@@ -302,13 +302,13 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-09-15"
-  last_week: "2020-01-19"
-  weeks: 19
-  total_gross: 8728107
-  total_attendance: 106681
-  total_performances: 121
-  average_ticket: 81.82
-  average_capacity_pct: 89.8
+  last_week: "2022-01-23"
+  weeks: 28
+  total_gross: 10124235
+  total_attendance: 142476
+  total_performances: 178
+  average_ticket: 71.06
+  average_capacity_pct: 75.0
   best_week: "2020-01-19"
   best_week_gross: 775716
   coverage_end: "2026-11-22"
@@ -408,6 +408,51 @@ box_office:
       attendance: 6332
       capacity_pct: 99.81
       performances: 8
+    - week: "2021-11-28"
+      gross: 148986
+      attendance: 4115
+      capacity_pct: 54.87
+      performances: 0
+    - week: "2021-12-05"
+      gross: 165040
+      attendance: 5718
+      capacity_pct: 65.35
+      performances: 4
+    - week: "2021-12-12"
+      gross: 199964
+      attendance: 4576
+      capacity_pct: 45.76
+      performances: 8
+    - week: "2021-12-19"
+      gross: 140444
+      attendance: 3312
+      capacity_pct: 33.12
+      performances: 8
+    - week: "2021-12-26"
+      gross: 77152
+      attendance: 1986
+      capacity_pct: 22.7
+      performances: 7
+    - week: "2022-01-02"
+      gross: 86107
+      attendance: 2290
+      capacity_pct: 26.17
+      performances: 7
+    - week: "2022-01-09"
+      gross: 110636
+      attendance: 3289
+      capacity_pct: 32.89
+      performances: 8
+    - week: "2022-01-16"
+      gross: 173563
+      attendance: 4481
+      capacity_pct: 44.81
+      performances: 8
+    - week: "2022-01-23"
+      gross: 294236
+      attendance: 6028
+      capacity_pct: 68.89
+      performances: 7
 wikipedia:
   title: "Slave Play"
   url: "https://en.wikipedia.org/wiki/Slave_Play"
@@ -644,8 +689,8 @@ Harris originally wrote the play in his first year at the Yale School of Drama, 
 | Opened | 2019-10-06 |
 | Previewed from | 2019-09-10 |
 | Previews | 29 |
-| Closed | 2020-01-19 |
-| Performances | 121 |
+| Closed | 2022-01-23 |
+| Performances | 57 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -775,14 +820,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 19 |
+| Reported weeks | 28 |
 | First report | 2019-09-15 |
-| Last report | 2020-01-19 |
-| Total gross | $8,728,107 |
-| Paid attendance | 106,681 |
-| Reported performances | 121 |
-| Average ticket | $81.82 |
-| Average capacity | 89.8% |
+| Last report | 2022-01-23 |
+| Total gross | $10,124,235 |
+| Paid attendance | 142,476 |
+| Reported performances | 178 |
+| Average ticket | $71.06 |
+| Average capacity | 75.0% |
 | Best week | 2020-01-19 · $775,716 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.

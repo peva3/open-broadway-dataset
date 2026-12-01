@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "Mark Hellinger Theatre"
       city: "New York"
       start: "1951-02-19"
       end: "1951-03-03"
@@ -101,6 +101,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edward"
+      performer: "Robert Eckles"
+      person_id: "94040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Martyn Green"
+      person_id: "75436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mabel"
+      performer: "Dorothy MacNeill"
+      person_id: "25255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith"
+      performer: "Lillian Murphy"
+      person_id: "67487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabel"
+      performer: "Shirley Pringle"
+      person_id: "99947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Samuel"
+      performer: "Frank Rogier"
+      person_id: "35904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frederic"
+      performer: "Robert Rounseville"
+      person_id: "94758"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -109,14 +172,41 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Eugene Kusmiak"
+      person_id: "32375"
     - department: "direction"
       role: "director"
       name: "Eleanor Evans"
       person_id: "29032"
+    - department: "direction"
+      role: "Director"
+      name: "Robert A Gibson"
+      person_id: "93665"
+    - department: "direction"
+      role: "Staging"
+      name: "SM Chartock"
+      person_id: "97708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
   replacements: []
@@ -177,7 +267,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 19 February 1951 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 19 February 1951 at the Mark Hellinger Theatre, New York*
 
 ## Summary
 
@@ -196,7 +286,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | Mark Hellinger Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,13 +298,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edith | Joan Gillingham |
+| Edith | Lillian Murphy |
+| Edward | Robert Eckles |
 | Frederic | Neville Griffiths |
+| Frederic | Robert Rounseville |
 | Isabel | Enid Walsh |
+| Isabel | Shirley Pringle |
 | Kate | Joyce Wright |
+| Kate | Mary Roche |
+| Mabel | Dorothy MacNeill |
 | Mabel | Muriel Harding |
+| Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
+| Richard | Joseph Macauley |
 | Ruth | Ella Halman |
 | Samuel | Donald Harris |
+| Samuel | Frank Rogier |
 | The Pirate King | Darrell Fancourt |
 | The Sergeant of Police | Richard Watson |
 
@@ -232,22 +331,30 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Eugene Kusmiak |
+| Musical Director | Lehman Engel |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert A Gibson |
+| Staging | SM Chartock |
 | director | Eleanor Evans |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -262,6 +369,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Sir Arthur Sullivan |
+| Music | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

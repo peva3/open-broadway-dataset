@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1969-03-03"
       end: "1969-04-26"
@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ghost; Osric; Player"
+      performer: "Barry Bostwick"
+      person_id: "8512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Player; Priest"
+      performer: "Alan Brasington"
+      person_id: "1770"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -161,6 +175,14 @@ people:
       role: "assistant director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
     - department: "design"
       role: "lighting designer"
       name: "James Tilton"
@@ -169,12 +191,30 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "APA Phoenix Repertory Company"
+      person_id: "450"
   crew:
     - role: "production stage manager"
+      name: "George Darveris"
+      person_id: "38575"
+    - role: "Production Stage Manager"
       name: "George Darveris"
       person_id: "38575"
   orchestra: []
@@ -235,7 +275,7 @@ sources:
 
 # Hamlet
 
-*Revival play · opened 03 March 1969 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 03 March 1969 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -254,7 +294,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -267,7 +307,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bernardo | James Tripp |
 | Claudius | Richard Easton |
+| Francisco; Player; Priest | Alan Brasington |
 | Gertrude | Betty Miller |
+| Ghost; Osric; Player | Barry Bostwick |
 | Gravedigger | Jake Dengel |
 | Gravedigger | Philip Minor |
 | Guildenstern | Drew Snyder |
@@ -301,6 +343,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jack O'Brien |
+| Director | Ellis Rabb |
 | assistant director | Jack O'Brien |
 | director | Ellis Rabb |
 
@@ -308,6 +352,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -315,12 +362,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | APA Phoenix Repertory Company |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Darveris |
 | production stage manager | George Darveris |
 
 ## Orchestra
@@ -331,6 +380,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

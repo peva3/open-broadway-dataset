@@ -133,6 +133,10 @@ people:
       role: "Staging"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Director"
+      name: "Alexander Leftwich"
+      person_id: "2653"
   producers: []
   crew: []
   orchestra: []
@@ -247,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | director (staging) | Alexander Leftwich |
 

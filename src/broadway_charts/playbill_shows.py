@@ -30,6 +30,7 @@ API_KEY = "cb114466ef2ba94687598379d6761ca8"
 INDEX = "playbillcraft-beta"
 SITE = "https://playbill.com"
 BATCH = 40
+HITS = 100
 
 _HEADING = re.compile(r'<h3 class="bsp-component-title">(.*?)</h3>', re.S)
 _ENTRY = re.compile(r'<ul class="bsp-unstyled-list cast-list[^"]*">(.*?)</ul>', re.S)
@@ -126,10 +127,13 @@ def search(titles: list[str], cache_path: Path) -> dict[str, list[ShowEntry]]:
 
     Returns a mapping of the query title to its candidate productions.
     """
+    # A previous build cached only the newest 15 hits per title, which hid the
+    # 1930s and 1940s productions behind long modern runs of the same title.
     if cache_path.is_file():
-        raw = json.loads(cache_path.read_text())
+        cached = json.loads(cache_path.read_text())
     else:
-        raw = {}
+        cached = {}
+    raw = cached.get("titles", {}) if cached.get("version") == HITS else {}
     pending = [title for title in titles if _key(_base(title)) not in raw]
     if pending:
         for start in range(0, len(pending), BATCH):
@@ -139,7 +143,7 @@ def search(titles: list[str], cache_path: Path) -> dict[str, list[ShowEntry]]:
                     "indexName": INDEX,
                     "query": _base(title),
                     "filters": "section:Shows AND venueType:broadway",
-                    "hitsPerPage": 15,
+                    "hitsPerPage": HITS,
                 }
                 for title in chunk
             ]
@@ -170,8 +174,8 @@ def search(titles: list[str], cache_path: Path) -> dict[str, list[ShowEntry]]:
                     for hit in answer.get("hits", [])
                 ]
             print(f"searched {min(start + BATCH, len(pending))}/{len(pending)}", flush=True)
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            cache_path.write_text(json.dumps(raw))
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps({"version": HITS, "titles": raw}))
     return {
         title_key(title): [
             ShowEntry(

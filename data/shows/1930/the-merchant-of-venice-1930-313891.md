@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Times Square Theatre"
+    - name: "Ambassador Theatre"
       city: "New York"
       start: "1930-12-25"
       end: null
@@ -270,7 +270,7 @@ sources:
 
 # The Merchant of Venice
 
-*Revival play · opened 25 December 1930 at the Times Square Theatre, New York*
+*Revival play · opened 25 December 1930 at the Ambassador Theatre, New York*
 
 ## Summary
 
@@ -289,7 +289,7 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Times Square Theatre, New York |
+| Broadway theatre | Ambassador Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-21"
-  closing: null
+  closing: "1930-05-24"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1930-04-21"
-      end: null
+      end: "1930-05-24"
       note: null
   pre_broadway:
     flagged: false
@@ -275,6 +275,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Juliet"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham; Ensemble"
+      performer: "Lee Hillery"
+      person_id: "65628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar John; An Old Man"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory; Watchman"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter; Ensemble"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Watchman"
+      performer: "Henry Howard"
+      person_id: "46189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Page to Paris"
+      performer: "Gordon Wallace"
+      person_id: "41365"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,10 +336,17 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -326,7 +382,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -367,12 +422,12 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | Opened | 1930-04-21 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1930-05-24 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -382,6 +437,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abraham; Ensemble | Lee Hillery |
 | Apothecary | Howard Da Silva |
 | Balthasar | Arnold Moss |
 | Benvolio | Robert F Ross |
@@ -399,11 +455,16 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mooney Diamond |
 | Ensemble | Renee Orsell |
 | Ensemble | Ruth Wilton |
+| Ensemble; Page to Paris | Gordon Wallace |
+| Ensemble; Watchman | Henry Howard |
 | Escalus | Jacob Ben Ami |
 | Friar John | Joseph Kramm |
+| Friar John; An Old Man | Joseph Kramm |
 | Friar Laurence | Sayre Crawley |
 | Gregory | Robert Lewis |
+| Gregory; Watchman | Robert Lewis |
 | Juliet | Eva Le Gallienne |
+| Juliet | Eva LeGallienne |
 | Lady Capulet | Merle Maddern |
 | Lady Montague | Mary Ward |
 | Mercutio | J Edward Bromberg |
@@ -413,6 +474,7 @@ No pre-Broadway engagement recorded.
 | Page to Mercutio | Vernon Jones |
 | Page to Paris | Gordon Wallace |
 | Paris | Blake Scott |
+| Peter; Ensemble | Burgess Meredith |
 | Romeo | Donald Cameron |
 | Sampson | Herbert Shapiro |
 | Tybalt | Robert H Gordon |
@@ -438,6 +500,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
@@ -448,6 +511,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -462,6 +526,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 
@@ -489,7 +554,6 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

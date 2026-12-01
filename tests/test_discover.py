@@ -188,6 +188,32 @@ def test_merge_cancelled_folds_the_later_run_into_the_seed_record():
     assert data.shows["333248"].theatre_name == "Brooks Atkinson Theatre"
 
 
+def test_merge_cancelled_folds_a_returning_run_into_the_closed_seed_record():
+    seed = make_show(
+        id="332123",
+        title="Beetlejuice",
+        opening_date=date(2019, 4, 25),
+        closing_date=date(2020, 3, 11),
+        never_opened=False,
+    )
+    returning = make_show(
+        id="pb-beetlejuice-2022-04-10",
+        title="Beetlejuice",
+        opening_date=date(2019, 4, 25),
+        closing_date=date(2023, 1, 8),
+        never_opened=False,
+        box_start=date(2022, 4, 10),
+    )
+    returning.returning = True
+    data = dataset(seed)
+    discovered = {returning.id: returning}
+
+    assert merge_cancelled(data, discovered) == 1
+    assert discovered == {}
+    assert data.shows["332123"].opening_date == date(2019, 4, 25)
+    assert data.shows["332123"].closing_date == date(2023, 1, 8)
+
+
 def test_merge_cancelled_accepts_an_expanded_title():
     seed = make_show(
         id="333248", title="SIX", opening_date=None, closing_date=None, never_opened=True

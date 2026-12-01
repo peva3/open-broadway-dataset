@@ -268,6 +268,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Murderer; One of the Three"
+      performer: "Martin Balsam"
+      person_id: "75212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Porter"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Armed Head; Macduff"
+      performer: "Whitfield Connor"
+      person_id: "109793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Page"
+      performer: "Sonny Curven"
+      person_id: "100560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of the Three; Seton"
+      performer: "Harry Hess"
+      person_id: "44047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Siward"
+      performer: "Arthur P Keegan"
+      person_id: "7222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Menteith; Murderer"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child Crowned; Ensemble"
+      performer: "Marcia Marcus"
+      person_id: "72175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siward; Wounded Messenger"
+      performer: "John McQuade"
+      person_id: "58133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caithness; Murderer's Younger Accomplice"
+      performer: "Thomas Palmer"
+      person_id: "104694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bleeding Child; Fleance"
+      performer: "Ken Raymond"
+      person_id: "63219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain; Watchman at Dunsinane"
+      performer: "Michael Reilly"
+      person_id: "79105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger; One of the Three"
+      performer: "Robinson Stone"
+      person_id: "95208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angus; Watchman at Dunsinane"
+      performer: "John Straub"
+      person_id: "58619"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -280,12 +378,32 @@ people:
       role: "musical director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alan Bush"
+      person_id: "1776"
     - department: "direction"
       role: "director (staging)"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "direction"
+      role: "Staging"
+      name: "Norris Houghton"
+      person_id: "85540"
     - department: "design"
       role: "costume designer"
+      name: "Paul Sherriff"
+      person_id: "87981"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul Sherriff"
+      person_id: "87981"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Sherriff"
       person_id: "87981"
   producers:
@@ -295,6 +413,9 @@ people:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -384,11 +505,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| An Armed Head; Macduff | Whitfield Connor |
 | Angus | John Straub |
+| Angus; Watchman at Dunsinane | John Straub |
 | Banquo | Geoffrey Toone |
 | Bleeding Child | Ken Raymond |
+| Bleeding Child; Fleance | Ken Raymond |
 | Caithness | Thomas Palmer |
+| Caithness; Murderer's Younger Accomplice | Thomas Palmer |
+| Child Crowned; Ensemble | Marcia Marcus |
 | Doctor | Russell Collins |
+| Doctor; Porter | Russell Collins |
+| Donalbain; Watchman at Dunsinane | Michael Reilly |
 | Duncan | Stephen Courtleigh |
 | Ensemble | Sonny Curven |
 | Ensemble | Whit Vernon |
@@ -397,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dan Barton |
 | Ensemble | Ken Sutton |
 | Ensemble | Marcia Marcus |
+| Ensemble; Page | Sonny Curven |
 | Gentlewoman | Penelope Potter |
 | Lady Macbeth | Flora Robson |
 | Lady Macduff | Beatrice Straight |
@@ -405,15 +534,21 @@ No pre-Broadway engagement recorded.
 | Macduff | Whitfield Connor |
 | Macduff's Son | Judson Rees |
 | Malcolm | Elliott Reid |
+| Menteith; Murderer | Paul Mann |
 | Messenger | Robinson Stone |
+| Messenger; One of the Three | Robinson Stone |
 | Murderer | Paul Mann |
+| Murderer; One of the Three | Martin Balsam |
 | Old Man | Blair Cutting |
 | One of the Three | Harry Hess |
 | One of the Three | Martin Balsam |
+| One of the Three; Seton | Harry Hess |
 | Performer | Lamont Johnson |
 | Ross | Hector MacGregor |
 | Singer | Arthur Keegan |
+| Singer; Siward | Arthur P Keegan |
 | Siward | John McQuade |
+| Siward; Wounded Messenger | John McQuade |
 | Watchman at Dunsinane | Michael Reilly |
 | Witch | Gillian Webb |
 | Witch | Anne Hegira |
@@ -433,6 +568,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alan Bush |
+| Musical Director | Lehman Engel |
 | composer (incidental music) | Alan Bush |
 | musical director | Lehman Engel |
 
@@ -440,18 +577,23 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Norris Houghton |
 | director (staging) | Norris Houghton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Sherriff |
+| Scenic Design | Paul Sherriff |
 | costume designer | Paul Sherriff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Edgar Runkle |
+| Producer | The Theatre Guild |
 | producer | Guild |
 | producer (in association with) | Brian Doherty |
 
@@ -467,6 +609,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | William Shakespeare |
+| Produced In Association With | Brian Doherty |
 | playwright | William Shakespeare |
 
 ## Box Office

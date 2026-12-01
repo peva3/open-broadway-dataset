@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-01-14"
   opening: "1981-01-22"
   closing: "1981-03-08"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1981-01-22"
       end: "1981-03-08"
@@ -212,12 +212,115 @@ people:
       start: null
       end: null
       note: null
+    - character: "Caithness; Murderer"
+      performer: "Ivar Brogger"
+      person_id: "49145"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ross Aide; Siward"
+      performer: "Robert Burns"
+      person_id: "93824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Seton"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman; Witch"
+      performer: "Ellen Gould"
+      person_id: "29933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman; Witch"
+      performer: "Cordis Heard"
+      person_id: "19734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman; Witch"
+      performer: "Dana Ivey"
+      person_id: "20792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scottish Soldier; Siward"
+      performer: "Esquire Jauchem"
+      person_id: "31710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Messenger to Lady Macduff; Scottish Soldier"
+      performer: "Randy Kovitz"
+      person_id: "91377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleance; Macduff's Son"
+      performer: "William Morrison"
+      person_id: "111206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Macbeth's Shield Bearer"
+      performer: "Conal O'Brien"
+      person_id: "19415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donalbain; Menteith"
+      performer: "Eugene Pressman"
+      person_id: "32420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Murderer; Old Man"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Acolyte; Macduff's Son"
+      performer: "Jonathan Ward"
+      person_id: "59216"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Edward Barnes"
+      person_id: "27683"
+    - department: "music"
+      role: "Conductor"
+      name: "Edward Barnes"
+      person_id: "27683"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Edward Barnes"
+      person_id: "27683"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Edward Barnes"
       person_id: "27683"
     - department: "direction"
@@ -228,6 +331,14 @@ people:
       role: "director"
       name: "Sarah Caldwell"
       person_id: "98697"
+    - department: "direction"
+      role: "Director"
+      name: "Sarah Caldwell"
+      person_id: "98697"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Carrie Robbins"
@@ -252,6 +363,26 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,6 +390,15 @@ people:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Richmond Crinkley"
+      person_id: "pbp-richmondcrinkley"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "Executive Producer"
+      name: "McCann &amp; Nugent Productions, Inc."
+      person_id: "pbp-mccannampnugentproductionsinc"
   crew:
     - role: "assistant stage manager"
       name: "Esquire Jauchem"
@@ -269,6 +409,15 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Nancy T Finn"
+      person_id: "83599"
+    - role: "Assistant Stage Manager"
+      name: "Esquire Jauchem"
+      person_id: "31710"
   orchestra:
     - instrument: "bassoon"
       performer: "Andrew Schwartz"
@@ -289,6 +438,30 @@ people:
     - instrument: "french horn"
       performer: "William Barnewitz"
       person_id: "110226"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Andrew Schwartz"
+      person_id: "4794"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William Barnewitz"
+      person_id: "110226"
+      chair: null
+    - instrument: "Oboe, English Horn, Pipes, Tabor"
+      performer: "Jessica Murrow"
+      person_id: "55186"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Steven Machamer"
+      person_id: "101682"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Richard Fitz"
+      person_id: "92719"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Justin Cohen"
+      person_id: "61563"
       chair: null
   replacements: []
 box_office:
@@ -324,7 +497,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -343,20 +515,20 @@ sources:
 
 # Macbeth
 
-*Revival play · opened 22 January 1981 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 22 January 1981 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-01-22 |
-| Previewed from | — |
+| Previewed from | 1981-01-14 |
 | Previews | 9 |
 | Closed | 1981-03-08 |
 | Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -367,14 +539,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Acolyte; Macduff's Son | Jonathan Ward |
 | Angus | Kevin McClarnon |
 | Attendant | Randy Kovitz |
+| Attendant; Macbeth's Shield Bearer | Conal O'Brien |
+| Attendant; Messenger to Lady Macduff; Scottish Soldier | Randy Kovitz |
 | Banquo | Norman Snow |
 | Caithness | Ivar Brogger |
+| Caithness; Murderer | Ivar Brogger |
 | Captain | Jarlath Conroy |
+| Captain; Seton | Jarlath Conroy |
+| Doctor; Murderer; Old Man | Peter Van Norden |
+| Donalbain; Menteith | Eugene Pressman |
 | Duncan | Neil Vipond |
 | Fleance | William Morrison |
+| Fleance; Macduff's Son | William Morrison |
 | Gentlewoman | Ellen Gould |
+| Gentlewoman; Witch | Cordis Heard |
+| Gentlewoman; Witch | Dana Ivey |
+| Gentlewoman; Witch | Ellen Gould |
 | Lady Macbeth | Maureen Anderman |
 | Lady Macduff | Kaiulani Lee |
 | Lennox | Kelsey Grammer |
@@ -387,7 +570,9 @@ No pre-Broadway engagement recorded.
 | Murderer | Peter Van Norden |
 | Porter | Roy K Stevens |
 | Ross | James Hurdle |
+| Ross Aide; Siward | Robert Burns |
 | Scottish Soldier | Esquire Jauchem |
+| Scottish Soldier; Siward | Esquire Jauchem |
 | Siward | Robert Burns |
 | Siward | Sam Stoneburner |
 | Witch | Cordis Heard |
@@ -408,12 +593,17 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Edward Barnes |
+| Incidental Music | Edward Barnes |
+| Musical Supervisor | Edward Barnes |
 | composer (incidental music) | Edward Barnes |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Sarah Caldwell |
+| Fight Director | BH Barry |
 | director | Sarah Caldwell |
 | fight director | B H Barry |
 
@@ -421,6 +611,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | John Gleason |
+| Scenic Design | Helen Pond, Herbert Senn |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Carrie Robbins |
 | lighting designer | John Gleason |
 | poster designer | Gilbert Lesser |
@@ -432,6 +626,13 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Jean Passanante, Joey Parnes |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mario De Maria |
+| Executive Producer | McCann &amp; Nugent Productions, Inc. |
+| Press Representative | Hunt / Pucci Associates |
+| Producer | Lincoln Center Theater, Richmond Crinkley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jean Passanante |
 | casting | Johnson Liff Associates |
@@ -444,6 +645,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Esquire Jauchem |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Nancy T Finn |
 | assistant stage manager | Esquire Jauchem |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Nancy Finn |
@@ -452,6 +656,11 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Bassoon | Andrew Schwartz |
+| French Horn | William Barnewitz |
+| Oboe, English Horn, Pipes, Tabor | Jessica Murrow |
+| Percussion | Richard Fitz, Steven Machamer |
+| Trumpet | Justin Cohen |
 | bassoon | Andrew Schwartz |
 | french horn | William Barnewitz |
 | oboe, english horn, pipes, tabor | Jessica Murrow |
@@ -462,6 +671,13 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Randy Kovitz |
+| Photographer | Roger Greenawalt |
+| Poster Design | Gilbert Lesser |
+| Poster Illustration | Ken Lubin |
+| Special Effects | Chic Silber |
+| Technical Coordinator | Jack Lines |
+| Writer | William Shakespeare |
 | fight captain | Randy Kovitz |
 | playwright | William Shakespeare |
 | production photographer | Roger Greenawalt |
@@ -486,7 +702,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

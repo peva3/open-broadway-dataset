@@ -6,12 +6,12 @@ a highly visual infographic site second. The reference point for the visual
 language is [usefulcharts.com](https://usefulcharts.com/) — dense, legible,
 chart-first, not a generic web app.
 
-**Status:** data build. 7,366 productions are indexed: 7,178 from the seed
-(including undated never-opened projects), 188 runs discovered in weekly
-box-office reports since 2021, and 19 later runs folded back into seed records
+**Status:** data build. 7,360 productions are indexed: 7,178 from the seed
+(including undated never-opened projects), 182 runs discovered in weekly
+box-office reports since 2021, and 25 later runs folded back into seed records
 that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
-article (2,314 with a plot section), 1,431 have weekly box office, 1,649 have
-structured Tony Awards records, and 7,070 carry cast credits (2,405 with
+article (2,314 with a plot section), 1,425 have weekly box office, 1,648 have
+structured Tony Awards records, and 7,064 carry cast credits (2,421 with
 understudies or swings).
 The front end comes after the dataset is populated.
 

@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1982-01-12"
   opening: "1982-01-28"
   closing: "1982-02-14"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1982-01-28"
       end: "1982-02-14"
@@ -198,12 +198,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "First Witch; Gentlewoman"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleance"
+      performer: "Peter James"
+      person_id: "pbp-peterjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Second Murderer"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lady Macduff"
+      performer: "Elaine Bromka"
+      person_id: "28852"
+      covers: null
+      start: null
+      end: null
+    - character: "Duncan"
+      performer: "Renato Cibelli"
+      person_id: "92137"
+      covers: null
+      start: null
+      end: null
+    - character: "Porter"
+      performer: "Rik Colitti"
+      person_id: "93403"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor"
+      performer: "John Henry Cox"
+      person_id: "57700"
+      covers: null
+      start: null
+      end: null
+    - character: "Banquo"
+      performer: "Paul Falzone"
+      person_id: "87596"
+      covers: null
+      start: null
+      end: null
+    - character: "Gentlewoman"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      covers: null
+      start: null
+      end: null
+    - character: "Murderer"
+      performer: "Mark Herrier"
+      person_id: "74663"
+      covers: null
+      start: null
+      end: null
+    - character: "Macduff's Son"
+      performer: "Peter James"
+      person_id: "pbp-peterjames"
+      covers: null
+      start: null
+      end: null
+    - character: "Macbeth; Macduff"
+      performer: "Richard Jamieson"
+      person_id: "92852"
+      covers: null
+      start: null
+      end: null
+    - character: "Angus; Donalbain; Fleance"
+      performer: "Neal Jones"
+      person_id: "84014"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Macbeth"
+      performer: "Tara Loewenstern"
+      person_id: "103084"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Man"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      covers: null
+      start: null
+      end: null
+    - character: "Seton"
+      performer: "Gregory Mortensen"
+      person_id: "41994"
+      covers: null
+      start: null
+      end: null
+    - character: "Malcolm"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      covers: null
+      start: null
+      end: null
+    - character: "Lennox; Murderer; Ross"
+      performer: "John Wojda"
+      person_id: "58854"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Guy Woolfenden"
+      person_id: "42390"
+    - department: "music"
+      role: "Incidental Music"
       name: "Guy Woolfenden"
       person_id: "42390"
     - department: "direction"
@@ -218,6 +339,22 @@ people:
       role: "director"
       name: "Nicol Williamson"
       person_id: "84746"
+    - department: "direction"
+      role: "Director"
+      name: "Nicol Williamson"
+      person_id: "84746"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Julie Weiss"
@@ -230,15 +367,36 @@ people:
       role: "lighting designer"
       name: "William Armstrong"
       person_id: "110189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Armstrong"
+      person_id: "110189"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
     - role: "stage manager"
+      name: "Ted William Sowa"
+      person_id: "103310"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
       name: "Ted William Sowa"
       person_id: "103310"
   orchestra: []
@@ -272,12 +430,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -296,20 +451,20 @@ sources:
 
 # Macbeth
 
-*Revival play · opened 28 January 1982 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 28 January 1982 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1982-01-28 |
-| Previewed from | — |
+| Previewed from | 1982-01-12 |
 | Previews | 19 |
 | Closed | 1982-02-14 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -325,10 +480,13 @@ No pre-Broadway engagement recorded.
 | Captain | Richard Jamieson |
 | Cream-faced Loon | Neal Jones |
 | Doctor | Peter McRobbie |
+| Doctor; Second Murderer | Peter McRobbie |
 | Donalbain | Mark Herrier |
 | Duncan | Tom McDermott |
 | First Murderer | Rik Colitti |
+| First Witch; Gentlewoman | Elaine Bromka |
 | Fleance | "ii" Peter James |
+| Fleance | Peter James |
 | Gentlewoman | Elaine Bromka |
 | Lady Macbeth | Andrea Weber |
 | Lady Macduff | Joyce Fideor |
@@ -349,7 +507,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angus; Donalbain; Fleance | Neal Jones | Understudy/Swing |
+| Banquo | Paul Falzone | Understudy/Swing |
+| Captain | Peter McRobbie | Understudy/Swing |
+| Doctor | John Henry Cox | Understudy/Swing |
+| Duncan | Renato Cibelli | Understudy/Swing |
+| Gentlewoman | Bette Henritze | Understudy/Swing |
+| Lady Macbeth | Tara Loewenstern | Understudy/Swing |
+| Lady Macduff | Elaine Bromka | Understudy/Swing |
+| Lennox; Murderer; Ross | John Wojda | Understudy/Swing |
+| Macbeth; Macduff | Richard Jamieson | Understudy/Swing |
+| Macduff's Son | Peter James | Understudy/Swing |
+| Malcolm | Peter Phillips | Understudy/Swing |
+| Murderer | Mark Herrier | Understudy/Swing |
+| Old Man | Tom McDermott | Understudy/Swing |
+| Porter | Rik Colitti | Understudy/Swing |
+| Seton | Gregory Mortensen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -359,12 +534,17 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Guy Woolfenden |
 | composer (incidental music) | Guy Woolfenden |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Nicol Williamson |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | assistant to the director | Kathryn Placzek |
 | circle in the square public relations director | Merle Debuskey |
 | director | Nicol Williamson |
@@ -373,6 +553,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julie Weiss |
+| Lighting Design | William Armstrong |
+| Scenic Design | Kenneth Foy |
 | costume designer | Julie Weiss |
 | lighting designer | William Armstrong |
 | scenic designer | Kenneth Foy |
@@ -381,6 +564,11 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
@@ -391,6 +579,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Ted William Sowa |
 | production stage manager | Michael F Ritchie |
 | stage manager | Ted William Sowa |
 
@@ -402,6 +592,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -423,8 +614,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -432,7 +621,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

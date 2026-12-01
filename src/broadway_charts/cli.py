@@ -3,11 +3,15 @@
 from __future__ import annotations
 
 import argparse
+import re
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
+from .broadwayworld import apply as apply_broadwayworld
+from .broadwayworld import cached as cached_broadwayworld
+from .broadwayworld import fetch_many as fetch_broadwayworld
 from .discover import build as build_discovered, merge_cancelled
 from .dramanerds import apply as apply_dramanerds
 from .dramanerds import bucket as bucket_dramanerds
@@ -72,6 +76,18 @@ def main(argv: list[str] | None = None) -> int:
         "--dramanerds", type=Path, default=Path("data/cache/dramanerds"),
         help="Drama Nerds export directory from the fetch command",
     )
+    gen.add_argument(
+        "--bww", type=Path, default=Path("data/cache/broadwayworld"),
+        help="BroadwayWorld page cache written by the bww command",
+    )
+
+    bww = sub.add_parser("bww", help="fetch BroadwayWorld cast and production-team pages for gaps")
+    bww.add_argument("--out", type=Path, default=Path("data/shows"),
+                     help="rendered corpus to inspect for missing departments")
+    bww.add_argument("--cache", type=Path, default=Path("data/cache/broadwayworld"))
+    bww.add_argument("--limit", type=int, default=0)
+    bww.add_argument("--workers", type=int, default=8)
+    bww.add_argument("--refresh", action="store_true")
 
     vault = sub.add_parser("vault", help="match productions to Playbill and cache full credits")
     vault.add_argument("--data", type=Path, default=Path("data/raw/obd"))
@@ -117,6 +133,8 @@ def main(argv: list[str] | None = None) -> int:
         return _boxoffice(args)
     if args.command == "awards":
         return _awards(args)
+    if args.command == "bww":
+        return _bww(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
@@ -208,6 +226,13 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
             dataset.theatres.update({theatre.id: theatre for theatre in new_theatres})
             for person in new_people:
                 person_by_name.setdefault(person_key(person.name), person.id)
+        bww = cached_broadwayworld(args.bww, show.id)
+        if bww:
+            new_credits, new_people = apply_broadwayworld(
+                show, bww, dataset.people, person_by_name
+            )
+            show.credits = show.credits + tuple(new_credits)
+            dataset.people.update({person.id: person for person in new_people})
 
     tony_awards, _missing = load_awards(args.tony) if args.tony.is_dir() else ([], [])
     awards_by_show = link_awards(tony_awards, dataset) if tony_awards else {}
@@ -259,7 +284,7 @@ def _discover(dataset: Dataset, args: argparse.Namespace) -> bool:
     dataset.shows.update(discovered)
     dataset.theatres.update(new_theatres)
     if merged:
-        print(f"merged {merged} later runs into seed productions marked never-opened")
+        print(f"merged {merged} later runs into existing seed productions")
     if discovered:
         print(f"discovered {len(discovered)} runs missing from the seed dataset")
     return bool(discovered)
@@ -301,6 +326,36 @@ def _vault(dataset: Dataset, args: argparse.Namespace) -> int:
             if index % 250 == 0:
                 print(f"  credits {index}/{len(futures)}", flush=True)
     print(f"cached {downloaded} credit lists ({failures} failed)")
+    return 0
+
+
+def _bww(args: argparse.Namespace) -> int:
+    """Fetch BroadwayWorld pages for rendered records still missing key credits."""
+    if not args.out.is_dir():
+        print(f"no rendered corpus at {args.out}")
+        return 1
+    targets: list[str] = []
+    seen: set[str] = set()
+    for path in sorted(args.out.rglob("*.md")):
+        text = path.read_text()
+        front = text.split("---\n")[1] if text.startswith("---\n") else ""
+        if not any(marker in front for marker in ("cast: []", "creative: []", "producers: []")):
+            continue
+        match = re.search(r'^id: "([^"]+)"', front, re.MULTILINE)
+        if not match:
+            continue
+        identifier = match.group(1).removeprefix("bway-")
+        if identifier.startswith("pb-") or identifier in seen:
+            continue
+        seen.add(identifier)
+        targets.append(identifier)
+    if args.limit:
+        targets = targets[: args.limit]
+    print(f"fetching {len(targets)} BroadwayWorld pages")
+    found, failed = fetch_broadwayworld(
+        targets, args.cache, workers=args.workers, refresh=args.refresh
+    )
+    print(f"BroadwayWorld returned data for {found} ({failed} empty or failed)")
     return 0
 
 

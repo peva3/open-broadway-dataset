@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-16"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1928-01-16"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Shylock"
+      performer: "George Arliss"
+      person_id: "82712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Gobbo; Tubal"
+      performer: "Henry Morrell"
+      person_id: "46289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balthasar"
+      performer: "Lewis Sealy"
+      person_id: "67059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio; Stephano"
+      performer: "Alan Willey"
+      person_id: "1962"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +171,14 @@ people:
       role: "director"
       name: "Winthrop Ames"
       person_id: "112050"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Winthrop Ames"
+      person_id: "112050"
+  producers:
+    - role: "Producer"
+      name: "Winthrop Ames"
+      person_id: "112050"
   crew: []
   orchestra: []
   replacements: []
@@ -179,7 +214,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +254,12 @@ The play contains two famous speeches, that of Shylock, "Hath not a Jew eyes?" o
 | Opened | 1928-01-16 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1928-03-01 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -235,6 +269,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antonio; Stephano | Alan Willey |
+| Balthasar | Lewis Sealy |
 | Balthazar | Lewis A Sealy |
 | Bassanio | Murray Kinnell |
 | Duke of Venice | George Graham |
@@ -244,9 +280,11 @@ No pre-Broadway engagement recorded.
 | Lorenzo | Guido Nadzo |
 | Nerissa | Spring Byington |
 | Old Gobbo | Henry Morrell |
+| Old Gobbo; Tubal | Henry Morrell |
 | Portia | Peggy Wood |
 | Prince of Morocco | David Leonard |
 | Salarino | Sydney Booth |
+| Shylock | George Arliss |
 | Shylock | George Arliss |
 | Solanio | Hardie Albright |
 | Stephano | Alan Willey |
@@ -269,6 +307,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Winthrop Ames |
 | director | Winthrop Ames |
 
 ## Design
@@ -277,7 +316,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Winthrop Ames |
 
 ## Stage Crew
 
@@ -291,6 +332,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
@@ -318,7 +360,6 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

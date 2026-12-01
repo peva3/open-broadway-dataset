@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Erlanger's Theatre"
+      city: "New York"
+      start: "1931-07-27"
+      end: "1931-08-08"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1931-07-27"
-        end: "1931-08-08"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -275,6 +275,216 @@ people:
       start: null
       end: null
       note: null
+    - character: "Counsel"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Marynia Apel"
+      person_id: "76408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Katherine Calle"
+      person_id: "62219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Patricia Clark"
+      person_id: "86947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Harriet Gottlieb"
+      person_id: "43535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Mary Harper"
+      person_id: "75839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Marie Kelley"
+      person_id: "73540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Lillian Koniver"
+      person_id: "67435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Bernard J. Lane"
+      person_id: "pbp-bernardjlane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Martin Lilienfield"
+      person_id: "75304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Mary Jo Matthews"
+      person_id: "75925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Isabel Norwood"
+      person_id: "48928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Patrick Quinton"
+      person_id: "87249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Rosa Rubenstein"
+      person_id: "95926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Adele Story"
+      person_id: "1048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Jurymen, Bridesmaid and Public"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -283,14 +493,29 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Civic Light Opera Company"
+      person_id: "pbp-theciviclightoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -323,13 +548,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -338,7 +561,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -351,7 +573,7 @@ sources:
 
 # Trial by Jury
 
-*Revival musical · opened 27 July 1931 at the Erlanger Theatre, Philadelphia*
+*Revival musical · opened 27 July 1931 at the Erlanger's Theatre, New York*
 
 ## Run
 
@@ -364,16 +586,12 @@ sources:
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Erlanger's Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1931-07-27 | 1931-08-08 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -408,7 +626,37 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Chorus | Rosalyn Shaw |
 | Chorus | Bernard Lane |
 | Chorus | Bert Melrose |
+| Chorus of Jurymen, Bridesmaid and Public | Adele Story |
+| Chorus of Jurymen, Bridesmaid and Public | Felix Noonan |
+| Chorus of Jurymen, Bridesmaid and Public | Frances Baviello |
+| Chorus of Jurymen, Bridesmaid and Public | Frances Moore |
+| Chorus of Jurymen, Bridesmaid and Public | Francis Clark |
+| Chorus of Jurymen, Bridesmaid and Public | Frank Dowling |
+| Chorus of Jurymen, Bridesmaid and Public | Frank Murray |
+| Chorus of Jurymen, Bridesmaid and Public | Allan Ware |
+| Chorus of Jurymen, Bridesmaid and Public | Gertrude Waldon |
+| Chorus of Jurymen, Bridesmaid and Public | Harriet Gottlieb |
+| Chorus of Jurymen, Bridesmaid and Public | Harrison Fuller |
+| Chorus of Jurymen, Bridesmaid and Public | Hobson Young |
+| Chorus of Jurymen, Bridesmaid and Public | Isabel Norwood |
+| Chorus of Jurymen, Bridesmaid and Public | John Cardini |
+| Chorus of Jurymen, Bridesmaid and Public | Katherine Calle |
+| Chorus of Jurymen, Bridesmaid and Public | Lillian Koniver |
+| Chorus of Jurymen, Bridesmaid and Public | Mabel Thompson |
+| Chorus of Jurymen, Bridesmaid and Public | Marie Kelley |
+| Chorus of Jurymen, Bridesmaid and Public | Martin Lilienfield |
+| Chorus of Jurymen, Bridesmaid and Public | Mary Harper |
+| Chorus of Jurymen, Bridesmaid and Public | Mary Jo Matthews |
+| Chorus of Jurymen, Bridesmaid and Public | Marynia Apel |
+| Chorus of Jurymen, Bridesmaid and Public | Olga Schumacher |
+| Chorus of Jurymen, Bridesmaid and Public | Patricia Clark |
+| Chorus of Jurymen, Bridesmaid and Public | Patrick Quinton |
+| Chorus of Jurymen, Bridesmaid and Public | Rosa Rubenstein |
+| Chorus of Jurymen, Bridesmaid and Public | Rosalind Shaw |
+| Chorus of Jurymen, Bridesmaid and Public | Bert Melrose |
+| Chorus of Jurymen, Bridesmaid and Public | Bernard J. Lane |
 | Counsel | Joseph Macaulay |
+| Counsel | Joseph Macauley |
 | Foreman of the Jury | Frederick Persson |
 | Plaintiff | Theo Pennington |
 | The Defendant | Howard Marsh |
@@ -429,22 +677,27 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Aborn |
 | director | Milton Aborn |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Eaves Costume Company |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Civic Light Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -459,6 +712,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Art Direction | John C Baatz |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 | settings | John C Baatz |
@@ -482,7 +738,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -491,9 +746,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

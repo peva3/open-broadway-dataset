@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-02-25"
   opening: "1977-03-17"
   closing: "1977-05-22"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1977-03-17"
       end: "1977-05-22"
@@ -219,7 +219,116 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chorus; Guard; Musician"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Capulet; Watchman"
+      performer: "Erik Frederickson"
+      person_id: "31338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Musician"
+      performer: "K C Kelly"
+      person_id: "61644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Watch; Gregory"
+      performer: "Dennis Lipscomb"
+      person_id: "23049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson; Watchman"
+      performer: "Christopher Loomis"
+      person_id: "18110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paris"
+      performer: "John Shea"
+      person_id: "58543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abram; Friar John; Watchman"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Capulet; Montague"
+      performer: "Daniel Ben Zali"
+      person_id: "20865"
+      covers: null
+      start: null
+      end: null
+    - character: "Abram; Escalus; Friar John"
+      performer: "Jim Broaddus"
+      person_id: "55447"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse to Juliet"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      covers: null
+      start: null
+      end: null
+    - character: "Balthasar; Gregory; Peter; Sampson; Watchman"
+      performer: "K C Kelly"
+      person_id: "61644"
+      covers: null
+      start: null
+      end: null
+    - character: "Mercutio; Paris"
+      performer: "Dennis Lipscomb"
+      person_id: "23049"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Capulet; Lady Montague"
+      performer: "Ruth Livingston"
+      person_id: "97275"
+      covers: null
+      start: null
+      end: null
+    - character: "Juliet"
+      performer: "Lisa Pelikan"
+      person_id: "68040"
+      covers: null
+      start: null
+      end: null
+    - character: "Benvolio; Chorus; Tybalt"
+      performer: "John Rose"
+      person_id: "pbp-johnrose"
+      covers: null
+      start: null
+      end: null
+    - character: "Romeo"
+      performer: "John Shea"
+      person_id: "58543"
+      covers: null
+      start: null
+      end: null
+    - character: "Friar Laurence"
+      performer: "Peter Van Norden"
+      person_id: "89456"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -235,6 +344,14 @@ people:
       role: "composer (incidental music)"
       name: "Thomas Pasatieri"
       person_id: "104698"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Thomas Pasatieri"
+      person_id: "104698"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
     - department: "direction"
       role: "fight director"
       name: "Erik Frederickson"
@@ -243,6 +360,18 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "John Conklin"
@@ -259,10 +388,29 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -270,7 +418,17 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -301,12 +459,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -328,7 +482,7 @@ sources:
 
 # Romeo and Juliet
 
-*Revival play · opened 17 March 1977 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 17 March 1977 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -341,13 +495,13 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | Field | Value |
 | --- | --- |
 | Opened | 1977-03-17 |
-| Previewed from | — |
+| Previewed from | 1977-02-25 |
 | Previews | 23 |
 | Closed | 1977-05-22 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -358,16 +512,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abram; Friar John; Watchman | Peter Van Norden |
 | Apothecary | Daniel Ben Zali |
 | Balthasar | Michael Forella |
 | Benvolio | Ray Wise |
 | Capulet | Lester Rawlins |
+| Chief Watch; Gregory | Dennis Lipscomb |
 | Chorus | Jim Broaddus |
+| Chorus; Guard; Musician | Jim Broaddus |
 | Cousin Capulet | Erik Frederickson |
+| Cousin Capulet; Watchman | Erik Frederickson |
 | Escalus | Richard Greene |
 | Friar John | Peter Van Norden |
 | Friar Laurence | Jack Gwillim |
 | Gregory | Dennis Lipscomb |
+| Guard; Musician | K C Kelly |
 | Juliet | Pamela Payton Wright |
 | Lady Capulet | Delphi Harrington |
 | Lady Montague | Helen Harrelson |
@@ -378,11 +537,13 @@ No pre-Broadway engagement recorded.
 | Musician | K C Kelly |
 | Nurse to Juliet | Jan Miner |
 | Page to Paris | Mark Cohen |
+| Paris | John Shea |
 | Paris | John V Shea |
 | Peter | Dennis Patella |
 | Romeo | Paul Rudd |
 | Rosaline | Lisa Pelikan |
 | Sampson | Christopher Loomis |
+| Sampson; Watchman | Christopher Loomis |
 | Tybalt | "i" John Rose |
 | Tybalt | Armand Assante |
 
@@ -390,7 +551,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abram; Escalus; Friar John | Jim Broaddus | Understudy/Swing |
+| Balthasar; Gregory; Peter; Sampson; Watchman | K C Kelly | Understudy/Swing |
+| Benvolio; Chorus; Tybalt | John Rose | Understudy/Swing |
+| Capulet; Montague | Daniel Ben Zali | Understudy/Swing |
+| Friar Laurence | Peter Van Norden | Understudy/Swing |
+| Juliet | Lisa Pelikan | Understudy/Swing |
+| Lady Capulet; Lady Montague | Ruth Livingston | Understudy/Swing |
+| Mercutio; Paris | Dennis Lipscomb | Understudy/Swing |
+| Nurse to Juliet | Helen Harrelson | Understudy/Swing |
+| Romeo | John Shea | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -400,6 +572,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Thomas Pasatieri |
+| Music Supervisor | Earl Shendell |
 | composer | Michael Friedman |
 | composer (incidental music) | Thomas Pasatieri |
 | musical supervisor | Earl Shendell |
@@ -408,6 +582,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Theodore Mann |
+| Managing Director | Paul Libin |
 | director | Theodore Mann |
 | fight director | Erik Frederickson |
 
@@ -415,6 +592,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | John Conklin |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Ming Cho Lee |
 | costume designer | John Conklin |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Thomas Skelton |
@@ -424,6 +605,12 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Casting Consultant | Deborah Brown, Lynn Kressel |
+| Circle In The Square Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack, Susan L Schulman |
+| Producer | Circle in the Square |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Lynn Kressel |
 | circle in the square general press representative | Merle Debuskey |
@@ -435,17 +622,25 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Ted Sommer |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Fight Direction | Erik Frederickson, Patrick Crean |
+| Photographer | Martha Swope |
+| Textual Advisor | Diana Maddox |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 | production photographer | Martha Swope |
@@ -475,15 +670,12 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

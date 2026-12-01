@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-02-02"
-  closing: null
+  closing: "1929-02-28"
 counts:
   previews: null
   performances: 25
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1929-02-02"
-      end: null
+      end: "1929-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,15 @@ people:
       role: "director"
       name: "Blanche Yurka"
       person_id: "11886"
+    - department: "direction"
+      role: "Director"
+      name: "Blanche Yurka"
+      person_id: "11886"
   producers:
     - role: "producer"
+      name: "The Actors Theatre"
+      person_id: "103663"
+    - role: "Producer"
       name: "The Actors Theatre"
       person_id: "103663"
   crew: []
@@ -126,7 +133,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,12 +173,12 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | Opened | 1929-02-02 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1929-02-28 |
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -208,6 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Blanche Yurka |
 | director | Blanche Yurka |
 
 ## Design
@@ -218,6 +225,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Actors Theatre |
 | producer | The Actors Theatre |
 
 ## Stage Crew
@@ -232,6 +240,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office
@@ -256,7 +265,6 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

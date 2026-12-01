@@ -98,6 +98,10 @@ people:
       role: "Staging"
       name: "George C Tyler"
       person_id: "38477"
+    - department: "direction"
+      role: "Director"
+      name: "George C Tyler"
+      person_id: "38477"
   producers: []
   crew: []
   orchestra: []
@@ -207,6 +211,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George C Tyler |
 | Staging | George C Tyler |
 | director (staging) | George C Tyler |
 

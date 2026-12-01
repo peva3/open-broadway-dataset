@@ -25,11 +25,11 @@ gitignored; `data/cache/` holds enrichment caches and is also gitignored.
 
 ## Current coverage (2026-12-01 build)
 
-7,366 generated files: 7,178 seed productions, 188 runs discovered from weekly
-box office since 2021, and 19 cancelled-by-2020 runs merged back into their seed
+7,360 generated files: 7,178 seed productions, 182 runs discovered from weekly
+box office since 2021, and 25 later runs merged back into their seed
 records. 3,561 have a matched Wikipedia article, 2,314 of those a plot section,
-1,431 have a weekly box-office series, 1,649 have structured Tony Awards records,
-and 7,070 carry cast credits (2,405 with understudies or swings). 7,211 have a
+1,425 have a weekly box-office series, 1,648 have structured Tony Awards records,
+and 7,064 carry cast credits (2,421 with understudies or swings). 7,208 have a
 verified New York house; the rest are held in `venues.pre_broadway` or still lack
 a venue. 45 have no opening date (never-opened projects and one discovered run).
 

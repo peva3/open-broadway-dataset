@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-06"
-  closing: null
+  closing: "1931-05-08"
 counts:
   previews: null
   performances: 44
@@ -22,7 +22,7 @@ venues:
     - name: "Civic Repertory Theatre"
       city: "New York"
       start: "1930-10-06"
-      end: null
+      end: "1931-05-08"
       note: null
   pre_broadway:
     flagged: false
@@ -310,6 +310,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Juliet"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar John; An Old Man"
+      performer: "Joseph Kramm"
+      person_id: "59738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory"
+      performer: "Robert Lewis"
+      person_id: "94419"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Drummer"
+      performer: "Sean Dillon"
+      person_id: "99124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Officer of the Town; Dancer"
+      performer: "John Saltzman"
+      person_id: "58495"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -322,10 +364,17 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -361,7 +410,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -402,12 +450,12 @@ Shakespeare's use of poetic dramatic structure (including effects such as switch
 | Opened | 1930-10-06 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | open-ended |
+| Closed | 1931-05-08 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Civic Repertory Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -422,6 +470,7 @@ No pre-Broadway engagement recorded.
 | Balthasar | Arnold Moss |
 | Benvolio | Robert F Ross |
 | Capulet | Walter Beck |
+| Chief Officer of the Town; Dancer | John Saltzman |
 | Dancer | Charles Martin |
 | Dancer | DeWitt Kiernan |
 | Dancer | Elizabeth Schonberg |
@@ -431,14 +480,18 @@ No pre-Broadway engagement recorded.
 | Dancer | John Saltzman |
 | Dancer | Mary Tartar |
 | Dancer | Peter Railey |
+| Dancer; Drummer | Sean Dillon |
 | Drummer | Gordon Wallace |
 | Drummer | Richard Waring |
 | Drummer | Sean Dillon |
 | Escalus | Jacob Ben Ami |
 | Friar John | Joseph Kramm |
+| Friar John; An Old Man | Joseph Kramm |
 | Friar Laurence | Sayre Crawley |
 | Gregory | Robert Lewis |
+| Gregory | Robert Lewis |
 | Juliet | Eva Le Gallienne |
+| Juliet | Eva LeGallienne |
 | Lady Capulet | Alma Kruger |
 | Lady Montague | Mary Ward |
 | Mercutio | J Edward Bromberg |
@@ -451,6 +504,7 @@ No pre-Broadway engagement recorded.
 | Page | Mary Sarton |
 | Paris | Blake Scott |
 | Peter | Meredith |
+| Peter | Burgess Meredith |
 | Romeo | Donald Cameron |
 | Sampson | Herbert Shapiro |
 | Tybalt | Robert H Gordon |
@@ -478,6 +532,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
@@ -488,6 +543,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -502,6 +558,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | adaptation | Rob Barron |
 | music | Jonathan Sanborn |
 
@@ -529,7 +586,6 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

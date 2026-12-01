@@ -11,10 +11,10 @@ status: "closed"
 dates:
   preview_start: "2019-11-07"
   opening: "2019-11-20"
-  closing: "2020-01-05"
+  closing: "2023-01-01"
 counts:
   previews: 12
-  performances: 57
+  performances: 49
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Lyceum Theatre"
       city: "New York"
       start: "2019-11-20"
-      end: "2020-01-05"
+      end: "2023-01-01"
       note: null
   pre_broadway:
     flagged: false
@@ -457,13 +457,13 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-11-10"
-  last_week: "2020-01-05"
-  weeks: 9
-  total_gross: 5296631
-  total_attendance: 48353
-  total_performances: 57
-  average_ticket: 109.54
-  average_capacity_pct: 81.4
+  last_week: "2023-01-01"
+  weeks: 17
+  total_gross: 9421814
+  total_attendance: 103435
+  total_performances: 106
+  average_ticket: 91.09
+  average_capacity_pct: 78.2
   best_week: "2019-12-29"
   best_week_gross: 954054
   coverage_end: "2026-11-22"
@@ -513,6 +513,46 @@ box_office:
       attendance: 4744
       capacity_pct: 69.93
       performances: 8
+    - week: "2022-11-13"
+      gross: 165803
+      attendance: 7761
+      capacity_pct: 93.4
+      performances: 0
+    - week: "2022-11-20"
+      gross: 218944
+      attendance: 7374
+      capacity_pct: 88.9
+      performances: 0
+    - week: "2022-11-27"
+      gross: 370150
+      attendance: 5877
+      capacity_pct: 61.99
+      performances: 8
+    - week: "2022-12-04"
+      gross: 553222
+      attendance: 6454
+      capacity_pct: 68.08
+      performances: 8
+    - week: "2022-12-11"
+      gross: 742009
+      attendance: 7851
+      capacity_pct: 82.82
+      performances: 8
+    - week: "2022-12-18"
+      gross: 823057
+      attendance: 7988
+      capacity_pct: 84.26
+      performances: 8
+    - week: "2022-12-25"
+      gross: 729574
+      attendance: 5962
+      capacity_pct: 62.89
+      performances: 8
+    - week: "2023-01-01"
+      gross: 522424
+      attendance: 5815
+      capacity_pct: 54.52
+      performances: 9
 wikipedia:
   title: null
   url: null
@@ -635,8 +675,8 @@ sources:
 | Opened | 2019-11-20 |
 | Previewed from | 2019-11-07 |
 | Previews | 12 |
-| Closed | 2020-01-05 |
-| Performances | 57 |
+| Closed | 2023-01-01 |
+| Performances | 49 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Lyceum Theatre, New York |
@@ -791,14 +831,14 @@ No cast replacements recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 9 |
+| Reported weeks | 17 |
 | First report | 2019-11-10 |
-| Last report | 2020-01-05 |
-| Total gross | $5,296,631 |
-| Paid attendance | 48,353 |
-| Reported performances | 57 |
-| Average ticket | $109.54 |
-| Average capacity | 81.4% |
+| Last report | 2023-01-01 |
+| Total gross | $9,421,814 |
+| Paid attendance | 103,435 |
+| Reported performances | 106 |
+| Average ticket | $91.09 |
+| Average capacity | 78.2% |
 | Best week | 2019-12-29 · $954,054 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.

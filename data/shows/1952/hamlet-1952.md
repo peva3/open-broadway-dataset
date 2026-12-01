@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Player King"
+      performer: "Beauchamp"
+      person_id: "pbp-beauchamp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortinbras; Rosencrantz"
+      performer: "Jean François Calvé"
+      person_id: "53825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude"
+      performer: "Marie-Hélène Dasté Dasté"
+      person_id: "pbp-mariehelenedastedaste"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Reynaldo"
+      performer: "Jacques Galland"
+      person_id: "51023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marcellus; Priest"
+      performer: "Régis Outin"
+      person_id: "97578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernardo; Lucianus"
+      performer: "Serge Perrault"
+      person_id: "99290"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,16 +210,39 @@ people:
       role: "musical director"
       name: "Pierre Boulez"
       person_id: "90155"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierre Boulez"
+      person_id: "90155"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Arthur Honegger"
+      person_id: "7070"
     - department: "direction"
       role: "director (staging)"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
+    - department: "direction"
+      role: "Staging"
       name: "Jean Louis Barrault"
       person_id: "53829"
     - department: "design"
       role: "scenic designer"
       name: "Andre Masson"
       person_id: "4542"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andre Masson"
+      person_id: "4542"
+    - department: "design"
+      role: "Costume Design"
+      name: "Andre Masson"
+      person_id: "4542"
   producers:
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew:
@@ -185,6 +250,12 @@ people:
       name: "Carmen Capalbo"
       person_id: "14604"
     - role: "stage manager"
+      name: "Roger Guttin"
+      person_id: "95390"
+    - role: "Production Stage Manager"
+      name: "Carmen Capalbo"
+      person_id: "14604"
+    - role: "Stage Manager"
       name: "Roger Guttin"
       person_id: "95390"
   orchestra: []
@@ -275,10 +346,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bernardo; Lucianus | Serge Perrault |
 | Claudius | Jacques Dacqmine |
 | First Gravedigger | Charles Mahieu |
+| Fortinbras; Rosencrantz | Jean François Calvé |
 | Francisco | Jacques Galland |
+| Francisco; Reynaldo | Jacques Galland |
 | Gertrude | Marie Hélène Dasté |
+| Gertrude | Marie-Hélène Dasté Dasté |
 | Ghost | Jean Juillard |
 | Guildenstern | Gabriel Cattand |
 | Hamlet | Jean Louis Barrault |
@@ -286,9 +361,11 @@ No pre-Broadway engagement recorded.
 | Laertes | Jean Claude Michel |
 | Lucianus | Serge Perrault |
 | Marcellus | Régis Outin |
+| Marcellus; Priest | Régis Outin |
 | Ophelia | Simone Valère |
 | Osric | Jean Pierre Granval |
 | Player King | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Player King | Beauchamp |
 | Player Queen | Anne Carrère |
 | Polonius | Pierre Bertin |
 | Rosencrantz | Jean François Calvé |
@@ -308,6 +385,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Arthur Honegger |
+| Musical Director | Pierre Boulez |
 | composer (incidental music) | Arthur Honegger |
 | musical director | Pierre Boulez |
 
@@ -315,18 +394,24 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Andre Masson |
+| Scenic Design | Andre Masson |
 | scenic designer | Andre Masson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward A Haas |
+| General Press Representative | Martin Feinstein |
+| Producer | S Hurok |
 | company manager | Edward Haas |
 | general press representative | Martin Feinstein |
 | producer | S Hurok |
@@ -335,6 +420,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Carmen Capalbo |
+| Stage Manager | Roger Guttin |
 | production stage manager | Carmen Capalbo |
 | stage manager | Roger Guttin |
 
@@ -346,6 +433,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Manager | Morris Stonzek |
+| Produced Under the Auspices Of | L'Association Francaise D'Action Artistique |
+| Produced with the Cooperation of | Ministry of Foreign Affairs of the French Government |
+| Translator | Andre Gide |
+| Writer | William Shakespeare |
 | orchestra manager | Morris Stonzek |
 | playwright | William Shakespeare |
 

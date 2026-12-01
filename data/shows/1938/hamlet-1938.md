@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "44th Street Theatre"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1938-10-12"
       end: "1940-01-06"
@@ -501,7 +501,7 @@ sources:
 
 # Hamlet
 
-*Play · opened 12 October 1938 at the 44th Street Theatre, New York*
+*Play · opened 12 October 1938 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -520,7 +520,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | 44th Street Theatre, New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway

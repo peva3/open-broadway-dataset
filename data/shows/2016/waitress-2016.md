@@ -1,21 +1,21 @@
 ---
 schema_version: 2
-id: "pb-waitress-2021-09-05"
+id: "bway-331376"
 title: "Waitress"
 slug: "waitress-2016"
 aliases: []
 show_type: "musical"
-production_type: "return engagement"
+production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2016-03-25"
   opening: "2016-04-24"
   closing: "2021-12-26"
 counts:
   previews: null
   performances: 122
-  intermissions: null
+  intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
@@ -30,93 +30,128 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Jessie Mueller"
-      person_id: "55282"
+    - character: "Joe"
+      performer: "Benny Elledge"
+      person_id: "9497"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Drew Gehling"
-      person_id: "25819"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Keala Settle"
-      person_id: "62928"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Kimiko Glenn"
-      person_id: "63873"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Christopher Fitzgerald"
-      person_id: "18069"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Nick Cordero"
-      person_id: "84656"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eric Anderson"
-      person_id: "31100"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Dakin Matthews"
-      person_id: "20504"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
+    - character: "Ensemble"
       performer: "Charity Angel Dawson"
       person_id: "15826"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Thay Floyd"
-      person_id: "pbd-thayfloyd"
+    - character: "Ogie"
+      performer: "Christopher Fitzgerald"
+      person_id: "18069"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Aisha Jackson"
-      person_id: "1513"
+    - character: "Lulu"
+      performer: "Claire Keane"
+      person_id: "18367"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Dr. Pomatter"
+      performer: "Drew Gehling"
+      person_id: "25819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cal"
+      performer: "Eric Anderson"
+      person_id: "31100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenna"
+      performer: "Jessie Mueller"
+      person_id: "55282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Becky"
+      performer: "Keala Settle"
+      person_id: "62928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dawn"
+      performer: "Kimiko Glenn"
+      person_id: "63873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Max Kumangai"
+      person_id: "77359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lulu"
+      performer: "McKenna Keane"
+      person_id: "77920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Molly Hager"
+      person_id: "81538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl"
+      performer: "Nick Cordero"
+      person_id: "84656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ragan Pharris"
+      person_id: "90961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
       performer: "Ryan Vasquez"
       person_id: "97569"
       billing: null
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Stephanie Torns"
+      person_id: "101177"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "Unnamed role"
-      performer: "Shoshana Bean"
-      person_id: "99998"
+      performer: "Katharine McPhee"
+      person_id: "pbp-katharinemcphee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordin Sparks"
+      person_id: "pbp-jordinsparks"
       billing: null
       start: null
       end: null
@@ -129,8 +164,15 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jordin Sparks"
-      person_id: "pbd-jordinsparks"
+      performer: "Shoshana Bean"
+      person_id: "99998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicolette Robinson"
+      person_id: "pbp-nicoletterobinson"
       billing: null
       start: null
       end: null
@@ -143,155 +185,15 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Joe Cassidy"
-      person_id: "56270"
+      performer: "Sara Bareilles"
+      person_id: "98603"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Gavin Creel"
-      person_id: "37808"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "John Cullum"
-      person_id: "57195"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Chris Diamantopoulos"
-      person_id: "pbd-chrisdiamantopoulos"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Benny Elledge"
-      person_id: "9497"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Mark Evans"
-      person_id: "pbp-markevans"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Noah Galvin"
-      person_id: "pbd-noahgalvin"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steven Good"
-      person_id: "101653"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Todrick D'Hall"
-      person_id: "pbd-todrickdhall"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Jeremy Jordan"
-      person_id: "54737"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "David Josefsberg"
-      person_id: "21896"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Richard Kline"
-      person_id: "92881"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Larry Marshall"
-      person_id: "64748"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joey Mcintyre"
-      person_id: "pbd-joeymcintyre"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Bill Nolte"
-      person_id: "11226"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "William Popp"
-      person_id: "pbd-williampopp"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Al Roker"
-      person_id: "pbd-alroker"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Will Swenson"
-      person_id: "110052"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Ben Thompson"
-      person_id: "9319"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Joe Tippett"
-      person_id: "56525"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Steve Vinovich"
-      person_id: "101607"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Lee Wilkof"
-      person_id: "65767"
+      performer: "Stephanie Torns"
+      person_id: "101177"
       billing: null
       start: null
       end: null
@@ -311,29 +213,113 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Alex Wyse"
-      person_id: "2560"
+      performer: "Charity Angel Dawson"
+      person_id: "15826"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Mariam Bedigan"
-      person_id: "pbd-mariambedigan"
+      performer: "Caitlin Houlahan"
+      person_id: "13974"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Regan Ciccarelli"
-      person_id: "pbd-reganciccarelli"
+      performer: "Colleen Ballinger"
+      person_id: "pbp-colleenballinger"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dayna Jarae Dantzler"
-      person_id: "pbd-daynajaraedantzler"
+      performer: "Lenne Klingaman"
+      person_id: "pbp-lenneklingaman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katie Lowes"
+      person_id: "pbp-katielowes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenna Ushkowitz"
+      person_id: "pbp-jennaushkowitz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Evans"
+      person_id: "pbp-markevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Jordan"
+      person_id: "54737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey McIntyre"
+      person_id: "pbp-joeymcintyre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gavin Creel"
+      person_id: "37808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Good"
+      person_id: "101653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Gottfried"
+      person_id: "pbp-henrygottfried"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erich Bergen"
+      person_id: "31317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Mraz"
+      person_id: "pbp-jasonmraz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Diamantopoulos"
+      person_id: "pbp-chrisdiamantopoulos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Thompson"
+      person_id: "9319"
       billing: null
       start: null
       end: null
@@ -346,97 +332,659 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Keri René Fuller"
-      person_id: "pbp-kerirenefuller"
+      performer: "Joe Tippett"
+      person_id: "56525"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "London Skye Gilliam"
-      person_id: "pbd-londonskyegilliam"
+      performer: "Will Swenson"
+      person_id: "110052"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Jessie Hooker Bailey"
-      person_id: "pbd-jessiehookerbailey"
+      performer: "William Popp"
+      person_id: "pbp-williampopp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe"
+      performer: "Dakin Matthews"
+      person_id: "20504"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "David Hughey"
-      person_id: "21868"
+      performer: "Larry Marshall"
+      person_id: "64748"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Molly Jobe"
-      person_id: "pbd-mollyjobe"
+      performer: "Richard Kline"
+      person_id: "92881"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Anastacia McCleskey"
-      person_id: "4481"
+      performer: "June Squibb"
+      person_id: "61507"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Riley Summer Perler"
-      person_id: "pbd-rileysummerperler"
+      performer: "Al Roker"
+      person_id: "pbp-alroker"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Delaney Quinn"
-      person_id: "pbd-delaneyquinn"
+      performer: "Bill Nolte"
+      person_id: "11226"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Sophia Rodriguez"
-      person_id: "pbd-sophiarodriguez"
+      performer: "Steve Vinovich"
+      person_id: "101607"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Raigan Olivia Saunders Newton"
-      person_id: "pbd-raiganoliviasaundersnewton"
+      performer: "Lee Wilkof"
+      person_id: "65767"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Scarlett Sher"
-      person_id: "pbd-scarlettsher"
+      performer: "John Cullum"
+      person_id: "57195"
       billing: null
       start: null
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Dan Tracy"
-      person_id: "pbd-dantracy"
+      performer: "Benny Elledge"
+      person_id: "9497"
       billing: null
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Todrick Hall"
+      person_id: "pbp-todrickhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noah Galvin"
+      person_id: "pbp-noahgalvin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Jemison"
+      person_id: "pbp-eddiejemison"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Wyse"
+      person_id: "2560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Shapiro"
+      person_id: "pbp-adamshapiro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremy Morse"
+      person_id: "pbp-jeremymorse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse Norma; Ensemble"
+      performer: "Charity Angel Dawson"
+      person_id: "15826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Thay Floyd"
+      person_id: "pbp-thayfloyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Aisha Jackson"
+      person_id: "1513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeremy Morse"
+      person_id: "pbp-jeremymorse"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Dr. Pomatter; Earl; Ogie"
+      performer: "Henry Gottfried"
+      person_id: "pbp-henrygottfried"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Joe; Cal"
+      performer: "Max Kumangai"
+      person_id: "77359"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jenna; Dawn"
+      performer: "Ragan Pharris"
+      person_id: "90961"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenna; Dawn"
+      performer: "Stephanie Torns"
+      person_id: "101177"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky"
+      performer: "Charity Angel Dawson"
+      person_id: "15826"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky"
+      performer: "Molly Hager"
+      person_id: "81538"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Pomatter; Earl"
+      performer: "Ryan Vasquez"
+      person_id: "97569"
+      covers: null
+      start: null
+      end: null
+    - character: "Ogie"
+      performer: "Jeremy Morse"
+      person_id: "pbp-jeremymorse"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "Thay Floyd"
+      person_id: "pbp-thayfloyd"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
-  replacements: []
+  creative:
+    - department: "music"
+      role: "music supervisor and arrangements"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
+    - department: "music"
+      role: "orchestrator"
+      name: "Sara Bareilles"
+      person_id: "98603"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
+    - department: "music"
+      role: "Conductor"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
+    - department: "music"
+      role: "Associate Music Supervisor"
+      name: "Adam Michael Kaufman"
+      person_id: "806"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Adam Michael Kaufman"
+      person_id: "806"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Sara Bareilles"
+      person_id: "98603"
+    - department: "music"
+      role: "Orchestrations"
+      name: "The Waitress Band"
+      person_id: "pbp-thewaitressband"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Abbey O'Brien"
+      person_id: "518"
+    - department: "direction"
+      role: "director"
+      name: "Diane Paulus"
+      person_id: "23403"
+    - department: "direction"
+      role: "choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "associate director"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - department: "direction"
+      role: "Director"
+      name: "Diane Paulus"
+      person_id: "23403"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lorin Latarro"
+      person_id: "68668"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Abbey O'Brien"
+      person_id: "518"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mia Walker"
+      person_id: "78388"
+    - department: "design"
+      role: "lighting designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "sound designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "wig and make up designer"
+      name: "Rachel Padula Shufelt"
+      person_id: "90862"
+    - department: "design"
+      role: "set designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "costume designer"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Wig & Make Up Design"
+      name: "Rachel Padula Shufelt"
+      person_id: "90862"
+    - department: "design"
+      role: "Wig & Make Up Design"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martin Schnellinger"
+      person_id: "pbp-martinschnellinger"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Sound Designer/Programmer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lizzie Donelan"
+      person_id: "pbp-lizziedonelan"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jennifer Reiser"
+      person_id: "pbp-jenniferreiser"
+  producers:
+    - role: "executive producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+    - role: "associate producer"
+      name: "Daniel M Posener"
+      person_id: "20989"
+    - role: "producer"
+      name: "Fran Weissler"
+      person_id: "34502"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Norton and Elayne Herrick"
+      person_id: "pbp-nortonandelayneherrick"
+    - role: "Producer"
+      name: "David I. Berley"
+      person_id: "pbp-davidiberley"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "A.C. Orange International"
+      person_id: "pbp-acorangeinternational"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Michael Roiff"
+      person_id: "pbp-michaelroiff"
+    - role: "Producer"
+      name: "Ken Schur"
+      person_id: "pbp-kenschur"
+    - role: "Producer"
+      name: "Marisa Sechrest"
+      person_id: "74265"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "42nd.club/Square 1 Theatrics"
+      person_id: "pbp-42ndclubsquare1theatrics"
+    - role: "Producer"
+      name: "Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman"
+      person_id: "pbp-benjaminsimpsonampjosephlongthorneshirafriedman"
+    - role: "Producer"
+      name: "American Repertory Theater"
+      person_id: "pbp-americanrepertorytheater"
+    - role: "Associate Producer"
+      name: "Brett England"
+      person_id: "12776"
+    - role: "Associate Producer"
+      name: "Daniel M Posener"
+      person_id: "20989"
+    - role: "Executive Producer"
+      name: "Alecia Parker"
+      person_id: "2406"
+  crew:
+    - role: "production stage manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Assistant Stage Manager"
+      name: "Becky Fleming"
+      person_id: "8976"
+    - role: "Production Stage Manager"
+      name: "Becky Fleming"
+      person_id: "8976"
+    - role: "Stage Manager"
+      name: "Becky Fleming"
+      person_id: "8976"
+    - role: "Stage Manager"
+      name: "Rebecca Azenberg"
+      person_id: "pbp-rebeccaazenberg"
+    - role: "Stage Manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Assistant Stage Manager"
+      name: "Marian DeWitt"
+      person_id: "pbp-mariandewitt"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Nadia DiGiallonardo"
+      person_id: "83295"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rich Mercurio"
+      person_id: "92442"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jamie Edwards"
+      person_id: "pbp-jamieedwards"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Jamie Edwards"
+      person_id: "pbp-jamieedwards"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Meghan Toohey"
+      person_id: "pbp-meghantoohey"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lee Nadel"
+      person_id: "pbp-leenadel"
+      chair: null
+    - instrument: "Cello/Guitar"
+      performer: "Yair Evnine"
+      person_id: "pbp-yairevnine"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Adam Michael Kaufman"
+      person_id: "806"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Max Kumangai"
+      person_id: "77359"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Hughey"
+      person_id: "21868"
+      character: "Ensemble; Cal"
+    - role: "Replacement Performer"
+      name: "Kayla Davion"
+      person_id: "62915"
+      character: "Ensemble; Dawn"
+    - role: "Replacement Performer"
+      name: "Jessie Hooker-Bailey"
+      person_id: "pbp-jessiehookerbailey"
+      character: "Ensemble; Dawn"
+    - role: "Replacement Performer"
+      name: "Law Terrell Dunford"
+      person_id: "pbp-lawterrelldunford"
+      character: "Ensemble; Ensemble; Cal"
+    - role: "Replacement Performer"
+      name: "Henry Gottfried"
+      person_id: "pbp-henrygottfried"
+      character: "Ensemble; Father"
+    - role: "Replacement Performer"
+      name: "Dan Tracy"
+      person_id: "pbp-dantracy"
+      character: "Ensemble; Father; Dr. Pomatter; Earl"
+    - role: "Replacement Performer"
+      name: "Tiffany Mann"
+      person_id: "104890"
+      character: "Ensemble; Nurse Norma; Becky"
+    - role: "Replacement Performer"
+      name: "Anastacia McCleskey"
+      person_id: "4481"
+      character: "Ensemble; Nurse Norma; Becky"
+    - role: "Replacement Performer"
+      name: "Melody A. Betts"
+      person_id: "pbp-melodyabetts"
+      character: "Ensemble; Nurse Norma; Becky"
+    - role: "Replacement Performer"
+      name: "Dayna Jarae Dantzler"
+      person_id: "pbp-daynajaraedantzler"
+      character: "Ensemble; Nurse Norma; Swing; Becky"
+    - role: "Replacement Performer"
+      name: "Tyrone Davis, Jr."
+      person_id: "pbp-tyronedavisjr"
+      character: "Ensemble; Ogie"
+    - role: "Replacement Performer"
+      name: "Ryan Vasquez"
+      person_id: "97569"
+      character: "Father"
+    - role: "Replacement Performer"
+      name: "Matt DeAngelis"
+      person_id: "76567"
+      character: "Father; Ensemble; Dr. Pomatter; Earl"
+    - role: "Replacement Performer"
+      name: "Stephanie Torns"
+      person_id: "101177"
+      character: "Francine"
+    - role: "Replacement Performer"
+      name: "Molly Jobe"
+      person_id: "pbp-mollyjobe"
+      character: "Francine; Swing; Dawn; Jenna"
+    - role: "Replacement Performer"
+      name: "Joseph Cassidy"
+      person_id: "59480"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Benny Elledge"
+      person_id: "9497"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Cate Elefante"
+      person_id: "pbp-cateelefante"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Delaney Quinn"
+      person_id: "pbp-delaneyquinn"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Ella Dane Morgan"
+      person_id: "pbp-elladanemorgan"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Everleigh Rotunno"
+      person_id: "pbp-everleighrotunno"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Katie Grober"
+      person_id: "pbp-katiegrober"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "London Skye Gilliam"
+      person_id: "pbp-londonskyegilliam"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Mariam Bedigan"
+      person_id: "pbp-mariambedigan"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Raigan Olivia Saunders-Newton"
+      person_id: "pbp-raiganoliviasaundersnewton"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Regan Ciccarelli"
+      person_id: "pbp-reganciccarelli"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Riley Summer Perler"
+      person_id: "pbp-rileysummerperler"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Scarlett Sher"
+      person_id: "pbp-scarlettsher"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Sophia Rodriguez"
+      person_id: "pbp-sophiarodriguez"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Tess Murphy"
+      person_id: "pbp-tessmurphy"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Victoria Collett"
+      person_id: "pbp-victoriacollett"
+      character: "Lulu"
+    - role: "Replacement Performer"
+      name: "Molly Hager"
+      person_id: "81538"
+      character: "Mother"
+    - role: "Replacement Performer"
+      name: "Keri René Fuller"
+      person_id: "pbp-kerirenefuller"
+      character: "Mother; Ensemble; Francine; Jenna"
+    - role: "Replacement Performer"
+      name: "Arica Jackson"
+      person_id: "6529"
+      character: "Swing; Becky"
+    - role: "Replacement Performer"
+      name: "Olivia Phillip"
+      person_id: "86021"
+      character: "Swing; Becky"
+    - role: "Replacement Performer"
+      name: "Tiffany Denise Hobbs"
+      person_id: "pbp-tiffanydenisehobbs"
+      character: "Swing; Becky"
+    - role: "Replacement Performer"
+      name: "Andrew Fitch"
+      person_id: "4697"
+      character: "Swing; Cal; Joe"
+    - role: "Replacement Performer"
+      name: "Emily Koch"
+      person_id: "pbp-emilykoch"
+      character: "Swing; Dawn; Jenna"
+    - role: "Replacement Performer"
+      name: "Brandon Kalm"
+      person_id: "12659"
+      character: "Swing; Dr. Pomatter; Earl; Ogie"
+    - role: "Replacement Performer"
+      name: "Geoffrey Kidwell"
+      person_id: "pbp-geoffreykidwell"
+      character: "Swing; Ogie"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-03-27"
@@ -1522,12 +2070,12 @@ box_office:
       capacity_pct: 100.0
       performances: 1
 wikipedia:
-  title: null
-  url: null
-  pageid: null
-  match_score: null
-  summary: null
-  plot: null
+  title: "Waitress (musical)"
+  url: "https://en.wikipedia.org/wiki/Waitress_%28musical%29"
+  pageid: 49079409
+  match_score: 13
+  summary: "Waitress is a musical with music and lyrics by Sara Bareilles and a book by Jessie Nelson. It is based on the 2007 film, written and directed by Adrienne Shelly. It tells the story of Jenna Hunterson, a baker and waitress in an abusive relationship with her husband, Earl. After Jenna unexpectedly becomes pregnant with Earl's child, she begins an affair with her obstetrician, Jim Pomatter. Looking for ways out of her troubles, and at the urging of her friends, she enters a pie-baking contest, seeing its grand prize as her chance.\nAfter a tryout at the American Repertory Theater in Cambridge, Massachusetts, in August 2015, Waitress premiered at the Brooks Atkinson Theatre on Broadway in April 2016, closing in January 2020, with direction by Diane Paulus and starring Jessie Mueller as Jenna. A US national tour ran from 2017 to 2019. From 2019 to 2020, the musical played at the Adelphi Theatre in London's West End. In September 2021, it returned to Broadway for a limited engagement at the Ethel Barrymore Theatre starring Bareilles as Jenna, mainly to produce a live stage recording that played in movie theaters in 2023. Further international, touring and regional productions have been …"
+  plot: "Jenna is a waitress and expert pie baker at Joe's Pie Diner in the American South. She bakes pies to distract herself from her unhappiness with her home life (\"What's Inside\"). She begins another day at the diner with her boss Cal and fellow waitresses Becky and Dawn (\"Opening Up\"). After Jenna almost throws up, Becky and Dawn convince her to take a pregnancy test which, to Jenna's dismay, comes back positive; Jenna deduces the pregnancy came from a night when she drunkenly had sex with her abusive husband, Earl (\"The Negative\"). Earl comes to the diner and suggests he wants to make Jenna quit and give up her passion for baking. He takes the tips she has earned from working so far that day. She decides not to tell him about her pregnancy and recalls her late mother, who also found solace from an unhappy marriage in baking (\"What Baking Can Do\").\nAt her OB/GYN's office, Jenna is taunted by other pregnant women (\"Club Knocked Up\") and meets Dr. James \"Jim\" Pomatter, a new doctor from Connecticut. Jenna explains she does not want to raise a child but does not want an abortion, and leaves Dr. Pomatter with a Mermaid Marshmallow pie, which he eats and loves (\"Pomatter Pie\").\nWord of Jenna's pregnancy reaches Joe, the diner's elderly owner, who suggests she enter a local pie-baking contest with a cash prize of $20,000, which would give Jenna enough money to leave Earl. Dawn begins using an online dating platform but is terrified of every outcome (\"When He Sees Me\").\nJenna runs into Dr. Pomatter at the bus stop. He tells her he loved the Mermaid Marshmallow pie, saying it could \"win contests and ribbons and things\" (\"It Only Takes a Taste\"). Jenna arrives home to learn Earl has been fired from his job. He berates her, and his anger almost turns physical; out of impulse and fear, Jenna confesses she is pregnant. Earl softens up, but makes Jenna promise not to love the baby more than she loves him (\"You Will Still Be Mine\"). Jenna tells Dawn and Becky of her plan to enter the pie contest; if she wins, she will use the prize money to leave Earl and raise the baby herself. The three waitresses see their dreams of a better life within reach (\"A Soft Place to Land\"). Jenna begins to give Earl only half her earnings, hiding the other half around the house in order to save up for entering the pie contest.\nDawn's date, Ogie, visits the diner. Dawn believes that their first date did not go well, but Ogie insists on finding out more about Dawn and helping her overcome her anxiety (\"Never Ever Getting Rid of Me\"). Dawn and Ogie realize how much they have in common, such as their mutual enjoyment of American Revolution reenactments. Jenna makes an appointment with Dr. Pomatter, where he comes in two hours early just to see her again. Jenna confronts Dr. Pomatter, accusing him of being strange, but then she impulsively kisses him. Though both are married, they decide to escape their frustrating lives, and have sex in his office (\"Bad Idea\").\n\nAfter her tryst, Jenna discovers Becky and Cal making out at the diner. The married Becky is unashamed of giving in to passion (\"I Didn't Plan It\"). Jenna and Dr. Pomatter continue their affair, as do Becky and Cal; Dawn and Ogie begin their relationship (\"Bad Idea (Reprise)\"). Jenna wonders if having an affair is a mistake, but Dr. Pomatter reassures her. Jenna begins writing a letter to her baby (\"You Matter to Me\").\nAfter happily dating for several months, Dawn and Ogie get married at the diner (\"I Love You Like a Table\"). Jenna arrives with a tiered pie resembling a wedding cake. At the reception, Jenna asks if Cal, despite his affair, is truly happy; he responds that he is \"happy enough.\" Joe tells Jenna his sincere hopes for her (\"Take It from an Old Man\"). Earl drags Jenna home and uncovers the money she has been hiding. She meekly tells him she has been saving for the baby, but Earl leaves with the money. Jenna breaks down, lamenting her long-lost control over her life (\"She Used to Be Mine\").\nJenna …"
   awards_text: null
 awards:
   - id: "tony-2016-actress-musical-03"
@@ -1541,7 +2089,7 @@ awards:
     productions:
       - "Waitress"
     production_ids:
-      - "pb-waitress-2021-09-05"
+      - "bway-331376"
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
@@ -1556,7 +2104,7 @@ awards:
     productions:
       - "Waitress"
     production_ids:
-      - "pb-waitress-2021-09-05"
+      - "bway-331376"
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
@@ -1571,7 +2119,7 @@ awards:
     productions:
       - "Waitress"
     production_ids:
-      - "pb-waitress-2021-09-05"
+      - "bway-331376"
     note: "Producers: Barry and Fran Weissler, Norton and Elayne Herrick, David I. Berley, Independent Presenters Network, A.C. Orange International, Peter May, Michael Roiff, Ken Schur, Marisa Sechrest, Jam Theatricals, 42nd.club/Square 1 Theatrics, Benjamin Simpson & Joseph Longthorne/Shira Friedman, The American Repertory Theater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
@@ -1586,7 +2134,7 @@ awards:
     productions:
       - "Waitress"
     production_ids:
-      - "pb-waitress-2021-09-05"
+      - "bway-331376"
     note: "Music & Lyrics: Sara Bareilles"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
@@ -1595,28 +2143,24 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
-  - "no-wikipedia-match"
-  - "discovered-from-box-office"
-  - "return-engagement"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
-  - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
-  - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
-  - id: "playbill-weekly"
+  - id: "obd-ibdb-2020"
     fields:
-      - "discovery"
+      - "dates"
       - "venues"
+      - "production_type"
+      - "credits"
       - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1627,18 +2171,23 @@ sources:
 
 # Waitress
 
-*Return engagement musical · opened 24 April 2016 at the Brooks Atkinson Theatre, New York*
+*Original musical · opened 24 April 2016 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Waitress is a musical with music and lyrics by Sara Bareilles and a book by Jessie Nelson. It is based on the 2007 film, written and directed by Adrienne Shelly. It tells the story of Jenna Hunterson, a baker and waitress in an abusive relationship with her husband, Earl. After Jenna unexpectedly becomes pregnant with Earl's child, she begins an affair with her obstetrician, Jim Pomatter. Looking for ways out of her troubles, and at the urging of her friends, she enters a pie-baking contest, seeing its grand prize as her chance.
+After a tryout at the American Repertory Theater in Cambridge, Massachusetts, in August 2015, Waitress premiered at the Brooks Atkinson Theatre on Broadway in April 2016, closing in January 2020, with direction by Diane Paulus and starring Jessie Mueller as Jenna. A US national tour ran from 2017 to 2019. From 2019 to 2020, the musical played at the Adelphi Theatre in London's West End. In September 2021, it returned to Broadway for a limited engagement at the Ethel Barrymore Theatre starring Bareilles as Jenna, mainly to produce a live stage recording that played in movie theaters in 2023. Further international, touring and regional productions have been …
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2016-04-24 |
-| Previewed from | — |
+| Previewed from | 2016-03-25 |
 | Previews | unknown |
 | Closed | 2021-12-26 |
 | Performances | 122 |
-| Intermissions | unknown |
+| Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
@@ -1651,101 +2200,253 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Becky | Keala Settle |
+| Cal | Eric Anderson |
+| Dawn | Kimiko Glenn |
+| Dr. Pomatter | Drew Gehling |
+| Earl | Nick Cordero |
+| Ensemble | Stephanie Torns |
+| Ensemble | Aisha Jackson |
+| Ensemble | Charity Angel Dawson |
+| Ensemble | Max Kumangai |
+| Ensemble | Molly Hager |
+| Ensemble | Ragan Pharris |
+| Ensemble | Ryan Vasquez |
+| Ensemble | Jeremy Morse |
+| Ensemble | Thay Floyd |
+| Jenna | Jessie Mueller |
+| Joe | Dakin Matthews |
+| Joe | Benny Elledge |
+| Lulu | Claire Keane |
+| Lulu | McKenna Keane |
+| Nurse Norma; Ensemble | Charity Angel Dawson |
+| Ogie | Christopher Fitzgerald |
+| Unnamed role | Stephanie Torns |
 | Unnamed role | Steve Vinovich |
 | Unnamed role | Steven Good |
 | Unnamed role | Betsy Wolfe |
 | Unnamed role | Will Swenson |
 | Unnamed role | Bill Nolte |
-| Unnamed role | Aisha Jackson |
+| Unnamed role | Caitlin Houlahan |
 | Unnamed role | Charity Angel Dawson |
-| Unnamed role | Christopher Fitzgerald |
-| Unnamed role | Dakin Matthews |
-| Unnamed role | David Hughey |
 | Unnamed role | David Josefsberg |
 | Unnamed role | Alex Wyse |
-| Unnamed role | Drew Gehling |
-| Unnamed role | Eric Anderson |
+| Unnamed role | Erich Bergen |
 | Unnamed role | Alison Luff |
 | Unnamed role | Gavin Creel |
-| Unnamed role | Anastacia McCleskey |
 | Unnamed role | Jeremy Jordan |
-| Unnamed role | Jessie Mueller |
-| Unnamed role | Joe Cassidy |
 | Unnamed role | Joe Tippett |
 | Unnamed role | John Cullum |
-| Unnamed role | Keala Settle |
-| Unnamed role | Kimiko Glenn |
+| Unnamed role | Joseph Cassidy |
+| Unnamed role | June Squibb |
 | Unnamed role | Larry Marshall |
 | Unnamed role | Lee Wilkof |
 | Unnamed role | Maia Nkenge Wilson |
 | Unnamed role | Matt DeAngelis |
 | Unnamed role | NaTasha Yvette Williams |
-| Unnamed role | Nick Cordero |
 | Unnamed role | Richard Kline |
 | Unnamed role | Ben Thompson |
 | Unnamed role | Benny Elledge |
-| Unnamed role | Ryan Vasquez |
+| Unnamed role | Sara Bareilles |
 | Unnamed role | Shoshana Bean |
+| Unnamed role | Adam Shapiro |
 | Unnamed role | Al Roker |
 | Unnamed role | Chris Diamantopoulos |
-| Unnamed role | Dan Tracy |
-| Unnamed role | Dayna Jarae Dantzler |
-| Unnamed role | Delaney Quinn |
-| Unnamed role | Jessie Hooker Bailey |
-| Unnamed role | Joey Mcintyre |
+| Unnamed role | Colleen Ballinger |
+| Unnamed role | Eddie Jemison |
+| Unnamed role | Henry Gottfried |
+| Unnamed role | Jason Mraz |
+| Unnamed role | Jenna Ushkowitz |
+| Unnamed role | Jeremy Morse |
+| Unnamed role | Joey McIntyre |
 | Unnamed role | Jordin Sparks |
-| Unnamed role | London Skye Gilliam |
-| Unnamed role | Mariam Bedigan |
-| Unnamed role | Molly Jobe |
-| Unnamed role | Noah Galvin |
-| Unnamed role | Raigan Olivia Saunders Newton |
-| Unnamed role | Regan Ciccarelli |
-| Unnamed role | Riley Summer Perler |
-| Unnamed role | Scarlett Sher |
-| Unnamed role | Sophia Rodriguez |
-| Unnamed role | Thay Floyd |
-| Unnamed role | Todrick D'Hall |
-| Unnamed role | William Popp |
-| Unnamed role | Keri René Fuller |
+| Unnamed role | Katharine McPhee |
+| Unnamed role | Katie Lowes |
+| Unnamed role | Lenne Klingaman |
 | Unnamed role | Mark Evans |
+| Unnamed role | Nicolette Robinson |
+| Unnamed role | Noah Galvin |
+| Unnamed role | Todrick Hall |
+| Unnamed role | William Popp |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Becky | Charity Angel Dawson | Understudy/Swing |
+| Becky | Molly Hager | Understudy/Swing |
+| Cal | Thay Floyd | Understudy/Swing |
+| Dr. Pomatter; Earl | Ryan Vasquez | Understudy/Swing |
+| Jenna; Dawn | Stephanie Torns | Understudy/Swing |
+| Ogie | Jeremy Morse | Understudy/Swing |
+| Swing; Dr. Pomatter; Earl; Ogie | Henry Gottfried | Understudy/Swing |
+| Swing; Jenna; Dawn | Ragan Pharris | Understudy/Swing |
+| Swing; Joe; Cal | Max Kumangai | Understudy/Swing |
 
 ## Cast Replacements
 
-No cast replacements recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Max Kumangai | Replacement Performer |
+| Ensemble; Cal | David Hughey | Replacement Performer |
+| Ensemble; Dawn | Kayla Davion | Replacement Performer |
+| Ensemble; Dawn | Jessie Hooker-Bailey | Replacement Performer |
+| Ensemble; Ensemble; Cal | Law Terrell Dunford | Replacement Performer |
+| Ensemble; Father | Henry Gottfried | Replacement Performer |
+| Ensemble; Father; Dr. Pomatter; Earl | Dan Tracy | Replacement Performer |
+| Ensemble; Nurse Norma; Becky | Tiffany Mann | Replacement Performer |
+| Ensemble; Nurse Norma; Becky | Anastacia McCleskey | Replacement Performer |
+| Ensemble; Nurse Norma; Becky | Melody A. Betts | Replacement Performer |
+| Ensemble; Nurse Norma; Swing; Becky | Dayna Jarae Dantzler | Replacement Performer |
+| Ensemble; Ogie | Tyrone Davis, Jr. | Replacement Performer |
+| Father | Ryan Vasquez | Replacement Performer |
+| Father; Ensemble; Dr. Pomatter; Earl | Matt DeAngelis | Replacement Performer |
+| Francine | Stephanie Torns | Replacement Performer |
+| Francine; Swing; Dawn; Jenna | Molly Jobe | Replacement Performer |
+| Joe | Joseph Cassidy | Replacement Performer |
+| Joe | Benny Elledge | Replacement Performer |
+| Lulu | Cate Elefante | Replacement Performer |
+| Lulu | Delaney Quinn | Replacement Performer |
+| Lulu | Ella Dane Morgan | Replacement Performer |
+| Lulu | Everleigh Rotunno | Replacement Performer |
+| Lulu | Katie Grober | Replacement Performer |
+| Lulu | London Skye Gilliam | Replacement Performer |
+| Lulu | Mariam Bedigan | Replacement Performer |
+| Lulu | Raigan Olivia Saunders-Newton | Replacement Performer |
+| Lulu | Regan Ciccarelli | Replacement Performer |
+| Lulu | Riley Summer Perler | Replacement Performer |
+| Lulu | Scarlett Sher | Replacement Performer |
+| Lulu | Sophia Rodriguez | Replacement Performer |
+| Lulu | Tess Murphy | Replacement Performer |
+| Lulu | Victoria Collett | Replacement Performer |
+| Mother | Molly Hager | Replacement Performer |
+| Mother; Ensemble; Francine; Jenna | Keri René Fuller | Replacement Performer |
+| Swing; Becky | Arica Jackson | Replacement Performer |
+| Swing; Becky | Olivia Phillip | Replacement Performer |
+| Swing; Becky | Tiffany Denise Hobbs | Replacement Performer |
+| Swing; Cal; Joe | Andrew Fitch | Replacement Performer |
+| Swing; Dawn; Jenna | Emily Koch | Replacement Performer |
+| Swing; Dr. Pomatter; Earl; Ogie | Brandon Kalm | Replacement Performer |
+| Swing; Ogie | Geoffrey Kidwell | Replacement Performer |
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Adam Michael Kaufman |
+| Associate Music Supervisor | Adam Michael Kaufman |
+| Conductor | Nadia DiGiallonardo |
+| Musical Director | Nadia DiGiallonardo |
+| Orchestrations | Sara Bareilles, The Waitress Band |
+| music supervisor and arrangements | Nadia DiGiallonardo |
+| orchestrator | Sara Bareilles |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Mia Walker |
+| Associate Choreographer | Abbey O'Brien |
+| Associate Director | Nancy Harrington |
+| Choreographer | Lorin Latarro |
+| Director | Diane Paulus |
+| associate choreographer | Abbey O'Brien |
+| associate director | Nancy Harrington |
+| choreographer | Lorin Latarro |
+| director | Diane Paulus |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Lizzie Donelan |
+| Assistant Lighting Designer | Jennifer Reiser |
+| Assistant Scenic Designer | Jerome Martin, Lauren Alvarez |
+| Associate Costume Designer | Martin Schnellinger |
+| Associate Lighting Designer | Aaron Porter |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer/Programmer | Drew Levy |
+| Costume Design | Suttirat Larlarb |
+| Lighting Design | Christopher Akerlind |
+| Sound Design | Jonathan Deans |
+| Wig & Make Up Design | Jason Allen, Rachel Padula Shufelt |
+| costume designer | Suttirat Larlarb |
+| lighting designer | Christopher Akerlind |
+| set designer | Scott Pask |
+| sound designer | Jonathan Deans |
+| wig and make up designer | Rachel Padula Shufelt |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | RPM, SpotCo |
+| Associate General Manager | Amanda Murray |
+| Associate Producer | Brett England, Daniel M Posener |
+| Casting | Patrick Goodwin |
+| Company Manager | Dave Harris, Eduardo Castro, Katie Pope, Kelly Ann Gray, Marion Taylor |
+| Executive Producer | Alecia Parker |
+| General Manager | BJ Holt |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | ARTHOUSE |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
+| Producer | 42nd.club/Square 1 Theatrics, A.C. Orange International, American Repertory Theater, Barry &amp; Fran Weissler, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, David I. Berley, Independent Presenters Network, JAM Theatricals, Ken Schur, Marisa Sechrest, Michael Roiff, Norton and Elayne Herrick, Peter May |
+| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| associate producer | Daniel M Posener |
+| casting | Telsey + Company |
+| company manager | Eduardo Castro |
+| executive producer | Alecia Parker |
+| general manager | BJ Holt |
+| press representative | Boneau  Bryan Brown |
+| producer | Fran Weissler |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Becky Fleming, Marian DeWitt |
+| Production Stage Manager | Becky Fleming |
+| Stage Manager | Becky Fleming, Matthew Lacey, Rebecca Azenberg, Sherry Cohen |
+| production stage manager | Thomas J Gates |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Lee Nadel |
+| Cello/Guitar | Yair Evnine |
+| Drums | Rich Mercurio |
+| Guitar | Meghan Toohey |
+| Keyboard | Adam Michael Kaufman, Jamie Edwards |
+| Keyboard Programmer | Jamie Edwards |
+| Piano | Nadia DiGiallonardo |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | Nadia DiGiallonardo |
+| Based upon the motion picture written by | Adrienne Shelly |
+| Book | Jessie Nelson |
+| Dance Captain | Andrew Fitch, Max Kumangai |
+| Dialect Coach | Dawn-Elin Fraser |
+| Fight Captain | Stephanie Torns |
+| Fight Consultant | Thomas Schall |
+| Music & Lyrics | Sara Bareilles |
+| Music Coordinator | John Miller |
+| Music Copyist | Emily Grishman Music Preparation |
+| Music Copyist/Assistant | Madeline Smith |
+| Music Supervision | Nadia DiGiallonardo |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Thomas J Gates |
+| Set Design | Scott Pask |
+| book | Jessie Nelson |
+| music and lyrics | Sara Bareilles |
+| music coordinator | John Miller |
+| production management | Juniper Street Productions |
+| tech supervisor | Juniper Street Productions |
 
 ## Box Office
 
@@ -1783,25 +2484,25 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Jenna is a waitress and expert pie baker at Joe's Pie Diner in the American South. She bakes pies to distract herself from her unhappiness with her home life ("What's Inside"). She begins another day at the diner with her boss Cal and fellow waitresses Becky and Dawn ("Opening Up"). After Jenna almost throws up, Becky and Dawn convince her to take a pregnancy test which, to Jenna's dismay, comes back positive; Jenna deduces the pregnancy came from a night when she drunkenly had sex with her abusive husband, Earl ("The Negative"). Earl comes to the diner and suggests he wants to make Jenna quit and give up her passion for baking. He takes the tips she has earned from working so far that day. She decides not to tell him about her pregnancy and recalls her late mother, who also found solace from an unhappy marriage in baking ("What Baking Can Do").
+At her OB/GYN's office, Jenna is taunted by other pregnant women ("Club Knocked Up") and meets Dr. James "Jim" Pomatter, a new doctor from Connecticut. Jenna explains she does not want to raise a child but does not want an abortion, and leaves Dr. Pomatter with a Mermaid Marshmallow pie, which he eats and loves ("Pomatter Pie").
+Word of Jenna's pregnancy reaches Joe, the diner's elderly owner, who suggests she enter a local pie-baking contest with a cash prize of $20,000, which would give Jenna enough money to leave Earl. Dawn begins using an online dating platform but is terrified of every outcome ("When He Sees Me").
+Jenna runs into Dr. Pomatter at the bus stop. He tells her he loved the Mermaid Marshmallow pie, saying it could "win contests and ribbons and things" ("It Only Takes a Taste"). Jenna arrives home to learn Earl has been fired from his job. He berates her, and his anger almost turns physical; out of impulse and fear, Jenna confesses she is pregnant. Earl softens up, but makes Jenna promise not to love the baby more than she loves him ("You Will Still Be Mine"). Jenna tells Dawn and Becky of her plan to enter the pie contest; if she wins, she will use the prize money to leave Earl and raise the baby herself. The three waitresses see their dreams of a better life within reach ("A Soft Place to Land"). Jenna begins to give Earl only half her earnings, hiding the other half around the house in order to save up for entering the pie contest.
+Dawn's date, Ogie, visits the diner. Dawn believes that their first date did not go well, but Ogie insists on finding out more about Dawn and helping her overcome her anxiety ("Never Ever Getting Rid of Me"). Dawn and Ogie realize how much they have in common, such as their mutual enjoyment of American Revolution reenactments. Jenna makes an appointment with Dr. Pomatter, where he comes in two hours early just to see her again. Jenna confronts Dr. Pomatter, accusing him of being strange, but then she impulsively kisses him. Though both are married, they decide to escape their frustrating lives, and have sex in his office ("Bad Idea").
+
+After her tryst, Jenna discovers Becky and Cal making out at the diner. The married Becky is unashamed of giving in to passion ("I Didn't Plan It"). Jenna and Dr. Pomatter continue their affair, as do Becky and Cal; Dawn and Ogie begin their relationship ("Bad Idea (Reprise)"). Jenna wonders if having an affair is a mistake, but Dr. Pomatter reassures her. Jenna begins writing a letter to her baby ("You Matter to Me").
+After happily dating for several months, Dawn and Ogie get married at the diner ("I Love You Like a Table"). Jenna arrives with a tiered pie resembling a wedding cake. At the reception, Jenna asks if Cal, despite his affair, is truly happy; he responds that he is "happy enough." Joe tells Jenna his sincere hopes for her ("Take It from an Old Man"). Earl drags Jenna home and uncovers the money she has been hiding. She meekly tells him she has been saving for the baby, but Earl leaves with the money. Jenna breaks down, lamenting her long-lost control over her life ("She Used to Be Mine").
+Jenna …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
-- This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
-- The closing date is the last week with a box-office report, not a verified closing date.
-
-Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`, `return-engagement`
 
 ## Sources
 
-- `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Waitress (musical)](https://en.wikipedia.org/wiki/Waitress_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

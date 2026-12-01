@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-04-13"
   opening: "1988-04-21"
   closing: "1988-06-26"
 counts:
@@ -240,7 +240,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fleance"
+      performer: "Michael Butler"
+      person_id: "78509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siward; Ensemble"
+      performer: "Jack Hannibal"
+      person_id: "50305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentlewoman; Witch"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor; Ensemble"
+      performer: "Paul Soles"
+      person_id: "88002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Murderer; Porter; Siward; Witch"
+      performer: "Jeff Weiss"
+      person_id: "54240"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lady Macbeth"
+      performer: "Sarah Jane Gwillim"
+      person_id: "98829"
+      covers: null
+      start: null
+      end: null
+    - character: "Banquo"
+      performer: "Robert Burke"
+      person_id: "93822"
+      covers: null
+      start: null
+      end: null
+    - character: "Siward"
+      performer: "Michael Butler"
+      person_id: "78509"
+      covers: null
+      start: null
+      end: null
+    - character: "Macduff; Malcolm"
+      performer: "Bruce Gooch"
+      person_id: "13172"
+      covers: null
+      start: null
+      end: null
+    - character: "Donalbain; Fleance; Macduff's Son"
+      performer: "Jack Hannibal"
+      person_id: "50305"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Macduff"
+      performer: "Annette Helde"
+      person_id: "5975"
+      covers: null
+      start: null
+      end: null
+    - character: "Duncan"
+      performer: "Thomas Hill"
+      person_id: "104531"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor; Messenger; Seton; Siward"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      covers: null
+      start: null
+      end: null
+    - character: "Caithness; Murderer; Ross"
+      performer: "Gordon Paddison"
+      person_id: "41335"
+      covers: null
+      start: null
+      end: null
+    - character: "Gentlewoman; Witch"
+      performer: "Marcell Rosenblatt"
+      person_id: "72107"
+      covers: null
+      start: null
+      end: null
+    - character: "Macbeth"
+      performer: "Paul Shenar"
+      person_id: "87980"
+      covers: null
+      start: null
+      end: null
+    - character: "Lennox; Murderer; Porter"
+      performer: "Paul Soles"
+      person_id: "88002"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -248,6 +355,14 @@ people:
       role: "composer (incidental music)"
       name: "William Penn"
       person_id: "111303"
+    - department: "music"
+      role: "Incidental Music"
+      name: "William Penn"
+      person_id: "111303"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Louis Applebaum"
+      person_id: "68985"
     - department: "design"
       role: "make-up designer"
       name: "Brad Scott"
@@ -276,6 +391,34 @@ people:
       role: "assistant lighting designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Daphne Dare"
+      person_id: "21232"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Brad Scott"
+      person_id: "12584"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +429,15 @@ people:
     - role: "associate producer"
       name: "Melinda Howard"
       person_id: "78077"
+    - role: "Producer"
+      name: "Barry &amp; Fran Weissler"
+      person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Garth Drabinsky"
+      person_id: "pbp-garthdrabinsky"
+    - role: "Associate Producer"
+      name: "Melinda Howard"
+      person_id: "78077"
   crew:
     - role: "stage manager"
       name: "Amy Pell"
@@ -293,6 +445,12 @@ people:
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
   orchestra: []
   replacements: []
 box_office:
@@ -394,11 +552,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -428,7 +583,7 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1988-04-21 |
-| Previewed from | — |
+| Previewed from | 1988-04-13 |
 | Previews | 8 |
 | Closed | 1988-06-26 |
 | Performances | 77 |
@@ -447,6 +602,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Banquo | Paul Shenar |
 | Caithness | Bruce Gooch |
+| Doctor; Ensemble | Paul Soles |
 | Donalbain | Conan McCarty |
 | Duncan | Jack Gwillim |
 | Ensemble | Todd Jamieson |
@@ -457,7 +613,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gregory Zaragoza |
 | Ensemble | Michael Alan Gregory |
 | Ensemble | Paul Soles |
+| Fleance | Michael Butler |
 | Fleance | "ii" Michael Butler |
+| Gentlewoman; Witch | Tanny McDonald |
 | Lady Macbeth | Glenda Jackson |
 | Lady Macbeth | Sarah Jane Gwillim |
 | Lady Macduff | Cherry Jones |
@@ -468,10 +626,12 @@ No pre-Broadway engagement recorded.
 | Malcolm | Randle Mell |
 | Murderer | Thomas Schall |
 | Murderer | Jeff Weiss |
+| Murderer; Porter; Siward; Witch | Jeff Weiss |
 | Ross | Philip Kerr |
 | Seton | Robert Burke |
 | Siward | Edwin J McDonough |
 | Siward | Jack Hannibal |
+| Siward; Ensemble | Jack Hannibal |
 | Witch | Tanny McDonald |
 | Witch | Annette Helde |
 | Witch | Marcell Rosenblatt |
@@ -480,7 +640,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Banquo | Robert Burke | Understudy/Swing |
+| Caithness; Murderer; Ross | Gordon Paddison | Understudy/Swing |
+| Doctor; Messenger; Seton; Siward | Edwin J McDonough | Understudy/Swing |
+| Donalbain; Fleance; Macduff's Son | Jack Hannibal | Understudy/Swing |
+| Duncan | Thomas Hill | Understudy/Swing |
+| Gentlewoman; Witch | Marcell Rosenblatt | Understudy/Swing |
+| Lady Macbeth | Sarah Jane Gwillim | Understudy/Swing |
+| Lady Macduff | Annette Helde | Understudy/Swing |
+| Lennox; Murderer; Porter | Paul Soles | Understudy/Swing |
+| Macbeth | Paul Shenar | Understudy/Swing |
+| Macduff; Malcolm | Bruce Gooch | Understudy/Swing |
+| Siward | Michael Butler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -490,6 +663,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Louis Applebaum, William Penn |
 | composer (incidental music) | William Penn |
 
 ## Direction and Choreography
@@ -500,6 +674,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Marc B Weiss |
+| Make-Up Design | Brad Scott |
+| Scenic Design | Daphne Dare |
+| Sound Design | Otts Munderloh |
 | assistant lighting designer | Susan A White |
 | costume designer | Patricia Zipprodt |
 | hair designer | Patrik D Moreton |
@@ -512,6 +693,13 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Melinda Howard |
+| Casting | Pat McCorkle |
+| Company Manager | Michael Gill |
+| General Manager | Alecia Parker, Kevmar Productions, Inc. |
+| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | Barry &amp; Fran Weissler, Garth Drabinsky |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Melinda Howard |
 | casting | Pat McCorkle |
@@ -525,6 +713,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Harker |
+| Stage Manager | Amy Pell |
 | production stage manager | James Harker |
 | stage manager | Amy Pell |
 
@@ -536,6 +726,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Direction | Zoe Caldwell |
+| Fight Captain | Thomas Schall |
+| Photographer | Henry Grossman, Robert C Ragsdale |
+| Produced by arrangement with | The Baltimore Center for the Performing Arts, Inc. |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | William Shakespeare |
 | assistant to the fight captain | Bruce Gooch |
 | fight captain | Thomas Schall |
 | playwright | William Shakespeare |
@@ -580,14 +776,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -11,10 +11,10 @@ status: "closed"
 dates:
   preview_start: "2019-03-28"
   opening: "2019-04-25"
-  closing: "2020-06-06"
+  closing: "2023-01-08"
 counts:
   previews: null
-  performances: 590
+  performances: 312
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "Winter Garden Theatre"
       city: "New York"
       start: "2019-04-25"
-      end: "2020-06-06"
+      end: "2023-01-08"
       note: null
   pre_broadway:
     flagged: false
@@ -750,15 +750,15 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-31"
-  last_week: "2020-03-08"
-  weeks: 50
-  total_gross: 51789629
-  total_attendance: 539484
-  total_performances: 364
-  average_ticket: 96.0
-  average_capacity_pct: 92.6
-  best_week: "2019-12-29"
-  best_week_gross: 2175859
+  last_week: "2023-01-08"
+  weeks: 90
+  total_gross: 97142204
+  total_attendance: 924455
+  total_performances: 676
+  average_ticket: 105.08
+  average_capacity_pct: 85.9
+  best_week: "2023-01-01"
+  best_week_gross: 2462831
   coverage_end: "2026-11-22"
   weekly:
     - week: "2019-03-31"
@@ -1011,6 +1011,206 @@ box_office:
       attendance: 10802
       capacity_pct: 90.44
       performances: 8
+    - week: "2022-04-10"
+      gross: 395704
+      attendance: 3204
+      capacity_pct: 100.0
+      performances: 2
+    - week: "2022-04-17"
+      gross: 1457718
+      attendance: 10729
+      capacity_pct: 95.68
+      performances: 7
+    - week: "2022-04-24"
+      gross: 1368436
+      attendance: 10338
+      capacity_pct: 80.66
+      performances: 8
+    - week: "2022-05-01"
+      gross: 875738
+      attendance: 7336
+      capacity_pct: 57.24
+      performances: 8
+    - week: "2022-05-08"
+      gross: 900622
+      attendance: 8042
+      capacity_pct: 62.75
+      performances: 8
+    - week: "2022-05-15"
+      gross: 886771
+      attendance: 8067
+      capacity_pct: 62.94
+      performances: 8
+    - week: "2022-05-22"
+      gross: 903330
+      attendance: 8118
+      capacity_pct: 63.34
+      performances: 8
+    - week: "2022-05-29"
+      gross: 1067929
+      attendance: 9174
+      capacity_pct: 71.58
+      performances: 8
+    - week: "2022-06-05"
+      gross: 1019501
+      attendance: 8894
+      capacity_pct: 69.4
+      performances: 8
+    - week: "2022-06-12"
+      gross: 1160587
+      attendance: 9870
+      capacity_pct: 77.01
+      performances: 8
+    - week: "2022-06-19"
+      gross: 1197586
+      attendance: 10194
+      capacity_pct: 79.54
+      performances: 8
+    - week: "2022-06-26"
+      gross: 1231851
+      attendance: 10427
+      capacity_pct: 81.36
+      performances: 8
+    - week: "2022-07-03"
+      gross: 1074541
+      attendance: 9388
+      capacity_pct: 73.25
+      performances: 8
+    - week: "2022-07-10"
+      gross: 1056462
+      attendance: 9055
+      capacity_pct: 70.65
+      performances: 8
+    - week: "2022-07-17"
+      gross: 1115467
+      attendance: 9432
+      capacity_pct: 73.6
+      performances: 8
+    - week: "2022-07-24"
+      gross: 1001209
+      attendance: 8447
+      capacity_pct: 75.33
+      performances: 7
+    - week: "2022-07-31"
+      gross: 1125301
+      attendance: 9837
+      capacity_pct: 76.76
+      performances: 8
+    - week: "2022-08-07"
+      gross: 1092503
+      attendance: 9393
+      capacity_pct: 73.29
+      performances: 8
+    - week: "2022-08-14"
+      gross: 929210
+      attendance: 8281
+      capacity_pct: 64.61
+      performances: 8
+    - week: "2022-08-21"
+      gross: 924600
+      attendance: 8597
+      capacity_pct: 67.08
+      performances: 8
+    - week: "2022-08-28"
+      gross: 762166
+      attendance: 7711
+      capacity_pct: 60.17
+      performances: 8
+    - week: "2022-09-04"
+      gross: 930550
+      attendance: 9050
+      capacity_pct: 70.61
+      performances: 8
+    - week: "2022-09-11"
+      gross: 875625
+      attendance: 9941
+      capacity_pct: 77.57
+      performances: 8
+    - week: "2022-09-18"
+      gross: 930797
+      attendance: 10597
+      capacity_pct: 82.69
+      performances: 8
+    - week: "2022-09-25"
+      gross: 1063969
+      attendance: 11698
+      capacity_pct: 91.28
+      performances: 8
+    - week: "2022-10-02"
+      gross: 797880
+      attendance: 7759
+      capacity_pct: 60.54
+      performances: 8
+    - week: "2022-10-09"
+      gross: 1283973
+      attendance: 10559
+      capacity_pct: 82.39
+      performances: 8
+    - week: "2022-10-16"
+      gross: 1092675
+      attendance: 9997
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2022-10-23"
+      gross: 1165763
+      attendance: 10586
+      capacity_pct: 82.6
+      performances: 8
+    - week: "2022-10-30"
+      gross: 1028980
+      attendance: 9286
+      capacity_pct: 72.46
+      performances: 8
+    - week: "2022-11-06"
+      gross: 1044376
+      attendance: 9551
+      capacity_pct: 74.52
+      performances: 8
+    - week: "2022-11-13"
+      gross: 1200873
+      attendance: 10566
+      capacity_pct: 82.44
+      performances: 8
+    - week: "2022-11-20"
+      gross: 1053973
+      attendance: 8978
+      capacity_pct: 70.05
+      performances: 8
+    - week: "2022-11-27"
+      gross: 1458060
+      attendance: 10765
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2022-12-04"
+      gross: 1123021
+      attendance: 10125
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2022-12-11"
+      gross: 1301397
+      attendance: 11000
+      capacity_pct: 85.83
+      performances: 8
+    - week: "2022-12-18"
+      gross: 1449958
+      attendance: 11720
+      capacity_pct: 91.45
+      performances: 8
+    - week: "2022-12-25"
+      gross: 1394442
+      attendance: 10778
+      capacity_pct: 96.11
+      performances: 7
+    - week: "2023-01-01"
+      gross: 2462831
+      attendance: 14537
+      capacity_pct: 100.83
+      performances: 9
+    - week: "2023-01-08"
+      gross: 2146200
+      attendance: 12944
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
   title: "Beetlejuice (musical)"
   url: "https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29"
@@ -1065,8 +1265,8 @@ The musical had a tryout at the National Theatre, Washington, D.C., in October 2
 | Opened | 2019-04-25 |
 | Previewed from | 2019-03-28 |
 | Previews | unknown |
-| Closed | 2020-06-06 |
-| Performances | 590 |
+| Closed | 2023-01-08 |
+| Performances | 312 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Winter Garden Theatre, New York |
@@ -1278,15 +1478,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 50 |
+| Reported weeks | 90 |
 | First report | 2019-03-31 |
-| Last report | 2020-03-08 |
-| Total gross | $51,789,629 |
-| Paid attendance | 539,484 |
-| Reported performances | 364 |
-| Average ticket | $96.00 |
-| Average capacity | 92.6% |
-| Best week | 2019-12-29 · $2,175,859 |
+| Last report | 2023-01-08 |
+| Total gross | $97,142,204 |
+| Paid attendance | 924,455 |
+| Reported performances | 676 |
+| Average ticket | $105.08 |
+| Average capacity | 85.9% |
+| Best week | 2023-01-01 · $2,462,831 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.

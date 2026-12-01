@@ -11,10 +11,10 @@ status: "closed"
 dates:
   preview_start: "2020-02-28"
   opening: "2020-03-11"
-  closing: "2020-03-11"
+  closing: "2022-06-19"
 counts:
   previews: null
-  performances: 0
+  performances: 68
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -22,7 +22,7 @@ venues:
     - name: "John Golden Theatre"
       city: "New York"
       start: "2020-03-11"
-      end: "2020-03-11"
+      end: "2022-06-19"
       note: null
   pre_broadway:
     flagged: false
@@ -333,15 +333,15 @@ people:
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-03-01"
-  last_week: "2020-03-08"
-  weeks: 2
-  total_gross: 496421
-  total_attendance: 6224
-  total_performances: 0
-  average_ticket: 79.76
-  average_capacity_pct: 89.8
-  best_week: "2020-03-08"
-  best_week_gross: 357100
+  last_week: "2022-06-19"
+  weeks: 13
+  total_gross: 3385890
+  total_attendance: 40720
+  total_performances: 68
+  average_ticket: 83.15
+  average_capacity_pct: 61.1
+  best_week: "2022-06-19"
+  best_week_gross: 358976
   coverage_end: "2026-11-22"
   weekly:
     - week: "2020-03-01"
@@ -354,6 +354,61 @@ box_office:
       attendance: 4682
       capacity_pct: 83.4
       performances: 0
+    - week: "2022-04-10"
+      gross: 88845
+      attendance: 1276
+      capacity_pct: 79.55
+      performances: 0
+    - week: "2022-04-17"
+      gross: 209195
+      attendance: 3354
+      capacity_pct: 69.7
+      performances: 0
+    - week: "2022-04-24"
+      gross: 252434
+      attendance: 4764
+      capacity_pct: 74.25
+      performances: 4
+    - week: "2022-05-01"
+      gross: 294033
+      attendance: 3567
+      capacity_pct: 55.6
+      performances: 8
+    - week: "2022-05-08"
+      gross: 252543
+      attendance: 2601
+      capacity_pct: 40.54
+      performances: 8
+    - week: "2022-05-15"
+      gross: 288436
+      attendance: 3062
+      capacity_pct: 47.72
+      performances: 8
+    - week: "2022-05-22"
+      gross: 306867
+      attendance: 3129
+      capacity_pct: 48.77
+      performances: 8
+    - week: "2022-05-29"
+      gross: 287451
+      attendance: 2967
+      capacity_pct: 46.24
+      performances: 8
+    - week: "2022-06-05"
+      gross: 257198
+      attendance: 2796
+      capacity_pct: 43.58
+      performances: 8
+    - week: "2022-06-12"
+      gross: 293491
+      attendance: 3196
+      capacity_pct: 49.81
+      performances: 8
+    - week: "2022-06-19"
+      gross: 358976
+      attendance: 3784
+      capacity_pct: 58.98
+      performances: 8
 wikipedia:
   title: "Hangmen (play)"
   url: "https://en.wikipedia.org/wiki/Hangmen_%28play%29"
@@ -409,8 +464,8 @@ The play was directed by Matthew Dunster, designed by Anna Fleischle, and featur
 | Opened | 2020-03-11 |
 | Previewed from | 2020-02-28 |
 | Previews | unknown |
-| Closed | 2020-03-11 |
-| Performances | unknown |
+| Closed | 2022-06-19 |
+| Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -529,15 +584,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
+| Reported weeks | 13 |
 | First report | 2020-03-01 |
-| Last report | 2020-03-08 |
-| Total gross | $496,421 |
-| Paid attendance | 6,224 |
-| Reported performances | 0 |
-| Average ticket | $79.76 |
-| Average capacity | 89.8% |
-| Best week | 2020-03-08 · $357,100 |
+| Last report | 2022-06-19 |
+| Total gross | $3,385,890 |
+| Paid attendance | 40,720 |
+| Reported performances | 68 |
+| Average ticket | $83.15 |
+| Average capacity | 61.1% |
+| Best week | 2022-06-19 · $358,976 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.

@@ -12,7 +12,7 @@ status: "closed"
 dates:
   preview_start: null
   opening: "1951-02-15"
-  closing: "1952-11-15"
+  closing: "1951-03-03"
 counts:
   previews: null
   performances: 4
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Mark Hellinger Theatre"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1951-02-15"
-      end: "1952-11-15"
+      end: "1951-03-03"
       note: null
   pre_broadway:
     flagged: false
@@ -267,7 +267,7 @@ sources:
 
 # Iolanthe
 
-*Revival opera · opened 15 February 1951 at the Mark Hellinger Theatre, New York*
+*Revival opera · opened 15 February 1951 at the St. James Theatre, New York*
 
 ## Run
 
@@ -276,11 +276,11 @@ sources:
 | Opened | 1951-02-15 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | 1952-11-15 |
+| Closed | 1951-03-03 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Mark Hellinger Theatre, New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway

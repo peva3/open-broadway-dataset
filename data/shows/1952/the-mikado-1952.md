@@ -101,6 +101,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Mikado of Japan"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -113,8 +120,20 @@ people:
       role: "musical director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Eugene Kusmiak"
+      person_id: "32375"
     - department: "direction"
       role: "director (staging)"
+      name: "SM Chartock"
+      person_id: "97708"
+    - department: "direction"
+      role: "Staging"
       name: "SM Chartock"
       person_id: "97708"
     - department: "design"
@@ -125,7 +144,18 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
+  producers:
+    - role: "Producer"
+      name: "SM Chartock"
+      person_id: "97708"
   crew: []
   orchestra: []
   replacements: []
@@ -224,6 +254,7 @@ No pre-Broadway engagement recorded.
 | Pitti-Sing | Mary Roche |
 | Pooh-Bah | Robert Eckles |
 | The Mikado of Japan | Joseph Macaulay |
+| The Mikado of Japan | Joseph Macauley |
 | Yum-Yum | Lillian Murphy |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -240,6 +271,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Eugene Kusmiak |
+| Musical Director | Lehman Engel |
 | assistant conductor | Eugene Kusmiak |
 | musical director | Lehman Engel |
 
@@ -247,18 +280,23 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | SM Chartock |
 | director (staging) | SM Chartock |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Ralph Alswang |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | SM Chartock |
 
 ## Stage Crew
 
@@ -272,6 +310,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 | theatre owner / operator | Anthony Brady Farrell |

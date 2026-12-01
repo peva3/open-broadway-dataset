@@ -1032,8 +1032,8 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Joey Mcintyre"
-      person_id: "pbd-joeymcintyre"
+      performer: "Joey McIntyre"
+      person_id: "pbp-joeymcintyre"
       billing: null
       start: null
       end: null
@@ -9491,7 +9491,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Sebastian Arcelus |
 | Unnamed role | Sheryl Lee Ralph |
 | Unnamed role | Shoshana Bean |
-| Unnamed role | Joey Mcintyre |
 | Unnamed role | Amanda Jane Cooper |
 | Unnamed role | Arielle Jacobs |
 | Unnamed role | Ashley Parker Angel |
@@ -9517,6 +9516,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Jenna Leigh Green |
 | Unnamed role | Jennifer DiNoia |
 | Unnamed role | Jenny Florkowski |
+| Unnamed role | Joey McIntyre |
 | Unnamed role | Jonah Platt |
 | Unnamed role | Jordan Barrow |
 | Unnamed role | Jordan Litz |

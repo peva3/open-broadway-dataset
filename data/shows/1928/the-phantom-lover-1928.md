@@ -91,6 +91,10 @@ people:
       role: "Staging"
       name: "Gustav Blum"
       person_id: "42246"
+    - department: "direction"
+      role: "Director"
+      name: "Gustav Blum"
+      person_id: "42246"
   producers: []
   crew: []
   orchestra: []
@@ -207,6 +211,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gustav Blum |
 | Staging | Gustav Blum |
 | director (staging) | Gustav Blum |
 

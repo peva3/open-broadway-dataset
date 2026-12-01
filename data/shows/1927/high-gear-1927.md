@@ -112,6 +112,10 @@ people:
       role: "Staging"
       name: "Roy Walling"
       person_id: "96647"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Walling"
+      person_id: "96647"
   producers: []
   crew: []
   orchestra: []
@@ -223,6 +227,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Walling |
 | Staging | Roy Walling |
 | director (staging) | Roy Walling |
 

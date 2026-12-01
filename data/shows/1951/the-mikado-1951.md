@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1951-01-29"
       end: "1951-03-03"
@@ -109,18 +109,37 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director (staging)"
+      name: "Eleanor Evans"
+      person_id: "29032"
+    - department: "direction"
+      role: "Staging"
       name: "Eleanor Evans"
       person_id: "29032"
     - department: "design"
       role: "costume designer"
       name: "Charles Ricketts"
       person_id: "16900"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles Ricketts"
+      person_id: "16900"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -181,7 +200,7 @@ sources:
 
 # The Mikado
 
-*Revival musical · opened 29 January 1951 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 29 January 1951 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -199,7 +218,7 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -235,24 +254,29 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Eleanor Evans |
 | director (staging) | Eleanor Evans |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles Ricketts |
+| Scenic Design | Charles Ricketts |
 | costume designer | Charles Ricketts |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -267,6 +291,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

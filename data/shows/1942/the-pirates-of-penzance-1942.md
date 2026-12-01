@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-02-17"
       end: "1942-03-14"
@@ -101,6 +101,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Stanley"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Enemble"
+      performer: "Boston Opera Company Ensemble"
+      person_id: "pbp-bostonoperacompanyensemble"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -109,12 +123,23 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director"
       name: "RH Burnside"
       person_id: "90787"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
   producers:
     - role: "producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
+    - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
   crew: []
@@ -177,7 +202,7 @@ sources:
 
 # The Pirates of Penzance
 
-*Revival musical · opened 17 February 1942 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 17 February 1942 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -196,7 +221,7 @@ The Pirates of Penzance was the fifth Gilbert and …
 | Performances | 11 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,10 +233,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edith | Mary Roche |
+| Enemble | Boston Opera Company Ensemble |
 | Frederic | Morton Bowe |
 | Isabel | Marie Valdez |
 | Kate | Margaret Roy |
 | Mabel | Kathleen Roche |
+| Major General Stanley | Florenz Ames |
 | Major-General Stanley | Florenz Ames |
 | Ruth | Helen Lanvin |
 | Samuel | Frederick Persson |
@@ -232,12 +259,14 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | director | RH Burnside |
 
 ## Design
@@ -248,6 +277,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -262,6 +292,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

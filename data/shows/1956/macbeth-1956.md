@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1956-10-29"
       end: "1957-01-12"
@@ -275,6 +275,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Murderer"
+      performer: "Graeme Campbell"
+      person_id: "41757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apparition; Ensemble"
+      performer: "Juliet Cooke"
+      person_id: "61272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lennox"
+      performer: "Charles Gray"
+      person_id: "16370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apparition; Ensemble"
+      performer: "Sally Home"
+      person_id: "97934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apparition; Donalbain"
+      performer: "Peter Needham"
+      person_id: "89351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Witch"
+      performer: "Job Stewart"
+      person_id: "56156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Murderer; Sergeant"
+      performer: "John Woodvine"
+      person_id: "58860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porter; Witch"
+      performer: "Richard Wordsworth"
+      person_id: "93272"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,6 +350,14 @@ people:
       role: "composer (incidental music)"
       name: "Brian Easdale"
       person_id: "12847"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Lief"
+      person_id: "7147"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Brian Easdale"
+      person_id: "12847"
     - department: "direction"
       role: "fight director"
       name: "Bernard Hepton"
@@ -295,8 +366,32 @@ people:
       role: "director"
       name: "Michael Benthall"
       person_id: "78461"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Benthall"
+      person_id: "78461"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Bernard Hepton"
+      person_id: "9616"
+    - department: "direction"
+      role: "Fight Director"
+      name: "John Greenwood"
+      person_id: "57586"
+    - department: "direction"
+      role: "Administrative Director"
+      name: "Alfred Francis"
+      person_id: "2933"
     - department: "design"
       role: "costume designer"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Costume Design"
       name: "Audrey Cruddas"
       person_id: "7606"
   producers:
@@ -306,6 +401,15 @@ people:
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Old Vic Trust, Ltd."
+      person_id: "pbp-oldvictrustltd"
+    - role: "Producer"
+      name: "Arts Council of Great Britain"
+      person_id: "pbp-artscouncilofgreatbritain"
+    - role: "Original Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew:
     - role: "assistant stage manager"
       name: "Joe Scott Parkinson"
@@ -316,6 +420,18 @@ people:
     - role: "stage manager"
       name: "John Wayne"
       person_id: "58799"
+    - role: "Production Stage Manager"
+      name: "John Murphy"
+      person_id: "58214"
+    - role: "Stage Manager"
+      name: "Elizabeth Butterfield"
+      person_id: "pbp-elizabethbutterfield"
+    - role: "Stage Manager"
+      name: "John Wayne"
+      person_id: "58799"
+    - role: "Assistant Stage Manager"
+      name: "Joe Scott Parkinson"
+      person_id: "56504"
   orchestra: []
   replacements: []
 box_office:
@@ -371,7 +487,7 @@ sources:
 
 # Macbeth
 
-*Revival play · opened 29 October 1956 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 29 October 1956 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -384,7 +500,7 @@ sources:
 | Performances | 25 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -396,6 +512,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Apparition | Peter Needham |
+| Apparition; Donalbain | Peter Needham |
+| Apparition; Ensemble | Juliet Cooke |
+| Apparition; Ensemble | Sally Home |
 | Attendant | Margaret Courtenay |
 | Banquo | Jack Gwillim |
 | Doctor | Edward Harvey |
@@ -417,14 +536,20 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Bowles |
 | Ensemble | Ronald Allen |
 | Ensemble | Sally Home |
+| Ensemble | Charles West |
+| Ensemble; Murderer | Graeme Campbell |
+| Ensemble; Murderer; Sergeant | John Woodvine |
+| Ensemble; Witch | Job Stewart |
 | Fleance | Keith Taylor |
 | Lady Macbeth | Coral Browne |
 | Lady Macduff | Jennifer Wilson |
+| Lennox | Charles Gray |
 | Lennox | Oliver Gray |
 | Macbeth | Paul Rogers |
 | Macduff | John Neville |
 | Macduff's Son | John Greenwood |
 | Malcolm | Jeremy Brett |
+| Porter; Witch | Richard Wordsworth |
 | Ross | Ernest Hare |
 | Seton | Aubrey Morris |
 | Witch | Wynne Clark |
@@ -445,6 +570,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Arthur Lief |
+| Incidental Music | Brian Easdale |
 | composer (incidental music) | Brian Easdale |
 | conductor | Arthur Lief |
 
@@ -452,6 +579,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Administrative Director | Alfred Francis |
+| Director | Michael Benthall |
+| Fight Director | Bernard Hepton, John Greenwood |
 | director | Michael Benthall |
 | fight director | Bernard Hepton |
 
@@ -459,12 +589,19 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audrey Cruddas |
+| Scenic Design | Audrey Cruddas |
 | costume designer | Audrey Cruddas |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Press Representative | Martin Feinstein, Patrick Ide |
+| Original Producer | The Old Vic Theatre |
+| Press Representative | Michael Sweeley |
+| Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
 | advertising | Lawrence Weiner |
 | company manager | Roy Jones |
 | general press representative | Martin Feinstein |
@@ -476,6 +613,9 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joe Scott Parkinson |
+| Production Stage Manager | John Murphy |
+| Stage Manager | Elizabeth Butterfield, John Wayne |
 | assistant stage manager | Joe Scott Parkinson |
 | production stage manager | John Murphy |
 | stage manager | John Wayne |
@@ -488,6 +628,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Comopany Manager | Roy Jones |
+| Costume Supervisor | Elizabeth Montgomery |
+| Playwright | William Shakespeare |
+| Produced under the management of | S Hurok |
+| Scenic Supervisor | Mordecai Gorelik |
+| Tour Manager | Douglas Morris |
 | costume supervisor | Elizabeth Montgomery |
 | playwright | William Shakespeare |
 | scenic supervisor | Mordecai Gorelik |

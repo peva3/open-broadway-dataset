@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Little Theatre"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1940-11-19"
       end: "1941-03-08"
@@ -428,7 +428,7 @@ sources:
 
 # Twelfth Night
 
-*Revival play · opened 19 November 1940 at the Little Theatre, New York*
+*Revival play · opened 19 November 1940 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -446,7 +446,7 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | Performances | 129 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Little Theatre, New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway

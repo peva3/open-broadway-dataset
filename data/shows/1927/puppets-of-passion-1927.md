@@ -210,6 +210,10 @@ people:
       role: "Staging"
       name: "David Burton"
       person_id: "21577"
+    - department: "direction"
+      role: "Director"
+      name: "David Burton"
+      person_id: "21577"
   producers: []
   crew: []
   orchestra: []
@@ -335,6 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Burton |
 | Staging | David Burton |
 | director (staging) | David Burton |
 

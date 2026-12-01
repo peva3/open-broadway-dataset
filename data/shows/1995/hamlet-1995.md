@@ -9,7 +9,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-04-14"
   opening: "1995-05-02"
   closing: "1995-07-22"
 counts:
@@ -198,12 +198,134 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ghost; Gravedigger; Player King"
+      performer: "Terence Rigby"
+      person_id: "103427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisco; Lucianus"
+      performer: "Gilly Gilchrist"
+      person_id: "40569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; Prologue"
+      performer: "Peter Helmer"
+      person_id: "89217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Marcellus"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ophelia; Player Queen"
+      performer: "Melissa Chalsma"
+      person_id: "78093"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudius"
+      performer: "Gilly Gilchrist"
+      person_id: "40569"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude"
+      performer: "Caroline Harris"
+      person_id: "14916"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo; Rosencrantz"
+      performer: "Peter Helmer"
+      person_id: "89217"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcellus; Priest"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      covers: null
+      start: null
+      end: null
+    - character: "Polonius"
+      performer: "Gordon Langford Rowe"
+      person_id: "41308"
+      covers: null
+      start: null
+      end: null
+    - character: "Prologue"
+      performer: "James Langton"
+      person_id: "51782"
+      covers: null
+      start: null
+      end: null
+    - character: "Horatio"
+      performer: "Colin Mace"
+      person_id: "19330"
+      covers: null
+      start: null
+      end: null
+    - character: "Ghost; Gravedigger; Player King"
+      performer: "Terry McGinity"
+      person_id: "103573"
+      covers: null
+      start: null
+      end: null
+    - character: "Fortinbras; Lucianus; Osric"
+      performer: "David Melville"
+      person_id: "22055"
+      covers: null
+      start: null
+      end: null
+    - character: "Guildenstern"
+      performer: "Nicholas Palliser"
+      person_id: "84597"
+      covers: null
+      start: null
+      end: null
+    - character: "Hamlet"
+      performer: "Rupert Penry Jones"
+      person_id: "96890"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain; Francisco"
+      performer: "Thomas Schall"
+      person_id: "104739"
+      covers: null
+      start: null
+      end: null
+    - character: "Laertes"
+      performer: "James Wallace"
+      person_id: "52271"
+      covers: null
+      start: null
+      end: null
+    - character: "Gentleman; Reynaldo"
+      performer: "Spence White"
+      person_id: "100668"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Jonathan Dove"
+      person_id: "59122"
+    - department: "music"
+      role: "Incidental Music"
       name: "Jonathan Dove"
       person_id: "59122"
     - department: "direction"
@@ -212,6 +334,14 @@ people:
       person_id: "59155"
     - department: "direction"
       role: "fight director"
+      name: "William Hobbs"
+      person_id: "110857"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Kent"
+      person_id: "59155"
+    - department: "direction"
+      role: "Fight Director"
       name: "William Hobbs"
       person_id: "110857"
     - department: "design"
@@ -230,6 +360,22 @@ people:
       role: "scenic designer"
       name: "Peter J Davison"
       person_id: "89239"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Acheson"
+      person_id: "51146"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -240,11 +386,47 @@ people:
     - role: "associate producer"
       name: "The Durst Organization"
       person_id: "103748"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Kardana Productions"
+      person_id: "61744"
+    - role: "Producer, Kardana Productions"
+      name: "John N. Hart Jr."
+      person_id: "58220"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Associate Producer"
+      name: "The Durst Organization"
+      person_id: "103748"
+    - role: "Associate Producer"
+      name: "Whistlin' Dixie"
+      person_id: "109784"
+    - role: "Original Producer"
+      name: "The Almeida Theatre"
+      person_id: "pbp-thealmeidatheatre"
   crew:
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
     - role: "stage manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Production Stage Manager"
+      name: "Anne Keefe"
+      person_id: "5847"
+    - role: "Stage Manager"
       name: "Frank Lombardi"
       person_id: "35687"
   orchestra: []
@@ -382,11 +564,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -426,7 +605,7 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | Field | Value |
 | --- | --- |
 | Opened | 1995-05-02 |
-| Previewed from | — |
+| Previewed from | 1995-04-14 |
 | Previews | 19 |
 | Closed | 1995-07-22 |
 | Performances | 91 |
@@ -444,10 +623,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bernardo | Colin Mace |
+| Captain; Marcellus | Terry McGinity |
 | Claudius | James Laurenson |
 | Fortinbras | Rupert Penry Jones |
 | Francisco | Gilly Gilchrist |
+| Francisco; Lucianus | Gilly Gilchrist |
+| Gentleman; Prologue | Peter Helmer |
 | Gertrude | Francesca Annis |
+| Ghost; Gravedigger; Player King | Terence Rigby |
 | Guildenstern | Nicholas Rowe |
 | Hamlet | Ralph Fiennes |
 | Horatio | Paterson Joseph |
@@ -472,7 +655,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernardo; Rosencrantz | Peter Helmer | Understudy/Swing |
+| Captain; Francisco | Thomas Schall | Understudy/Swing |
+| Claudius | Gilly Gilchrist | Understudy/Swing |
+| Fortinbras; Lucianus; Osric | David Melville | Understudy/Swing |
+| Gentleman; Reynaldo | Spence White | Understudy/Swing |
+| Gertrude | Caroline Harris | Understudy/Swing |
+| Ghost; Gravedigger; Player King | Terry McGinity | Understudy/Swing |
+| Guildenstern | Nicholas Palliser | Understudy/Swing |
+| Hamlet | Rupert Penry Jones | Understudy/Swing |
+| Horatio | Colin Mace | Understudy/Swing |
+| Laertes | James Wallace | Understudy/Swing |
+| Marcellus; Priest | Denis Holmes | Understudy/Swing |
+| Ophelia; Player Queen | Melissa Chalsma | Understudy/Swing |
+| Polonius | Gordon Langford Rowe | Understudy/Swing |
+| Prologue | James Langton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -482,12 +681,15 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jonathan Dove |
 | composer (incidental music) | Jonathan Dove |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jonathan Kent |
+| Fight Director | William Hobbs |
 | director | Jonathan Kent |
 | fight director | William Hobbs |
 
@@ -495,6 +697,10 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Acheson |
+| Lighting Design | Mark Henderson |
+| Scenic Design | Peter J Davison |
+| Sound Design | John Leonard |
 | costume designer | James Acheson |
 | lighting designer | Mark Henderson |
 | scenic designer | Peter J Davison |
@@ -504,6 +710,16 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | The Durst Organization, Whistlin' Dixie |
+| Company Manager | Steven H David |
+| General Manager | David, Strong, Warner, Inc. |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | The Almeida Theatre |
+| Producer | Endemol Theatre Productions, Jujamcyn Theaters, Kardana Productions, Roger Berlind, Scott Rudin, The+Dodgers |
+| Producer, Kardana Productions | John N. Hart Jr. |
+| UK Casting | Joyce Nettles |
+| US Casting | Jay Binder |
 | advertising | Inc. Serino Coyne |
 | associate general manager | Robert C Strickstein |
 | associate producer | The Durst Organization |
@@ -517,6 +733,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Anne Keefe |
+| Stage Manager | Frank Lombardi |
 | production stage manager | Anne Keefe |
 | stage manager | Frank Lombardi |
 
@@ -528,6 +746,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Aurora Productions |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 | production supervisor | Aurora Productions |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -584,13 +804,9 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

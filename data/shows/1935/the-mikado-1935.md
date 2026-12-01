@@ -12,7 +12,7 @@ status: "closed"
 dates:
   preview_start: null
   opening: "1935-07-15"
-  closing: "1936-09-30"
+  closing: "1935-09-07"
 counts:
   previews: null
   performances: 16
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Martin Beck Theatre"
+    - name: "Adelphi Theatre"
       city: "New York"
       start: "1935-07-15"
-      end: "1936-09-30"
+      end: "1935-09-07"
       note: null
   pre_broadway:
     flagged: false
@@ -535,7 +535,7 @@ sources:
 
 # The Mikado
 
-*Revival musical · opened 15 July 1935 at the Martin Beck Theatre, New York*
+*Revival musical · opened 15 July 1935 at the Adelphi Theatre, New York*
 
 ## Summary
 
@@ -549,11 +549,11 @@ The Mikado is the most internationally successful Savoy opera and has been espec
 | Opened | 1935-07-15 |
 | Previewed from | — |
 | Previews | unknown |
-| Closed | 1936-09-30 |
+| Closed | 1935-09-07 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Martin Beck Theatre, New York |
+| Broadway theatre | Adelphi Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
