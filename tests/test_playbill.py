@@ -109,7 +109,7 @@ def test_playbill_dataset_matches_a_production(tmp_path: Path):
     show = Show(
         id="1", title="Chicago", opening_date=date(1996, 11, 14), closing_date=None,
         preview_date=None, theatre_id="", theatre_name="Ambassador Theatre",
-        show_type="Musical", production_type="Revival", revival=True, performances=None,
+        show_type="Musical", production_type="Revival", revival=True, performances=12000,
         intermissions=None, run_minutes=None, never_opened=False, pre_broadway=False,
         other_titles="",
     )

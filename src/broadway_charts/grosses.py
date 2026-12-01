@@ -181,6 +181,19 @@ def match(show: Show, dataset: GrossDataset) -> BoxOffice | None:
             candidates.setdefault(week.week, week)
     if not candidates:
         return None
+    if (
+        show.opening_date
+        and not show.closing_date
+        and show.opening_date < dataset.coverage_start - _MATCH_LEAD
+    ):
+        # A pre-coverage production with no closing date could otherwise borrow a
+        # later revival's weeks. Only accept when its reported performance count
+        # shows a run long enough to reach the first reported week.
+        if not show.performances:
+            return None
+        expected_end = show.opening_date + timedelta(weeks=show.performances / 8)
+        if min(candidates) > expected_end + _MATCH_TAIL:
+            return None
 
     weeks = sorted(candidates.values(), key=lambda item: item.week)
     if show.opening_date:
